@@ -4,8 +4,8 @@ Lezione 0-1 -> 01-Introduction.pdf
 Lezione 2-3 -> 02-Quality.pdf
 Lezione 4-5 -> 03-Requirement Engineering-Elicitation and Analysis.pdf
 Lezione 6-7 -> 04-05-Requirement Engineering-Specification.pdf
-Lezione 8    ->  09-Statecharts.pdf
-Lezione 9    -> Esercitazione traccia esame (causa poche persone - meteo)
+Lezione 8   ->  09-Statecharts.pdf
+Lezione 9   -> Esercitazione traccia esame (causa poche persone - meteo)
 Lezione 10-11  ->  10-System Design + DesignPractices.pdf
 Lezione 12-13   ->  11-12-Standard Software Architectures.pdf
 Lezione 14   ->  14-Virtualizzazione e Cloud.pdf
