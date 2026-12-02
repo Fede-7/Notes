@@ -1,29 +1,47 @@
-# HOOK — Start with a shocking statistic or story
+## Idea del discorso
 
-non lo so
+**0:00-0:15, Apertura (nessuna storia, solo il problema)**
+"Buonasera a tutti, secondo l'ISS il 14% degli over 65 non ha alcun contatto in una settimana normale, e il 32% tra gli over 85. La rete di familiari e vicini spesso esiste, ma nessuno la attiva al momento giusto. Noi la rendiamo visibile e la facciamo muovere.
 
-#  PROBLEM — What's broken and who suffers
+Vi presentiamo... GIARINO"
 
-non lo so
-
-
-# SOLUTION — What you built and how it works
-
-non lo so
-
-#  DEMO — Show it working LIVE
-
-non lo so
-
-#  SCALE — "Here's what happens at 1000x"
-
-non lo so
-
-# ASK — What you need next
-
-non lo so
+**0:15-1:30, Le feature (la demo scorre sullo schermo, ogni feature dura circa 15 secondi)**
 
 
 
-Prompt integrazione per una web app:
-Implementa un widget per i telefoni che deve mostrare il proprio fiore con il relativ progesso, se cliccato deve riportare alla pagina del proprio fiore 
+- **Accessibilità:** 
+	"Chi vive solo vede un solo bottone grande e può parlare. 
+	Dice:
+	'ho bevuto' 
+	e il gesto è registrato, senza menu né tastiera."
+	
+- **Il fiore:** 
+	"Cinque petali: frutta e verdura, acqua, cereali e legumi, movimento, terapie. Ogni obiettivo colora un petalo."
+	
+- **Alert in scala:** 
+	"Se un petalo resta grigio oltre l'orario, parte un avviso discreto alla famiglia. Se nessuno risponde, la richiesta passa a un vicino."
+	
+- **Quartiere:** 
+	"Sulla mappa del quartiere chi ha lo stesso bisogno, per esempio una passeggiata, viene collegato da un filo dorato, per fare le cose insieme."
+	
+- **Voce e informazione:** 
+	"La famiglia manda messaggi vocali e promemoria parlanti. La scheda del farmaco viene letta ad alta voce, ma solo dal foglietto ufficiale."
+
+**1:30-2:20, Il motore (qui dovete convincere sulla fattibilità)**
+"Sotto c'è un solo meccanismo: 
+petalo non colorato --> messaggio --> invito a camminare.
+è sempre lo stesso schema, che si ripete.
+
+Aggiungere una funzione significa aggiungere una regola, non costruire un modulo nuovo. Lo abbiamo costruito oggi in 4 persone. Per scalare, ogni quartiere è una cella indipendente: da 30 famiglie a migliaia si aggiungono celle, senza riscrivere nulla."
+
+**2:20-2:50, Regole e impatto**
+"Non è uno strumento diagnostico, non interviene su farmaci o cure e affianca medico e farmacista. Usiamo dati simulati e aggregati. Gli over 75 che vivono soli saranno 4,7 milioni nel 2050, 1,7 milioni in più di oggi."
+
+
+## Come far girare la demo in background
+
+- **Modalità demo con linea temporale scriptata** (per esempio `?demo=1`). Gli eventi (petalo grigio, avviso, filo dorato, fiore che sboccia) partono da soli nel momento in cui nominate la feature, così non dovete cliccare mentre parlate. Provatela con il cronometro e mettete un tasto per prendere il controllo a mano.
+- **Il brief chiede una demo live del prototipo**, quindi quello che gira deve essere l'app vera e non un video. Tenete la registrazione solo come piano B.
+- **Chi parla e chi guida la demo devono essere due persone diverse**, con una frase concordata per ogni passaggio.
+- **Lo schema del motore** (Evento, Regola, Canale) va su una slide o in un angolo dello schermo, in 3 riquadri.
+- **Non citate marchi** e non dite "certificato AIFA": dite "foglietti ufficiali".
