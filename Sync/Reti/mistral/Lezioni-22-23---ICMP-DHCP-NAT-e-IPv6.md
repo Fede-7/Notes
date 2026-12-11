@@ -54,7 +54,7 @@ Non serve alcun application server: gli Echo Request sono gestiti normalmente da
 
 ### Lettura dell'output di ping
 
-```text
+```bash
 $ ping iana.org
 PING iana.org (192.0.43.8) 56(84) bytes of data.
 64 bytes from 192.0.43.8: icmp_seq=1 ttl=51 time=98.2 ms
@@ -137,7 +137,7 @@ Da notare: `sendto()` può avere successo anche se un errore ICMP arriva dopo; g
 
 ### Leggere un output di traceroute
 
-```text
+```bash
 $ traceroute italia.it
 traceroute to italia.it (151.101.195.10), 30 hops max, 60 byte packets
 1 _gateway (100.75.0.1) 1.785 ms 1.726 ms 2.633 ms
@@ -262,7 +262,7 @@ Il DHCP assegna gli indirizzi temporaneamente. Il client rinnova normalmente il 
 
 In Linux il comando `ip` mostra la configurazione di rete fornita dal DHCP.
 
-```text
+```bash
 $ ip addr show wlp9s0
 2: wlp9s0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 state UP
     inet 100.103.0.64/16 brd 100.103.255.255 scope global dynamic wlp9s0

@@ -4,8 +4,8 @@ Lezione 0-1 -> 01-Introduction.pdf
 Lezione 2-3 -> 02-Quality.pdf
 Lezione 4-5 -> 03-Requirement Engineering-Elicitation and Analysis.pdf
 Lezione 6-7 -> 04-05-Requirement Engineering-Specification.pdf
-Lezione 8    ->  09-Statecharts.pdf
-Lezione 9    -> Esercitazione traccia esame (causa poche persone - meteo)
+Lezione 8   ->  09-Statecharts.pdf
+Lezione 9   -> Esercitazione traccia esame (causa poche persone - meteo)
 Lezione 10-11  ->  10-System Design + DesignPractices.pdf
 Lezione 12-13   ->  11-12-Standard Software Architectures.pdf
 Lezione 14   ->  14-Virtualizzazione e Cloud.pdf
@@ -20,20 +20,17 @@ Lezione 20   ->  24-Build-tools-and-version-control.pdf
 Lezione 21   ->  26-SOLID-Principles.pdf
 Lezione 22   ->  27-29-Verification_Validation_Intro.pdf
 Lezione 23   ->  29-jUnit-Hamcrest-Mockito.pdf
-Lezione 24   ->  30-33-Testing-Black-Box-White-Box-updated.pdf
 
-Lezione ?   ->  31-UnitTesting-jUnit.pdf
+Lezione 24   ->  30-33-Testing-Black-Box-White-Box-updated.pdf
+Lezione 25   ->  31-UnitTesting-jUnit.pdf
 
  --- Da fare
-
-?Bho
-Lezione 0   ->  32-Teaching-Case-on-Bug-Patterns-in-LLM-generated-Code.pdf
-?boh
+ 
 Lezione 0   ->  28-Esercitazione-Software-Design.pdf
+
+Lezione 0   ->  32-Teaching-Case-on-Bug-Patterns-in-LLM-generated-Code.pdf
 Lezione 0   ->  35-Mocking-And-Continuous-Code-Inspection.pdf
 Lezione 0   ->  36-37-Process-Models-SCRUM.pdf
--fine?
-
 Lezione 0   ->  39-Guidelines-and-Principles-in-HCI.pdf
 Lezione 0   ->  Martin-PrinciplesAndPatterns.PDF
 
@@ -42,9 +39,9 @@ Completo tramite le slide vecchie, forse.
 
 last in Notes:
 	2026-11-17 Lezione 23 Typescript (aggiornato)
+	last: 32 
 	
 last slide (non caricata):
-	2026-11-20 Lezione 24 Frontend Tool
 
 ## Reti&PD
 

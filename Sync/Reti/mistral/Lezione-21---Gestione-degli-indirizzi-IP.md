@@ -90,7 +90,7 @@ L'indirizzo `255.255.255.255` è il **limited broadcast**, rivolto a ogni interf
 
 Su Linux si possono ispezionare le interfacce di rete e la loro configurazione IP con il comando `ip` (o il più vecchio `ifconfig`); l'equivalente su Windows è `ipconfig`. Il comando `ip addr show` mostra le interfacce con la loro configurazione, indirizzi IP e lunghezze di prefisso.
 
-```text
+```bash
 $ ip -4 addr show eth0
 2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP
     inet 217.149.127.10/26 brd 217.149.127.63 scope global eth0
