@@ -107,6 +107,10 @@ Ogni metodo di `HttpClient` restituisce un Observable dalla libreria RxJS, la Re
 > [!info] Promise e Observable
 > Le Promise possono risolvere o rigettare una sola volta, emettendo asincronamente un singolo valore o errore; gli Observable possono emettere asincronamente più valori nel tempo.
 
+Gli Observable offrono una flessibilità maggiore rispetto alle Promise, ad esempio gestire i retry di richieste HTTP, emettere un primo valore parziale o riprovare dopo un certo intervallo; questo spiega la scelta di Angular, anche se usare le Promise resta possibile purché le subscription vengano chiuse.
+
+Gli Observable offrono una flessibilità maggiore rispetto alle Promise, ad esempio gestire i retry di richieste HTTP, emettere un primo valore parziale o riprovare dopo un certo intervallo; questo spiega la scelta di Angular, anche se usare le Promise resta possibile purché le subscription vengano chiuse.
+
 Come con le Promise, per reagire agli eventi occorre fornire callback, e si fa iscrivendosi all'Observable con `subscribe`.
 
 - **next**: eseguita quando l'Observable emette un valore.
@@ -125,6 +129,22 @@ const observable = new Observable<number>((subscriber) => {
 
 > [!warning] Errori e completamento
 > Gli errori sono considerati completamenti: quando si verifica un errore il metodo `complete()` non viene chiamato.
+
+Un'altra differenza rispetto alle Promise riguarda il momento in cui parte il codice dell'Observable.
+
+> [!info] Esecuzione dell'executor
+> A differenza dell'executor di una Promise, che viene eseguito immediatamente alla creazione della Promise, la funzione passata al costruttore `Observable` viene eseguita solo quando qualcuno effettua la subscription; l'oggetto passato a `subscribe` è il subscriber, con i metodi `next`, `error` e `complete`.
+
+> [!warning] Subscription non completate
+> Se `complete()` non viene invocato, il subscriber non vedrà mai l'esecuzione del completamento e l'Observable continua ad aspettare, potendo emettere ancora valori: gli Observable vanno quindi chiusi esplicitamente.
+
+Un'altra differenza rispetto alle Promise riguarda il momento in cui parte il codice dell'Observable.
+
+> [!info] Esecuzione dell'executor
+> A differenza dell'executor di una Promise, che viene eseguito immediatamente alla creazione della Promise, la funzione passata al costruttore `Observable` viene eseguita solo quando qualcuno effettua la subscription; l'oggetto passato a `subscribe` è il subscriber, con i metodi `next`, `error` e `complete`.
+
+> [!warning] Subscription non completate
+> Se `complete()` non viene invocato, il subscriber non vedrà mai l'esecuzione del completamento e l'Observable continua ad aspettare, potendo emettere ancora valori: gli Observable vanno quindi chiusi esplicitamente.
 
 ### Interceptor
 
