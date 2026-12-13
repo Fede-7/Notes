@@ -9,10 +9,14 @@ Nelle app tradizionali ogni cambio di pagina, come un click su un link, invia un
 > [!def] Applicazione multi-pagina
 > Nell'approccio multi-pagina ogni navigazione verso una pagina diversa causa un full-reload della pagina web.
 
+![[Lezione 26-1797179331686.webp|200]]
+
 Le funzionalità JavaScript nel browser, come manipolazione del DOM e fetching di dati, permettono però di fare di più, e portano a un approccio diverso.
 
 > [!def] Single-Page Application
 > Una SPA reagisce all'input dell'utente aggiornando dinamicamente il contenuto della pagina corrente, invece di caricare una nuova pagina dal server; l'intera applicazione è caricata nella richiesta iniziale e la pagina non viene mai ricaricata.
+
+![[Lezione 26-1797179351650.webp|200]]
 
 Nelle SPA la complessità del rendering delle viste si sposta dal server al codice lato client, passando da thin client a thick client, e si tratta di applicazioni JavaScript-intensive.
 
