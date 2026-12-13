@@ -1,4 +1,4 @@
-# Lezione 32 Guidelines and Principles in HCI
+# Lezione 31 Guidelines and Principles in HCI
 
 ## Linee guida e principi per le UI
 

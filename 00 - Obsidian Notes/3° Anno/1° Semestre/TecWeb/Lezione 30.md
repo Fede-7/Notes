@@ -1,4 +1,4 @@
-# Lezione 31 Color, Typography and Gestalt
+# Lezione 30 Color, Typography and Gestalt
 
 ## Percezione visiva umana
 
