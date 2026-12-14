@@ -1,4 +1,4 @@
-# Rete: gestione degli indirizzi IP
+# Lezione 20 Rete: gestione degli indirizzi IP
 
 ## Livello di rete e indirizzamento
 

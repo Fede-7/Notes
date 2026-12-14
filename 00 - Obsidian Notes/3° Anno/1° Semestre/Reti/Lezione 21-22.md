@@ -1,4 +1,4 @@
-# Rete: ICMP, DHCP, NAT e IPv6
+# Lezione 21-22 Rete: ICMP, DHCP, NAT e IPv6
 
 ## ICMP: quando IP deve comunicare
 
