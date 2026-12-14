@@ -491,3 +491,37 @@ Le contraddizioni non sono errori di design ma istantanee di un progetto in cors
 SideQuest ha fondamenta solide: identity è quasi production-ready, il domain layer di quest è eccellente, messaging/SSE sono ben progettati e testati. Ma il flusso end-to-end è interrotto a metà — nessun endpoint missioni, nessuna persistenza attempt, outbox/NATS/inbox non cablati: oggi nessun caso d'uso si completa davvero. Priorità: controller + AttemptsModule, poi la pipeline eventi, poi chiavi/patch prima di qualsiasi demo.
 
 <!-- FINE-DIARIO -->
+
+Ne creerei **5 branch** complessive:
+
+### R04 — 2 branch
+
+1. **`feature/quest-attempts-api`**  
+   Espone:
+   - accettazione tentativo;
+   - lettura tentativo;
+   - abbandono;
+   - errori HTTP;
+   - controller, DTO Zod e test.
+
+2. **`feature/quest-attempt-expiration`** — già PR #51  
+   Completa:
+   - sweep periodico;
+   - transizione a `EXPIRED`;
+   - evento outbox di scadenza;
+   - test dello scheduler.
+
+### R05 — 3 branch
+
+3. **`feature/quest-objective-progress`**  
+   Segnare gli obiettivi come completati e consultarne i progressi.
+
+4. **`feature/quest-attempt-evidence`**  
+   Allegare prove testuali o fotografiche, con validazione, storage e limiti.
+
+5. **`feature/quest-evidence-verification`**  
+   Verifica dell’autore, approvazione/rifiuto, motivazione, esito finale e assegna XP una sola volta.
+
+Totale: **5 branch/PR**.
+
+Le terrei separate perché R05 richiede almeno upload, verifica e determinazione dell’esito. Questa suddivisione rende più semplice review, rollback e test.
