@@ -112,8 +112,8 @@ Uno schema di autenticazione ampiamente usato è **token-based**, con questo flu
 > ![[Pasted image 20261103172102.png|150]]
 > 
 
-> [!def] JSON Web Token (JWT) [^1]
-> **Standard aperto (RFC 7519)** ampiamente adottato che permette di condividere in modo sicuro claim tra due parti; il token è una stringa di tre parti separate da `.`, nella forma `Header.Payload.Signature`.
+> [!def] JSON Web Token (JWT)
+> [^1] **Standard aperto (RFC 7519)** ampiamente adottato che permette di condividere in modo sicuro claim tra due parti; il token è una stringa di tre parti separate da `.`, nella forma `Header.Payload.Signature`.
 
 - **Header**: JSON con il tipo di token e la funzione di hashing usata per firmarlo (es. `{"alg": "HS256", "typ": "JWT"}`), codificato con Base64Url.
 - **Payload**: JSON contenente i **claim**, personalizzabili; alcuni claim registrati sono raccomandati, es. `exp` che indica la scadenza del token; anche questo è Base64Url.

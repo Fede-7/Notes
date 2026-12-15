@@ -247,7 +247,8 @@ Nel vecchio JavaScript i programmatori usavano oggetti `XMLHttpRequest`, con cal
 
 ### fetch
 
-> [!def] `fetch()`
+> [!def]
+> `fetch()`
 > **Modo moderno di eseguire richieste HTTP** in JavaScript: prende in ingresso un URL e un array opzionale di opzioni, e restituisce una Promise che si risolve in un oggetto `Response`.
 
 ```js

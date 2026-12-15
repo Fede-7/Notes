@@ -41,15 +41,16 @@ I coni non sono distribuiti in modo uniforme al centro della retina.
 > [!def] Modello di colore
 > Un modello di colore è un modello matematico astratto che descrive come i colori possono essere rappresentati da tuple di numeri. Due schemi molto diffusi sono CMYK e RGB.
 
-### Modello CMYK
-
-- **CMYK** è un modello **sottrattivo** basato su Cyan, Magenta, Yellow e Key (nero).
-- È usato in generale per il materiale stampato: impiega pigmenti di inchiostro e i colori derivano dalla luce riflessa.
-
-### Modello RGB
-
-- **RGB** è un modello **additivo** basato su Red, Green e Blu.
-- È progettato per i display dei computer: usa la luce e i colori derivano dalla luce emessa.
+> [!colonne]
+> **Modello CMYK**
+> - **CMYK** è un modello **sottrattivo** basato su Cyan, Magenta, Yellow e Key (nero).
+> - È usato in generale per il materiale stampato: impiega pigmenti di inchiostro e i colori derivano dalla luce riflessa.
+>
+> ---
+>
+> **Modello RGB**
+> - **RGB** è un modello **additivo** basato su Red, Green e Blu.
+> - È progettato per i display dei computer: usa la luce e i colori derivano dalla luce emessa.
 
 Un display non può produrre canali di colore diversi nella stessa posizione: la griglia di pixel è divisa in regioni monocromatiche (**subpixel**) che contribuiscono al colore visualizzato quando sono osservate a distanza.
 

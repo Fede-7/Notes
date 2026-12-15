@@ -387,7 +387,8 @@ function handler(event){
 
 - Da JavaScript è possibile **generare eventi**: con il costruttore `new Event(...)` e il metodo **`dispatchEvent`**.
 
-> [!info] `isTrusted`  
+> [!info]
+> `isTrusted`
 > La proprietà **`isTrusted`** dell'evento vale **`false`** per gli eventi «artificiali» generati via JavaScript.
 
 ```js

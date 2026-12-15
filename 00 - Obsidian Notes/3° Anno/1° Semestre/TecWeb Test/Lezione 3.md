@@ -173,7 +173,8 @@ HTTPS garantisce tre proprietà fondamentali:
 - **integrità** (nessuno può alterare richieste e risposte) ,
 - **autenticazione del server** (il client verifica l'identità associata all'hostname). 
 
-Non bisogna però fidarsi troppo del "lucchetto verde": HTTPS garantisce **solo** la cifratura della comunicazione. Non assicura che il sito non sia malevolo, che le informazioni pubblicate siano corrette, che il server non sia compromesso, né che i dati siano al sicuro prima della trasmissione o dopo il loro arrivo al server.
+> [!warning]
+> Non bisogna però fidarsi troppo del "lucchetto verde": HTTPS garantisce **solo** la cifratura della comunicazione. Non assicura che il sito non sia malevolo, che le informazioni pubblicate siano corrette, che il server non sia compromesso, né che i dati siano al sicuro prima della trasmissione o dopo il loro arrivo al server.
 
 ## HTTP/2: Multiplexing e Efficienza
 

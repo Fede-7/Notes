@@ -58,8 +58,14 @@ I framework possono essere più o meno **opinionati**.
 > **Framework** dotato di un insieme rigido di convenzioni, buone pratiche e decisioni predefinite prese dai suoi autori: impone uno specifico modo di fare le cose e lascia meno libertà agli sviluppatori.
 > Un framework **unopinionated** non impone alcuno specifico modo di fare le cose.
 
-- **Pro**: garantiscono livelli più alti di **consistenza** tra progetti diversi; possono velocizzare lo sviluppo riducendo la *decision fatigue*.
-- **Contro**: curva di apprendimento potenzialmente più ripida; possono non essere sufficientemente flessibili per un certo progetto.
+> [!colonne]
+> **Pro**
+> - garantiscono livelli più alti di **consistenza** tra progetti diversi; possono velocizzare lo sviluppo riducendo la *decision fatigue*.
+>
+> ---
+>
+> **Contro**
+> - curva di apprendimento potenzialmente più ripida; possono non essere sufficientemente flessibili per un certo progetto.
 
 ## Express
 

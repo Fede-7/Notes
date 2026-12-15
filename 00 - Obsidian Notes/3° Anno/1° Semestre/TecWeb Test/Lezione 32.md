@@ -58,7 +58,7 @@ Per esfiltrare un token dalla vitttima, il codice iniettato può redirigere la f
 
 Angular **sanitizza automaticamente** ogni dato non fidato interpolato o collegato nei template; per default tutti i dati sono non fidati.
 
-> [!warning] `DomSanitizer` bypassa la protezione
+> [!warning] DomSanitizer bypassa la protezione
 > Marcare dati come fidati con `DomSanitizer` (es. `bypassSecurityTrustHtml(value)`) disattiva le contromisure predefinite e va fatto con cautela: nel codice, l'errore XSS era causato proprio da un `bypassSecurityTrustHtml` su un query param non fidato.
 
 ## Cross-Site Request Forgery (CSRF)

@@ -104,7 +104,7 @@ if (bool) {
 
 ### `var` e dichiarazione implicita (pre-ECMAScript 6)
 
-> [!warning] `var` è deprecato
+> [!warning] var è deprecato
 > - **`var`** ha scope di funzione/globale (nessuno scope di blocco) ed è hoistato **con inizializzazione a `undefined`**: usare la variabile prima della riga di dichiarazione stampa `undefined` invece di un errore, e la variabile resta visibile fuori dal blocco.
 > - **Dichiarazione implicita** (assegnamento senza keyword): crea una **variabile globale**, pratica error-prone, vietata in strict mode (`ReferenceError`).
 
@@ -200,7 +200,7 @@ function clone(object) {
 
 ### `this`
 
-> [!def] `this`
+> [!def] this
 > Riferimento valutato **a run-time** in base al contesto: dentro un metodo, punta all'oggetto che contiene il metodo, permettendogli di accedere alle altre proprietà dello stesso oggetto.
 
 ```javascript

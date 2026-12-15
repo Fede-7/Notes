@@ -73,7 +73,8 @@ L'ambiente di esecuzione determina gli oggetti e le API disponibili:
 
 ### Il file package.json
 
-> [!def] `package.json`
+> [!def]
+> `package.json`
 > **File descrittore del pacchetto** generato da `npm init` nella stessa directory: contiene tutte le informazioni sul pacchetto, incluse le dipendenze e i comandi per eseguirlo. È la controparte npm del `pom.xml` di Maven.
 
 Le sue proprietà principali sono:

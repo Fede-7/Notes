@@ -164,7 +164,8 @@ class Pet {
 let pet = new Pet("Chuck");
 ```
 
-> [!info] Cosa fa davvero `class`
+> [!info]
+> Cosa fa davvero `class`
 > Una classe **non è una nuova entità del linguaggio**: `typeof Pet` è `"function"`.
 > 1. Crea una funzione costruttore il cui codice è preso da `constructor()`.
 > 2. Memorizza gli altri metodi in `Pet.prototype`.
