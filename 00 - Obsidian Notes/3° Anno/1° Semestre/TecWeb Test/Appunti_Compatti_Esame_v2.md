@@ -27,29 +27,29 @@ Domanda tipica: "Differenza tra query ricorsiva e iterativa?" — Ricorsiva: cli
 
 Domanda tipica: "NXDOMAIN o NODATA?" — NXDOMAIN = nome inesistente nell'albero; NODATA (NOERROR senza answer) = nome presente ma quel tipo manca; NOERROR con record = risposta positiva.
 
-> ```bash
-> ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN
-> ;webtechnologies.unina.it.        IN      A
-> ```
+>` ```bash
+>` ;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN
+>` ;webtechnologies.unina.it.        IN      A
+>` ```
 
-> ```bash
-> $ dig www.docenti.unina.it A     → NOERROR, A 143.225.212.48
-> $ dig docenti.unina.it A         → NOERROR, nessuna ANSWER SECTION
-> ```
+>` ```bash
+>` $ dig www.docenti.unina.it A     → NOERROR, A 143.225.212.48
+>` $ dig docenti.unina.it A         → NOERROR, nessuna ANSWER SECTION
+>` ```
 -**RR types** → A (IPv4), AAAA (IPv6), CNAME (alias → altro nome, non IP), NS (delega zona), MX, TXT, PTR, SOA. → AAAA = equivalente IPv6 di A. → CNAME non può coesistere con altri tipi sullo stesso nome (tranne DNSSEC).
 -**Cache e TTL** → ogni RR porta TTL; resolver e client memorizzano fino a scadenza; cold cache = catena completa di query.
 -**dig** → tool di test DNS: `dig nome`, `dig +trace` (deleghe), `dig @server tipo nome`; mostra TTL, flags (aa = authoritative).
 
-> ```bash
-> $ dig @8.8.8.8 squids.unina.it. +trace
-> ```
+>` ```bash
+>` $ dig @8.8.8.8 squids.unina.it. +trace
+>` ```
 
-> ```bash
-> .                    87203   IN      NS      h.root-servers.net.
-> it.                  172800  IN      NS      m.dns.it.
-> unina.it.            3600    IN      NS      dscna2.unina.it.
-> squids.unina.it.     1800    IN      A       143.225.131.206
-> ```
+>` ```bash
+>` .                    87203   IN      NS      h.root-servers.net.
+>` it.                  172800  IN      NS      m.dns.it.
+>` unina.it.            3600    IN      NS      dscna2.unina.it.
+>` squids.unina.it.     1800    IN      A       143.225.131.206
+>` ```
 
 Domanda tipica (NXDOMAIN vs NODATA; ricorsiva/iterativa): "NXDOMAIN significa che il nome non esiste nell'albero DNS; NODATA (NOERROR senza answer) significa che il nome esiste ma non ha record di quel tipo. La query dal client al resolver è ricorsiva; dal resolver ai server gerarchici è iterativa: ogni server risponde o con il record o con una delega (NS + glue se dentro zona), fino all'autorevole."
 
@@ -72,11 +72,11 @@ Domanda tipica: "Quali metodi sono safe e idempotenti?" — Safe (nessun effetto
 -**Status codes** → 1xx info, 2xx ok (200, 201, 204), 3xx redirection (301, 302, 304, 307), 4xx client error (400, 401, 403, 404, 405), 5xx server error (500, 502, 503). → 3xx: 301 permanente, 302 temporanea, 304 Not Modified (cache), 307 temporanea con stesso metodo.
 -**Messaggi** → request line + header + body vuoto opzionale; response = status line + header + body.
 
-> ```http
-> HTTP/1.1 200 OK
-> Content-Type: text/plain
-> Content-Length: 153
-> ```
+>` ```http
+>` HTTP/1.1 200 OK
+>` Content-Type: text/plain
+>` Content-Length: 153
+>` ```
 
 Domanda tipica (idempotenza/safe): "Un metodo è safe se non modifica lo stato sul server (GET, HEAD, OPTIONS); idempotente se n volte la stessa request produce lo stesso stato (PUT, DELETE sì; POST no). Perché conti/azioni non duplicate si usano PUT/DELETE o chiavi idempotenti, mai POST ripetuto."
 
@@ -86,24 +86,24 @@ Domanda tipica (idempotenza/safe): "Un metodo è safe se non modifica lo stato s
 
 Domanda tipica: "Come funziona la content negotiation?" — Il client dichiara Accept, Accept-Language, Accept-Encoding, Accept-Charset; il server sceglie tra le rappresentazioni disponibili; Vary elenca gli header considerati, senza Vary la cache può servire la versione sbagliata.
 
-> ```http
-> GET /sections/wisdom.txt HTTP/1.1
-> Host: book-of-programming.local
-> Accept: text/plain
-> Accept-Language: en, it;q=0.9, fr;q=0.8
-> Accept-Encoding: gzip, deflate, br
-> Accept-Charset: utf-8, iso-8859-1;q=0.7, *;q=0.7
-> ```
+>` ```http
+>` GET /sections/wisdom.txt HTTP/1.1
+>` Host: book-of-programming.local
+>` Accept: text/plain
+>` Accept-Language: en, it;q=0.9, fr;q=0.8
+>` Accept-Encoding: gzip, deflate, br
+>` Accept-Charset: utf-8, iso-8859-1;q=0.7, *;q=0.7
+>` ```
 
-> ```http
-> HTTP/1.1 200 OK
-> Content-Type: text/plain
-> Content-Language: it
-> Content-Encoding: br
-> Content-Charset: utf-8
-> 
-> Contenuto in italiano.
-> ```
+>` ```http
+>` HTTP/1.1 200 OK
+>` Content-Type: text/plain
+>` Content-Language: it
+>` Content-Encoding: br
+>` Content-Charset: utf-8
+>` 
+>` Contenuto in italiano.
+>` ```
 -**Cache-Control** → direttive: max-age (freschezza in secondi), s-maxage (cache condivise), no-cache (ricontrollare sempre, anche da cache), no-store (mai salvare), must-revalidate, public/private, immutable. → no-cache ≠ no-store: no-cache permite memorizzazione ma forza revalidazione.
 
 Domanda tipica: "Differenza tra no-cache e no-store?" — no-cache: memorizza ma forza la revalidazione a ogni uso; no-store: vieta ogni memorizzazione; max-age fissa la freschezza in secondi, s-maxage vale per le cache condivise.
@@ -134,14 +134,14 @@ Domanda tipica (caching/validatori): "La cache usa Cache-Control: max-age per la
 
 -**Struttura documento** → `<!DOCTYPE html>`, `<html>`, `<head>` (meta, title, link), `<body>`; titolo in `<title>`.
 
-Domanda tipica: "Componenti minimi di un documento HTML?" — <!DOCTYPE html>, <html>, <head> (meta, title, link), <body>; il titolo del documento sta in <title>, non in un heading.
+Domanda tipica: "Componenti minimi di un documento HTML?" — `< !DOCTYPE html>`  `< html>`  `< head>` (meta, title, link), `< body>`  il titolo del documento sta in `< title>`  non in un heading.
 -**Elementi e attributi** → sintassi `<tag attr="val">contenuto</tag>`; elementi vuoti (br, img, input) senza closing; attributi booleani (disabled) presenti = true. → Caso limite: attributi duplicati → primo vince.
 
-Domanda tipica: "Sintassi di un elemento e casi limite?" — <tag attr="val">contenuto</tag>; elementi vuoti (br, img, input) senza closing; attributi booleani (disabled) presenti = true; attributi duplicati → vince il primo.
+Domanda tipica: "Sintassi di un elemento e casi limite?" — `< tag attr="val">contenuto</tag>`  elementi vuoti (br, img, input) senza closing; attributi booleani (disabled) presenti = true; attributi duplicati → vince il primo.
 
-> ```html
-> <tagName attr1="value" attr2> ... <\tagName>
-> ```
+>` ```html
+>` `< tagName attr1="value" attr2>` ... `< \tagName>
+>` ```
 -**Link/URL** → `<a href>`; href relativo risolto contro documento base; `#frammento`, `mailto:`, target.
 
 Domanda tipica: "Come si risolve un href relativo?" — Contro l'URL base del documento; supporta #frammento (scroll, non inviato), mailto:, target per la finestra di destinazione.
@@ -150,15 +150,15 @@ Domanda tipica: "Come si risolve un href relativo?" — Contro l'URL base del do
 -**Entità** → `&amp;` `&lt;` `&gt;` `&quot;` `&nbsp;`; usate per caratteri reserved.
 -**img/alt** → `<img src alt>`; alt = testo alternativo obbligatorio per accessibilità/SEO; srcset/picture per risoluzione multiple (art direction `<picture><source media>`).
 
-Domanda tipica: "A cosa serve l'attributo alt?" — Testo alternativo obbligatorio per accessibilità (screen reader) e SEO quando l'immagine non è visibile; srcset/picture danno più risoluzioni, <source media> per art direction.
+Domanda tipica: "A cosa serve l'attributo alt?" — Testo alternativo obbligatorio per accessibilità (screen reader) e SEO quando l'immagine non è visibile; srcset/picture danno più risoluzioni, `< source media>` per art direction.
 -**Form e submission** → `<form method action>`; GET (dati in URL, bookmarkizzabile, limite lunghezza) vs POST (nel body); method enctype.
 
 Domanda tipica: "GET o POST per la submission?" — GET mette i dati nell'URL (bookmarkizzabile, limite di lunghezza, idempotente); POST nel body (nessun limite, per dati che modificano stato); method e enctype definiscono la codifica.
 
 ```html
 <form action="/handler.html" method="GET">
-Message: <input type="text" name="msg"><br>
-Number: <input type="number" name="num"><br>
+Message: `< input type="text" name="msg"><br>
+Number: `< input type="number" name="num"><br>
 <input type="submit">
 </form>
 ```
@@ -188,7 +188,7 @@ selector {
 ```
 -**Inclusione** → `<link rel=stylesheet>`, `<style>` interno, attributo `style` (inline). → Stile inline vince su regole esterne non-important.
 
-Domanda tipica: "Come si include CSS in una pagina?" — Tre modi: <link rel=stylesheet> esterno, <style> interno, attributo style inline; lo stile inline vince su regole esterne non-important.
+Domanda tipica: "Come si include CSS in una pagina?" — Tre modi: `< link rel=stylesheet>` esterno, `< style>` interno, attributo style inline; lo stile inline vince su regole esterne non-important.
 
 ```html
 <em style="color: fuchsia; font-weight: bold;">inline style</em>
@@ -208,11 +208,11 @@ Domanda tipica: "Cosa seleziona .a.b#c?" — Intersezione: elementi con entrambe
 ```
 -**Combinatori** → discendente (spazio), figlio (`>`), fratello adiacente (`+`), fratelli generali (`~`).
 
-Domanda tipica: "Differenza tra combinatore e figlio?" — Spazio = discendente a qualunque profondità; > = figlio diretto; + = fratello adiacente; ~ = fratelli generali successivi.
+Domanda tipica: "Differenza tra combinatore e figlio?" — Spazio = discendente a qualunque profondità; >` = figlio diretto; + = fratello adiacente; ~ = fratelli generali successivi.
 
 ```css
 section em { color: teal; }        /* discendente */
-main > em  { color: teal; }         /* figlio diretto */
+main >` em  { color: teal; }         /* figlio diretto */
 .master + li { color: red; }        /* fratello adiacente */
 .master ~ li.disciple { color: red; } /* fratelli successivi */
 ```
@@ -229,7 +229,7 @@ li:nth-child(odd)  { color: blue; }
 ```css
 p::first-letter { font-weight: bold; }
 .narrator::before {
-    content: "Narrator >> ";
+    content: "Narrator >>` ";
     font-weight: bold;
 }
 ```
@@ -239,13 +239,13 @@ Domanda tipica: "Come si risolve un conflitto in cascata?" — Ordine: !importan
 
 ```mermaid
 flowchart LR
-  A["Proprietà in conflitto"] --> B1{Stesso bucket origine/importanza?}
-  B1 -- "No" --> B1w["Vince il bucket più specifico"]
-  B1 -- "Sì" --> B2{Stesso layer?}
-  B2 -- "No" --> B2w["Vince il layer più specifico"]
-  B2 -- "Sì" --> B3{Stessa specificità?}
-  B3 -- "No" --> B3w["Vince il selettore più specifico"]
-  B3 -- "Sì" --> B4["Vince l'ultima regola apparsa"]
+  A["Proprietà in conflitto"] -->` B1{Stesso bucket origine/importanza?}
+  B1 -- "No" -->` B1w["Vince il bucket più specifico"]
+  B1 -- "Sì" -->` B2{Stesso layer?}
+  B2 -- "No" -->` B2w["Vince il layer più specifico"]
+  B2 -- "Sì" -->` B3{Stessa specificità?}
+  B3 -- "No" -->` B3w["Vince il selettore più specifico"]
+  B3 -- "Sì" -->` B4["Vince l'ultima regola apparsa"]
 ```
 
 ```css
@@ -264,11 +264,11 @@ p {
     font-family: sans-serif;
     color: red;
 }
-/* l'elemento <em> dentro <p> eredita color e font-family */
+/* l'elemento `< em>` dentro `< p>` eredita color e font-family */
 ```
 -**em/rem** → em = font-size dell'elemento (o del contesto per padding/margin); rem = font-size root (html); rem più stabile per layout coerente.
 
-Domanda tipica (cascata/specificità): "Il conflitto si risolve: prima !important, poi specificità (terna A,B,C: id > classe/pseudo-classe/attr > tipo), poi ordine di apparizione; a parità tutto vale l'ultima regola. :is() prende la max specificità degli argomenti, :where() è sempre zero."
+Domanda tipica (cascata/specificità): "Il conflitto si risolve: prima !important, poi specificità (terna A,B,C: id >` classe/pseudo-classe/attr >` tipo), poi ordine di apparizione; a parità tutto vale l'ultima regola. :is() prende la max specificità degli argomenti, :where() è sempre zero."
 
 ## Lezione 6 — CSS: Layouts, Responsive Design
 
@@ -302,16 +302,16 @@ div { height: 50vh; }
 
 Domanda tipica: "Componenti del box model ed effect di border-box?" — content, padding, border, margin; box-sizing: border-box include padding/border nella width; i margin verticali tra fratelli adiacenti collassano nel maggiore.
 
-> ```mermaid
-> flowchart LR
->     subgraph margin["Margin (spazio attorno)"]
->         subgraph border["Border (confine)"]
->             subgraph padding["Padding (spaziatura interna)"]
->                 content["Content box (figli dell'elemento)"]
->             end
->         end
->     end
-> ```
+>` ```mermaid
+>` flowchart LR
+>`     subgraph margin["Margin (spazio attorno)"]
+>`         subgraph border["Border (confine)"]
+>`             subgraph padding["Padding (spaziatura interna)"]
+>`                 content["Content box (figli dell'elemento)"]
+>`             end
+>`         end
+>`     end
+>` ```
 -**Flow/layout normale** → block in colonna, inline in riga; display: block/inline/inline-block/none.
 
 ```css
@@ -331,10 +331,10 @@ Domanda tipica: "Valori di position e comportamento?" — static (flusso), relat
 
 ```mermaid
 flowchart TD
-    static["static<br/>normal flow"] --> relative["relative<br/>rispetto alla posizione normale"]
-    static --> absolute["absolute<br/>rispetto all'antenato posizionato"]
-    static --> fixed["fixed<br />rispetto al viewport"]
-    static --> sticky["sticky<br/>relative → fixed a soglia"]
+    static["static<br/>normal flow"] -->` relative["relative<br/>rispetto alla posizione normale"]
+    static -->` absolute["absolute<br/>rispetto all'antenato posizionato"]
+    static -->` fixed["fixed<br />rispetto al viewport"]
+    static -->` sticky["sticky<br/>relative → fixed a soglia"]
 ```
 
 ```css
@@ -400,7 +400,7 @@ Domanda tipica: "Sintassi e uso di una media query?" — @media (condizione) { r
 ```
 -**Responsive design** → layout fluido + immagini flessibili + media queries; viewport meta tag `<meta name="viewport" content="width=device-width, initial-scale=1">` necessario su mobile, altrimenti zoom out di default.
 
-Domanda tipica: "A cosa serve il viewport meta tag?" — Senza, il mobile renderizza in un virtual viewport ~980px e scala la pagina giù; <meta name=viewport content="width=device-width, initial-scale=1"> usa la larghezza reale del device; layout fluido + immagini flessibili + media queries.
+Domanda tipica: "A cosa serve il viewport meta tag?" — Senza, il mobile renderizza in un virtual viewport ~980px e scala la pagina giù; `< meta name=viewport content="width=device-width, initial-scale=1">` usa la larghezza reale del device; layout fluido + immagini flessibili + media queries.
 
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -429,8 +429,8 @@ timeline
 
 ```mermaid
 flowchart LR
-    p["Pagina (larghezza qualunque)"] --> v["Render nel virtual viewport (980px)"]
-    v --> s["Scale-down alla larghezza del device"]
+    p["Pagina (larghezza qualunque)"] -->` v["Render nel virtual viewport (980px)"]
+    v -->` s["Scale-down alla larghezza del device"]
 ```
 
 Domanda tipica (flex/sticky): "Flexbox distribuisce su un asse: justify-content agisce sull'asse principale, align-items su quello trasversale; con flex-direction: column gli assi si invertono. sticky combina relative e fixed: l'elemento scorre finché non raggiunge top/bottom, poi si blocca; richiede un ancestor scrollabile e none dei valori auto."
@@ -527,12 +527,12 @@ aside { container-type: inline-size; }
 .card {
   background: white;
   &:hover { background: lavender; }
-  & > h2 { color: rebeccapurple; }
+  & >` h2 { color: rebeccapurple; }
 }
 ```
 
 - **Immagini responsive** → `srcset` per offerte multiple per DPR/larghezza; `<picture>` con `<source media=...>` per arte direction; `sizes` per dichiarare la larghezza resa.
-  - Domanda tipica: "Quando si usa srcset, quando <picture> e a cosa serve sizes?" Motivazione: srcset offre risoluzioni della stessa immagine per DPR/larghezza; <picture> cambia l'arte (arte direction); sizes dichiara la larghezza resa.
+  - Domanda tipica: "Quando si usa srcset, quando `< picture>` e a cosa serve sizes?" Motivazione: srcset offre risoluzioni della stessa immagine per DPR/larghezza; `< picture>` cambia l'arte (arte direction); sizes dichiara la larghezza resa.
 ```html
 <img src="fu-tzu-400.jpg"
      srcset="fu-tzu-400.jpg 400w, fu-tzu-800.jpg 800w, fu-tzu-1200.jpg 1200w"
@@ -541,9 +541,9 @@ aside { container-type: inline-size; }
 
 ```html
 <picture>
-  <source media="(max-width: 200px)" srcset="fu-tzu-400.png">
-  <source media="(max-width: 400px)" srcset="fu-tzu-800.png">
-  <img src="fu-tzu-1200.png" alt="Portrait of the great master Fu-Tzu">
+  `< source media="(max-width: 200px)" srcset="fu-tzu-400.png">
+  `< source media="(max-width: 400px)" srcset="fu-tzu-800.png">
+  `< img src="fu-tzu-1200.png" alt="Portrait of the great master Fu-Tzu">
 </picture>
 ```
 
@@ -559,7 +559,7 @@ aside { container-type: inline-size; }
 
 ## Lezione 8 — JavaScript
 ```html
-<script> console.log("Hello World!"); </script>
+<script>` console.log("Hello World!"); `< /script>
 <script src="script.js"></script>
 ```
 
@@ -648,7 +648,7 @@ function greet(name, message = "Hello") {
 
 ```javascript
 let greet = function(name) { console.log(`Hello ${name}!`); };
-let salute = (name) => { console.log(`Howdy ${name}!`); };
+let salute = (name) =>` { console.log(`Howdy ${name}!`); };
 ```
 
 - **Proprietà: flag e descriptor** → `writable`, `enumerable`, `configurable`; `Object.defineProperty` per controllarle.
@@ -742,7 +742,7 @@ range[Symbol.iterator] = function() {
     return { current: this.min, max: this.max, step: this.step,
         next() {
             let n = { done: false, value: this.current };
-            if (n.value > this.max) n.done = true;
+            if (n.value >` this.max) n.done = true;
             this.current += this.step;
             return n;
         } };
@@ -798,13 +798,13 @@ window.greet("window object"); // la stessa funzione, come proprietà di window
 document.getElementById("a");            // elemento per attributo id
 document.getElementsByClassName("foo");  // HTMLCollection
 document.getElementsByName("c");        // NodeList
-document.querySelector("ul > li");       // primo <li> che corrisponde
-document.querySelectorAll("ul > li");    // tutti i <li> che corrispondono
+document.querySelector("ul >` li");       // primo `< li>` che corrisponde
+document.querySelectorAll("ul >` li");    // tutti i `< li>` che corrispondono
 ```
 
 ```js
 let links = document.getElementsByTagName("a"); // HTMLCollection (1)
-// ...il documento viene esteso con altri <a>...
+// ...il documento viene esteso con altri `< a>...
 console.log(links); // HTMLCollection (3): la collezione si è aggiornata da sola
 ```
 
@@ -817,7 +817,7 @@ let links = sidebar.querySelectorAll("a"); // cerca solo dentro sidebar
 - **`children` vs `childNodes`** → `children` solo elementi (Element); `childNodes` tutti i nodi inclusi text e comment; `firstElementChild` vs `firstChild`.
   - Domanda tipica: "Differenza tra children e childNodes e tra firstChild e firstElementChild?" Motivazione: childNodes include nodi text (gli spazi tra i tag) e comment; children solo elementi Element.
 ```html
-<main><h1>Hello DOM!</h1><!-- comment --><p>DOM is <em>FUN</em>!</p></main>
+<main><h1>Hello DOM!</h1><!-- comment --><p>DOM is `< em>FUN</em>!</p></main>
 <script>
   document.querySelector("main").childNodes; // [#text, h1, #text, #comment, #text, p, #text]
   document.querySelector("main").children;   // HTMLCollection { h1, p }
@@ -837,7 +837,7 @@ body.firstElementChild.tagName;   // "H1"
 
 - **Attributi come proprietà** → gli attributi HTML sono accessibili via `el.attr` (es. `el.id`) o `getAttribute/setAttribute`; le proprietà riflettono lo stato, gli attributi il markup.
 ```js
-// <input id="x" class="inp ok" name="field" custom="y">
+// `< input id="x" class="inp ok" name="field" custom="y">
 let i = document.body.firstElementChild;
 i.id;                     // "x", attributo standard
 i.classList;               // DOMTokenList ["inp", "ok"]
@@ -850,25 +850,25 @@ i.id = "w";
 i.classList.remove("ok"); i.classList.add("err");
 i.setAttribute("custom", "k");
 i.removeAttribute("name");
-// → <input id="w" class="inp err" custom="k">
+// → `< input id="w" class="inp err" custom="k">
 ```
 
 - **`innerHTML`/`outerHTML`** → `innerHTML` sostituisce il contenuto HTML (risk XSS se da input); `outerHTML` include l'elemento stesso.
 ```js
-let h1 = document.querySelector("h1"); // <h1 id="h">Hello <em>DOM!</em></h1>
-h1.innerHTML; // "Hello <em>DOM!</em>"
-h1.outerHTML; // "<h1 id=\"h\">Hello <em>DOM!</em></h1>"
+let h1 = document.querySelector("h1"); // `< h1 id="h">Hello `< em>DOM!</em></h1>
+h1.innerHTML; // "Hello `< em>DOM!</em>"
+h1.outerHTML; // "<h1 id=\"h\">Hello `< em>DOM!</em></h1>"
 
-h1.innerHTML = "DOM: <em>Wow!</em>";      // nuovo contenuto dell'elemento
-h1.outerHTML = `<p>${h1.innerHTML}</p>`;  // l'<h1> diventa un <p>, stesso contenuto
+h1.innerHTML = "DOM: `< em>Wow!</em>";      // nuovo contenuto dell'elemento
+h1.outerHTML = `<p>${h1.innerHTML}</p>`;  // l'<h1>` diventa un `< p>`  stesso contenuto
 ```
 
 - **Metodi di inserimento DOM** → `appendChild`, `append`, `prepend`, `insertBefore`, `replaceChild`, `remove`; `cloneNode(deep)`.
 ```js
-let heading = document.createElement("h1");  // nuovo <h1>, non ancora nel DOM
+let heading = document.createElement("h1");  // nuovo `< h1>`  non ancora nel DOM
 let title = document.createTextNode("Wow!"); // nuovo #text, non ancora nel DOM
 heading.append(title);          // #text come figlio dell'<h1>
-document.body.prepend(heading); // <h1> (con il suo figlio) in cima al <body>
+document.body.prepend(heading); // `< h1>` (con il suo figlio) in cima al `< body>
 ```
 
 - **Dialoghi nativi** → `alert` (ok), `confirm` (booleano), `prompt` (stringa); bloccano il thread.
@@ -884,18 +884,18 @@ if (confirm("Do you want to continue?") === true) {
 - **Bubbling e capturing** → la propagazione parte dal window, scende (capturing) e risale (bubbling); l'handler riceve l'evento in entrambe le fasi a seconda del terzo arg `true`.
 ```html
 <section onclick="console.log('section');">
-  <article onclick="console.log('article');">
-    <p onclick="console.log('p');">Bubbling</p>
-  </article>
+  `< article onclick="console.log('article');">
+    `< p onclick="console.log('p');">Bubbling</p>
+  `< /article>
 </section>
-<!-- output in console dopo un click su <p>: p, article, section, document -->
+<!-- output in console dopo un click su `< p>: p, article, section, document -->
 ```
 
   - Domanda tipica: "Descrivi le tre fasi di propagazione di un evento e l'effetto del terzo parametro di `addEventListener`." Motivazione: determina se l'handler si attiva in capturing o bubbling.
 - **Delega degli eventi** → un solo handler sul genitore che filtra `event.target`; gestisce elementi aggiunti dinamicamente.
   - Domanda tipica: "Che cos'è la delega degli eventi e perché gestisce anche elementi aggiunti dinamicamente?" Motivazione: un handler sul genitore cattura per bubbling gli eventi dei figli, presenti o futuri.
 ```html
-<table onclick="handler(event);"><!-- ...righe con celle <td>... --></table>
+<table onclick="handler(event);"><!-- ...righe con celle `< td>... --></table>
 <script>
   function handler(event){
     if (event.target.nodeName === "TD") {  // gestisce solo le celle
@@ -913,13 +913,13 @@ if (confirm("Do you want to continue?") === true) {
 ```
 
 ```js
-input.onclick = () => console.log("Tap");     // sovrascrive l'handler da attributo
+input.onclick = () =>` console.log("Tap");     // sovrascrive l'handler da attributo
 input.addEventListener("click", handleClick); // aggiunge una nuova funzione handler
 ```
 
 ```js
 function handleClick(){ console.log(this.outerHTML); }
-// assegnato all'<input>: stampa l'<input>; assegnato al <p>: stampa il <p>
+// assegnato all'<input>: stampa l'<input>`  assegnato al `< p>: stampa il `< p>
 ```
 
 ```js
@@ -947,7 +947,7 @@ input.dispatchEvent(click); // isTrusted === false per gli eventi generati via J
 - **`defer` vs `async`** → entrambi caricano in parallelo; `defer` esegue dopo il parsing in ordine, `async` appena pronto; senza attributi blocca il parsing.
   - Domanda tipica: "Confronta defer, async e script senza attributi in ordine di esecuzione e rispetto al parsing." Motivazione: senza attributi blocca il parsing; defer esegue dopo il parsing in ordine; async appena pronto, fuori ordine.
 ```js
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", () =>` {
   let h1 = document.body.querySelector("h1"); // ora il body esiste
   console.log(h1.innerHTML);
 });
@@ -965,29 +965,29 @@ document.addEventListener("DOMContentLoaded", () => {
 - **Asincronismo e event loop** → il motore esegue stack + code; le callback asincrone (timer, eventi, fetch) vengono accodate ed eseguite quando lo stack è vuoto.
 ```js
 console.log("A");
-setTimeout(() => { console.log("B"); }, 2000); // dopo 2000 ms
+setTimeout(() =>` { console.log("B"); }, 2000); // dopo 2000 ms
 console.log("C"); // l'output è "A", "C" e infine "B"
 ```
 
 ```js
-firstOperation(result, (r1) => {
-  secondOperation(r1, (r2) => {
-    thirdOperation(r2, (r3) => { console.log(r3); });
+firstOperation(result, (r1) =>` {
+  secondOperation(r1, (r2) =>` {
+    thirdOperation(r2, (r3) =>` { console.log(r3); });
   });
 });
 ```
 
 - **Microtask vs task** → le microtask (promise, `queueMicrotask`) hanno priorità sui task (timer, eventi I/O).
 - **Promise: ciclo di vita** → pending → fulfilled/rejected; irrevocabile; `then` registra callback, non le esegue subito.
-> ```mermaid
-> flowchart LR
->   P["pending"] -->|resolve| F["fulfilled"]
->   P -->|reject| R["rejected"]
-> ```
+>` ```mermaid
+>` flowchart LR
+>`   P["pending"] -->|resolve| F["fulfilled"]
+>`   P -->|reject| R["rejected"]
+>` ```
 
 ```mermaid
 flowchart LR
-  P["Codice produttore"] --> PM["Promise"] --> C["Codice consumatore"]
+  P["Codice produttore"] -->` PM["Promise"] -->` C["Codice consumatore"]
 ```
 
 ```js
@@ -997,7 +997,7 @@ let promise = new Promise(function(resolve, reject) {
 ```
 
 ```js
-console.log(promise); // Promise { <state>: "pending" }
+console.log(promise); // Promise { `< state>: "pending" }
 ```
 
   - Domanda tipica: "Descrivi il ciclo di vita di una Promise e cosa succede se chiami `then` dopo che è già risolta." Motivazione: le callback vengono eseguite comunque in coda (microtask), anche se la promise è già settle.
@@ -1005,43 +1005,43 @@ console.log(promise); // Promise { <state>: "pending" }
   - Domanda tipica: "Cosa restituiscono then/catch/finally e perché finally non riceve il valore?" Motivazione: restituiscono sempre una nuova Promise (per il chaining); finally esegue sempre e ignora valore/motivo.
 ```js
 promise.then(
-  (result) => { /* Promise mantenuta */ },
-  (error) => { /* Promise rifiutata */ }
+  (result) =>` { /* Promise mantenuta */ },
+  (error) =>` { /* Promise rifiutata */ }
 );
 ```
 
 ```js
-promise.catch((error) => { /* Promise rifiutata */ });
+promise.catch((error) =>` { /* Promise rifiutata */ });
 ```
 
 - **Chaining** → ogni `then` restituisce una promise; i valori restituiti "appiattiscono" la catena; le catene propagano gli errori fino al primo `catch`.
   - Domanda tipica: "Perché ogni then restituisce una nuova Promise e come viaggiano gli errori in una catena?" Motivazione: ogni gestore produce una promise col valore restituito; un throw equivale a reject e propaga fino al primo catch.
-> ```js
-> // con risultato originale 1: stampa 1, 1, 1
-> promise.then((r) => { console.log(r); return r * 2; });
-> promise.then((r) => { console.log(r); return r * 2; });
-> ```
+>` ```js
+>` // con risultato originale 1: stampa 1, 1, 1
+>` promise.then((r) =>` { console.log(r); return r * 2; });
+>` promise.then((r) =>` { console.log(r); return r * 2; });
+>` ```
 
-> ```mermaid
-> flowchart TD
->   P["new Promise(executor)"] --> T1[".then()"] --> T2[".then()"] --> T3[".then()"]
-> ```
+>` ```mermaid
+>` flowchart TD
+>`   P["new Promise(executor)"] -->` T1[".then()"] -->` T2[".then()"] -->` T3[".then()"]
+>` ```
 
 ```js
 promise
-  .then((r) => { console.log(r); return r * 2; }) // 1
-  .then((r) => { console.log(r); return r * 2; }) // 2
-  .then((r) => { console.log(r); return r * 2; }); // 4
+  .then((r) =>` { console.log(r); return r * 2; }) // 1
+  .then((r) =>` { console.log(r); return r * 2; }) // 2
+  .then((r) =>` { console.log(r); return r * 2; }); // 4
 ```
 
 - **Metodi statici** → `Promise.all` (tutte o reject al primo errore), `allSettled` (mai reject), `race` (prima che settle), `any` (prima che risolva), `resolve/reject`.
   - Domanda tipica: "Confronta Promise.all, allSettled, race e any in caso di reject." Motivazione: all rejecta al primo errore; allSettled non rejecta mai; race si ferma alla prima settle; any alla prima resolve.
 ```js
 Promise.all([
-  new Promise(res => setTimeout(() => res(3), 3000)),
-  new Promise(res => setTimeout(() => res(2), 2000)),
-  new Promise(res => setTimeout(() => res(1), 1000)),
-]).then((result) => console.log(result)); // [3, 2, 1]
+  new Promise(res =>` setTimeout(() =>` res(3), 3000)),
+  new Promise(res =>` setTimeout(() =>` res(2), 2000)),
+  new Promise(res =>` setTimeout(() =>` res(1), 1000)),
+]).then((result) =>` console.log(result)); // [3, 2, 1]
 ```
 
 - **`async/await`** → sugar sulle Promise; `await` sospende la funzione async; restituisce sempre una Promise; errori gestiti con `try/catch`.
@@ -1054,7 +1054,7 @@ async function g() {
 
 ```js
 async function f() {
-  let promise = new Promise((res) => setTimeout(() => res("Done"), 2000));
+  let promise = new Promise((res) =>` setTimeout(() =>` res("Done"), 2000));
   let result = await promise; // l'esecuzione si mette in pausa qui
   return result;
 }
@@ -1104,14 +1104,14 @@ document.cookie = `name=${name}; max-age=10`; // scade dopo 10 secondi
 - **Limiti di CGI** → un processo per richiesta = lento ad alto traffico; nessuna riusabilità di stato; motivano fastCGI/PHP-FPM.
   - Domanda tipica: "Perché CGI è costoso ad alto traffico e cosa introducono fastCGI/PHP-FPM?" Motivazione: un processo per richiesta = overhead di fork/exec; i fast path riusano processi/worker.
 - **PHP delimitatori** → codice tra `<?php ... ?>`; output fuori dai tag; `echo` per stampare.
-  - Domanda tipica: "Dove va il codice PHP e come si stampa output?" Motivazione: codice tra <?php ... ?>; tutto il resto è testo puro; echo per stampare.
+  - Domanda tipica: "Dove va il codice PHP e come si stampa output?" Motivazione: codice tra `< ?php ... ?>`  tutto il resto è testo puro; echo per stampare.
 ```php
 <title><?php echo "Hello PHP" ?></title>
 <?php $array = ["Hello", "PHP"] ?>
 <ul>
-    <?php foreach($array as $item): ?>
-        <li><?= $item ?></li>
-    <?php endforeach; ?>
+    `< ?php foreach($array as $item): ?>
+        `< li><?= $item ?></li>
+    `< ?php endforeach; ?>
 </ul>
 ```
 
@@ -1122,13 +1122,13 @@ document.cookie = `name=${name}; max-age=10`; // scade dopo 10 secondi
 - **Costo della duplicazione** → siti grandi generano versioni duplicate (~60M pagine, ~9TB nell'esempio) → motivano caching e CDN.
 - **Richiamo Promise/fetch** → il lato client dinamico usa fetch/Promise per chiamare API senza reload.
 ```js
-let promise = new Promise((resolve, reject) => {
+let promise = new Promise((resolve, reject) =>` {
     // l'executor chiama resolve(value) o reject(new Error(...))
 });
-promise.finally(() => { /* eseguita quando la promise si settle */ });
+promise.finally(() =>` { /* eseguita quando la promise si settle */ });
 promise.then(
-    (result) => { /* successo */ },
-    (error) => { /* errore: error.message */ });
+    (result) =>` { /* successo */ },
+    (error) =>` { /* errore: error.message */ });
 ```
 
 ```js
@@ -1315,11 +1315,11 @@ date +"%d/%m/%Y at %H:%M:%S"
   ```
   ```js
   function parseRequestBody(request) {
-    return new Promise((resolve, reject) => {
+    return new Promise((resolve, reject) =>` {
       let body = [];
       request
-        .on('data', chunk => { body.push(chunk); })
-        .on('end', () => {
+        .on('data', chunk =>` { body.push(chunk); })
+        .on('end', () =>` {
           body = Buffer.concat(body).toString();
           resolve(parseRequestBodyString(body));
         });
@@ -1369,7 +1369,7 @@ date +"%d/%m/%Y at %H:%M:%S"
   function parseCookies(request) {
     const list = {};
     const header = request.headers?.cookie;
-    header?.split(';').forEach(cookie => {
+    header?.split(';').forEach(cookie =>` {
       const [name, ...rest] = cookie.split('=');
       list[name?.trim()] = decodeURIComponent(rest.join('=').trim());
     });
@@ -1439,40 +1439,40 @@ date +"%d/%m/%Y at %H:%M:%S"
   ```js
   import express from "express";
   const app = express(); // crea un'applicazione Express
-  app.get('/', (req, res) => { res.send('Hello World!'); });
+  app.get('/', (req, res) =>` { res.send('Hello World!'); });
   app.listen(3000);
   ```
   ```js
-  app.get("/hello", (req, res) => { res.send("Hello"); });
-  app.post("/hello", (req, res) => { res.send("Hello Post"); });
+  app.get("/hello", (req, res) =>` { res.send("Hello"); });
+  app.post("/hello", (req, res) =>` { res.send("Hello Post"); });
   ```
   ```js
-  app.get("/webtech", (req, res) => { res.send("Web Technologies!"); });
+  app.get("/webtech", (req, res) =>` { res.send("Web Technologies!"); });
   // corrisponde a /webtech, /wirelesstech, /whatever-tech, ...
-  app.get(/^\w.*tech$/, (req, res) => { res.send("Regex!"); });
+  app.get(/^\w.*tech$/, (req, res) =>` { res.send("Regex!"); });
   ```
   ```js
   // GET /student/42/exams/TecWeb
   app.get("/student/:student_id/exams/:exam_name",
-      (req, res) => { res.send(req.params); }
+      (req, res) =>` { res.send(req.params); }
   ); // {"student_id":"42","exam_name":"TecWeb"}
   ```
   ```js
   let f1 = function (req, res, next) { console.log("f1"); next(); };
-  app.get("/handlers", [f1, f2, f3], (req, res) => {
+  app.get("/handlers", [f1, f2, f3], (req, res) =>` {
       res.send("Done with all handlers");
   });
   ```
   ```js
   app.route('/book')
-      .get((req, res) => { res.send('Get a random book'); })
-      .post((req, res) => { res.send('Add a book'); })
-      .delete((req, res) => { res.send('Delete a book'); });
+      .get((req, res) =>` { res.send('Get a random book'); })
+      .post((req, res) =>` { res.send('Add a book'); })
+      .delete((req, res) =>` { res.send('Delete a book'); });
   ```
   ```js
   // router.js
   export const router = express.Router();
-  router.get("/echo/:value", (req, res) => { res.send(req.params.value); });
+  router.get("/echo/:value", (req, res) =>` { res.send(req.params.value); });
   // index.js
   app.use("/custom", echoRouter);
   ```
@@ -1480,7 +1480,7 @@ date +"%d/%m/%Y at %H:%M:%S"
   - `res.redirect(302, url)`, `res.cookie(name,val,{maxAge})`, `res.status(n).json(...)`.
   ```js
   app.set("view engine", "pug");
-  app.get("/example", (req, res) => {
+  app.get("/example", (req, res) =>` {
       res.locals.items = [{name: "Web tech.", grade: "A+"}];
       res.render("example"); // items è disponibile nella vista
   });
@@ -1494,26 +1494,26 @@ date +"%d/%m/%Y at %H:%M:%S"
       next();
   }
   app.use(addTimestamp); // monta il middleware sul path "/"
-  app.get('/', (req, res) => { res.send(`Ts: ${req.timestamp}`); });
+  app.get('/', (req, res) =>` { res.send(`Ts: ${req.timestamp}`); });
   ```
 - **Gestione errori** → sync: thrown auto-catturato; async: devi passare `next(err)`; Express 5 gestisce le promise rejection. Error handler = funzione a **4 parametri** `(err,req,res,next)` registrata in coda.
   - Domanda tipica: "Come si definisce un error middleware in Express?" Schema: (1) è una funzione con 4 parametri (err, req, res, next), a differenza dei middleware a 3; (2) si registra alla FINE della catena con app.use; (3) negli handler async devi propagate con next(err), altrimenti Express non lo vede; (4) motivazione: il numero di parametri è il discriminatore che faRecognize Express come error handler.
   ```js
-  app.get('/readfile', (req, res, next) => {
-      fs.readFile('/file-does-not-exist', (err, data) => {
+  app.get('/readfile', (req, res, next) =>` {
+      fs.readFile('/file-does-not-exist', (err, data) =>` {
           if (err) next(err); // passa l'errore a Express
           else res.send(data);
       });
   });
   ```
   ```js
-  app.get('/user/:id', async (req, res) => {
+  app.get('/user/:id', async (req, res) =>` {
       const user = await getUserById(req.params.id);
       res.send(user);
   });
   ```
   ```js
-  app.use((err, req, res, next) => {
+  app.use((err, req, res, next) =>` {
       console.error(err.stack);
       res.status(500).send('Something broke!');
   });
@@ -1526,18 +1526,18 @@ date +"%d/%m/%Y at %H:%M:%S"
   ```
   ```js
   app.use(session({ secret: "s3cr37", resave: false, saveUninitialized: false }));
-  app.get("/session-counter", (req, res) => {
+  app.get("/session-counter", (req, res) =>` {
       if (!req.session.count) { req.session.count = 1; } // dati in req.session
       else { req.session.count = req.session.count + 1; }
   });
   ```
 - **Flash messages** → `connect-flash`: messaggi che sopravvivono a un redirect (one-shot), es. dopo login/logout.
   ```js
-  app.get("/redirect", (req, res) => {
+  app.get("/redirect", (req, res) =>` {
       req.flash("info", "You have been redirected."); // salva
       res.redirect("/showflash");
   });
-  app.get("/showflash", (req, res) => {
+  app.get("/showflash", (req, res) =>` {
       let infos = req.flash("info"); // consuma i messaggi con chiave "info"
   });
   ```
@@ -1683,7 +1683,7 @@ paths: {} # No endpoints defined
  *   post:
  *     description: Authenticate user
  */
-authenticationRouter.post("/auth", async (req, res) => { /* ... */ });
+authenticationRouter.post("/auth", async (req, res) =>` { /* ... */ });
 ```
 
 ## Lezione 20 — API REST: documentazione, evoluzione e hardening
@@ -1743,13 +1743,13 @@ paths: {} # nessun endpoint definito
 
 ### Deprecation e sunset
 - Ciclo di vita: **Active** (raccomandata) → **Deprecated** (funziona, migrare) → **Sunset** (annunciata data rimozione) → **Removed**.
-- Non rompere i client in silenzio: preavviso equo + header di avvertimento: `Deprecation: true`, `Sunset: Wed, 31 Dec 2026 23:59:59 GMT`, `Link: </docs/migrate-v1-to-v2>; rel="deprecation"`.
+- Non rompere i client in silenzio: preavviso equo + header di avvertimento: `Deprecation: true`, `Sunset: Wed, 31 Dec 2026 23:59:59 GMT`, `Link: `< /docs/migrate-v1-to-v2>`  rel="deprecation"`.
 - Spring Boot: header sulla `ResponseEntity`; Django Ninja: assegnati sulla risposta.
 ```http
 HTTP/1.1 200 OK
 Deprecation: true
 Sunset: Wed, 31 Dec 2026 23:59:59 GMT
-Link: </docs/migrate-v1-to-v2>; rel="deprecation"
+Link: `< /docs/migrate-v1-to-v2>`  rel="deprecation"
 ```
 - Domanda tipica: «Quali header comunicano il deprecamento?» — `Deprecation`, `Sunset` (data di rimozione) e `Link` con `rel="deprecation"` verso la doc di migrazione.
 
@@ -1837,9 +1837,9 @@ def health(request):
 - Architettura **monolitica**: CMA e CDA strettamente integrate → facile da distribuire/gestire, ma poco flessibile e canali limitati (priorità output web; e se serve una REST API?).
 ```mermaid
 flowchart LR
-  e[Editor di contenuti] --> cma[CMA]
-  cma --> cda[CDA]
-  cda --> u[Utenti finali]
+  e[Editor di contenuti] -->` cma[CMA]
+  cma -->` cda[CDA]
+  cda -->` u[Utenti finali]
 ```
 - Domanda tipica: «Che cosa sono CMA e CDA?» — CMA gestisce i contenuti lato editor, CDA li delivery agli utenti finali; nei CMS tradizionali sono integrate in un monolite.
 
@@ -1856,7 +1856,7 @@ flowchart LR
 ### Strapi [COPERTURA]
 - Progetto: `npx create-strapi-app@latest project-name`, `cd`, `npm run develop` → pannello admin su `/admin`, server sulla root. Risorse (content type, campi, relazioni, contenuti) definite via GUI.
 - REST auto-generata: `GET/POST /api/:pluralApiId`, `GET/PUT/DELETE /api/:pluralApiId/:resourceId`.
-- Token: Settings > API Tokens (nome, durata, permessi lettura/scrittura per risorsa); header `Authorization: Bearer <token>`, salvo endpoint pubblico.
+- Token: Settings >` API Tokens (nome, durata, permessi lettura/scrittura per risorsa); header `Authorization: Bearer `< token>`, salvo endpoint pubblico.
 ```bash
 npx create-strapi-app@latest project-name
 cd project-name
@@ -1865,7 +1865,7 @@ npm run develop
 
 ```text
 GET http://localhost:1337/api/professors
-Authorization: Bearer <token>
+Authorization: Bearer `< token>
 ```
 - Query: `populate` (risorse collegate), `fields` (campi e ordine), `filters`, `sort`, `pagination`. Filtri: `filters[field][operator]=value`, es. `[$eq]`, `[$gte]`, `[$contains]`, `[$containsi]` (case-insensitive).
 
@@ -1875,9 +1875,9 @@ Authorization: Bearer <token>
 - Una query può chiedere campi di risorse collegate (cognome professori + titoli corsi) senza richieste extra; filtri analoghi a SQL (`credits >= 6 AND (title CONTAINS «Web» OR ...)` con `gte`, `or`, `containsi`). In Strapi il plugin GraphQL aggiunge Playground su `/graph`.
 ```mermaid
 flowchart LR
-  c[Client] -- query --> g[GraphQL server]
-  g -- dati --> d[(Database)]
-  g -- risposta --> c
+  c[Client] -- query -->` g[GraphQL server]
+  g -- dati -->` d[(Database)]
+  g -- risposta -->` c
 ```
 
 ```text
@@ -1905,9 +1905,9 @@ query {
 - Generatori: Hugo (Go), Gatsby (React), Jekyll (Ruby), Pelican (Python), Zola (Rust). Flusso: contenuti + templates → generatore → sito statico → web server → browser.
 ```mermaid
 flowchart LR
-  c[(Contenuti)] --> g[Generatore statico]
-  t[Templates] --> g
-  g --> s[Sito statico] --> w[Web server] --> b[Browsers]
+  c[(Contenuti)] -->` g[Generatore statico]
+  t[Templates] -->` g
+  g -->` s[Sito statico] -->` w[Web server] -->` b[Browsers]
 ```
 - Domanda tipica: «Quando conviene un generatore di siti statici?» — Quando i dati cambiano raramente: si renderizza una volta e si servono pagine statiche, evitando query/overhead per ogni richiesta.
 
@@ -1941,8 +1941,8 @@ console.log(`${y}: ${typeof(y)}`); // 9942: string
 - **TypeScript** → nato 2012, Microsoft (core dev Anders Hejlsberg), **superset di JavaScript** con typing statico, compila a JS; flavor di JS più popolare.
 ```mermaid
 flowchart LR
-  s["Codice sorgente (nuovo linguaggio)"] --> t[Transpiler]
-  t --> js["JavaScript standard"]
+  s["Codice sorgente (nuovo linguaggio)"] -->` t[Transpiler]
+  t -->` js["JavaScript standard"]
 ```
 - Domanda tipica: «TypeScript è un nuovo linguaggio?» — No: è un superset di JavaScript; ogni codice JS valido è TS valido; `tsc` transpila in JS standard eseguibile ovunque giri JS.
 
@@ -2061,10 +2061,10 @@ enum Priority {
 ```
 
 ### Function types
-- Tipi di funzione con **function type expression**: `type stringDecoratorFunction = (x: string, mode: boolean) => string`; es. `() => string`.
+- Tipi di funzione con **function type expression**: `type stringDecoratorFunction = (x: string, mode: boolean) =>` string`; es. `() =>` string`.
 ```ts
 type stringDecoratorFunction =
-  (x: string, mode: boolean) => string;
+  (x: string, mode: boolean) =>` string;
 ```
 - Domanda tipica: «Una funzione riassegnata con firma incompatibile compila?» — No: TS verifica la compatibilità delle firme; assegnare una funzione la cui firma non è compatibile con il tipo dichiarato produce errore di compilazione.
 
@@ -2088,7 +2088,7 @@ function merge<T1, T2>(x: T1, y: T2)
 ```
 
 ```ts
-class CustomCollection<T> {
+class CustomCollection<T>` {
   list: T[] = [];
   addElement(element: T): number {
     return this.list.push(element);
@@ -2121,7 +2121,7 @@ let c = new CustomCollection<string>();
   - Domanda tipica: "Differenza tra pre- e post-processor CSS?" Schema: (1) pre-processor = compilatore da sintassi estesa a CSS (Sass: variabili, nesting, mixins, moduli); (2) post-processor = trasforma CSS già esistente (downleveling, autoprefixing); (3) motivazione: il pre-processor serve a scrivere meglio, il post-processor a rendere compatibile/ottimizzato; (4) esempio: Sass compila → PostCSS autoprefixa.
 - **CSS post-processor** → elabora e trasforma automaticamente fogli di stile già esistenti; il più diffuso è PostCSS.
   - Usi: downleveling (es. `oklch()`→`rgb()` per browser vecchi), autoprefixing (`-webkit-`, `-o-`), ottimizzazioni (minificazione, rimozione parti inutilizzate), convenzioni e rilevamento errori.
-- **Sass** → «CSS with superpowers», pre-processor più diffuso, dal 2006; gli altri offrono le stesse funzionalità con sintassi diversa. Installazione: `npm install -g sass` (binario `sass` nel path); compilazione: `sass <input.scss> [output.css]`.
+- **Sass** → «CSS with superpowers», pre-processor più diffuso, dal 2006; gli altri offrono le stesse funzionalità con sintassi diversa. Installazione: `npm install -g sass` (binario `sass` nel path); compilazione: `sass `< input.scss>` [output.css]`.
   - Due sintassi: SCSS (`.scss`, superset del CSS, la più popolare) e Indented Syntax (`.sass`, basata su indentazione come Python, la originale).
   - Domanda tipica: "Quali funzionalità offre Sass rispetto al CSS?" Schema: (1) variabili, nesting, mixins con parametri, moduli (`@use`), liste e mappe, controllo di flusso (@if/@each/@for/@while); (2) due sintassi SCSS/Indented; (3) motivazione: riutilizzo e manutenibilità dei fogli di stile; (4) limite: nesting eccessivo produce CSS troppo specifico.
 - **Variabili Sass** → riuso di valori in tutto il foglio; alla compilazione ogni occorrenza è sostituita dal valore (`$font-stack: Helvetica, sans-serif;`).
@@ -2224,8 +2224,8 @@ body {
 
 ```html
 <body>
-  <div id="app"></div>
-  <script type="module" src="./src/js/main.js"></script>
+  `< div id="app"></div>
+  `< script type="module" src="./src/js/main.js"></script>
 </body>
 ```
 
@@ -2260,7 +2260,7 @@ function router() {
 
 
 ```js
-window.addEventListener("click", e => {
+window.addEventListener("click", e =>` {
   if (e.target.matches("[data-link]")) {
     e.preventDefault();
     history.pushState("", "", e.target.href);
@@ -2316,7 +2316,7 @@ export class App {
 
 
 - **Signal** → avvolge un valore e notifica ad Angular quando cambia; Angular tiene traccia dei signal letti nei template (utile con OnPush, strategy di default in Angular 22). Si creano con `signal()`, si leggono chiamandoli come funzioni, si modificano con `set()` o `update()`.
-  - `const counter = signal(0); counter(); counter.set(10); counter.update(n => n + 1);`
+  - `const counter = signal(0); counter(); counter.set(10); counter.update(n =>` n + 1);`
   - Domanda tipica: "Come si crea e si aggiorna un signal?" Schema: (1) `signal(valore iniziale)` crea un signal writeable; (2) lettura chiamandolo come funzione, scrittura con `set(nuovo)` o `update(fn);` (3) Angular traccia i signal letti nei template → reattività granulare; (4) caso limite: su un computed `set`/`update` danno errore.
 
 
@@ -2324,7 +2324,7 @@ export class App {
 const counter = signal(0);
 counter(); // leggi il valore
 counter.set(10); // imposta un nuovo valore
-counter.update(n => n + 1); // aggiorna il valore
+counter.update(n =>` n + 1); // aggiorna il valore
 ```
 
 
@@ -2333,15 +2333,15 @@ counter.update(n => n + 1); // aggiorna il valore
   - Domanda tipica: "Come si compone un componente dentro un altro in Angular?" Schema: (1) `ng generate component counter` genera template HTML, test, classe TS e file di stili; (2) si importa la classe del figlio e la si aggiunge a `imports` nei metadati del componente padre; (3) si usa il selector nel template (`<app-counter />`); (4) motivazione: l'app è un albero di componenti riusabili e incapsulati.
 - **Gestione degli eventi** → sintassi tra parentesi tonde: `<button (click)="increment()">` dove `increment()` è un metodo del componente.
 - **Control flow nei template** → `@if`/`@else` per rendering condizionale e `@for` per iterazione; prima di Angular 17 si usavano le direttive `ngIf`/`ngFor`. `@for` ha la clausola `track` per identificare gli elementi e il blocco `@empty` renderizzato quando la collezione è vuota.
-  - `@for(ts of clickTimestamps(); track ts){ <li>{{ts}}</li> } @empty { <li>Button has never been clicked!</li> }`
+  - `@for(ts of clickTimestamps(); track ts){ `< li>{{ts}}</li>` } @empty { `< li>Button has never been clicked!</li>` }`
   - Domanda tipica: "A cosa serve la clausola track in @for?" Schema: (1) identifica in modo stabile gli elementi della collezione iterata; (2) consente ad Angular di riusare i nodi DOM invece di ricrearli tutti; (3) senza track si perde l'identità e il rendering è meno efficiente; (4) `@empty` gestisce il caso collezione vuota.
 
 
 ```html
 @for(ts of clickTimestamps(); track ts){
-  <li>{{ts}}</li>
+  `< li>{{ts}}</li>
 } @empty {
-  <li>Button has never been clicked!</li>
+  `< li>Button has never been clicked!</li>
 }
 ```
 
@@ -2443,9 +2443,9 @@ export class HomePageComponent {
 
 
 ```ts
-const observable = new Observable<number>((subscriber) => {
+const observable = new Observable<number>((subscriber) =>` {
   let num = Math.random();
-  if (num < 0.5) { subscriber.next(num); subscriber.complete(); }
+  if (num `<  0.5) { subscriber.next(num); subscriber.complete(); }
   else { subscriber.error(new Error(`Unlucky! ${num}`)); }
 });
 ```
@@ -2476,7 +2476,7 @@ function log(req: HttpRequest, next: HttpHandlerFn): Observable {
 
 
 ```ts
-effect(() => {
+effect(() =>` {
   console.log(`Count value changed: ${this.count()}`);
 });
 ```
@@ -2515,12 +2515,12 @@ export class CalculatorService {
 
 
 - **AuthGuard** → verifica lo stato di autenticazione; se l'utente non è autorizzato mostra un avviso e restituisce un `UrlTree` verso la pagina di login.
-  - `export const authGuard: CanActivateFn = (route, state) => { const authService = inject(AuthService); if (authService.isUserAuthenticated()) return true; return router.parseUrl("/login"); };`
+  - `export const authGuard: CanActivateFn = (route, state) =>` { const authService = inject(AuthService); if (authService.isUserAuthenticated()) return true; return router.parseUrl("/login"); };`
   - Domanda tipica: "Come proteggi una rotta con un guard di autenticazione?" Schema: (1) `canActivate: [authGuard]` nella Route; (2) il guard inietta AuthService e controlla `isUserAuthenticated()`; (3) se non autenticato restituisce `router.parseUrl("/login")` (UrlTree → redirect); (4) motivazione: restituire UrlTree (non navigate) evita race conditions con più guard.
 
 
 ```ts
-export const authGuard: CanActivateFn = (route, state) => {
+export const authGuard: CanActivateFn = (route, state) =>` {
   const authService = inject(AuthService);
   if (authService.isUserAuthenticated()) return true;
   return router.parseUrl("/login");
@@ -2603,7 +2603,7 @@ export const authGuard: CanActivateFn = (route, state) => {
 16. **Similarità → elementi simili (colore, forma, dimensione) appaiono raggruppati; a parità di cue il colore prevale su forma/dimensione.
    **Domanda tipica (G54):** «Cosa succede quando similarità e altri cue contraddicono?» → Risposta: elementi simili per colore/forma/dimensione appaiono raggruppati; a parità di cue il colore prevale. Motivazione: gerarchia dei cue di raggruppamento.**
 
-17. **Prossimità → elementi vicini appaiono raggruppati; il whitespace è lo strumento principale. Applicazioni: form → gruppo etichetta+campo vicino; etichette sopra o a sinistra del campo (non lontane); spaziatura tra gruppi > spaziatura intra-gruppo.**
+17. **Prossimità → elementi vicini appaiono raggruppati; il whitespace è lo strumento principale. Applicazioni: form → gruppo etichetta+campo vicino; etichette sopra o a sinistra del campo (non lontane); spaziatura tra gruppi >` spaziatura intra-gruppo.**
     **Domanda tipica (G54):** «Come usi la prossimità in un form?» → Risposta: etichetta vicina al proprio campo, gruppi separati da più spazio; così ogni coppia etichetta-campo è percepita come unità. Motivazione: applicazione diretta al layout.
 
 18. **Connettività → elementi collegati da linee sono percepiti come gruppo; la connessità PREVALE su prossimità e similarità: una linea vince sullo spazio e sul colore. Applicazione: linee guida in form/tabelle, connettori in diagrammi.**
@@ -2637,7 +2637,7 @@ export const authGuard: CanActivateFn = (route, state) => {
 7. **Feedback → ogni azione produce un esito visibile entro tempi accettabili; non solo messaggi di errore: anche progresso (barre di caricamento), conferme, stato. Il feedback deve persistere quando serve (es. indicatore salvataggio) e non deve essere astratto (dire "salvato" non "operazione completata con codice 200").**
    **Domanda tipica (G57):** «Cos'è il feedback e quando serve?» → Risposta: esito visibile di ogni azione; serve sempre, non solo sugli errori; deve essere specifico e persistente se l'azione ha effetti longavi. Motivazione: regola operativa.
 
-8. **Tempi di risposta → tabella: <0,1s = immediato, sembra che il sistema risponda per istinto; <1s = flusso di pensiero continuo, lieve perdita di continuità se interrotto; ~10s = attenzione concentrata, servono indicatori di attività; >10s = l'utente perde l'attenzione → feedback di progresso e possibilità di abbandonare.**
+8. **Tempi di risposta → tabella: `< 0,1s = immediato, sembra che il sistema risponda per istinto; `< 1s = flusso di pensiero continuo, lieve perdita di continuità se interrotto; ~10s = attenzione concentrata, servono indicatori di attività; >10s = l'utente perde l'attenzione → feedback di progresso e possibilità di abbandonare.**
    **Domanda tipica (G57):** «Tempi di risposta e their effect» → Risposta: le quattro soglie sopra con l'effetto percettivo; motivazione: guida quando serve un indicatore di caricamento.
 
 9. **Labor Perception Bias → gli utenti sovrastimano il tempo che le loro azioni richiedono (e il lavoro che svolgono): tendono a pensare che tutto sia più veloce/lento di quanto sia. Conseguenza di design: non basarsi sull'autostima dell'utente per tempi; mostrare progresso reale.**
@@ -2740,12 +2740,12 @@ models.sequelize.query(
 4. **Unit testing Angular → framework: Jasmine (asserzioni) + Karma (runner browser). File: `<nome-componente>.spec.ts`. Struttura: `describe` (gruppo), `beforeEach` (setup), `it` (caso), `expect(...).toBe/toEqual`. Iniezione: `TestBed.configureTestingModule` + `TestBed.inject(Servizio)` per ottenere il componente/servizio. Comando: `ng test` (watch) per eseguire.**
    **Domanda tipica (G52):** «Come si scrive un unit test in Angular?» → Risposta: spec.ts con describe/beforeEach/it/expect, TestBed.inject, ng test; citare Jasmine/Karma. Motivazione: ricetta pratica.
 ```ts
-describe('CalculatorService', () => {
-  beforeEach(() => {
+describe('CalculatorService', () =>` {
+  beforeEach(() =>` {
     TestBed.configureTestingModule({});
     service = TestBed.inject(CalculatorService);
   });
-  it('should sum two positive numbers correctly', () => {
+  it('should sum two positive numbers correctly', () =>` {
     expect(service.sum(42, 58)).toBe(100);
   });
 });
@@ -2780,7 +2780,7 @@ restBackendSpy.getTodos.and.returnValue(of(todos));
     **Domanda tipica (G56):** «Cos'è Playwright e i suoi elementi base?» → Risposta: E2E Microsoft 31/1/2020, linguaggi TS/JS/C#/Java/Python, setup npm init playwright@latest; BrowserContext incognito + fixture { page }. Motivazione: définition del tool.
    ```ts
 import { test, expect } from '@playwright/test';
-test('has title', async ({ page }) => {
+test('has title', async ({ page }) =>` {
   await page.goto('https://playwright.dev/');
   await expect(page).toHaveTitle(/Playwright/);
 });
