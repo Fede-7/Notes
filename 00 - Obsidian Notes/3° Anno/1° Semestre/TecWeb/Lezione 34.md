@@ -1,4 +1,4 @@
-# Lezione 35 - Sicurezza delle Applicazioni Web
+# Lezione 34 - Sicurezza delle Applicazioni Web
 
 ## Sicurezza delle applicazioni web
 
