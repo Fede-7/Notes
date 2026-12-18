@@ -1,4 +1,4 @@
-# Lezione 33 Real-time web: dal polling a WebSocket
+# Lezione 32 Real-time web: dal polling a WebSocket
 
 ## Real-time sul web
 
