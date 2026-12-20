@@ -75,7 +75,7 @@ Visual
 
 ## • Evaluation tools: web accessibility assessment tools, validators, …
 
-![image](https://cdn-mineru.openxlab.org.cn/result/2026-12-18/9f952e06-e17c-4915-ab76-5659a9031847/7efa0e50a6a03d76257f620b5b5b1e2dac63046f84c7508b9ec0b35a45042feb.jpg)
+[![image](https://cdn-mineru.openxlab.org.cn/result/2026-12-18/9f952e06-e17c-4915-ab76-5659a9031847/7efa0e50a6a03d76257f620b5b5b1e2dac63046f84c7508b9ec0b35a45042feb.jpg)]()
 
 
 

@@ -31,14 +31,17 @@ Un test consiste in genere di tre fasi:
 
 Il testing può essere svolto a livelli diversi:
 
-- **Unit testing**: testa una singola unità, per esempio una classe o un metodo.
-- **Integration testing**: verifica che unità diverse lavorino insieme come previsto.
-- **System testing**: mira al sistema nel suo complesso, rispetto alla sua specifica.
-- **End-to-End (E2E) testing**: considera il SUT dal punto di vista del suo uso finale previsto.
+> [!aside]
+> - **Unit testing**: testa una singola unità, per esempio una classe o un metodo.
+> - **Integration testing**: verifica che unità diverse lavorino insieme come previsto.
+> - **System testing**: mira al sistema nel suo complesso, rispetto alla sua specifica.
+> - **End-to-End (E2E) testing**: considera il SUT dal punto di vista del suo uso finale previsto.
+> 
+> ---
+> 
+> ![[Lezione 35-1797676653899.webp|200]]
 
 Il testing è fondamentale per individuare il massimo numero possibile di bug prima che raggiungano la produzione, dove possono costare molto cari. Le proporzioni tra i livelli sono rappresentate dalla testing pyramid.
-
-![[b236762afb49023c821135a1a2c8c5bd6901ca746d8cb0a108b2fffc5094c50d.jpg|300]]
 
 ## Le sfide del testing delle web app
 

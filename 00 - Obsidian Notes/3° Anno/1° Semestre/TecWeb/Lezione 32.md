@@ -11,7 +11,7 @@ Il **hard real-time** impone scadenze rigide che devono essere sempre rispettate
 
 Il **soft o near real-time** richiede solo che gli aggiornamenti arrivino abbastanza presto per la UX; diverse applicazioni hanno requisiti di latenza diversi: un gioco multiplayer lavora sui millisecondi, mentre il tracciamento postale tollera minuti.
 
-![[c6ec327020b154f691c843db147a7381dbbb0e8c2a48fbdfaa230ca02a371f06.jpg|350]]
+![[Lezione 32-1797677035336.webp|400]]
 
 ## Esempio di riferimento
 
@@ -86,7 +86,7 @@ L'intervallo di polling può essere ottimizzato in diversi modi.
 
 Il **linear backoff** mantiene un intervallo fisso tra i tentativi; sotto carico elevato o alta concorrenza può causare contesa di risorse o «retry storm».
 
-![[822baaf510002d4385626f2d3a82df6d7171de70e8ce7b78304149a14c302fb0.jpg|300]]
+![[Lezione 32-1797677096654.webp|300]]
 
 Il **linear jitter backoff** introduce casualità negli intervalli di retry, ma con una base che cresce solo linearmente i retry possono restare sincronizzati.
 
@@ -94,7 +94,7 @@ Il **exponential backoff** aumenta esponenzialmente il ritardo tra i tentativi; 
 
 Il **exponential jitter backoff** combina crescita esponenziale e casualità per prevenire i problemi di sincronizzazione, a costo di ritardi talvolta più lunghi del necessario.
 
-![[1fe4dec89e9c1d83281324cef2d2fc9eb36109c0b4ec2f808735ad18f13e47cc.jpg|350]]
+![[Lezione 32-1797677073999.webp|300]]
 
 ## Long polling
 
@@ -151,8 +151,7 @@ I limiti derivano dal tornare a HTTP per ogni evento.
 - **Una richiesta pendente** resta aperta per ogni client.
 - **Aggiornamenti nel gap**: possono arrivare durante l'intervallo tra una richiesta e l'altra.
 
-![[892c8515a53046dcf6e06443796f2cf78a42c3d7ac102af80277f7597164656f.jpg|350]]
-
+![[Lezione 32-1797677354132.webp|300]]
 ## Server-Sent Events
 
 I **Server-Sent Events** (SSE) mantengono aperta una sola risposta HTTP, nella quale il server scrive più eventi nel tempo.
@@ -241,8 +240,6 @@ Connection: Upgrade
 
 Dopo l'handshake entrambi gli endpoint possono inviare messaggi indipendentemente.
 
-![[679efee2585f686f2d327cf89038f6324db6636606c63e756927ae82b7ad1174.jpg|350]]
-
 ### WebSocket è solo un canale
 
 A differenza di una REST API, WebSocket non definisce semantiche applicative: sono gli sviluppatori a creare buste di messaggio esplicite, decidendo i seguenti aspetti.
@@ -292,7 +289,7 @@ socket.addEventListener("open", () => socket.send(JSON.stringify({ type: "chat",
 
 Nel caso generale la comunicazione è bidirezionale e anche il browser invia messaggi.
 
-![[05ab24508d7a0802eb1616d1543a8d637d08d0d416ec14833186a349cc0bdfe5.jpg|300]]
+![[Lezione 32-1797677461738.webp|300]]
 
 ## Confronto tra le tecniche
 
@@ -313,12 +310,8 @@ Se una video-call viaggia su WebSocket, ogni pacchetto audio e video passa dal s
 
 Il server deve fare relay di un flusso ampio e continuo di dati; la consegna affidabile e ordinata può causare ritardi quando i pacchetti si perdono.
 
-![[fefb51ad88a852041038c369e3b9e75588f9224cc0dec8c95d9bb960f17e6b26.jpg|350]]
-
 Per i media in diretta la bassa latenza è più importante della consegna perfetta.
 
 Il **WebRTC** è progettato per questi scenari: supporta audio, video, condivisione schermo e data channel in tempo reale, e tenta di stabilire una connessione diretta peer-to-peer.
 
 Serve comunque un server centralizzato per il **signaling**, lo scambio delle informazioni necessarie a stabilire la connessione; il canale di signaling usa WebSocket.
-
-![[6e273cf2f3e33513d8a866fbcb60ba0ce12d2ebf8ae477a43bf443ea6b906de2.jpg|350]]

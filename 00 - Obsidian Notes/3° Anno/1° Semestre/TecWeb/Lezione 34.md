@@ -117,8 +117,6 @@ Le azioni non intenzionali possono includere operazioni che modificano lo stato,
 - La pagina malevola invia un form all'app legittima, come se l'utente stesse per esempio eseguendo un bonifico verso l'attaccante.
 - Il browser della vittima nota che la richiesta è diretta all'app legittima e rimanda il cookie di autenticazione.
 
-![[019a01460e4f6ca85a94169707da33178c08561968eaa5a8d5f3c1b8632447cf.jpg|450]]
-
 Il form può essere nascosto e inviato automaticamente da un script:
 
 ```html
@@ -236,4 +234,4 @@ Il **Cross-Origin Resource Sharing (CORS)** è il meccanismo che permette a un s
 - se nessun header è specificato, per impostazione predefinita le richieste cross-origin sono vietate;
 - il browser verifica che `Access-Control-Allow-Origin` corrisponda a `Origin`: in caso positivo il codice client può accedere ai dati, altrimenti la richiesta è bloccata.
 
-![[dd635bcece67c5343bc8def6d4be37ef15a469d63d21067445a981c99f2f7b4c.jpg|350]]
+![[Lezione 34-1797676795347.webp|300]]

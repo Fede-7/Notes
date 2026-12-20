@@ -22,13 +22,16 @@ L'accessibilità è essenziale per sviluppatori e organizzazioni che vogliono cr
 
 L'accessibilità è una catena che coinvolge più componenti, e il risultato dipende da tutti:
 
-- **Contenuto**: l'informazione in una pagina web (testo, media, markup).
-- **User agent**: browser, lettori multimediali e altri user agent.
-- **Tecnologie assistive**: screen reader, tastiere alternative.
-- **Authoring tools**: software e tecnologie per creare applicazioni web.
-- **Strumenti di valutazione**: strumenti di valutazione dell'accessibilità web, validatori.
-
-![[7efa0e50a6a03d76257f620b5b5b1e2dac63046f84c7508b9ec0b35a45042feb.jpg|400]]
+> [!aside]
+> - **Contenuto**: l'informazione in una pagina web (testo, media, markup).
+> - **User agent**: browser, lettori multimediali e altri user agent.
+> - **Tecnologie assistive**: screen reader, tastiere alternative.
+> - **Authoring tools**: software e tecnologie per creare applicazioni web.
+> - **Strumenti di valutazione**: strumenti di valutazione dell'accessibilità web, validatori.
+> 
+> ---
+> 
+> ![[Lezione 33-1797676945429.webp|200]]
 
 ## Linee guida e standard
 
