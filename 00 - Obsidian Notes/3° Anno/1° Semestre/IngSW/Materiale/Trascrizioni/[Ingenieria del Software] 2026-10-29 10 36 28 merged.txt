@@ -1,0 +1,1566 @@
+[00:00] Professore: Nelle lezioni scorse vi abbiamo fatto una chiacchierata sul concetto di connettibilizzazione e su come queste soluzioni alzando il livello
+
+[00:44] Professore: Allora, come stavo dicendo, abbiamo visto la volta scorsa come container, alzandogli un livello la virtualizzazione, passando la virtualizazione tra il livello di sistema operativo,
+
+[01:02] Professore: Offrano tutta una serie di vantaggi, da un punto di vista di sviluppo e soprattutto di scalabilità delle nostre sedi web.
+
+[01:10] Professore: Allora, qualche piccolo ragionamento ulteriore.
+
+[01:19] Professore: Abbiamo già parlato più volte del concetto di architetture monolifiche.
+
+[01:24] Professore: In testa vostra l'architettura monolifica è andata a scendere da qualche cento ministri.
+
+[01:28] Professore: Non sono degni dell'applicazione.
+
+[01:31] Professore: Un unico blocco di codice dove io ho tanti servizi, che però partono da un solo punto.
+
+[01:40] Professore: Esattamente come l'ho fatto per il progetto di object penetration.
+
+[01:51] Professore: Quindi in generale quando parliamo di architetture monolitiche abbiamo tutto interessante e adesso ragioniamoci dopo dalla prospettiva del sviluppatore
+
+[01:59] Professore: Abbiamo in generale una singola code base, cioè ho un unico blocco di codice che vuol dire una singolo unità di deployment.
+
+[02:09] Professore: Ho un main, ho una code base e rilascio lo stallo con una cosa.
+
+[02:15] Professore: Tutto quindi sta qua dentro, non sta neanche per quanto sono bravo a disaccoppiare, ci mette le interfacce, i moduli e cose del genere ma come vi sto parlando di soluzioni fortemente accoppiate.
+
+[02:25] Professore: La soluzione al microservizio invece abbiamo già visto un po'.
+
+[02:29] Professore: E l'idea di avere tanti code base separate, proprio tanti progetti separate che comunicano tra di loro.
+
+[02:39] Professore: Ogni servizio guida la propria competenza, ogni servizzo può essere scritto in un linguaggio di formazione differente, ogni Servizio è controllabile in maniera separata.
+
+[02:49] Professore: Questo è un aspetto abbastanza interessante.
+
+[02:51] Professore: Quindi ognuno di questi può essere rilasciato.
+
+[02:54] Professore: Questo vuol dire per esempio io posso avere dei
+
+[02:57] Professore: In un'architettura monolittica, se anche cambio una sola riga di codice, cosa succede da un punto di vista di deployment?
+
+[03:06] Professore: Devo rifare il deployment di tutto il prodotto.
+
+[03:27] Professore: Una classe o un ambito con cui io devo rideploiare tutto ogni volta.
+
+[03:31] Professore: Qui invece, in un'architettura completamente separata, c'è un vantaggio grosso che vado a rideplogliare solo quello che modifico.
+
+[03:42] Professore: E in generale quindi ho un concetto di falso accoppiamento.
+
+[03:46] Professore: E il punto fondamentale è la...
+
+[03:49] Professore: Ne abbiamo già parlato l'anno scorso?
+
+[03:51] Professore: Ne vale la pena?
+
+[03:53] Professore: E dipende tanto.
+
+[03:55] Professore: Esempio concreto.
+
+[03:56] Professore: Se io voglio fare un'applicazione web, siete arrivati già a vedere qualcosa del genere con questo straccio e un guardo.
+
+[04:05] Professore: Un guardo no, però...
+
+[04:07] Professore: Oggi avete iniziato?
+
+[04:09] Professore: No.
+
+[04:09] Professore: Allora, quando avete rilasciato un' applicazione in Java, come l'avete rilascita?
+
+[04:18] Professore: Quando avete scritto applicazioni in Java?
+
+[04:23] Professore: Avete semplicemente preso il teleclassico, avete dato il set di classi, giusto?
+
+[04:30] Professore: Cos'è un file .javic?
+
+[04:32] Professore: Javic è un simpatico gioco di parole rappresentato da Java.
+
+[04:39] Professore: Cosa è un file con Java?
+
+[04:40] Professore: Avete mai sentito parlare?
+
+[04:43] SPEAKER_05: Un archivio che contiene le classiche mondiali.
+
+[04:47] Professore: Allora, Java...
+
+[04:52] Professore: Software Java Archive è un file .zip, se prendete un file.java e lo nominate con zip si apre.
+
+[05:04] Professore: Quindi è il meccanismo che utilizza Java per deporiare le applicazioni.
+
+[05:10] Professore: Prende un file, prende l'insieme di tutti i classi che avete generato, tutta la abberratura di cartelle che avete generato, tutti i package che sono
+
+[05:22] Professore: Che contengono tutti i passi e se riusciamo a entrare in zippa, creiamo un file che prende sezione Java archivio perché serve anche il gioco di parola perché Java vuol dire barattolo o contenitore.
+
+[05:38] Professore: E quindi questo è più modo standard come finita con i codici Java.
+
+[05:44] Professore: Non li lasciate, dovete andare a dare un'applicazione Java a un cliente, non gli rilasciate
+
+[05:52] Professore: 58 punto class, ma questi punto class li accorpate in un unico file che distribuite.
+
+[06:02] Professore: E la cosa carina è che però la Java Virtual Machine può lanciare direttamente in esecuzione il punto Java.
+
+[06:10] Professore: Quindi specificando nella Java Virtual machine che volete partire da un Java gli date direttamento questa opzione e non c'è bisogno di scompattarlo.
+
+[06:19] Professore: Ma questo è l'intero compilatore.
+
+[06:23] Professore: Per applicazioni java tradizionali.
+
+[06:27] Professore: Se invece ci spostiamo a un mondo web javabase, abbiamo i file, facciamo esattamente la stessa cosa, qui forse il luogo di guarda è un po' meno divertente, che si chiama però guarda, dove guarda significa web, archive, ed è esattamento la stesa cosa lo zip di tutti i miei
+
+[06:52] Professore: Il tema è classico Java, che viene messo all'interno di un web server si prende il file .war come oggetto di deployment e poi lo usa per lanciare le istruzioni del nostro software.
+
+[07:18] Professore: In una architettura panoramica io lascio un quadro che contiene tutto.
+
+[07:23] Professore: Di nuovo, ogni deployment vuol dire che devo rilanciare tutto.
+
+[07:28] Professore: Attenzione che il deployment può essere una scocciatura.
+
+[07:31] Professore: Perché il deployment puo' essere comunitario?
+
+[07:35] Professore: Quali sono le rogne che possono accadere in un deployment?
+
+[07:39] SPEAKER_00: Perché dopo l'assumazione del cliente la parte di terra deve interruppare tutte le informazioni ideali
+
+[07:47] Professore: Terra a terra, adesso il problema è abbastanza strappo, sto dicendo in maniera molto concreta.
+
+[07:57] Professore: Allora, se voi state sviluppando sulla vostra macchina, da posto avete finito, funziona tutto, adesso prendete lo zip di tutti i vostri file, lo mettete sul server, voi vi sentite stra sicuri che funziona?
+
+[08:15] Professore: Perché?
+
+[08:19] Professore: Ok, le domeniche ci sono tutte.
+
+[08:23] Professore: Poi?
+
+[08:25] SPEAKER_05: Poi se siamo in un ambiente con più persone magari ho modificato una cosa, un altro ne ha modificata un'altra.
+
+[08:33] Professore: Cresci un po', no?
+
+[08:35] Professore: Come ci parlo con questo coso?
+
+[08:38] Professore: Voi sulla vostra macchina avete lo stesso IP e gli stessi credenziali del database che sta in produzione?
+
+[08:47] Professore: Cosa classica, io vado a consegnare il codice ma mi sforzo di cambiare le credenziali in database lasciando quelle del mio localhost e questo non funziona.
+
+[08:57] Professore: Allora, il deployment è un momento che va fatto con un po' di attenzione.
+
+[09:03] Professore: Posso ipotizzare di script o di aggiornamento, cose del genere, ma comunque è un moment un po cripto.
+
+[09:08] Professore: Se io ogni volta che faccio una epsilon modifica al mio codice devo redeployare tutto
+
+[09:18] Professore: Mi espongo abbastanza di problemi.
+
+[09:20] Professore: Se io invece avessi una soluzione dove ogni volta che devo fare una modifica cambio un singolo pezzetto, in un altro modo sto significativamente mitigando il numero di cose che possono andare storte.
+
+[09:32] Professore: Assolutamente le cose possono continuare a andare storde ma prima magari si bloccava l'intera applicazione o magari si bocca solo questo pezzo qui.
+
+[09:40] Professore: Quindi sto un pochettino mitigato.
+
+[09:45] Professore: Monolite e monolite, dipende dalla cosa che prendiamo per monolita.
+
+[09:48] Professore: La vostra applicazione Object Orientation era un monolito di questa dimensione.
+
+[09:57] Professore: Ci sono monoliti di altre dimensioni.
+
+[10:01] Professore: Abbiamo già parlato dei problemi dei monoliti.
+
+[10:04] Professore: Il problema fondamentale comunque è la possibilità di deployare frequentemente aggiornamenti del mio codice
+
+[10:16] Professore: Capiamo un altro punto.
+
+[10:19] Professore: Siete in team, tre persone, ognuno di voi sta lavorando su un pezzo del codice, uno dice ok, ho finito.
+
+[10:27] Professore: Che succede?
+
+[10:29] SPEAKER_05: Gli altri che fanno?
+
+[10:30] SPEAKER_05: Si scaricano e ricominciano la mia modifica oppure andiamo in conflitto?
+
+[10:34] SPEAKER_05: Ci sono una serie di problemi sul controllo della sorgente.
+
+[10:37] Professore: Allora, se siamo in tre persone all'interno di un team a lavorare, mi immagino che ognuna di noi sta lavorandolo subito.
+
+[10:44] Professore: Ma quello che ho fatto come modifica, che ho appena formittato, va bene con quello che stanno facendo gli altri?
+
+[10:56] Professore: Potrebbe generare dei conflitti o un problema di git mal gestibile.
+
+[11:03] Professore: Ma ci sono dei problemi molto più complessi da gestire.
+
+[11:07] Professore: Immaginiamo per esempio che io ho cambiato la sistema di un metodo che utilizza il mio collega.
+
+[11:13] Professore: Io non ho nessun segnale da vinto di questo problema.
+
+[11:17] Professore: Mi trovo in una situazione in cui, no, ho finito, io ho lavorato su tutti i miei file, lui che lavora sui suoi file, col mio lo sta per sé, ma il codice adesso non si integra più, non compila più insieme.
+
+[11:28] Professore: E questo è un problema perché io ho fatto la modifica con Minto e non mi ha portato niente, e il collega non si accorge di niente fin quando non fa un aggiornamento, non fa una curva.
+
+[11:39] Professore: Quindi, e poi sarà lui che...
+
+[11:42] Professore: Improvvisamente impazziranno.
+
+[11:44] Professore: Quindi nel momento in cui si lavora in un ambiente di team, ci faremo una lezione apposta su questo tra qualche giorno, ma comunque lo scenario è complicato.
+
+[11:52] Professore: Se invece io avessi una situazione in cui ognuno sta lavorando in un proprio ambiente,
+
+[11:59] Professore: Un pochettino posso provare a minimizzare queste cose.
+
+[12:01] Professore: Ovviamente io posso sempre essere nella situazione in cui cambio una signa per un metodo esterno, però se lavoro per microservizi, io dovrei ragionare molto più che così fra i fatti suoi e comunichiamo con poche interfacce.
+
+[12:18] Professore: Quindi in generale i microservizzi ci permettono di spezzettare il problema
+
+[12:26] Professore: L'altro buco, l'abbiamo già parlato sclaramente due volte, Scaling via tutte e tre le coloristiche significa che io devo fare dei nuovi caratteri su una nuova macchina l'intero per un interno di tre istanze con i microservizi che io invece posso lanciare n sottoistanze solo del servizio che mi serve.
+
+[12:50] Professore: Il servizzo questo qui ce l'ho tre volte, il servizjo verde ce lo ho due, la stellina due e così via.
+
+[12:56] Professore: Quindi scavo, non a livello di intero blocco, ma solo su quello che mi serve.
+
+[13:03] Professore: E grazie!
+
+[13:05] Professore: No, ci vuole un male capo esagerato da programmatore perché sta a meno di capire come mandare una richiesta verso l'istanza giusta, quindi comunque gli sto da fare.
+
+[13:15] SPEAKER_03: Professore, a livelli di latenza è tangibile oppure...
+
+[13:19] Professore: Assolutamente no, non ce ne parlo mai.
+
+[13:26] Professore: Dipende da cosa stiamo parlando.
+
+[13:28] Professore: Se sto provando a fare un videogiovo, farò sì, immensamente.
+
+[13:33] Professore: Perché qui stiamo parlano di comunicazione via rete.
+
+[13:38] Professore: Quindi le prestazioni sono abbastanza più lente di una chiamata per metodo.
+
+[13:45] Professore: Ma se è l'applicazione web con la latenza che ha la rete cellulare in mezzo, mai e poi un umano si attravergerà di nuovo.
+
+[13:53] Professore: Quindi, se sto ragionando su un'applicazione web, ho solo vantaggio a fare questo, ma mai dobbiamo fare un videogioco in un sistema embedded o qualche cosa con il prodotto dell'aereo che abbiamo visto che devo fare.
+
+[14:09] Professore: E il caso di usare un'architettura per i servizi?
+
+[14:12] Professore: Sì, perché il docente vi ha obbligato ad utilizzarla, quindi qua dentro non si pone la domanda.
+
+[14:16] Professore: Quindi non c'è indipende questa volta, però una volta superato l'esame, se, come e quando ho superato un esame di Ingegneria del software, vale l'indipende.
+
+[14:28] Professore: Kent Beck, l'inventore di JV, dice qualunque...
+
+[14:37] Professore: Anzi, il mio interesse in questo è un bel in sui depends e anche in questo caso al meglio di Ingenieria del software.
+
+[14:43] Professore: Il concetto è simile.
+
+[14:44] Professore: Però, in generale, un microservizio, non mi rivolgo a si, ecco qua ce l'ho una seconda, ha un problema con questo libro.
+
+[14:53] Professore: Ha una curva iniziale molto, molto costosa.
+
+[14:58] Professore: Se io devo deployare un hello world con i microservizi, è un bagno di sangue.
+
+[15:03] Professore: Quindi anche rilasciare un Y cosa mi richiede all'inizio una produttività molto più bassa rispetto a quello che può essere un Y.
+
+[15:17] Professore: E ne avete già esperienza, devo farlo, è un lavoro di programma simbolo, ci metto un attimo.
+
+[15:21] Professore: Immaginatevi oggi, ripeto, immaginate la situazione in cui ogni chiamata di metodo tra glassi del vostro progetto di object presentation sia una chiamada attraverso rete, non un'invocazione...
+
+[15:33] Professore: Il controller è un progetto buono di cosa, ma una REST AI che deve andare attraverso l'intero e lo gestire con tre cache, una missione che controlla tutto il progett.
+
+[15:42] Professore: Quindi in generale con la produttività iniziale molto più bassa.
+
+[15:46] Professore: Però all'aumentare della complessità del progetti, io ritrovo che l'architettura monolitica inizi a scendere rapidamente come produttiva.
+
+[15:56] Professore: E' complicato imparsi, gestire e avere a che fare con un'archicoltura singola e grossa
+
+[16:01] Professore: Un'architettura a micro servizi dice che scende più lentamente e più rapidamente.
+
+[16:07] Professore: Quindi, devo andare con le micro servizie?
+
+[16:11] Professore: La risposta è no, se è un scenario di moda, perché si porta assai sul progetto, sì se ti rendo conto che il progettto è complicato, il passaggio da monolite a micro-servizi è un delirio.
+
+[16:30] Professore: Se io ho un'architettura sviluppata in un certo modo e voglio cambiarla dopo verso una scelta di architetture che presenti, è veramente un delitto.
+
+[16:39] Professore: Comunque prima partire da zero, applicare tutto e ricominciare da zero il progetto.
+
+[16:42] Professore: Quindi, in generale...
+
+[16:51] Professore: Punti fondamentali, so competenze in casa per gestire i microservizi, so come gestisco i team o come progetto i microservices, la comunicazione dei servizi che probabilmente è il punto più critico e poi un altro punto cruciale, come gestisco i dati.
+
+[17:08] Professore: E anche sui microservices vale il concetto di one team o uno microservice dove fare una cosa, posso sfruttolare lo team o io ho definito il mio punto
+
+[17:21] Professore: Data management, monolite, un'applicazione, un database con tre tabelle e tre funzionalità.
+
+[17:33] Professore: Quello che avete fatto.
+
+[17:35] Professore: Nella architettura monolitica posso fare varie cose.
+
+[17:38] Professore: Posso avere M servizi differenti, isolati, che insistono sullo stesso database oppure posso fare qualcosa di diverso.
+
+[17:49] Professore: Posso combinare queste cose a crescimento e quindi posso avere una situazione di un sito database per service, ognuno ha il proprio database magari con il proprio datamobile come dicevamo nell'edizione scorsa, o in generale posso arrivare anche a situazioni ibride in cui alcuni servizi come video database e altri hanno una soluzione personale.
+
+[18:13] Professore: Quindi, conclusioni, i microservizi hanno una serie di benefici
+
+[18:19] Professore: Dei programmi più dipendenti, technological diversity, strong model boundaries, ma tutto questo assolutamente non è for free, anzi costano tanto, soprattutto il problema fondamentale operational complexity.
+
+[18:27] Professore: Ok?
+
+[18:27] Professore: Quindi make sure you have a good reason to go out because everything is easy.
+
+[18:40] Professore: Vi ripeto, ha un progetto ad utilizzo, neanche se no non passate l'esame, è un esemone eccellente di motivazione, ma Ingenieria è fondamentale che voi riusciate da qui dentro con mano, avendo sbattuto la testa con una complessità, dovete essere pienamente consapevoli degli svantaggi e dei vantaggi.
+
+[19:00] Professore: Avendo in qualche modo comprato un pochettino il sangue sopra, in futuro dovete avere un'autorizzazione per andare su questo progett.
+
+[19:09] Professore: Ultima osservazione rapida sulle architetture.
+
+[19:15] Professore: Abbiamo già parlato più volte in questo corso, anche se parecchie lezioni fa, del fatto che le società d'informatica, in generale i progetti di informatica sono in realtà dei servizi e dei sistemi socio-economici dove la componente umana è molto molto importante.
+
+[19:35] Professore: Che ci azzecca questo modo di architettuare?
+
+[19:38] Professore: C'è la legge di Conway
+
+[19:40] Professore: La legge di Conway ci dice che è un'osservazione che risale addirittura al 1968, la pre-storia dell'informatica.
+
+[19:50] SPEAKER_05: Ma è lo stesso Conway dei Game of Life?
+
+[19:54] SPEAKER_05: Quello dell'automa, nell'automata?
+
+[19:59] Professore: Potrebbe essere, perché il periodo è più o meno fissato.
+
+[20:04] Professore: Comunque, il punto fondamentale che osserva Conway dice è l'organization del design system
+
+[20:10] Professore: We produce a design whose structure is a copy of the organization's communication structure.
+
+[20:17] Professore: Che vuol dire?
+
+[20:18] Professore: Vuol dire che l'architettura che facciamo all'interno di un sistema è il riflesso dell'organizzazione dei team.
+
+[20:25] Professore: Se io ho, all'inerno della mia azienda, il team back-end e il team front-end, guarda un po', la mia architetture sarà back-ended e front-ended, se io ho all' interno della mia
+
+[20:37] Professore: Multidisciplinari divisi magari geograficamente, molto probabilmente la mia architettura rifletterà una sua visione geograzica.
+
+[20:46] Professore: In generale quello che osserva Gove è che come organizzo il team all'interno dell'azienda me lo ritrovo pari pari nell'architetture e la cosa interessante ragazzi, andate a leggere questo lavoro qua del 1968 come
+
+[21:07] Professore: Immagino facendo altre cose.
+
+[21:08] Professore: Comunque si trova a studiare come sono fatti dei compilatori internamente e trova che i compilatori per gli stessi linguaggi hanno significative differenti organizzazioni in termini di step intermedi.
+
+[21:23] Professore: Questo qua ce l'avete già sulle slide.
+
+[21:26] Professore: Comune cosa viene fuori?
+
+[21:28] Professore: Che l'organizzazione dei compulatori dei linguaggi nel 1968, guarda un po', rifletteva l'organizzazione delle azioni.
+
+[21:37] Professore: Qual è il messaggio qui?
+
+[21:38] Professore: Il messaggio quindi diventa molto importante.
+
+[21:42] Professore: Che, in qualche modo, poiché la comunicazione umana tra il lungo e il cuore, i software andranno a riflettere questo.
+
+[21:52] Professore: E qui, il punto fondamentale, ok, addirittura le divise di biadmin, min, y, x verrà fuori qualcosa di diverso, cioè verrà forse qualcosa che io rifletto in generale, quindi
+
+[22:09] Professore: Non posso ignorare la legge di Conway, ma semplicemente devo riconoscere l'impatto e quando credo un team all'interno di un'azienda capire che la creazione di team avrà un riflesso nell'architettura che vado a realizzare.
+
+[22:30] Professore: E questo molto spesso è un vincolo cruciale.
+
+[22:34] Professore: Se nella mia azienda ho dei team in un certo modo, mi ritroverò fatto in un certi modo il mio software.
+
+[22:42] Professore: Cosa interessante, Martin Fowler è un semplice dipintato e rifatto, di cui ci vediamo in dettaglio la settimana prossima, propone la Inverse Conway Maneuver, cioè cambia il team a monte prima di fare un progetto nuovo dicendo faccio il team in modo
+
+[23:07] Professore: Ok, fine questo.
+
+[23:11] Professore: Ragazzi vi informo nel frattempo mentre carico i miei slide che per domani c'è un grosso casino e non si capisce ancora cosa fare.
+
+[23:25] SPEAKER_03: Il professor Sarace ci ha detto che essendo rientrato lo sciopero
+
+[23:30] SPEAKER_03: Ci sarebbe arrivata la comunicazione dell'area delle elezioni solamente fra le aree.
+
+[23:34] Professore: Lo sciopero è stato precettato.
+
+[23:36] Professore: Alcuni sigli sindacali stanno dicendo che ce ne freghiamo della precettazione, lo facciamo da spesso.
+
+[23:41] Professore: Ad oggi sembrerebbe esserci ancora sciopera e sembrerrebbe esserce ancora blended.
+
+[23:47] Professore: Siamo in attesa di decisioni a livello di Ateneo.
+
+[23:52] Professore: Quindi l'unico invito reale che vi posso dare è di lavorare con attenzione i canali.
+
+[23:59] Professore: In Italia domani, se guardo su 3M e AU e Telenitalia non dico che non c'è più lo sciopero.
+
+[24:05] Professore: Alcuni singoli fondamentali hanno detto di quello che facciamo adesso.
+
+[24:10] Professore: No, lo scioperino è entrato, dobbiamo passare... Domani è previsto, ed era legittimamente previsto uno sciopere molto grosso domani.
+
+[24:20] Professore: Ma lo sciopero è stato presentato, quindi non ci sta, ma alcuni stanno facendo che lo faranno lo stesso.
+
+[24:26] Professore: Io ci sarò per il nuovo iniziato, non mi sentirò sconfinato, però dovrò sapere quale è la soluzione.
+
+[24:35] Professore: Ok.
+
+[24:44] Professore: Fini le antitetture.
+
+[24:48] Professore: Ma adesso ci andremo a girare su design pattern.
+
+[24:53] Professore: Quindi, vangoliamo questa parte e ci spostiamo in quest'altra.
+
+[24:58] Professore: Ma in realtà, con una finestra un po' allargata, non è che ho fatto male ai disegni lo java, ma ci veniva a trasmettere il concetto di design pattern come qualcosa che ha un livello di gradualità molto variabile, che lo possiamo affidare ad una determinata cultura, in particolare vedremo la cultura MVC
+
+[25:17] Professore: Che è proprio come un design pattern architetturale, ma i design pattern principalmente si applicano a livello di design di oggetti e poi alcuni design pattern sono così piccoli che magari non vale manco la pena specificarli necessariamente a livelli di progettazione ma arrivavano direttamente applicati al livello d'implementazione.
+
+[25:41] Professore: Dunque, breve recap da
+
+[25:45] Professore: Un concetto che abbiamo visto molto di sfuggita un paio d'anni fa.
+
+[25:50] Professore: Cos'è InvisiPattern?
+
+[25:51] Professore: Invisipattern è un modo per evitare di reinventare il lavoro.
+
+[25:58] Professore: Il code reuse è una cosa bellissima, se prendo un blocco di codice e non riesco a riusare sono tutto contento perché sto riuscendo a evitando di dover riscrivere cose da zero.
+
+[26:16] Professore: Posso fare la stessa cosa anche con design, quindi non usare codice ma ripensare pensieri di classe d'area.
+
+[26:26] Professore: Nel momento in cui ho visto che una soluzione di classi di risolto è ben un problema, questa soluzioni di classica posso portare a livello astratto in un altro progetto?
+
+[26:37] Professore: Sì.
+
+[26:37] Professore: Quindi il concetto di fondo è, non lo invento io, non l'inventiamo tu, tanto a giro di codice,
+
+[26:57] Professore: Cos'è un design pattern?
+
+[27:00] Professore: Questo è uno dei capisaldi mondiali della letteratura informatica, libro del 1994 fatto da 4 autori.
+
+[27:09] Professore: Gammati d'altri che viene chiamato da Gang of Four, quattro pezzi che hanno veramente cambiato praticamente il modo di scrivere.
+
+[27:23] Professore: Ripeto, libro del 94, esce come libro nel 1994, già è in edizione,
+
+[27:38] Professore: E questo libro ha un impatto enorme sulla definizione del JDK.
+
+[27:43] Professore: Vedremo che il JDK ha tantissimi design pattern scritti qua dentro, alcuni esplicitamente, altri implicitamente.
+
+[27:53] Professore: Cos'è un design pattern?
+
+[27:55] Professore: È un nome che azzecchiamo a una soluzione standard.
+
+[28:02] Professore: Se io vi dico BumbleSort
+
+[28:09] Professore: Io magari, sapete a memoria il codice del BumbleSort?
+
+[28:13] Professore: Sì.
+
+[28:16] Professore: Se io dico BumbleSoft scriviamo tutto lo stesso codice?
+
+[28:18] Professore: No.
+
+[28:19] Professore: No.
+
+[28:19] Professore: Il concetto è un sottofero, sì.
+
+[28:22] Professore: Alla fine, if, magari scriviamolo in modo un po' diverso, ma il concetto che io devo confrontare in un certo modo facendogli salire le bolle per ordinare.
+
+[28:31] Professore: Che cosa fa?
+
+[28:33] Professore: Ho dato un nome esplicito a una soluzione, ad un algoritmo.
+
+[28:39] Professore: Quindi, esistono alcuni algoritmi che hanno un nome stato.
+
+[28:40] Professore: Se io dico HashMap, sto trovando un nome esplicito a questo numero di dati.
+
+[28:54] Professore: E se però ci rido a voi di implementare un HashMaps, in teoria uno di voi dovrebbe implementare con epsilon variazioni.
+
+[29:01] Professore: Quindi non è la poesia a memoria che vado a scrivere ma è un concetto generale
+
+[29:08] Professore: Che vale nell'informatica mondiale.
+
+[29:10] Professore: Io dico HashMap a noi e lo capiamo, ma se vado in un altro continente a dire HashMapp lo capisco esattamente alla stessa maniera come lo pensiamo noi.
+
+[29:21] Professore: Saliamo ulteriormente di un livello e i design partners provano a fare la stessa cosa a livello di organizzazione di classi.
+
+[29:30] Professore: Quindi non vado ad usare il concetto di un singolo algoritmo, ma di come mettere insieme
+
+[29:38] Professore: Una serie di classi.
+
+[29:41] Professore: In particolare, due i più fuori fondanti del concetto PES e PAP.
+
+[29:47] Professore: Uno, sto dando un nome esplicito alla soluzione.
+
+[29:52] Professore: Se io dico DAO, tutti quanti capite cosa sto dicendo.
+
+[29:56] Professore: Ma ne avete fatto tantissime le sue inquieste dei DAO.
+
+[29:59] Professore: Il concetto è che io voglio definire una classe che faccia qualche cosa perché così, così e così.
+
+[30:04] Professore: Quindi ho un problema che sono andato a risolvere.
+
+[30:08] Professore: Con un nome esplicito.
+
+[30:11] Professore: Altra cosa molto interessante, ma da dove viene un design pattern?
+
+[30:15] Professore: Un design pattern è un distillato di esperienza di generazione di informatici per noi.
+
+[30:25] Professore: Alla fine l'informatica noi ci troviamo molto spesso a gestire sempre e stessi volcini problemi e quindi non partiamo da zero ogni volta, ma utilizziamo esperienze di programmatori prima di noi.
+
+[30:40] Professore: Già raccontato due anni fa il libro, la parola pattern viene da un parallelo che veniva fatto nell'architettura edile dove Christopher Alexander, un famoso architetto, è primo a dire sì ma quando dobbiamo costruire un palazzo teniamo alla fine sempre la stessa tipologia di problema, quando devo costruirlo un parco pubblico è sempre la
+
+[31:01] Professore: Quando devo costruire un ufficio, devo sempre decidere dove metto la porta rispetto all'esistenza e così via.
+
+[31:06] Professore: Allora definiamo dei pattern risolutivi, degli schemi di risoluzione.
+
+[31:12] Professore: E i dizi della Game Office lo fanno esattamente così.
+
+[31:17] Professore: Già, vi ho anche raccontato due anni fa il libro che esce tra il 94 e il 95, in realtà è il 94, la versione iniziale, è anche già...
+
+[31:29] Professore: E che linguaggi object-oriented c'erano all'epoca?
+
+[31:34] Professore: Il libro è tutto scritto in Smalltalk.
+
+[31:40] Professore: Smalltalk è un linguaggio di programmazione completamente estinto, ma con un piano tanto come l'invitato, perché Smalltalk e stato uno dei primissimi linguaggi Object Oriented.
+
+[31:55] Professore: Ma gli va schifo per tante cose e la sfiga principale è che si è trovato Java subito dopo Cicco, che era molto meglio.
+
+[32:03] Professore: Ma Java, ma i concetti di object implementation vengono giusto per forza a rottura da due linguaggi di programmazione principali, small e infinella come la torre, due linguaggi completamente persi nella storia dell'informatica, soppiantati da Java, C-Sharp e C++, che alla fine hanno
+
+[32:24] Professore: Ho reso i miei concetti un po' più efficaci anche grazie a una forza industriale che c'era dietro.
+
+[32:33] Professore: Eiffel nasceva da un linguaggio inventato all'interno di un'università svizzera, 20-10 a caso, e stiamo parlando però di linguaggi di ricerca, quindi un conto era quello che faceva un professore in università, un cont è quello che poteva fare Sun o Microsoft.
+
+[32:54] Professore: Che cosa contiene un design pattern?
+
+[32:57] Professore: Un design pattern ha quattro cose fondamentali.
+
+[33:02] Professore: Un nome, un problema, una soluzione e le conseguenze in tre nomi dell'applicazione di questo pattern.
+
+[33:14] Professore: Quindi se vi inviate il libro design pattern dice da ora non c'è niente, però per capirci.
+
+[33:21] Professore: Dao, quindi, nome, problema, voglio separare la persistenza del dato da un dato stesso.
+
+[33:28] Professore: Soluzione, mi creo una classe gemella per ogni classe entità.
+
+[33:33] Professore: Conseguenze, ho separato ma sto aumentando la complessità del codice.
+
+[33:37] Professore: Sto banalizzando, ma voglio farvi capire come si fa.
+
+[33:42] Professore: Non meccanica l'application, è un concetto.
+
+[33:46] Professore: Sta a noi andare a dare il valore.
+
+[33:48] Professore: L'implementazione per uno specifico caso che ho davanti e lo specifico contesto di altro classico vicino.
+
+[34:00] Professore: Il libro della Game of Core presenta questo evento di pattern
+
+[34:19] Professore: Sono evidenti i pattern in tre macrofamiglie.
+
+[34:24] Professore: Quelli che si occupano dei problemi di istanzializzazione degli oggetti, quelli che se occupano di problemi come organizzare classi e quello che fanno implementare uno specifico comportamento
+
+[34:45] Professore: Quindi abbiamo i pattern reazionali, strutturali e comportamentali.
+
+[34:51] Professore: Parliamoci subito dei momenti in cui io devo istanziare oggetti.
+
+[34:56] Professore: Abbiamo già incontrato lo submission, o meglio factory che si occupa di costruire oggetto secondo le regole complicate che voglio in qualche modo fare.
+
+[35:10] Professore: Se voglio creare DAO
+
+[35:14] Professore: Non ci stanno i lavori per mezzo, perché DAO vengono da visual basic e mindfulness, ma i DAO derivano dal mezzo.
+
+[35:20] Professore: Come strutturo insieme delle classi per fare qualcosa.
+
+[35:25] Professore: E infine comportamentali, come faccio a fare una specifica soluzione?
+
+[35:30] Professore: Ad esempio, come posso alterare su una struttura dati?
+
+[35:34] Professore: I termini, ok?
+
+[35:38] Professore: Per esempio Java nel...
+
+[35:42] Professore: Giusto per capirci, il terreno è alla base del pitch.
+
+[35:46] Professore: Observe il concetto che abbiamo all'interno degli eventi del swing.
+
+[35:53] Professore: Stratage viene implementato spesso.
+
+[35:56] Professore: Composite è l'architettura circostante l'intero swing.
+
+[36:02] Professore: Ho dimenticato...
+
+[36:08] Professore: Sono dei termini standard dell'informatica.
+
+[36:09] Professore: Allora, il primo dei sei pattern è DAO che non c'è nel libro.
+
+[36:10] Professore: L'abbiamo già visto tante volte.
+
+[36:11] Professore: Poi l'obiettivo è separare un oggetto
+
+[36:37] Professore: Dalla persistenza dell'oggetto, l'obiettivo è totalmente all'oscuro di come viene salvato.
+
+[36:45] Professore: Perché definisco una classe apposta.
+
+[36:47] Professore: E il mio client, il mio controller, la mia classe che fa utilizzare sta roba, crea o ottiene modifica transfer object e poi mi da un DAO per salvarli o li ottiene chiedendo un DAo di perdita.
+
+[37:03] Professore: Notate una cosa molto importante!
+
+[37:07] Professore: I metodi che ci sono nel DAO dipendono naturalmente dal problema che ho davanti.
+
+[37:13] Professore: Se io ho uno studente qui dentro avrò Get Student by Matricola, se ho una persona posso avere Get Persona by Codice Fiscale ma se ho a che fare con dati geografici posso dire Get Bar, Get Restaurant by Range, By Position o qualcosa del genere.
+
+[37:36] Professore: Ecco la parte non automatica.
+
+[37:39] Professore: Cosa fa un DAO?
+
+[37:40] Professore: Come faccio a recuperare i dati?
+
+[37:42] Professore: Dipende da quali sono i datini che ho problemi e come li vado ad ottenere.
+
+[37:50] Professore: Ma il concetto del fondo è separo l'oggetto che mi rappresenta l'educale mondiale dal modo con cui ne gestisco la mia esistenza.
+
+[38:01] Professore: Ad esempio, come su DAO, find by name o find by ID
+
+[38:05] Professore: O find in generale, posso fare find by location.
+
+[38:10] Professore: Ok.
+
+[38:13] Professore: Guardiamoci il design pattern nuovo Observer.
+
+[38:18] Professore: Observer è un design pattern alla base di eventi e di parecchie cose interessanti e sensibili che succedono all'interno del nostro software, dei sistemi operativi che anche esistono
+
+[38:35] Professore: Allora, l'Observer nasce quando io ho in generale dei dati e questi dati o delle informazioni in generare potrebbero anche essere per esempio il dato è lo stato del bottone del mouse e devo notificare a uno più
+
+[39:05] Professore: Osservatori interessati a questo Stato che lo Stato è cambiato.
+
+[39:15] Professore: Esempio che possiamo fare
+
+[39:45] Professore: In la stessa cartella del mio file system.
+
+[39:51] Professore: Vado sul file, rinomino il file, colpiamo stakeholder underscore S1 e nel momento in cui prendo io, questo dall'altro lato con un attimo di ritardo si è aggiornato.
+
+[40:15] Professore: Ragioniamo da un punto di vista informatico.
+
+[40:17] Professore: Come faremo a fare una cosa del genere?
+
+[40:19] Professore: Allora, prima cosa.
+
+[40:22] Professore: Questo, questa finestra è dato o è una disqualificazione?
+
+[40:33] Professore: È una disvalificazione.
+
+[40:35] Professore: Allora forse posso capire che sono situazioni interessanti e io ho dato la parte nascosta in un sistema operativo
+
+[40:43] Professore: Structura dati, che mi contiene l'elenco di questa directory e posso avere n viewer in questa struttura dat.
+
+[40:53] Professore: Ma non mi basta che sia un visualizzatore di questa strutura dat, perché questa strutta dat può cambiare.
+
+[41:00] Professore: E io voglio che nel momento in cui questa struta dat cambia, tutti i visualizzatori si aggiornino.
+
+[41:09] Professore: Questo è il problema se cerchiamo di visualizzare.
+
+[41:12] Professore: Ho un oggetto che mi rappresenta, per esempio potrebbe essere un DTO, tra parentesi magari ho salvato con un DAO, ma non c'entra niente.
+
+[41:22] Professore: Questo DTO è visto e osservato da varie rappresentazioni che hanno il dato di evocatore.
+
+[41:30] Professore: Mi osservo qui.
+
+[41:33] Professore: Come lo faccio?
+
+[41:38] Professore: Un altro classico esempio è Excel.
+
+[41:41] Professore: In Excel io ho dei dati che vedo nella griglia, posso generare dei grafici, cambio il dato della griglia e cambio il grafico.
+
+[41:50] Professore: Ma il dato nella griggia non è l'informazione, è una visualizzazione della matrice in RAM che confiere il dato.
+
+[41:59] Professore: E quindi nel momento in cui cambia il dato, tutti gli osservatori di quel dato si devono aggiornare.
+
+[42:08] Professore: Qual è la soluzione standard, detto in questo caso?
+
+[42:14] Professore: La soluzone standard è ragionare con un meccanismo di notifiche.
+
+[42:21] Professore: Allora, io ho un soggetto che è il dato.
+
+[42:30] Professore: Il soggeto ha al suo interno una struttura dati
+
+[42:38] Professore: Per mantenere N osservatori.
+
+[42:42] Professore: Quindi il soggetto, il file system, l'excel o quello che sia, ha una lista di riferimenti e osservazioni.
+
+[42:55] Professore: Ogni qualvolta il dato cambia, e io so che il dato è cambiato, invoco il metodo modifica tutti, avvisa tutti.
+
+[43:04] Professore: Cosa fa?
+
+[43:05] Professore: Avvisa
+
+[43:06] Professore: Tutti gli Observer chiamano il metodo Update.
+
+[43:12] Professore: Quindi, il concetto di fondo dell'Observer è io posso avere N Listener, Observer interessati a essere notificati su certe qualcosa nel momento in cui mantengo al mio interno una struttura data con un elenco di tutti quelli interessati
+
+[43:34] Professore: E nel momento in cui ricevo il cambiamento di Stato, per tutti gli osservatori mi dico guarda che se non cambiavo sapete che fa?
+
+[43:44] Professore: Però questo Class Diagram in realtà è pareggio del complesso di questa storia.
+
+[43:50] Professore: Perché il Class Diagam prevede una cosa interessante.
+
+[43:54] Professore: Prevede questo carattere
+
+[44:04] Professore: Cosa indica il class diagram?
+
+[44:07] Professore: Che io non ho affare con una classe completa.
+
+[44:10] Professore: Potrebbe essere una classe estratta, potrebbe anche essere un'interfaccia, in questo caso sto parlando di classe estratto.
+
+[44:19] Professore: Perché?
+
+[44:20] Professore: Beh è ovvio perché io non so a chi mi osserva, ma l'importante è che chiunque mi osserni offre il metodo approdetto.
+
+[44:33] Professore: Quindi, i miei osservatori, la finestra di Windows, la finestra 3D che ho generato all'interno di Google, qui o qua, quello che sia per vedere file e cose del genere, io non li voglio conoscere.
+
+[44:48] Professore: Ma semplicemente qualunque di questi metodi, vi devo offrire un metodo, aggiorna, che io richiamo.
+
+[44:58] Professore: Cosa fa internamente questo metodo aggiona?
+
+[45:01] Professore: Non ne ho la più pallida idea.
+
+[45:03] Professore: Un numero degli osservatori ha una propria versione dell'aggiornamento.
+
+[45:08] Professore: Se io apro il flora risorse di Windows e vedo l'elenco dei file o le miniature dei file, probabilmente l'aggiomamento funziona in modo diverso.
+
+[45:19] Professore: Ma se io incasto all'interfaccia, l'unica cosa che mi interessa è che mi offra il metodo da richiamare.
+
+[45:31] Professore: Esempio
+
+[45:33] Professore: L'interfaccia deve valere il contrario a che l'on-server come faccio ad aggiungere on-servers al subject?
+
+[45:57] Professore: Attraverso tipicamente un metodo a touch the touch oppure add observer, remove observer o quello che sia.
+
+[46:04] Professore: Quindi anche lui dovrebbe offrire dei metodi standard affinché io possa agganciare in maniera standard osservatori.
+
+[46:14] Professore: E quindi posso avere un subject astratto con un subject che ha realmente lo stato.
+
+[46:22] Professore: Esempio?
+
+[46:24] Professore: Posso avere un'interfaccia subject che ha un Registered Observer, che prende un IObserver di nuovo, questo è C-Sharp importato quindi per condizione ISO in interfacce.
+
+[46:37] Professore: Registered, Unregistered e Notified.
+
+[46:43] Professore: L'interface Observer l'unica cosa che offre è Aggiornami.
+
+[46:49] Professore: Vediamo nelle documentazioni reali il soggetto che implementa
+
+[46:54] Professore: L'interfaccia sabice ha un array list di observance interfaccia e per esempio poi c'è un counter che è lo stato numeriero, ad esempio un dattilo banale semplicemente o un contatore che cambia, potrebbe essere qualcosa di qualunque complessità, la matrice di Excel o quel genere.
+
+[47:15] Professore: Questa è l'informazione che cambio e che devo informare tutti gli observer
+
+[47:21] Professore: Sul registro Observer, che prende un osservatore che sta con l'interfaccia e dice se non c'è Observer Contains, che vuol dire?
+
+[47:34] SPEAKER_03: Nella regista.
+
+[47:36] Professore: Se nella regista non ce l'ho già, il not Observer's Contains questo qua, quindi se non ce già, aggiuntilo.
+
+[47:46] Professore: Quindi è semplicemente per evitare di avere pubblicazioni
+
+[47:50] Professore: E non fa nulla, ho semplicemente aggiunto un osservatore alla mia rivista.
+
+[47:57] Professore: L'unregister ovviamente fa il contrario, se c'è, toglilo.
+
+[48:03] Professore: Notify ogni volta che viene chiamato per ogni osservatori nella rivista vai a chiamare il meccanometro.
+
+[48:12] Professore: Essendo l'implementazione dentro di faccia so per certo il compilatore me lo garantisce che offrirà un mecconometro e poi ciò
+
+[48:21] Professore: In questo caso un metodo didattico fa corpo che aumenta il contatore e ogni volta il contantore in ultimo di 5 avvisa tutti quanti gli aggiornati.
+
+[48:35] Professore: Cosa fa l'observer invece?
+
+[48:38] Professore: Semplicemente nel momento in cui viene chiamato, fa qualche azione.
+
+[48:43] Professore: Ok?
+
+[48:46] Professore: E
+
+[48:51] Professore: Abbiamo quindi l'implementazione.
+
+[48:54] Professore: Attenzione che ci sono però due versioni che possiamo fare.
+
+[49:02] Professore: Allora, un punto interessante da capire è ma lo stato cambiato come lo faccio a far sapere a un'azienda?
+
+[49:19] Professore: Ed esistono due versione.
+
+[49:21] Professore: La prima è che il soggetto ha un metodo getState, quindi lui nel momento in cui riceve la chiamata update posso anche ipotizzare una versione diversa, che il metodo update contenga un parametro che è il valore aggiornato.
+
+[49:46] Professore: Se va a cambiare solamente un numeriello, tu non suoni e dici direttamente guarda sono cambiato questo numerillo qua.
+
+[49:54] Professore: Oppure se hai una struttura data complessa e ti dico guarda, sono cambiata, fatti come chiamare la mia intera strutturata e dire che fa.
+
+[50:02] Professore: Ok?
+
+[50:05] Professore: Observer o Observable è direttamento offerto nel JVP.
+
+[50:10] Professore: E la cosa molto interessante è il cuore sottostante per esempio al concetto di Listener
+
+[50:15] Professore: Ogni volta che io ho un subject, che è per esempio lo stato del mouse, io posso definire n of 7, che sono tutti i listener che voglio aggiungere a quella cosa specifica e funziona esattamente questo.
+
+[50:28] SPEAKER_03: Professore, sostanzialmente è lo standard per tutte le funzioni event driven?
+
+[50:35] Professore: È uno standard, sì, è la soluzione principale delle funzioni Event Driven.
+
+[50:41] Professore: Io non so quando può cambiare qualcosa
+
+[50:44] Professore: Quando cambia, notifica il soggetto universale che è successo con l'evento.
+
+[50:51] SPEAKER_05: E poi si può disaccoppiare ulteriormente separando la parte del soggetti di notifica mettendoci un pezzo in mezzo, diciamo.
+
+[50:59] Professore: Sì.
+
+[51:00] Professore: Mi raccomando però c'è un altro parallelo interessante che non solo il JDK è zecco di implementazione interna di questo ma il JDk offre anche già direttamente una implementazione parziale di questo.
+
+[51:15] Professore: Quindi se voglio, in Java o direttamente guardate cosa mi offre
+
+[51:40] Professore: Il JDK ha direttamente all'interno del package Java Util l'interface Observer, osservatore.
+
+[51:49] Professore: Quindi io sto guardando e una classe può imprimitare l'osservatore così può essere informato dei cambiamenti in quello che osserva.
+
+[52:01] Professore: E cosa offre la classe Observer in Java?
+
+[52:04] Professore: Offre per il pronto un metodo Update
+
+[52:08] Professore: Notate che l'autentico dice, Observeable o, e aritogenetico, questo è null, o questo è il modo per passare l'informazione aggiornata.
+
+[52:24] Professore: E sta qua, e l'observer poi osserva chi?
+
+[52:31] Professore: Osserva un osservabile.
+
+[52:34] Professore: E Observable
+
+[52:40] Professore: Pabbling class observable.
+
+[52:42] Professore: Questa classe rappresenta un oggetto osservabile a un dato, nel modo in cui può essere sottopassato per rappresentare l'oggetto dell'applicazione che tu vuoi.
+
+[52:53] Professore: Cosa offre Observable?
+
+[52:56] Professore: Cioè, AddObserver, CountObservers, DeleteObserve, Delete Observers per togliere tutti, Asichanged, un neano che va sentato più ogni volta che cambia qualcosa
+
+[53:09] Professore: E va settato a forza come un titolo, e poi due letteristi di notify, uno buono e uno in basso.
+
+[53:17] Professore: Puscio l'informazione aggiornata.
+
+[53:28] Professore: Questa implementazione Java è deprecata ed è stata toccata da mezzo la Java 8.9.2.1.
+
+[53:40] Professore: Perché?
+
+[53:43] SPEAKER_05: Ci dobbiamo mettere ogni oggetto come osservato.
+
+[53:46] SPEAKER_05: Aggiungiamo un sacco di overhead per ogni ogjetto con la propria implementazione.
+
+[53:54] Professore: C'è un problema più sudo, ma fortissimo, di vincolo che impedisce praticamente completamente l'utilizzo della struttura.
+
+[54:03] SPEAKER_03: Una volta che dichiaro un oggetto come osservabile devo necessariamente implementare i metodi che non è un problema.
+
+[54:10] Professore: Poi sulle occhie, l'interfaccia, non necessariamente potrei anche non implementarli tutti?
+
+[54:17] SPEAKER_00: Perché questa cosa...
+
+[54:31] Professore: Hanno un grossissimo problema di design.
+
+[54:33] Professore: Tant'è che sono stati costretti a dire, scusate, abbiamo sbagliato il design e si sono inventati un altro meccanismo per gestire questa cosa.
+
+[54:40] Professore: Hanno dovuto fare una sorta di minaclupa ufficiale che è, abbiamo spagliato la parte del corso Ingegneria del software su questo specifico pezzo.
+
+[54:52] SPEAKER_03: Forse l'ordine in cui...
+
+[54:55] SPEAKER_03: No, cambia così.
+
+[54:56] SPEAKER_00: Così non posso osservare una singola istanza, ma devo osservarne tutte le altre.
+
+[55:00] SPEAKER_03: È una classe.
+
+[55:01] SPEAKER_03: È la classe che estende object.
+
+[55:04] SPEAKER_03: Concreto.
+
+[55:06] SPEAKER_05: E quindi...
+
+[55:09] SPEAKER_05: Allora, che cos'è un observer?
+
+[55:13] SPEAKER_05: Un'interfaccia.
+
+[55:14] Professore: Se io so che la mia classe è studente e figlio di persona, non posso interpretare gli altri.
+
+[55:22] Professore: Non posso estendere altri observeri.
+
+[55:24] Professore: Perché in Java non ho l'identità multipla, in una qualunque gelatina non la posso usare.
+
+[55:34] Professore: Eh però c'ho l'interfaccia Observer...
+
+[55:35] Professore: L'interface Observer va bene!
+
+[55:36] Professore: Ah, l'Observer non lo ha?
+
+[55:40] SPEAKER_03: No, questo no.
+
+[55:40] Professore: Se io voglio avere n viewer di uno studente per aggiornare qualcosa che non mi aveva fatto l'esame in teoria di Google, non lo posso fare se l'observer è diverso.
+
+[55:53] Professore: Perché l'hanno fatta così?
+
+[55:56] Professore: Perché hanno fatto una classe?
+
+[56:00] SPEAKER_03: Si hanno sbagliato, io dobbiamo chiedere a qualcuno.
+
+[56:02] SPEAKER_03: E infatti sarebbe più bello fare un sistema che diceva tutto.
+
+[56:06] Professore: C'è il vantaggio delle classi.
+
+[56:09] Professore: Cosa fa il riservatore?
+
+[56:13] SPEAKER_05: Si viene dentro gli osservatori.
+
+[56:15] SPEAKER_05: L'elenco degli osservatorii.
+
+[56:20] Professore: Ma all'interno, la struttura da parte dell'elenco degli osservatori.
+
+[56:27] Professore: Allora, tutti di Java, generalmente hanno detto, guarda come siamo magnani, quindi abbiamo già bello e pronto un meccanismo con una strutturale che gestisce tutti gli osservadori, e già implementiamo noi questa roba.
+
+[56:38] Professore: Questi metodi sono già implementati tutti, questa è una classe concreta, non è mancato questa classe concreto, quindi tutti questi metodi, sono belli e pronti,
+
+[56:50] Professore: Io devo solo implementarmi un server che me li visualizza.
+
+[56:54] Professore: E quindi inizialmente loro mi hanno detto, guarda, hai tutta una classe bella e pronta che puoi usare, scrivendo Xtend questo.
+
+[57:00] Professore: Però non si sono messi conto che probabilmente si stavano fatti delle valutazioni iniziale, ma non avendo le dedicarietà multiple, di fatto non è utilizzabile.
+
+[57:12] SPEAKER_00: Quindi la domanda per...
+
+[57:17] Professore: Tanto che uno le deve fare, ma ho usato una sola.
+
+[57:21] Professore: E quindi vi lascio questo slide, a volte ci sono dei mistake anche leggeri che per GDQ 1.8 quindi c'era Observer e Observable, qua si stava confunzionando, e sono stati detecati dal giocatore.
+
+[57:35] Professore: Perché?
+
+[57:36] Professore: Perché l'Observable è una classe e quindi poi successivamente ha messo fuori un meccanismo, notifica leggermente differente, ma non due interfacce.
+
+[57:46] Professore: Però, stando in un'era marocca dove c'è maniera per riscogliere queste questioni.
+
+[57:56] SPEAKER_05: Ok.
+
+[57:56] SPEAKER_05: Se hanno fatto questo con EventBus, come l'hanno risolto?
+
+[58:00] Professore: Non ne ho idea.
+
+[58:05] Professore: Però non è parato.
+
+[58:07] Professore: Potrebbe essere.
+
+[58:09] Professore: Allora... Abbiamo visto...
+
+[58:15] Professore: Observe, che è un comportamentale, perché mi aiuta a descrivere il comportamento in cui voglio vedere dei dati che cambiano.
+
+[58:24] Professore: Guardiamoci Factoring.
+
+[58:25] Professore: In realtà Factoring già lo conosciamo benissimo e ci prendiamo come esempio il più male del genere.
+
+[58:32] Professore: Factoring serve a distanziare oggetti senza esporre la logica di creazione
+
+[58:40] Professore: E ci riferiamo al nuovo oggetto castando all'interfaccia comune.
+
+[58:44] Professore: Quindi io non restituisco tipicamente l'oggetto, tipicamente, ma sempre un oggeto in implementazione automatica meccanica che sta a lui per ogni caso del caso.
+
+[58:54] Professore: Ma lo scenario più comodo è che il fatto mi restituisce un ogietto concreto la cui vera natura è nascosto da un'interface.
+
+[59:04] Professore: Io restituiscono la carro, il bike o l'elicottero castato a veicolo.
+
+[59:09] Professore: Quindi sono nascondente, non voglio esporre del creation logic e attraverso un custom interfaccia.
+
+[59:18] Professore: E quindi quando utilizzare FAPL, quando una classe non può sapere quali classi andranno a realizzare effettivamente dei servizi e in generale non vogliono dedicare la responsabilità di creazione al concetto di fondo che ci sono varie implementazioni
+
+[59:36] Professore: Io definisco una classe apposta che prende tipicamente come naming convention il nome dell'interfaccia con sul fisso factory per dire questo è il creatore di queste cose.
+
+[59:49] Professore: E poi al suo interno c'è un metodo di istanziazione, magari statico, che permette di creare progetti.
+
+[01:00:01] Professore: Ad esempio, veicol factory in questo caso non è stato
+
+[01:00:05] Professore: In questo caso stiamo facendo una Dependence Injection, il factor perfetto per iniettare le tendenze.
+
+[01:00:26] Professore: E abbiamo un totale disaccoppiamento tra il consumatore e il producer di istanze.
+
+[01:00:34] Professore: Il pattern è in modo più classico, il design pattern è più classica, quindi gestione di istance costruite in maniera separata per disaccogliare single e non-forse, l'avete già visto qualche altro corso?
+
+[01:00:52] Professore: Con lei, con lei, questo...
+
+[01:00:56] SPEAKER_03: 5TON è un altro famosissimo design partner creazionale della colonna di design partner che serve a creare oggetti
+
+[01:01:23] Professore: Qua, qual è il vincolo?
+
+[01:01:24] Professore: Voglio creare oggetti su modo particolare, qual'è il vinciolo?
+
+[01:01:28] Professore: Non esiste una sola istanza per voi.
+
+[01:01:31] Professore: Non è una sola stanza anche se non è così fortezzale, ma è un numero fisso noto a migliori distanze.
+
+[01:01:36] Professore: Singleton è banalissimo modificato per avere due istanze, tre istanzen, quindi posso gestirlo in maniera molto molto semplice per avere un numero fissato a migliore distanza.
+
+[01:01:47] Professore: Qual è il concetto di fondo?
+
+[01:01:50] Professore: Vado a definire una classe singleton con un metodo.
+
+[01:01:54] Professore: Come faccio a impedire la creazione di più istanze?
+
+[01:01:58] SPEAKER_05: Nascondo il metodo di costruzione.
+
+[01:02:02] Professore: Nascondono il costruttore.
+
+[01:02:05] Professore: Come nascondo un costrttore?
+
+[01:02:09] Professore: Con il metodolo costrottore privato.
+
+[01:02:11] Professore: Quindi all'interno del codice io vado a dichiarare
+
+[01:02:17] Professore: Nella mia classe specifica il costruttore privato, e se il costrutore è privato che succede?
+
+[01:02:26] Professore: Non è accessibile la testa.
+
+[01:02:29] Professore: Non è acessibile?
+
+[01:02:31] Professore: E quindi non posso dire new di questa classe.
+
+[01:02:34] Professore: Se lo faccio tengo un errore di compilazione.
+
+[01:02:37] Professore: Quindi ho impedito, definendo prior al costrutore della classe, la possibilità di distanziarlo.
+
+[01:02:44] Professore: A questo punto come risolvo
+
+[01:02:47] Professore: Sui software in vari modi di strategia.
+
+[01:02:50] Professore: Tipicamente attraverso la creazione di un metodo statico get instance, get singleton, get quello che voglio, che cosa fa?
+
+[01:03:02] Professore: Tengo all'interno della mia classe una istanza statica di me stesso, nella classe singleton mi creo un'istanza statica e dico se questa è null istanza però
+
+[01:03:17] Professore: E io, essendo all'interno del mio codice, posso dire niente di me stesso perché solo ho accesso a dei libri private.
+
+[01:03:28] Professore: In ogni caso la storia che da nulla oppure che l'ho creato adesso restituisce questo.
+
+[01:03:34] Professore: Quindi in maniera molto banale quello che sto dicendo è che creo un metodo costruttore privato, mi tengo una o più
+
+[01:03:47] Professore: Posso creare un pool di istanze e poi ho un metodo getDistanza, quello che sia, che se non è ancora stato creato nulla lo creo e poi lo restituisco.
+
+[01:04:03] Professore: Questo la posso utilizzare a piacere con policy di round-robin o con policy balancing, quello
+
+[01:04:12] Professore: Potrei dire, ho tre stanze, vatti a vedere qual è il livello di carico di ognuna di quelle e ritorno a quella che è il carico minore proprio me.
+
+[01:04:19] Professore: Posso creare un'applicata piacente.
+
+[01:04:22] Professore: Ma la chiave di conto, qualunque è fatta l'app, applicazione fatta simpaticamente, costruttore privato e alcune stanze uno più stanze statiche di classe che vado poi a restituire con un metodo qualcosa.
+
+[01:04:37] Professore: Ok?
+
+[01:04:43] Professore: Cosa fa Iteripa?
+
+[01:05:13] Professore: Hai una collezione in qualche modo e puoi muoverti attraverso la collezioni senza sapere come è arrivata la collecione fatta.
+
+[01:05:22] Professore: Ovviamente se ci ragionate, visitare un rei è totalmente diverso da visitare il grafo che è totalmente diversa da visitar un albero che è diverso a visitare... un ascetto quello che sia
+
+[01:05:40] Professore: Però in Java dove facciamo a visitare le strutture dati?
+
+[01:05:53] SPEAKER_00: In Java?
+
+[01:05:56] Professore: Io ho un meccanismo che con due linee di codice posso scorrere qualunque struttura dati.
+
+[01:06:05] Professore: For each student in...
+
+[01:06:10] Professore: Studente Collection, studente per l'intermatricola.
+
+[01:06:16] Professore: E come funziona quel fornitore?
+
+[01:06:18] SPEAKER_05: L'abbiamo dentro a un territorio che...
+
+[01:06:23] Professore: Il fornitorio, o meglio la scansione della struttura dati dipende totalmente dalla strutture date.
+
+[01:06:31] SPEAKER_03: Noi abbiamo fatto con i territori la lambda expression, se non ricordo male l'avremmo detto così.
+
+[01:06:47] Professore: Internet è largamente utilizzato in molte librerie di base di linguaggio e programmazione.
+
+[01:06:55] Professore: Quindi, internet è l'insenato, cioè come parlavo, una persona che muove, si sequenza, vuole di elementi o parti di una collezione, tipicamente un container, una lista.
+
+[01:07:07] Professore: Internet è a volte chiamato anche un cursore nel contesto dei database.
+
+[01:07:14] Professore: Non so se avete visto a base di dati il termine cursore.
+
+[01:07:16] SPEAKER_03: Sì, sì, l'abbiamo visto.
+
+[01:07:18] Professore: Esattamente, lo stesso concetto.
+
+[01:07:19] Professore: Cos'è un cursore?
+
+[01:07:21] Professore: Come faccio io?
+
+[01:07:26] Professore: E quando arrivo alla fine?
+
+[01:07:29] SPEAKER_03: Torna effetto Pac-Man.
+
+[01:07:32] Professore: Il cursore che avete visto che fa quando arrivate?
+
+[01:07:37] SPEAKER_05: No, non torna a me, il cursore...
+
+[01:07:51] Professore: Arrivo alla fine della mia struttura, qualunque cosa smisi di fine e...
+
+[01:07:59] Professore: Non c'è niente come elemento ulteriore da vedere e che faccio?
+
+[01:08:02] Professore: Posso tornare indietro con il cursore?
+
+[01:08:08] Professore: Tipicamente lo chiudo.
+
+[01:08:10] Professore: Se voglio reiterare, devo creare un altro.
+
+[01:08:15] Professore: Il creator ha questo concetto qui.
+
+[01:08:17] Professore: Nel foreach io posso muovermi avanti o indietri
+
+[01:08:22] SPEAKER_03: No, ma in realtà non so neanche proprio come si muove nel...
+
+[01:08:25] Professore: Non è anche un concetto di ordinamento su storage, perché comunque guardate che avanti o dietro in un albero o in un grafo esiste.
+
+[01:08:34] Professore: Ok?
+
+[01:08:36] Professore: Quindi, in generale cosa faccio?
+
+[01:08:39] Professore: Definisco un iterator sul container e l'iterator tipicamente mi offre due metodi.
+
+[01:08:50] Professore: As next...
+
+[01:08:51] Professore: creano e next che mi restituisce l'oggetto.
+
+[01:08:56] Professore: Tipicamente iterator si utilizza in un ciclo while che dico while iterator punto as next finché c'è ancora qualcosa dopo, dentro il while dammi il next.
+
+[01:09:11] Professore: Questa è la base del video tutorial.
+
+[01:09:13] Professore: Il for each è un mascheramento all'interno di forra di questo while
+
+[01:09:20] Professore: Il compilatore prende il forizio e lo traduce in un while iterative as next as next.
+
+[01:09:23] Professore: Adesso, l'iteratore però deve necessariamente essere una astrazione.
+
+[01:09:38] Professore: Perché?
+
+[01:09:39] Professore: Perché l'implementazione di next as next dipende normalmente dalla collection da container.
+
+[01:09:46] Professore: Quindi, container
+
+[01:09:50] Professore: Mi restituisce un concreto iterator che utilizzo all'interno della mia applicazione RepWire come un iteratore generico contando sul fatto, grazie a questa interfaccia qui, che offre il metodo text, class next.
+
+[01:10:07] Professore: Ok?
+
+[01:10:08] Professore: Quindi se io vado da qualunque parte in giro del mondo a dire qua voglio usare iterator sto dicendo vuoi un meccanismo per scandire una struttura dati
+
+[01:10:19] Professore: In maniera totalmente indipendente dalla reale implementazione, tu semplicemente gli devi offrire un boolean class next che ti dice se c'è ancora qualcosa da vedere e un metodo per prendere l'elemento.
+
+[01:10:36] Professore: Alcuni Epsilon in variazione sono first per presentare e così via.
+
+[01:10:46] Professore: Questa poi è una cosa
+
+[01:10:48] Professore: Alcune implementazioni offrono dettagli nel next, altri dettaglieranno il next che mi distribuisce l'oggetto e sposta il cursore uno avanti.
+
+[01:10:59] Professore: Sempre il concetto non c'è una versione automatica, ma il concerto di fondo di qualunque teoretocrazia voglia un meccanismo per scambiare uno alla volta in maniera totalmente irrilevante rispetto alla struttura e all'ordinamento interno della strutture
+
+[01:11:16] Professore: Io voglio semplicemente un meccanismo per poter scorrere tutti gli elementi della struttura in un ciclo valido dicendo finché c'è ancora qualcosa da leggere, dammi il prossimo elemento.
+
+[01:11:26] Professore: Come funziona?
+
+[01:11:27] Professore: Magia, information hiding, non voglio sicuramente sapere cosa è questo.
+
+[01:11:33] Professore: Ok?
+
+[01:11:35] Professore: Tutte le collection di gioco.
+
+[01:11:38] Professore: Composite.
+
+[01:11:46] Professore: Composite è un altro design pattern molto espressivo.
+
+[01:11:49] Professore: Composites è un design pattern strutturale che ci permette di organizzare in maniera ricorsiva una struttura.
+
+[01:12:18] Professore: L'EPSOS ovviamente è qualcosa che voi non conoscete mai come strisciola, console, WIBI, insomma... Beh, andiamo a ricordare, in Linux qual è il parametro dell'LS per vedere ricorsivamente tutte le sottocartelle?
+
+[01:12:35] Professore: LS-A?
+
+[01:12:37] Professore: A non è UL?
+
+[01:12:40] SPEAKER_03: Non ve lo dico.
+
+[01:12:42] Professore: UL, ok.
+
+[01:12:47] Professore: Se io scrivo in Linux ls, vedo la mia cartella.
+
+[01:12:58] Professore: Se ci sono alcuni parametri vedo anche i file nascosti o cose del genere.
+
+[01:13:02] Professore: Ma può essere carino anche poter vedere tutte le sottocartelle.
+
+[01:13:07] SPEAKER_04: Tutto il sottoalbero radicato nel punto qui solo, non persiste.
+
+[01:13:11] Professore: E' come l'implemento.
+
+[01:13:21] SPEAKER_04: Abbiamo fatto ricerca sulla propria implementazione.
+
+[01:13:27] Professore: Ma qual è la struttura di classi che mi permette di gestire una cosa del genere?
+
+[01:13:40] Professore: Oppure vi do un altro caso, non so... Io lancio una bella...
+
+[01:13:48] Professore: Applicazione swing.
+
+[01:13:56] Professore: Ho un'applicazione swing che tra un attimo vediamo.
+
+[01:14:00] Professore: Ridimensiono la finestra.
+
+[01:14:03] Professore: Quando ridimensiona la finestr a, che devo fare?
+
+[01:14:07] SPEAKER_05: Tutte le sottofinestre devono...
+
+[01:14:10] Professore: Le sottofinestre, tutti i componenti, tutti gli elementi grafici sono su questa finestra
+
+[01:14:17] Professore: Devono essere disegnati tutti, pure se la spostano, devono essere indisegnati da qualche altra parte.
+
+[01:14:27] Professore: Sia che essi siano un elemento finale, sia che siano dei pannelli che possono contenere elementi e altri pannellini che possono contendere altri pannelli e così via.
+
+[01:14:42] Professore: E' esattamente lo stesso concetto astreamo dell'albero di cartelli.
+
+[01:14:47] Professore: Quindi da un lato c'ho l'LS ricorsivo che mi fa vedere tutto, qua c'ha la stessa cosa.
+
+[01:14:55] Professore: Che cos'è che accomuna questi due esempi?
+
+[01:14:59] Professore: Quali sono i miei elementi che devo accettare?
+
+[01:15:03] SPEAKER_03: Sostanzialmente sono i figli della... Ogni nodo è un albero, no?
+
+[01:15:15] Professore: No, questo non è il suo corpo, questo è una cosa.
+
+[01:15:20] SPEAKER_04: Quindi praticamente ogni elemento sarà il nodo della... sarà un figlio dell'albero radicato...
+
+[01:15:28] SPEAKER_05: Dipende da come vogliamo dare la definizione, possiamo anche dire che ogni nodo o è vuoto o è un albero e puoi dire che ogni albero ha dei figli e questi figli possono essere vuoti, per esempio.
+
+[01:15:41] SPEAKER_05: Questa funziona come definizione riflessiva.
+
+[01:15:45] Professore: Proveremo ad aggiungere un altro modo molto semplice, un metodo repaint, ridisegna.
+
+[01:15:56] Professore: Quindi io muovo la finestra e dico window.repaint.
+
+[01:16:01] Professore: Poi cosa fa questo repaint?
+
+[01:16:02] SPEAKER_04: Deve spostare tutti i nodi dell'offset.
+
+[01:16:05] Professore: Deve chiamare repaint su chi?
+
+[01:16:09] SPEAKER_05: Su quell'elemento e poi dire a quell elemento di farlo attraverso.
+
+[01:16:13] SPEAKER_05: E poi mio figlio dovrà farlo quel figlio.
+
+[01:16:17] Professore: In realtà però probabilmente qua devo fare una distinzione, devo dire che all'interno di questa mia gerarchia io ho due tipi molto diversi.
+
+[01:16:28] Professore: Io ho le foglie per cui riprende fisicamente i disegni in pixel e i contenitori per cui
+
+[01:16:41] Professore: L'effetto di un repaint è invocare repaint di figli che possono essere contenitori o foglie.
+
+[01:16:52] Professore: Se torno al caso delle cartelle, delle liste, io posso avere directory o file e se faccio un file, scrivo il dettaglio del file, se è una cartella devo entrare dentro e listare tutto quello che c'è dentro, se non ho queste cartelle ho file.
+
+[01:17:10] Professore: Come lo posso ottenere?
+
+[01:17:13] Professore: Lo posso otterre creando un progetto di classi, un design che mappa questa ricorsività.
+
+[01:17:28] Professore: Che è questo?
+
+[01:17:29] Professore: Composite Babble.
+
+[01:17:32] Professore: Io sto dicendo che ho un elemento astratto, compone, che mi offre un metodo
+
+[01:17:40] Professore: Ad esempio, Repaint.
+
+[01:17:43] Professore: Questo elemento astratto è implementato da due sottoelementi.
+
+[01:17:51] Professore: La foglia, che ha l'espansione reale di Operation, per esempio, del Repaint, o il contenitore.
+
+[01:17:59] Professore: Ma il contenutore cosa contiene?
+
+[01:18:02] Professore: Non contiene foglie, non contiene una distinzione tra foglie e sottocontenitori.
+
+[01:18:08] Professore: Ma semplicemente un elenco di contenitori può creare una sorta di struttura ripassata nella mia progettazione, dicendo che il contenitore contiene elementi.
+
+[01:18:31] Professore: E a questo punto, nel momento in cui io sul contenitori vado a chiamare Reveil
+
+[01:18:38] Professore: Tutto quello che devo fare è, per tutti gli elementi che ci saranno nella mia struttura d'auto, richiamarli nell'operazione.
+
+[01:18:48] Professore: E così via.
+
+[01:18:50] Professore: Quindi, l'examplar per un COSI mi permette di applicare un'operazione su una strutture gerarchica e questa operazione deve applicarsi a nodi foca e a nodo contenitore.
+
+[01:19:05] Professore: E voglio che sia applicato in maniera
+
+[01:19:08] Professore: Univocam, quindi questo è distanziato all'interno adesso del scenario swing.
+
+[01:19:18] Professore: In swing cosa può essere una foglia?
+
+[01:19:21] Professore: Quante foglie c'ho?
+
+[01:19:24] Professore: Ogni foglia.
+
+[01:19:28] Professore: Cosa sono le foglie?
+
+[01:19:31] SPEAKER_05: Gli elementi che non hanno dentro nient'altro.
+
+[01:19:35] Professore: Gli eventi che ci battono.
+
+[01:19:38] Professore: J-table, J-text field, J text file.
+
+[01:19:41] Professore: Di uno di questi ho supero un metodo paid e poi c'ho i contenitori.
+
+[01:19:50] SPEAKER_05: Pannelli.
+
+[01:19:51] Professore: I pannelli per esempio.
+
+[01:19:53] Professore: Quando voglio fare add di un J button su un pannello io lo sto facendo giungere esattamente come ho detto prima o quattro o un po'.
+
+[01:20:02] Professore: Ma il pannella cosa contiene?
+
+[01:20:07] Professore: Cosa prende un pannello come lo fa su NAD?
+
+[01:20:09] Professore: Cioè andiamo a portare un attivore JDK direttamente.
+
+[01:20:14] SPEAKER_05: Prende un frame?
+
+[01:20:15] SPEAKER_05: No, non ricordo.
+
+[01:20:19] SPEAKER_05: Forse no.
+
+[01:20:20] SPEAKER_04: No, prendeva una cosa lì.
+
+[01:20:26] Professore: Ma se non è neanche più male, ma va nel figlio un po' di qualcosa.
+
+[01:20:32] SPEAKER_05: Va nei component forse?
+
+[01:20:36] SPEAKER_01: Allora, Jpanel l'aggiunta è un Gcomponent e l'oggetto che aggiungo a parallelo al pannello del piccolo.
+
+[01:20:53] Professore: Cosa faccio per aggiungere il bottone sul pannego?
+
+[01:21:07] Professore: Grazie per aver guardato il video.
+
+[01:21:32] Professore: No, anche io sono ancora in sala di energetica, voi siete tutti i componenti del container e l'AVT Component.
+
+[01:21:43] SPEAKER_00: AVT Component è quella qua, è la classe astratta che dovrebbe avere metodi ADD.
+
+[01:21:56] SPEAKER_05: Java AVT Container definisce ADD
+
+[01:22:07] Professore: Scusate, tutti sono component, quindi l'astrazione è component e il contenitore è un key container che offre il metodo add e cosa aggiungo?
+
+[01:22:22] Professore: Component.
+
+[01:22:24] Professore: Quindi aggiungono la versione astratta, esattamente questo.
+
+[01:22:30] Professore: Il container mi aggiunge il component, il jbutton è figlio di component.
+
+[01:22:38] Professore: Questo può essere file, questo può essere directory, sono tutti i filesystem elements e posso avere un metodo ls.
+
+[01:22:47] Professore: Va bene?
+
+[01:23:02] Professore: MWC Modern View Controller, uno dei termini più abusati nell'ambito dell'informatica.
+
+[01:23:58] Professore: Il Boundary Control è un modo per suddividere la mia applicazione in tre macro categorie.
+
+[01:24:27] SPEAKER_00: Grazie per aver guardato il video.
+
+[01:24:55] SPEAKER_00: E i controllers?
+
+[01:25:01] Professore: Ok, quali sono le associazioni che esistono tra questi tre strati?
+
+[01:25:10] Professore: Boundary e Endless.
+
+[01:25:14] Professore: Allora, tipicamente io ho questo.
+
+[01:25:20] SPEAKER_01: Bounder, Controller, Endless
+
+[01:25:23] SPEAKER_01: E poi da un altro lato io ho MVC, che sta per Model View Control.
+
+[01:25:42] Professore: A oggi mi sembrano assolutamente dei sinonimi di MC e purtroppo
+
+[01:25:53] Professore: Nell'informatica MWC è diventato un sinonimo di architettura a tre livelli.
+
+[01:26:03] Professore: Quindi molto spesso in maniera totalmente impropria si dice utilizzare un'architetturale MWG per indicare questo, ma è concettualmente una serie.
+
+[01:26:13] Professore: Perché concettuanmette l'archidettura MWK ha un'organizzazione completamente diversa dei tre elementi.
+
+[01:26:22] Professore: E in particolare...
+
+[01:26:23] Professore: E ovviamente qui c'è un uomo, un bambino
+
+[01:26:54] Professore: Nell'architettura MQC, io mi disegno in più autorità da modo diverso.
+
+[01:27:03] Professore: Io, che l'utente interagisce con dei controller, i controller o cambiano di più o meglio ancora alterano i model.
+
+[01:27:19] Professore: I model
+
+[01:27:22] Professore: Includono un meccanismo di observable e nel momento in cui il modello è stato modificato dal controller notifica a tutte le view di aggiornarsi e la view
+
+[01:27:50] Professore: Quindi, l'MVC è organizzato in maniera totalmente differente e sottotende l'esistenza di observable.
+
+[01:28:09] Professore: Il model è un osservabile, il view è un observer, ci deve stare un meccanismo di notifica
+
+[01:28:21] Professore: E il controller cambia il model, il model dice a tutte le view agganciate ragazzi riaggiornatevi perché io sono cambiato come stato.
+
+[01:28:32] Professore: Questo rappresenta lo stato, questo rappresetta multiple viste dello stato.
+
+[01:28:40] Professore: Model View Controller ha senso quando io ho multiple views di uno stato ma
+
+[01:28:49] Professore: L'architettura 3D, l'archittettura Entity Boundary Control è molto diversa dall'articoltura MVC.
+
+[01:28:57] Professore: MVC è questo giro di collegamento in questo modo con il model che in qualche modo sta in mezzo, quindi stiamo scambiando le strutture.
+
+[01:29:14] SPEAKER_05: Ma quando è direttamente da Entity a posto del controller non ci dovrebbe essere View Model?
+
+[01:29:20] Professore: Questo ha mille e mille declinazioni differenti.
+
+[01:29:26] Professore: MWC, MWM, quindi esistono varie altre declinazione.
+
+[01:29:32] Professore: Ok?
+
+[01:29:34] Professore: Tra cui ViewModel e il ModelViewController.
+
+[01:29:39] Professore: Allora, però nella definizione originaria, questo è un EditBoundaryControl, io ho delle classi Boundary che mi rispondono in default
+
+[01:29:47] Professore: Notifico il controllore senza comunicare per record.
+
+[01:29:50] Professore: Il controllore o fa dei cambiamenti su quello che sto presentando, o notifica i tempi, ma ho questo flusso di tutti e tre i livelli.
+
+[01:29:58] Professore: Qui invece ho questo tutto.
+
+[01:29:59] Professore: Ok?
+
+[01:30:02] Professore: E adesso ce lo guardiamo in eclipsi.
+
+[01:30:29] Professore: Un classico esempio, veramente didattico, di architettura e meccanicitura e swing.
+
+[01:30:40] Professore: Io ho una informazione.
+
+[01:30:47] Professore: Sto simulando un termostato di casa per declarare la temperatura.
+
+[01:30:52] Professore: Il mio step, il mio model è la temperatura e la temperatura
+
+[01:30:58] Professore: Eccola qua, entrare in temperatura con un tablet gadget.
+
+[01:31:04] Professore: E poi ho all'interno dell'Observable class termostato extens Observable quindi in questo caso mi sto agganciando alla versione offerta da Java JDK ante JDK 9 di Observable.
+
+[01:31:23] Professore: Sto dicendo, quindi che vuol dire?
+
+[01:31:25] Professore: Che mi trovo gratis
+
+[01:31:27] Professore: Tutta la gestione delle strutture dati per contenere il gruppo zero.
+
+[01:31:34] Professore: Quindi, ho un public cluster mostatoc, un costruttore che mi imposta la temperatura a 0, un attributo privato intero di temperatura come l'autogetter e un setter.
+
+[01:31:47] Professore: Il setter prende un valore di temperatura e dice se il valore è compreso tra 0 e 100, setta.
+
+[01:31:56] Professore: La temperatura ha un valore che è avuto come parametro.
+
+[01:32:00] Professore: SetChanged alfa questo flag solo cambiato e notifica tutti gli observers, pushandogli, passandoglili direttamente il valore alternato di temperatura.
+
+[01:32:16] Professore: Il notify nel momento in cui ha terminato di osservare tutti quanti abbassa questo flag changed.
+
+[01:32:22] Professore: Ok?
+
+[01:32:25] Professore: Questo è quello che fa il nostro model.
+
+[01:32:31] Professore: Sa qualcosa su come viene visualizzato?
+
+[01:32:34] Professore: È una pura classe di logica, codice.
+
+[01:32:41] Professore: L'unica cosa che si sta importando è già l'ultimo observatorio.
+
+[01:32:44] Professore: Non si sta portando niente di swing, di interfacce grafiche, di eventi o cose del genere.
+
+[01:32:51] Professore: Ok?
+
+[01:32:52] Professore: Poi...
+
+[01:32:55] Professore: Ho una pista, Public Class Digital View, estende Jpanel e implementa Observer.
+
+[01:33:08] Professore: Nel momento in cui implementa observer deve fare un override del metodo update per definizione di questa sigla.
+
+[01:33:21] Professore: Lo creiamo, c'ha una label, c ha un costruttore che prende il modello, questo lo vedremo tra un attimo, setta la label a zero, sette il font, lo aggiunge e bla bla, e poi dice, ehi modello aggiungi un server me stesso?
+
+[01:33:39] Professore: Quindi nel momento in cui sto finendo di creare questa lista mi registro presso il dato dicendo se cambierai ricordati di me.
+
+[01:33:50] Professore: E poi c'ho l'update.
+
+[01:33:55] Professore: In questo caso la web fa un pochettino di cose carine dicendo, vado a vedere se sono il trend giusto e cose del genere, se sono i trend giusti semplicemente set text del new value che sto ricevendo come chiamata dotify e tendo al new value più in grado.
+
+[01:34:20] Professore: Lanciamo l'esecuzione.
+
+[01:34:24] Professore: Questo grande è il mio più.
+
+[01:34:30] Professore: Cambio la temperatura e il numerino cambia.
+
+[01:34:37] Professore: Come fa a cambiare la temperatura?
+
+[01:34:40] Professore: Io sto cambiando questo.
+
+[01:34:43] Professore: Questo slider cosa starà facendo?
+
+[01:34:46] SPEAKER_05: Sta cambiando l'attributo
+
+[01:34:49] Professore: della classe Model, e la classe Model ogni volta che viene aggiornata avvisa a tutti quanti di aver cambiato il valore.
+
+[01:35:00] Professore: Notate che non cambia il valo, cambia questo, cambian questo, e tra l'altro vedete come cambia anche questo.
+
+[01:35:09] Professore: Vediamoci un'altra view, ad esempio abbiamo Analog View, che è questa cosa qua che cambia la temperatura, vedete?
+
+[01:35:20] Professore: Il disegnino delle cose.
+
+[01:35:22] Professore: Anche questo è di solo output e quindi è un externo generale del nuovo server, può fare tutta una serie di cose per definire colore e cose del genere ma alla fine stringi stringi anche questo ha un metodo update che tutto quello che fa va a dire se il valore corrente è di minore di 30
+
+[01:35:48] Professore: Quello che prima, se venivano le 70 ore in certi momenti lei, e poi RePaint, che è questo metodo che si è fatto lui internamente, che chiama poi Paint Component e definisce qual è l'altezza a cui andare a definire in base al valore.
+
+[01:36:04] Professore: Ok?
+
+[01:36:05] Professore: Adesso una parte un po' più...
+
+[01:36:06] Professore: Ah, adesso invece ci guardiamo un controller puro.
+
+[01:36:10] Professore: Un controller puo è un oggetto che intercetta l'input dell'utente
+
+[01:36:18] Professore: E l'unica cosa che fa è cambiare il modello, ad esempio i bottoni più e meno.
+
+[01:36:24] Professore: Quindi Buttons Controller, cosa fa?
+
+[01:36:28] Professore: È un controller dove aggiunge bottone più e bottone meno e se ho premuto più, cosa faccio?
+
+[01:36:43] Professore: Termo il modelli, punto 7 valore di temperatura più 1.
+
+[01:36:48] Professore: Se ho prenduto meno, il valore del calendario precedente è meno 1.
+
+[01:36:51] Professore: Quindi adesso il controller...
+
+[01:36:54] Professore: Ho chiuso il cerchio magico.
+
+[01:36:58] Professore: Il controller intercetta l'evento e cambia il valo del modello.
+
+[01:37:05] Professore: Il valore della modello chiama Notify a tutti quanti e tutti quant si riaggiornano per rappresentare quell'informazione.
+
+[01:37:16] Professore: Con
+
+[01:37:17] Professore: L'ultima cosa poi che è interessante, lo slider è uno scenario che sia di input e di output, che sia una view del controller.
+
+[01:37:28] Professore: Perché lo slider vuole stabilizzare per cambiare il valore, ma se però più lo slider si muove, quindi si aggiorna un update se cambia il valo, ma lui può a sua volta cambiare l'update.
+
+[01:37:44] Professore: Può cambiare qualcosa.
+
+[01:37:45] Professore: E quindi lo slider
+
+[01:37:48] Professore: C'ha direttamente una situazione che se è stato cambiato, setta il valore della temperatura al valore dello slider.
+
+[01:38:00] SPEAKER_03: Si mette come listener?
+
+[01:38:02] Professore: Si metterà un ascoltatore di eventi e si registra come listener che deve essere aggiornato ma agisce anche la controlla.
+
+[01:38:14] Professore: E alla fine l'applicazione tutto quello che fa è partire
+
+[01:38:17] Professore: Istanziare tutto e passare tutti gli inferimenti l'uno all'altro in modo da creare la catena tra tutti quanti.
+
+[01:38:25] Professore: Ok?
+
+[01:38:26] Professore: Quindi, questo è un esempio giocattolino banalissimo di MQC puro, dove sto realmente interpretando il cerchio, il controller intercetta l'evento, l'evento dimodifica
+
+[01:38:41] Professore: Tanto il model, se necessaria, cambiato il model tutte le view registrate sono aggiornate.
+
+[01:38:48] Professore: Questo è l'emoducina.
+
+[01:38:51] SPEAKER_00: Ma qual è l´emoduccina?
+
+[01:38:56] Professore: Allora, la stragrande maggioranza delle applicazioni alla fine di una pre-riveditura questo casino ha senso esclusivamente se io ho multiple view dello stesso dato
+
+[01:39:09] Professore: Quindi se io ho un modello, un dato che deve essere rifresciato nelle versioni differenti contemporaneamente mi sono metto in cibo.
+
+[01:39:19] Professore: Se non ho questo, non mi metto niente.
+
+[01:39:23] Professore: Purtroppo a Chiovera in tantissime parti anche in qualche modo abbastanza autorevoli su internet
+
+[01:39:31] Professore: Si utilizza MPC per indicare in realtà una generica costruzione a primo livello, ma la popolazione originale dell'MPC è model più controller che opera in questo modo.
+
+[01:39:45] Professore: Ok, ci vediamo domani e tenete sotto guarda!
+

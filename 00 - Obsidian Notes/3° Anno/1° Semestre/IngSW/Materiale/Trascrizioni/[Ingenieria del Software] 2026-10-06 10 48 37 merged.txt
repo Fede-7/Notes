@@ -1,0 +1,56 @@
+[00:04] Professore: E' un dettaglio che posso aggiungere in uno dei miei video.
+
+[00:12] Professore: Quindi quello che sto dicendo è un strumento estremamente flessibile che permette di descrivere idee e struttura del software a vari livelli di dettagli, in vari momenti del ciclo di vita.
+
+[48:09] SPEAKER_05: La mia scrittura è pure pessima.
+
+[48:11] SPEAKER_05: Non è vero, te devi scrivere.
+
+[48:13] SPEAKER_05: Per poliziotto.
+
+[48:14] SPEAKER_10: E bene di farlo in corsivo, eh?
+
+[48:17] SPEAKER_04: Mi manda della foto.
+
+[48:18] SPEAKER_04: Piano piano ci stiamo facendo tutti.
+
+[48:20] SPEAKER_09: Io sono di pezzi, ho due streci perfetti.
+
+[48:22] SPEAKER_09: No, ti prego.
+
+[48:23] Professore: Ciao e posso mandare una foto di voi?
+
+[48:28] Professore: Eh, sto prendendo la foto.
+
+[48:30] SPEAKER_10: Vai, eccoci a mandarti una foto.
+
+[48:32] SPEAKER_10: Mandata.
+
+[48:36] SPEAKER_10: La tua di fotocamera va a pixel, non va a megapixel.
+
+[48:40] SPEAKER_10: Vabbè, che ti serve?
+
+[48:42] SPEAKER_10: Tanto per accancellare...
+
+[48:42] SPEAKER_10: Allora, che la Valenti si stessa.
+
+[48:48] SPEAKER_08: Fagli il volto via qui.
+
+[48:50] SPEAKER_10: Lo so.
+
+[48:51] SPEAKER_09: Tipo una botte di città, un po' cacciato in fila.
+
+[49:06] SPEAKER_09: Grazie mille.
+
+[51:43] SPEAKER_10: Siamo a destra che si mischia tutto.
+
+[51:44] SPEAKER_10: Sì ma ti fai?
+
+[01:12:32] SPEAKER_02: Per cui accediamo tramite la notazione dot, essendo attributi non ci stiamo accedendo con un metodo, quindi non sta avvenendo computazione, non stiamo facendo nessun tipo di chiamata e quindi non sto vedendo nessuna funzione da rappresentare attraverso il diagramma e quindi...
+
+[01:13:13] SPEAKER_09: Grazie per la visione.
+
+[01:23:40] SPEAKER_05: Faccio get carriera a studente, lo studente deve avere carriela, ma pure il corso di laurea, pure l'anagrafico.
+
+[01:27:25] SPEAKER_02: Grazie.
+

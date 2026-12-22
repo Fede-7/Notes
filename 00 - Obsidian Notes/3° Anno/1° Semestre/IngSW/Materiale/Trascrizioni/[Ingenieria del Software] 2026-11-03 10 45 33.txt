@@ -1,0 +1,1516 @@
+[00:01] Professore: Il punto cruciale che stiamo affrontando è quello del termine Refactory, una macro-categoria di modifiche al codice, di natura estremamente limitata, che mirano a migliorare la qualità interna del codice senza cambiamenti percepiti sulla qualità esterna.
+
+[00:25] Professore: Cos'è la qualita' interna?
+
+[00:31] Professore: Cos'è qualità interna e qualità esterna nel codice?
+
+[00:34] Professore: Io ho parlato parecchio, la prima è la seconda e la terza.
+
+[00:38] SPEAKER_00: Qualità interno è come è scritto il codice al libero e la qualità externa è come compare l'essente finale.
+
+[00:45] Professore: Perfetto, la qualita' interna quindi da chi è percepita?
+
+[00:49] Professore: Da un programmatore e una qualità eterna dal codice.
+
+[00:51] Professore: Quindi la qualit� interna è la quali� percepite dai programmatori che operano sul codice, la quale� externe è la qualsiasi qualità percepito dal libero finale.
+
+[01:00] Professore: Con il refactoring miglioriamo l'abilità interna del codice senza andare a cambiare molestia.
+
+[01:09] Professore: Questo è il libro che introduce il concetto di refactoing con la parola refactori e l'esempio su cui giocherò oggi è proprio questo libro, è uno degli esempi che sono all'interno del testo.
+
+[01:24] Professore: Vediamo un cambiamento fatto alla struttura interna del software per rendere più facile da comprendere e più economico da modificare, senza cambiare il suo comportamento.
+
+[01:32] Professore: Abbiamo parlato all'ultima ora della discorsa del concetto che prendo un codice BED, identifico dei problemi chiamati nel libro BED SMELL, ormai è un termine che assolutamente fa parte
+
+[01:50] Professore: Nel glossario standard dell'informatica un bad smell è una warning, è una potenziale criticità all'interno del codice.
+
+[01:59] Professore: Dato un bad smell lo rifattorizzo, cioè cerco di migliorarlo per ottenere l'open code e iterlo n volte fin tanto che c'è tempo possibile.
+
+[02:11] Professore: Nella lezione scorsa abbiamo visto alcuni bad smells, ad esempio problemi di blocchi artefatti di software, di codice con
+
+[02:20] Professore: Dimensioni troppo grandi, metodi troppo lunghi, classi troppograndi, metodo di distribuzione di liste di parametri troppo brutti e così via.
+
+[02:30] Professore: Problemi che avevano dire la programmazione oggetti, switch segment, campi temporali non si potevano evitare, cose del genere.
+
+[02:41] Professore: Altre tipologie di bad smell, change prevent, una serie di organizzazioni delle cose che mancano all'unitare
+
+[02:48] Professore: La facilità per fare modifiche al codice, gerarchie parallele, chirurgia a mitraille che devo fare piccole modifichi e prendere altre due volte quando faccio qualunque modifica del mio codice e così via.
+
+[03:06] Professore: Altro tipo di pezzemella dispensa sono dei certificabili, eventi, codice dedicato, classi che non sono dati, del decode e così
+
+[03:17] Professore: E l'ultima tipologia di Googler c'è la parte di problemi che porta ad avere un eccessivo accoppiamento tra classi, per esempio invidia di caratteristiche, quello che avevamo parlato per esempio che un macro in una classe lo farà più su altri punti di un'altra classe che della classe propria.
+
+[03:38] Professore: E così.
+
+[03:40] Professore: E abbiamo iniziato a vedere che questi bad smell trattati in qualche modo risolvi come fanno.
+
+[03:48] Professore: Prima di tornare a alcune cose molto dettagli, ci tenevo a introdurre un concetto molto importante dell'infermieria di diritto.
+
+[03:57] Professore: Il concetto di technical debt, debito-tech.
+
+[04:03] Professore: Technical debt è una parola che da 7-8 anni è diventata particolarmente nuova.
+
+[04:14] Professore: Technical Debt indica
+
+[04:18] Professore: Quanto tempo mi serve per riportare un codice in condizioni clean?
+
+[04:27] Professore: Quindi, se io scrivo il codice dirty, il codico che pulsa, che contiene degli smell, prima o poi dovrò operare per renderlo di nuovo clean.
+
+[04:43] Professore: Quanto ci vuole per farlo?
+
+[04:46] Professore: Questo è il concetto di technical debt, ore di debito tecnico inteso come debito di qualità che ho all'interno di un progetto software.
+
+[04:59] Professore: E' un indicatore molto importante che come vedremo tra poco può essere proprio quantificato in ore che permette di capire lo stato di qualita' del software.
+
+[05:10] Professore: Vi faccio un esempio
+
+[05:13] Professore: Immaginate che un miliardario statunitense si vuole comprare una startup perché questa startup ha avuto un'idea fantastica e c'è un software bellissimo che risolve il problema.
+
+[05:27] SPEAKER_05: Bellissimo nel senso che funziona?
+
+[05:28] Professore: Bellissimo, nel seno che appare bellissimo ma dentro come fatto è buono di qualità esistono degli strumenti che permettono di calcolare diciamo molto grossolanamente
+
+[05:42] Professore: Quanti sono i bad smell che ci sono all'interno di noi?
+
+[05:46] Professore: E dato un'indicazione di quanti e quali sono i bed smell, è anche possibile statisticamente dire che per questa tipologia di bed smell tipicamente ci vogliono X minuti, X ore per rifattorizzare e risolverla.
+
+[06:00] Professore: Quindi complessivamente dati X bed smell o in uno dei quali richiede Y tempo c'è un debito di Z ore per riportare in alta qualità lo software.
+
+[06:14] SPEAKER_01: strumenti automatici.
+
+[06:16] SPEAKER_01: Il Workaround è esattamente il primo tipo di verniciatore tecnico.
+
+[06:23] SPEAKER_01: Quindi poi come un user story c'è lo script successivo che magari dettaglia.
+
+[06:29] Professore: Esattamente, lo script sucessivo che cosa deve fare?
+
+[06:32] Professore: Deve allocare Corel
+
+[06:44] Professore: Per risolvere il problema precedente, quindi il primo sprint per fissare uscire subito ha accumulato debito che si spera di risolverlo nello sprint successivo.
+
+[06:53] Professore: E se ne ha lo sprint successiva si accumula e alla fine lei c'ha una crescita del debito, che tra parentesi perché si chiama debito?
+
+[07:02] Professore: Perché ha un paragone con il debito reale.
+
+[07:05] Professore: Quando io contraggo un debito tipicamente io ho anche degli interessi da pagare, cioè il maggiore debito
+
+[07:17] Professore: Quale può essere il concetto di interesse che ho nel software?
+
+[07:20] Professore: Perché pago sempre di più?
+
+[07:30] Professore: Sì, il concetto in generale è che tanto più la qualità del software è brutta, tanto più ho difficoltà a metterci mano dentro, a modificarlo e quindi in generare un codice che ha tanti bad smell mi risulta complicato da gestire e quindi rallento sempre più la mia produttività e quindi ho bisogno di sempre più ore per fare le stesse cose.
+
+[07:51] Professore: Però è importante capire una cosa, esistono due tipi di debito tecnico e lei ci ha raccontato esattamente un primo tipo di debita
+
+[07:59] Professore: Quindi in generale, qualche volta il software, attenzione, che intendo per tecnologie web?
+
+[08:05] Professore: Stiamo dicendo che il software non funziona?
+
+[08:09] SPEAKER_05: No, stiamo diciendo che funziona.
+
+[08:12] SPEAKER_05: Sto dicendo perché funziona...
+
+[08:14] SPEAKER_05: Però se ci devo mettere mano è complesso e quindi perdo ore di lavoro e non è immediata una possibile modifica o ottimizzazione del codice.
+
+[08:24] Professore: Perfetto, quindi...
+
+[08:26] Professore: Qualora ogni volta che il codice soddisfa i requisiti funzionali, fa quello che mi aspettavo, ma lo fa in maniera subottimale o in maniere think and dirty, esattamente come diceva lei.
+
+[08:38] Professore: Per esempio, se ho melicont e push tablets dopo i design del genere, vuol dire che questo codice dovrà essere fixato successivamente.
+
+[08:48] Professore: Magari c'ho una serie di to do che comincio ad aggiungere nel codice, o diminuisci dentro
+
+[08:54] Professore: Delle scopri che vado a definire esattamente come diceva Lecce.
+
+[08:58] Professore: Ed è cruciale comprendere, misurare e comunicare verso il destino questi effetti.
+
+[09:06] Professore: In particolare una prima definizione di debito tecnico è abbastanza interessante.
+
+[09:15] Professore: Diciamo che un piccolo debito può accelerare lo sviluppo
+
+[09:21] Professore: Fintanto che viene ripagato velocemente.
+
+[09:25] Professore: Il pericolo occorre quando questo debito non viene ripacato.
+
+[09:29] Professore: Ogni minuto speso su codice che non è perfetto conta con un interesse su questo debita, quindi ogni minuto io perdo perché sto lavorando lontano e il codice non era ottimale e lui deve scrivere più.
+
+[09:44] Professore: Nella definizione, ragazzi, guarda Cunningham è il minimo per dirci che l'induzione viene da 2 miliardi di euro.
+
+[09:50] Professore: Cioè non è un problema intuitivo, non è uno dei problemi preferitissimi.
+
+[09:58] Professore: Stai in qualche modo dicendo che io posso fare debito in maniera consapevole.
+
+[10:04] Professore: Io voglio fare uno shipping di qualcosa dirty per fare lo shipping subito, esattamente quello che c'è dentro.
+
+[10:11] Professore: Bene, vediamo come sta.
+
+[10:13] Professore: Questo sottintende un punto molto importante.
+
+[10:15] Professore: Sottintendo il concetto che io so che sto comprendendo un dettito e ho finito di lanciare anche a dire, faccio le cose perfette con le carrozzelle larghe, tutte bellissime, oppure io devo uscire con questa modifica e quindi esco qualunque sia la qualità del software?
+
+[10:34] Professore: E quindi sta a me, analista software, prendere una decisione.
+
+[10:39] Professore: In realtà
+
+[10:42] Professore: Quindi questo qua che non si è definito viene chiamato Intentional Debt, un debito che può essere pianificato.
+
+[10:51] Professore: Ship Now and Demolition Consequence Later.
+
+[10:54] Professore: Ma in realtà anche se ci sono dei petti sveli nel codice fa niente perché devo shippare il codice, devo deliberare il Codice subito.
+
+[11:03] Professore: Ma il problema fondamentale però sorge quando io comincio ad accumulare non Intention or Debt
+
+[11:09] Professore: C'ho programmatori che sono capre, c'ho programmatori che stanno sotto una pressione estrema e quindi consegnano codice perché quello è il livello di qualità che riescono a generare per i tipi di poteri fondati nel suo progetto.
+
+[11:22] Professore: Quindi, per esempio, esami non regolari, troppo semplificato, non vado a considerare le performance, questo è un secondo tipo di debito, un debito non intenzionale, che diventa un po' più complicato da gestire.
+
+[11:37] Professore: Perché un conto è che io dico, va bene, io accetto qui di fare questo compromesso per andare subito, ma io lo so bene.
+
+[11:44] Professore: Invece il problema cruciale è se io ho del software dove in maniera a macchia di biomarca non c'è niente problemi su problemi non documentati, non noti.
+
+[11:54] Professore: E questo non strategico è l'interesse dell'autentica che comincia ad essere abbastanza complicato.
+
+[12:00] Professore: Quali sono le conseguenze?
+
+[12:02] Professore: Too much time and interest.
+
+[12:04] Professore: Se il tempito comincia ad essere troppo, se mi comincio a trovare in una situazione in cui l'intero software pulsa per bad smell, mi trovo nello scenario della produttività che cade a zero, non riesco a fare modifiche e non riesci a fare evoluzioni.
+
+[12:18] Professore: Mi posso trovare nel scenario, questo poi si studia abbastanza bene alla magistrale al corso di Software Project Management, a situazioni in cui io sono costruito praticamente
+
+[12:28] Professore: Totalmente affermare lo sviluppo per apparare problemi che ci sono nel codice.
+
+[12:34] Professore: Io posso avere delle istituzioni in cui per settimane o mesi non riesco a dare nessun ruolo deliverable in termini di caratteristiche percepibili dall'utente e l'unica cosa che posso fare è cercare di appalare il terreno della struttura del codice La cosa interessante, come dicevo all'inizio, e poi ci faremo una lezione apposita un po' più avanti quando faremo un pochino di test anche
+
+[12:57] Professore: e che ad oggi esistono svariati strumenti che in parte basati su analisi su analizzatori sintatici, in parte su AI, riescono a individuare bad smell all'interno della croce.
+
+[13:13] Professore: Uno degli strumento principali per fare questo è SonarTube.
+
+[13:18] Professore: SonarTube è uno strument che obbligatoriamente chiede di usare al progetto di Ingegneria del software
+
+[13:25] Professore: E' uno strumento di analisi statica del codice, che compilate, compila sul mio pc, commento sul git, tra valenza io ci faccio una lezione un pò più avanzata anche su git.
+
+[13:39] Professore: Nel momento in cui ho commentato sul git parte la fase in cui controllo per ora diciamola così tutto quello che sta succedendo sull'intera codebase e sull intera code base posso lanciare un secondo analizzatore messicale che funziona in qualche modo
+
+[13:55] Professore: Più o meno come quello lì del compilatore, ma non vuole compilare.
+
+[14:00] Professore: L'unica cosa che vuole fare è cercare all'interno del codice sorgente potenziali indicatori problemi.
+
+[14:08] Professore: E sono aggiunto a quello che caccia, in una pedergo, è un report all' interno di una pagina html che va a dare delle indicazioni di qualità di un codice
+
+[14:26] Professore: E poi mi dice delle misure di mantenamento.
+
+[14:30] Professore: Per esempio, su questo esempio che avevo preso tra parentesi dell'Apache Software Foundation, questo è un software prodotto in corso di Apache, Stratus 2, SonaTube indica che alla versione, quella lì quando ho fatto subscription ci stavano 164 giorni di technical data
+
+[14:50] Professore: Perché nella tua differenza, perché in Mensa c'erano 6.900 SML e la cosa molto interessante è che il nuovo commit che ho fatto sta aggiungendo un nuovo code SML 30 minuti ulteriori di tecnica web.
+
+[14:57] Professore: Allora, cerchiamo di capire una piccola cosa di questo.
+
+[15:04] Professore: Il primo punto cruciale
+
+[15:16] Professore: Grazie all'immensa disponibilità di informazioni sulla ricerca dell'ingegneria del software, se mi metto a guardare cosa succede all'interno di un repository come storia, io posso provare a capire qualcosa di più.
+
+[15:31] Professore: Se io ho GitHub, mi rendo conto che esisteva una versione di software dove riesco a trovare un problema, una classe troppo grande.
+
+[15:42] Professore: Poi noto che è stato fatto un commit che risolve quello spezzandolo in due, due ore dopo posso, in maniera molto grossolana, provare a inferire che la soluzione di quello specifico code smell ha richiesto due ore.
+
+[15:58] Professore: Questo se lo faccio su un singolo caso non ha alcuna valenza ma se io vado a macinare l'intero software repository che è GitHub dove ho milioni e milioni di classi
+
+[16:12] Professore: Io posso cominciare a capire delle tipiche dinamiche che ci sono all'interno del processo di sviluppo software attraverso quello che si chiama Mining Software Repositories.
+
+[16:31] Professore: Cioè provo ad applicare tecniche di intelligenza artificiale, ma molto personali, di statistica ragazzi, di competenze di statistiche che avete in qualche modo già bastano
+
+[16:40] Professore: Per provare a capire qualcosina di quello che sta succedendo all'interno delle dinamiche di sviluppo software.
+
+[16:46] Professore: Per esempio, Mining Software Repositories è un enorme filone dell'ingegneria del software che prova a scoprire dinamica guardando cosa sta succede all' interno dei mega repository.
+
+[16:59] Professore: E quello che per esempio ha fatto Solartube è quello di definire una sorta di statistiche a dire se io ho una colonna di peso così grande e questo tipo di smell, statisticamente ci vuole X minuti, quindi proprio tempo, per amalgamare i soldi.
+
+[17:16] Professore: Vi faccio notare una cosa.
+
+[17:18] Professore: All'interno di un software di Apache open source, in teoria stupendo come conce, ho un clinical data di 164 giorni
+
+[17:29] Professore: Se considero uno stipendio medio-morto di uno sviluppatore, considerando uno scenario più o meno tipico statunitense, dipende dal livello tra i 50 e i 100 mila all'anno, stiamo parlando di 25.000-50.000 dollari di spendi
+
+[17:59] Professore: Che io devo pagare semplicemente per apparare il benchmark.
+
+[18:05] Professore: E io sto adesso cominciando a quantificare realmente qual è il costo del debito tecnico.
+
+[18:15] Professore: Quindi questi strumenti mi permettono di definire economicamente quanto impatta la mancanza di qualità all'interno della voce.
+
+[18:30] Professore: Tra l'altro questi strumenti fanno delle analisi molto interessanti, ad esempio avendo un elenco delle tipiche numerabilità che esistono all'interno di linguaggi di programmazione generici, possono vedere se ci sono numerabilità e a che livello.
+
+[18:51] Professore: Questo è il motivo per cui ci servirà più avanti un articolo del test, in alcuna suite di test possiamo capire certe cose.
+
+[18:58] Professore: Ho anche un e-code coverage, però questo lo vedremo più avanti.
+
+[19:01] Professore: Una cosa interessante è che non solo ci misura la qualità in termini di bad smell, non è perfetta, ma ci misurano anche numerabilità, essi più idiotici, potete ammettere, un voto, un classico stile americano A eccellente, E mezza chiave, F completamente una schifenza, in termine di qualità di quello che abbiamo fatto.
+
+[19:21] Professore: Sia per l'intera competenza, sia per quello che avevamo realizzato.
+
+[19:26] SPEAKER_05: Le segnala solo il numero totale?
+
+[19:29] Professore: Signala specificamente, ci clicco sopra e mi dice la riga 3 della classe top hai messo questo in una chiave, vedi che se lo fai così non risolvi quest'altro problema.
+
+[19:38] Professore: Cioè è uno strumento eccezionale che per certi versi over zero si sovrazzerà un genuice all'italiano quindi io posso anche accettare qualcosina ma
+
+[19:54] Professore: Sottrimere una regola?
+
+[19:54] Professore: Assolutamente.
+
+[19:55] Professore: SolarTube permette di personalizzare quello che vuoi.
+
+[19:56] Professore: In particolare, tutte le regole come sono state con il termine tecnico lo ammortizzerebbero o comunque dovrebbero considerarli?
+
+[20:21] Professore: Nel momento in cui io sottengo una regola, sto togliendo da dentro la foteggia.
+
+[20:25] Professore: Ma la cosa molto interessante è che YouTube permette, e questo è quello che voglio che facciate frequentemente con gli universitari o con le aziende specifica, di definire un quality gate, un concetto di qualità, un portone di qualita'.
+
+[20:44] Professore: Praticamente ogni volta che fate un comment sui repository che state utilizzando
+
+[20:49] Professore: Parte SonicTube controlla quello che avete fatto e tra virgolette può rifiutare il commit dicendo no, il commit non soddisfa questi criteri minimi di qualità che voi stesso avete rifiuti.
+
+[21:05] Professore: Quindi per esempio posso dire che il software deve rispettare le regole di naming standard di Java, class maiuscole, metodo di inizio con la minuscola e se non è così ti blocca.
+
+[21:18] Professore: che non ci devono essere un certo tipo di conti sbagli.
+
+[21:21] Professore: Il concetto di quality gate ne ha una bella serie predefinita, ma sono liberissimo di definirne io delle situazioni custom spegnendo alcuni, attivandone magari altri perché mi sto rendendo conto che magari nel mio progetto i programmatori fanno metodicamente sempre la stessa messeria, loro la vogliono controllare e definisco un concetto gate che accetta o rigetta un commento che vado a fare.
+
+[21:46] Professore: Quindi, sto parlando ragazzi, il software compila, fa quello che deve fare, ma ti sto mettendo sopra un check ulteriore di qualità del codice per incertare almeno una volta.
+
+[21:59] Professore: Questo è obbligatorio all'interno del progetto di Ingenieria del software.
+
+[22:03] Professore: Mi va bene con l'ufficiale anche perché sommato con le intuizioni di default, ma voglio che usate questo modulo e che vi sporcate le mani su questo
+
+[22:14] Professore: E nel progetto potrete anche vedere, in maniera realistica, un primo e dopo.
+
+[22:20] Professore: Quindi ho fatto il primo commento e mi è venuto questo, a questo punto mi sono messo in variare e sono arrivato al passato.
+
+[22:27] Professore: Mi aspetterei che i codici che vi consegnate non ci siano varia e il numero di vulnerabilità sia fortemente pendente a zero, un minimo di...
+
+[22:37] Professore: Tecnica web è accettabile, però anche lì mi farebbe piacere un po' di ragionare il documentato e ovviamente per quanto siate dei perfettissimi programmatori presentare un progetto a zero tecnica web a prima volta è un po strano.
+
+[22:55] Professore: Potete anche utilizzare quelli che sono già usati.
+
+[23:01] SPEAKER_05: Ma il prima e il dopo che ci ha accennato ora...
+
+[23:07] SPEAKER_05: No, no, questo è chiaro.
+
+[23:08] SPEAKER_05: Nel senso che noi completiamo il progetto, facciamo un controllo, perché se lo facciamo durante... No, potete anche fare un paio di commenti.
+
+[23:17] Professore: Eh no, perché sennò saranno una fotografia dell'intera codepesa che mi avete consegnato.
+
+[23:25] Professore: Quindi mi serve lo screenshot dell'output finale di Solotube per il proietto che vi state consegnando.
+
+[23:33] Professore: E un paico di esempi di come...
+
+[23:36] Professore: Mostratevi che avete sfruttato questo strumento perché avevate fatto una commit che non era proprio perfettissima e grazie a questo avete capito dove venite.
+
+[23:46] Professore: Quindi non è che prima commentate il vero progetto e poi vi mettete a parare.
+
+[23:51] Professore: Perché non ha neanche senso, non è questo il modo di lavorare.
+
+[23:54] Professore: Il modo di lavoro è per piccoli passettini, faccio un commit, lo passo solo in giungoli quindi c'è problema e lo metto a parà.
+
+[24:01] Professore: E intero e le volte fino ad arrivare al punto.
+
+[24:05] Professore: Voglio che mi dimostriate che state iniziando a manipolare strumenti di controllo automatico.
+
+[24:12] SPEAKER_05: E' integrato in Github questo, quindi...
+
+[24:15] Professore: Poi ci faremo una lezione apposta.
+
+[24:17] Professore: Per far funzionare solo il cube in locale sulla vostra macchina c'è abbastanza da portare il sangue.
+
+[24:22] Professore: Ne esiste una versione containerizzata, il problema è che è un software web-based, quindi non è facilissimo da far funzionarne.
+
+[24:30] Professore: In Githab, in Gitlab ne esistono
+
+[24:34] Professore: Varie declinazioni, ne esiste anche una declinazione su un art link che potete mettere in Eclipse.
+
+[24:40] Professore: Quindi direttamente all'interno dell'ambiente di sviluppo avrete queste indicazioni man mano che scrivete conoscere.
+
+[24:47] Professore: In qualche modo lascio a voi la versione specifica, la decliniazione specifica dell'istrumento, per me è cruciale però che impariate il concetto di quality credit e il concerto di indicazione del bad smell e di quantificazione del debito che si trattava.
+
+[25:05] SPEAKER_00: In teoria hanno il buon disegno delle regole a livello aziendale, in pratica
+
+[25:29] Professore: La mia esperienza personale, l'esperienza dell'azienda in cui lavoriamo, volta per volta, caso per caso si deroga in base a quello che sta succedendo.
+
+[25:38] Professore: Se mi accordo che ho un bug in produzione io lo devo risolvere entro 3 minuti e la qualità è l'ultimo dei 3 minutini del mio software.
+
+[25:48] Professore: Immagino che la patch vi abbia rilasciato perché HP in questo momento magari non soddisfi al 100% necessariamente tutta la qualitā ma andiamo a farlo.
+
+[25:58] Professore: Quindi servirebbe una macro-direttiva, questo poi lo vedremo, di base all'interno di ogni progetto in cui si dice per questo cliente, dati i soldi che ci sta dando, date le risorse che abbiamo, questo è il nostro target di qualità.
+
+[26:17] Professore: Questo target è quello a cui cerco di mirare con un po' di razionalità guardando caso per caso cosa sta succedendo.
+
+[26:24] Professore: Però non dovrebbe essere il programmatore che definisce il livello della qualità del proprio lavoro, perché ovviamente a quelli e l'altro sono gli stessi.
+
+[26:33] Professore: Insomma, mi potrei imparare con uno scenario un pochettino non continuissimo a livello aziendale.
+
+[26:39] Professore: Quindi tipicamente l'analista, l'architetto o quello che sia, definisce i livelli di qualità e il programmatico cerca di adeguarsi compatibilmente con le esigenze specifiche della singola fisica che sta lavorando.
+
+[26:51] SPEAKER_01: È normale che il team di software politica sia l'incubo?
+
+[26:58] Professore: Sì, perché tra parentesi poi in alcune aziende questo è il demandato a un secondo team, il team Google assurance, che ha un rapporto complicato con gli sviluppatori.
+
+[27:18] Professore: Qual è la tua esperienza?
+
+[27:48] SPEAKER_01: Allora, su questo argomento ci sarebbe tantissimo da parlare.
+
+[28:19] Professore: Primo punto cruciale, facciamoci una piccola divagazione.
+
+[28:24] Professore: In molte aziende esiste questo concetto di team, un team di produzione che sviluppa e un team full assurance il cui compito è quello di controllare la qualità del lavoro del team di sviluoto.
+
+[28:38] Professore: Questo molto spesso succede negli attributi, perché in qualche modo il team di qua quanto più trova nezza nel codice dice guarda quanto siamo centrali, quindi noi siamo quelli più importanti dell'azienda, fateci più soldi e fateci crescere.
+
+[28:51] Professore: I programmatori, i grammatisti non capiscono neanche un solo cosa del genere, quindi si creano grossi attributi.
+
+[28:57] Professore: Un primo problema interessante da capire è che se il teamo di qua viene da un background di computer science, poi viene da uno background differente.
+
+[29:09] Professore: In alcune aziende illuminate ho visto che il cuore di assurance è una bella carriera che possono prendere informatici e un informatico lo può fare in maniera molto più efficace.
+
+[29:31] Professore: Resta il fatto che avere due team in qualche modo in competizione tra di loro, io faccio codice e questo mi deve sgamare le cose brutte che ho fatto è un po' antipatico su alcune cose.
+
+[29:43] Professore: Molto spesso si sta cercando sempre più di far sì che sia lo sviluppatore che in qualche auto certifica anche che un strumento tipo questo ha qualità per quello che ha fatto o ragionando su particolari situazioni
+
+[29:58] Professore: Alla fine la valutazione è costo compromesso, ma non fanno vedere le altre.
+
+[30:28] SPEAKER_01: Non sempre ne fate la pena di fare tre fattori enormi per applicazioni vecchie che già sono in produzione e che rischiano poi di rompersi.
+
+[30:37] SPEAKER_01: Io da programmatore potrei spiegarlo anche io, però puntualmente mi ritrovo messo direttamente in comunicazione con chi si ascolta.
+
+[30:47] SPEAKER_01: E non è più il mio lavoro.
+
+[30:54] Professore: Questo è un esempio interessantissimo di quello che ho detto più volte, il fatto che l'informatica è un contesto socio-economico dove la componente sociale e l'interazione umana è complicata.
+
+[31:09] Professore: Su questo poi magari ora ci possiamo ragionare con qualche altro esempio concreto, però sì, c'è un problema classico di riuscire ad agire e capire qui all'interfaccia come far capire
+
+[31:21] Professore: Allora, il livello superiore di quello che si sta facendo è il livellone internazionale.
+
+[31:28] Professore: Però almeno lei non ha che fare con la certificazione ISO 2626 in cui avrebbe restato l'infotainment quindi almeno questo lo stai evitando.
+
+[31:37] Professore: La certificazione iso 2626 almeno se la emina perché è infotainmente, quindi non sta lavorando nel software certificato perché gli viene un ulteriore caso.
+
+[31:45] Professore: Va bene.
+
+[31:46] Professore: Allora.
+
+[31:48] Professore: Quinto.
+
+[31:49] Professore: Ho scoperto grazie a strumenti oggettivi qual è il debito tecnico accumulato nella mia azienda, ho capito quanto è la mia coltobesa, quanto ci vuole in qualche modo sistemarlo, quanto ulteriore debito ho accumulare nelle ultime release e a questo punto come lo faccio a fixare attraverso i refactor.
+
+[32:10] Professore: Nella lezione scorsa abbiamo iniziato a vedere un po' di refactoring, vi ho anche lasciato un esempio
+
+[32:16] Professore: Il Gilded Rose ha funzionato assai, non mi immagino che l'avete visto, ce lo avrete per domani mi pare, in modo che ne parliamo giovedì con qualche volontario che ci racconta un po' di modifiche.
+
+[32:27] Professore: Quindi, in generale, refactoring, l'ho accennato la volta scorsa, adesso lo guardiamo in dettaglio.
+
+[32:34] Professore: Quando vado a fare il refactor?
+
+[32:35] Professore: Vado a rifactoring ogni qualvolta posso.
+
+[32:39] Professore: C'è una parte interessante sul video di Clean Code che dice
+
+[32:45] Professore: Qualcun programmatore dovrebbe applicare la regola del Boy Scout.
+
+[32:50] Professore: Non so se qualcuno ha fatto Boy Scout, non so se questa regola è di Boy Scout anche italiani o solamente statunitensi.
+
+[32:55] Professore: La regola di Boy scout è quando vai da una qualche parte devi lasciare un posto più punito di quando l'hai trovato.
+
+[33:02] SPEAKER_05: Va bene, regola generale.
+
+[33:04] SPEAKER_05: È una regola... di vita.
+
+[33:08] SPEAKER_05: Nella natura.
+
+[33:09] Professore: Allora, in generale io mi aspetterei, lascio il posto come l'hai trovato.
+
+[33:13] Professore: Più pulito di come lì l'ho trovato è un luogo diverso.
+
+[33:15] Professore: In mezzo a una nuovatura sono perfettamente d'accordo.
+
+[33:20] Professore: Se vado al bagno della stazione non penso che la possiamo applicare questa regola.
+
+[33:23] Professore: Quindi capiamo di che cosa stiamo parlando.
+
+[33:26] Professore: Però in genera quello che dice Robert Macne quando metto mano ad un blocco di codici perché magari sto facendo una nuova caratteristica, una nuove origine o qualche cosa lo lascio più pulito da quello che ho trovato
+
+[33:38] Professore: E quindi, in generale lo faccio attraverso un refactor.
+
+[33:43] Professore: Trova all'interno del rapporto base di quel pezzo che stai lavorando il worst, quindi choose the worst smell, trova un refactore interiore al metodo di gestione dello smell, abitalo e fin tanto che hai tempo, fin tanto è nuovo, fin quanto hai tempo la cosa è abbastanza complicata nel scenario informatico, comunque continua a lavorare.
+
+[34:08] Professore: Selector factor include code, each tree, desired.
+
+[34:13] Professore: Quindi semplicemente il software e il working state, anche se tutto questo poi ci ragioniamo un pochino quando parleremo poi in concreto del risultato.
+
+[34:26] Professore: Ovviamente la parte più complicata, l'idea facile sono due parti molto complicate di questo processo.
+
+[34:33] Professore: La prima è choose the worst smell
+
+[34:37] Professore: E c'è un secondo problema che non è più nulla di banale, però lo farò adesso.
+
+[34:48] Professore: Che cosa avrei fatto?
+
+[34:51] Professore: Una risoluzione di un bad smell.
+
+[34:54] SPEAKER_06: Una rendizione incrementale del codice.
+
+[34:56] Professore: Però c'era un punto cruciale che ci manca.
+
+[34:59] SPEAKER_00: Io ritorno con un bad smella e non ho niente da fare per quanto riguarda l'intervento a notare.
+
+[35:04] Professore: Non alterando il comportamento finale del software, questa è una partita un po' complicata.
+
+[35:10] Professore: Ma voi quando fate un bad smell ci mettete la mano sul fuoco, quando risolvete un bad smell ci mettetela la mano su fuoco che non avete fatto casini.
+
+[35:17] Professore: Quando abbiamo fatto per esempio il Gilded Rose una volta scorsa a Extract Method, voi ci mettite la mano al fuoco e quel software continua a funzionare.
+
+[35:24] SPEAKER_06: E ti fanno i test di regressione in quel caso?
+
+[35:27] Professore: Per fare refactoring in maniera efficace
+
+[35:33] Professore: Mi piacerebbe tanto, e oggi cominceremo al minimo a farlo, che ci fosse un meccanismo che mi permetta di valutare rapidamente se ho fatto guai o meno.
+
+[35:45] Professore: O meglio, per dirla più correttamente, se il software è regredito.
+
+[35:51] Professore: Che vuol dire un software che regredisce?
+
+[35:53] Professore: Significa un software fino alla versione precedente che faceva una cosa bene e dalla versione attuale con la modifica che ha fatto non lo fa più.
+
+[36:07] Professore: Fare dei test?
+
+[36:08] Professore: Assolutamente fare dei test sarà la soluzione che troveremo, fare dei tests però oggi li faremo in maniera manuale, quindi oggi ci facciamo stampare un output a manina, controlliamo i caratteri alla volta se l'output corrisponde.
+
+[36:22] Professore: Questo concetto di controllare l' output che corrispose a mania probabilmente lo possiamo facilmente automatizzare con il preparatore e quindi
+
+[36:31] Professore: Tra un paio di settimane ci buttiamo nel mondo del testing automatico dove questa cosa la faremo e quindi nel momento in cui facciamo un refactoring premiamo un bottone nell'IDE e l'IDE ci dice sì, tutto quello che prima controllavi in un certo modo continua a dare lo stesso risultato.
+
+[36:51] SPEAKER_01: Allora...
+
+[37:07] Professore: In versione semplice, se io ho l'output del software, output non deve cambiare.
+
+[37:16] Professore: Se io vado a testare l' output del singolo metodo potrebbe cambiare perché io potrei aver rifattorizzato i metodi per fare work.
+
+[37:29] Professore: Però l'output complessivo del mio software non deve cambiare.
+
+[37:33] Professore: Quindi a livello dipende, e questa è una cosa che poi vedremo, abbiamo ragazzi un mese di cose che ci racconteremo sui test, dipende cosa vogliamo testare.
+
+[37:43] Professore: Alcuni test di basso livello potrebbero essere impattati, altri di alto livello o meno.
+
+[37:48] Professore: La cosa cruciale però dipende da quanto sono stato bravo a fare i test.
+
+[37:55] Professore: Se io sto testando solamente una cosa
+
+[38:01] Professore: Però ritorniamo un attimino all'aspetto psicologico delle fabbriche.
+
+[38:07] Professore: Se io vi chiedo di modificare un codice, anche col click destro dei puls, il codice resta in funzione.
+
+[38:17] Professore: Voi ve la sentireste di farlo e garantire che questo codice funziona?
+
+[38:22] Professore: Io personalmente no.
+
+[38:23] Professore: Oppure lo farei estremamente teso, estremante preoccupato che la cosa non funzioni.
+
+[38:29] Professore: Allora, avere a disposizione un ambiente che mi controlla che quello che ho fatto non ha cambiato l'output finale del software renderebbe le cose molto diverse.
+
+[38:40] Professore: Se ogni Epsilon modifica il faccio, rilancio un'esecuzione e controllo che l'Output è ancora lo stesso a fronte dello stesso input, mi sento in qualche modo un po' più protetto e poi safe con una mia sorta di
+
+[38:57] Professore: Il concetto fondamentale è che il piede non deve cambiare e quindi nel voi che vi ho citato, dovete individuare come si sveglia e questo in parte lo posso fare con strumenti, in parte posso usare anche la mia esperienza e poi controllare del piede dove non cambia nulla.
+
+[39:28] Professore: Ecco qui il concetto ma questa slide ve la lascio, ma ne avremo prima confatevolezza come si vedeva per me in questioni di test.
+
+[39:37] Professore: La cosa nel molto più semplice effetto.
+
+[39:42] Professore: Perché andiamo a fare refactoring?
+
+[39:44] Professore: In realtà il conceto generale che comunque è extremely difficult to get the design right, quindi in generale
+
+[39:52] Professore: Il software evolve in maniera iterativa, la storia che il software nasce come un design perfetto non è in qualche modo...
+
+[40:01] Professore: Cioè, è un po' utopico, lo vogliamo fare ma non riusciremo a farlo necessariamente e soprattutto poi il software evolve negli anni e non sempre posso, anche se ho programmato per anticipare il cambiamento, se ho progettato per modificare il cambiamento, non necessariamente posso averci ingannato tutto.
+
+[40:19] Professore: Quindi, per rifattualizzare, numerosi.
+
+[40:22] Professore: Dopo i tipi di prefactory, o class-prefactory, unit-pre-factory e unit-ultra-refactory.
+
+[40:31] Professore: E strattinizzando quello che abbiamo intravisto già la volta scorsa, immaginate allora... Qual è la violazione di clean code che stiamo vedendo in questo momento?
+
+[40:41] Professore: O qual è il bad dispelling che ci sta in questione?
+
+[40:47] Professore: Void stampa saluto, stampa banner,
+
+[40:51] Professore: Allora, dipende cosa intendo per primitoning.
+
+[40:55] SPEAKER_07: Nell'esempio questo qui, o meglio l'avviazione di un code è un'altra.
+
+[41:19] SPEAKER_06: Commento, dovremmo avere un metodo print di tapes che puoi fare.
+
+[41:25] Professore: Allora, perché sto facendo un print in testazione, print banner e sotto ciò dei system out o print line?
+
+[41:32] Professore: Ho due livelli di astrazione diversi, abbiamo già raccontato più volte avere livelli d'astrazione diverse all'interno di un metode molto fuori bianco.
+
+[41:40] Professore: Perché il print banner non lo vedo qua dentro, cioè mi aspetterei o tutti i system out, o tutti
+
+[41:47] Professore: Vediamo la decisione, ma che prezzo me lo adotti o invece lo stampo qua dentro non mi piace.
+
+[41:52] Professore: E quindi se voglio adeguarmi all'avere solo chiamate temi nascondenti e dettagli, posso trasformare con un extract method di questi due in un nuovo metodo, in print partner e print details.
+
+[42:06] Professore: E a questo punto, e poi print details magari ho il target che sta qua qui sotto.
+
+[42:10] Professore: Adesso questo mi piace molto più di questo, è molto più comprensibile.
+
+[42:15] Professore: Tra l'altro, a me personalmente i Sistema Autoclip Line mi rallentano nella comprensione.
+
+[42:21] Professore: Cioè, Print Banner lo capisco ma qua che cosa sta succedendo?
+
+[42:25] Professore: Lo sto stampando perché devo fare un blocco o qualcosa?
+
+[42:30] Professore: Insomma, mi rallenta nel capire un po' che sta succede.
+
+[42:33] Professore: Questo è molto molto complicato.
+
+[42:36] Professore: Ok?
+
+[42:40] Professore: Book Middle Down
+
+[42:42] Professore: Push2DotDown è un tipico refactor in cui ho una gerarchia di classi e ho un metodo che non si applica a tutte le classi costanti.
+
+[42:54] Professore: Ho appunto venduto dentro il criccato che magari si applicasse, ma se no si applicava in giro.
+
+[42:59] Professore: Allora Push2dotDown in una gerachia
+
+[43:02] Professore: Vi ho già raccontato la volta scorsa i refactor che mi vengono molto spesso presentati come persone rituali, quindi oltre al Cushmico Down c'è il Cushmicot Up.
+
+[43:13] Professore: Nel momento in cui trovo che sotto classica hanno gli stessi metodi probabilmente questo metodo lo posso portare su una gerarchia.
+
+[43:23] Professore: Add Parameter per permettere
+
+[43:27] Professore: Piuttosto che dare a lui la necessità di trovarsi un'informazione che va ad aumentare l'accoppiamento, l'informazioni gliela passo a lui direttamente.
+
+[43:38] Professore: Ad un parameter oppure il contrario, piuttosto di passare un parametro che io ho duale, piutosto che passare il parametri che ho appena ottenuto con un'educazione o metodo, ma perché questo metodo non si può chiamare direttamete di lui e quindi faccio
+
+[43:57] Professore: Codice duplicato è un'altra ampia branca di ingegneria del software.
+
+[44:10] Professore: Il codice duplicata viene considerato per alcuni punti di vista.
+
+[44:17] Professore: Fare ctrl v è una cosa che ci piace tanto, io faccio il blocco di codice e funziona, lo copio e ricollo la carta.
+
+[44:23] Professore: Codice pubblicato viene considerato come uno dei principali mali della programmazione.
+
+[44:39] Professore: Qual è il problema di solito?
+
+[44:40] Professore: Il problema è che se io trovo un bug del codice che ho copiato e incollato,
+
+[44:46] Professore: Andare a identificare dove sta il collabo di questo codice può essere abbastanza complicato, specie se poi ulteriormente ho fatto delle modifiche di renevole.
+
+[44:55] Professore: E d'altra parte penso che nessuno di noi mai nella storia dell'informatica nel fare contro Cicodrovi abbia documentato questo blocco di codice materiale che l'ha fatto.
+
+[45:05] Professore: Quindi duplicate code in generale è qualcosa che è abbastazza rischioso
+
+[45:12] Professore: Ed è molto più efficace, piuttosto che avere codice pubblicato, avere un unico blocco di codice, magari parametrizzato in qualche modo, che computa per tutti quelli che lo vanno a invocare piuttostu per pubblicare i codici.
+
+[45:26] Professore: Quindi emittiamo ExtractMiddle quindi per esempio che permette di avere un'invocazione.
+
+[45:34] Professore: LongMidle l'abbiamo già visto e praticamente non c'è il valore ExtractMindle
+
+[45:39] Professore: Con una nuova classe, large class, la stanziamo su classi e quindi abbiamo extract class, extract subclass.
+
+[45:47] Professore: Posso avere anche una superclasse locale.
+
+[45:50] Professore: L'olio di parametri artistico l'abbiamo già visto con introduzione sui parametro dell'oggetto, quindi finisco come per esempio che abbiamo visto dei train double che facevamo per MakeCircle, XY, lo abbiamo trasformato in Inpoint perché era molto più efficace, quindi introduco un oggetto
+
+[46:06] Professore: che mi manca impararmi un'educazione a metodi.
+
+[46:13] Professore: Per esempio, invece di avere mervi nome e tale della persona 1, nome e tali del personale 2, mervo i personali 1 e 2, che sono comunque molto più identificati e meno sbagliati.
+
+[46:27] Professore: Divergendoci chissà ogni volta che devo fare delle modifiche da una parte, che devo farle in varie antenne e parti, a questo punto posso raggruppare.
+
+[46:37] Professore: Se ci ragionate, in generale le modifichi sono quasi sempre simili.
+
+[46:44] Professore: Type test e controllo sul tipo, abbiamo già visto che è un tipico problema, ve li lascio
+
+[46:53] Professore: Messe in Geocene, anche l'avete già visto, ha una sequenza di cose assolutamente inguardabili che è la violazione della legge di Dienetra, l'intervento per trovare l'accusante, la necessità di passare attraverso un'altra classe per fare qualche cosa, magari si possono interagire direttamente tra loro e a questo punto andiamoci a fare un esercizio che vi ho già caricato nel team
+
+[47:23] Professore: Che è il primo esercizio che ci sta all'interno del libro dei factori.
+
+[47:29] Professore: Quindi questo blocco di codice è preso a posto dal libro dei factori.
+
+[47:33] Professore: Il libro dei Factori, ragazzi, già ve l'ho raccontato, è del 1999, quindi l'esempio è un po' da boomer per voi, perché prima l' esempio ha a che fare con il concetto di noleggio di film tipo blockbuster, che mi immagino sia una cosa che non avete mai visto nella vostra esperienza.
+
+[47:52] Professore: Da giovine millennial.
+
+[47:54] Professore: A dare al supermercato a vendere un film?
+
+[47:57] SPEAKER_00: Affittare, sì.
+
+[47:59] SPEAKER_00: Nel film blockbuster?
+
+[48:00] SPEAKER_00: Blockbuster.
+
+[48:01] SPEAKER_00: Ma non è il nostro supermercatore?
+
+[48:04] SPEAKER_00: E si andava là e signoreggiava.
+
+[48:14] Professore: Il film era il noleggio, pagare le cose per fare, praticamente visto che anche in Italia non c'erano passere, negoziati interlocevano con dubbia modalità sull'efficienza, che quanto più uno tiene il film, tanto più deve pagare in maniera però non lineare.
+
+[48:42] Professore: Perché normalmente questi qui spingevano a vedi il film e riportami subito la cassetta.
+
+[48:47] Professore: Se ti vedi un film una settimana a casa paghi più del noleggio giornaliero per sette.
+
+[48:54] Professore: E questo blocco di codice mira a calcolare esattamente questa cosa.
+
+[49:00] Professore: Quindi, se ci guardiamo un pochettino questo codice ha tre classi.
+
+[49:06] Professore: Ha una classe customer
+
+[49:11] Professore: Una classe movie e una classe rental.
+
+[49:16] Professore: Quindi ci sta cliente, movie e rental.
+
+[49:19] Professore: Aspetta, partiamo dal film.
+
+[49:25] Professore: La classe movie ha dentro delle costanti, regular, new release, quindi nuova uscita o film per bambini.
+
+[49:36] Professore: Private string title, private int price code.
+
+[49:41] Professore: Non so se avete mai visto questo modo di scrivere con l'underscore davanti che in passato si utilizzava spesso per indicare quale era la rivale.
+
+[49:51] Professore: Un costruttore, Patrick Moody, che prende un title e un price code e li salva in queste due variabili getter e setter.
+
+[50:03] Professore: Questo è il tipo film
+
+[50:13] Professore: Poi abbiamo una classe Rental che mi rappresenta il Customer Rating Movie.
+
+[50:31] Professore: La classe RENTAL ha due attributi, il Movie
+
+[50:39] Professore: Il Deage Rented, con un costruttore che prende questi due e il Getter.
+
+[50:48] Professore: Quindi mi sento solo nel costrottore e li posso recuperare quando voglio.
+
+[50:55] Professore: E infine una classe Customer, che ha una list di rentals,
+
+[51:09] Professore: Come attitudine c'è il nome e la lista di rental, un costruttore prende solamente il nome, posso aggiungermi un nuovo rental, ho un get name e poi ho una private public streaming statement, quanto devo pagare come persona, che è zero, frequent rental points uguale a zero e tra un attimo ho i dettagli di cosa fa questo metodo.
+
+[51:41] Professore: Chi fa un class diagramma per la lavagna?
+
+[51:46] Professore: Capito qualcosa?
+
+[52:10] Professore: Avete capito qualcosa delle soluzioni?
+
+[52:16] Professore: No.
+
+[52:17] Professore: Capiamo se un class diagram ci semplifica la vita, se è un buono strumento per auto-capire meglio le cose?
+
+[52:26] Professore: Abbiamo tre classi, Customer, Ruby e Rental.
+
+[52:42] Professore: Se sta nel libro Refactoring o qualcosa che non va, non c'è da stare.
+
+[52:46] Professore: Altrimenti, ok.
+
+[52:48] Professore: Allora, Customer ha una lista di rentals.
+
+[52:56] Professore: Facciamolo come associazione.
+
+[52:57] SPEAKER_01: C'abbiamo tanti rentals e un Customer.
+
+[53:00] Professore: Rental...
+
+[53:09] Professore: Non ha informazioni su Castler, quindi la situazione è solo da Castler verso Rental, ma Rental c'ha l'informazione del movie 1.
+
+[53:21] Professore: Sì, 1 è giusto, però sempre...
+
+[53:23] Professore: Esatto.
+
+[53:25] Professore: E movie 1, sì, e movie, se fai fattigione, perché movie, l'unica cosa che tiene è informazioni sul titolo e il codice.
+
+[53:35] Professore: Ok?
+
+[53:35] Professore: Quindi...
+
+[53:40] Professore: Abbiamo già capito questo punto un pochettino meglio, qual è la situazione.
+
+[53:45] Professore: E' interessante che io per ogni...
+
+[53:48] SPEAKER_07: Per ogni movie dovrei andare a vedere una sessione?
+
+[53:51] Professore: Sì.
+
+[53:52] Professore: Un rental mi rappresenta il noleggio di un movie.
+
+[53:58] SPEAKER_06: E quindi può andare da sempre così?
+
+[54:00] SPEAKER_06: Eh no, perché il movie è più valore se dava o niente.
+
+[54:05] SPEAKER_07: L'unica cosa che si può fare è portare la renta alla casa.
+
+[54:09] SPEAKER_07: Ok?
+
+[54:09] SPEAKER_07: String a bit.
+
+[54:41] Professore: Brentall ha al suo interno un attributo che è giorni del noleggio.
+
+[55:08] Professore: che è un intero e customer chat 9 e ha un metodo statement che in qualche modo calcola la situazione, il public che risolvisce una stringa
+
+[55:33] SPEAKER_07: Allora, prima cosa, personalmente per me, molte cose sono un po' ufficiali.
+
+[55:47] Professore: Cioè, però, non ci saranno problemi psicologici, siccome ognuno di noi vede, interpreta e astrae il codice differentemente in testa.
+
+[55:56] Professore: A me questo mi chiarisce molto le idee rispetto a avere questi tre file di testo.
+
+[56:05] Professore: Per me questo è comodo, non so se è comodi per tutti, non me la sento di dire tutti quanti vorranno gradire questo.
+
+[56:18] Professore: Ci può stare qualcuno che preferisce guardare il codice però per me personalmente questa situazione è molto più comprensibile
+
+[56:27] Professore: Grazie.
+
+[56:27] Professore: Prima di arrivare al...
+
+[56:57] Professore: Clean code di partenza e poi capiamo come dispegnerlo.
+
+[57:02] Professore: Allora, in generale, come lo possiamo anche ragionare tra le persone, i nomi dei classi sono corretti?
+
+[57:16] SPEAKER_03: Cliente, nome di gestione, sembra che sia così applicativo.
+
+[57:19] SPEAKER_03: I nomi degli attivisti sono corretti?
+
+[57:28] Professore: Tra i secondi potrebbe non essere l'edito più nobile, perché se lo chiameremmo tenisemente da di un noleggio il durato del noleaggio a qualche modo è abbastanza chiaro e nemmeno nel caso vera e vera questo è abbasta chiaro.
+
+[57:48] Professore: Cosommaro al letto di un bellissimo fake smell sul price code che dovremmo coltivare prima di tutto, mi venirebbe da dire che la cosa può sfidare.
+
+[57:59] Professore: Controllo di qualità sui nomi dei metodi.
+
+[58:06] Professore: Cosa dovrebbe avere un nome di un metodo?
+
+[58:10] Professore: Un verbo all'interno del nome, perché un metode ha fatto qualcosa e qui se non capisco cosa fa statement, affermazione, non so neanche bene come tradurre lo statement, ma non mi sta dicendo assolutamente niente.
+
+[58:24] Professore: Già se lo chiamassimo Print Statement già sarebbe un po' un miglioramento.
+
+[58:31] Professore: Non lo so.
+
+[58:34] Professore: Cosa fa Print Statements?
+
+[58:36] Professore: Allora, andiamoci a guardare cosa fa Print statements.
+
+[58:39] Professore: Print statement...
+
+[58:43] Professore: Se volete, c'ho anche già l'albero qui sotto.
+
+[58:47] Professore: Mi stampa sullo schermo Rent a Revenue da FORTRAM
+
+[58:52] Professore: Nome del customer e mi dice c'hai questo libro da due giorni, c'è questo pinto da 2 giorni.
+
+[58:59] Professore: Questo da questo, questo da questo.
+
+[59:01] Professore: Account web quindi il totale di 10-19 dollari e hai guadagnato 7 punti perchè voi chiamate tipicamente anche le cose che non ti tolgono i noeggi, ci stanno a sconto.
+
+[59:12] Professore: Quindi diverse cose questo metodo.
+
+[59:19] Professore: Sostanzialmente stampa su uno schermo la situazione e uno statement della situazione dello specifico customer.
+
+[59:29] Professore: Dicendo istante per istante nel tempo, per ognuno dei customer probabilmente, quale è l'elenco dei noleggi, quanti soldi deve e quanti punti frequentare.
+
+[59:41] Professore: Print customer status potrebbe essere già qualcosa di interessante.
+
+[59:47] Professore: Allora, però, guardiamo un pochettino cosa fa dentro questo metodo per capire... ...però cercare di capire insieme come giornalmente cosa possiamo fare su questo metodolo e se questo metode ha qualche scenario.
+
+[01:00:06] Professore: Allora...
+
+[01:00:07] Professore: Public String Statement Double Photon Amount vale 0, Int Frequent Renter Points vale 0
+
+[01:00:16] Professore: Inizia a preparare una stringa result, a cui inizia mettere rental record for get name del cliente.
+
+[01:00:28] Professore: Per ogni rental in rentals, vi ricordo che lui ha un array list di tutti i noleggi.
+
+[01:00:35] Professore: L'amount vale this amount, quindi si sta creando un amount temporaneo, vale 0.
+
+[01:00:45] Professore: www.getmovie.getpricecode, quindi per ogni film, se price code è regular, che vi ricordo essere delle costanti pubblico-finali, public static final, quindi se il film è regular aggiungi 2 dollari all'amount che mi devi, ma se hai preso il film per più di due giorni,
+
+[01:01:14] Professore: Tutto quello che inoltre i due giorni moltiplica con un fattore ulteriore di 1,5.
+
+[01:01:19] Professore: Questo discorso dicevo prima quanto più si teneva tanto più costava superlinearmente.
+
+[01:01:26] Professore: Break.
+
+[01:01:28] Professore: Se il movie è una new release l'amount è get this rented per 3 quindi le nuove uscite costano molto in più.
+
+[01:01:39] Professore: Se è un film per bambini
+
+[01:01:42] Professore: Aggiungi 1,5 e anche qui sul ritardo aumenta un fattore di 1, 5 ma dal terzo giorno in poi non va al secondo.
+
+[01:01:51] Professore: Incrementa il frequent ranger per ogni film e se il film è una new release e il numero di giorni è lungere di uno incrementa ottimamente add bonus for today new release rental.
+
+[01:02:07] Professore: C'è anche il commento che noi vediamo.
+
+[01:02:10] Professore: E a questo punto, show figures, quindi alla stringa di sopra, aggiungi uno slash t, get title, più slash t la conversione a stringa, string value of disamount, slash n, total amount aggiungo, e quindi poi a questo momento esalta, ci aggiungono il total amount e il numero di frequent points che ho ottenuto.
+
+[01:02:34] Professore: E mi ottengo il risultato.
+
+[01:02:38] SPEAKER_01: Allora, forse da...
+
+[01:02:40] Professore: Allora, sentiamo un po' di varie osservazioni.
+
+[01:02:47] SPEAKER_01: Io porterei i due contributori fuori e poi farei una funzione che dato il contributore faccia come perché alla fine è sempre lo stesso calcolo.
+
+[01:02:57] SPEAKER_06: Io inizierei ad agire sul livello di granularità del metodo, scorporerei...
+
+[01:03:03] Professore: Andiamo avanti con il grande.
+
+[01:03:07] Professore: Single responsibility.
+
+[01:03:09] Professore: Cosa fa questa funzione?
+
+[01:03:10] SPEAKER_00: Non c'è video come print?
+
+[01:03:17] SPEAKER_06: No, fa il report generale e poi stampa il report per ogni rent, quindi già questo dovrebbe essere una prima divisione, cioè dettagli su tutto e poi i dettaglli per ognuno potrebbero essere una funzione a parte.
+
+[01:03:33] Professore: Posso vedere l'auto?
+
+[01:03:35] Professore: Certo.
+
+[01:03:40] SPEAKER_01: Poi ci sono diverse granularità, abbiamo la composizione delle stringhe in un metodo che dovrebbe essere di alto livello.
+
+[01:04:09] Professore: Questo metodo, in qualche modo, è un bel casino.
+
+[01:04:19] Professore: Gli state giustamente evidenziando tutta una serie di criticità e violazioni di single responsibility, dicendo che questo metodo sta facendo troppe cose.
+
+[01:04:32] Professore: Io però direi che se facciamo lo zoom out
+
+[01:04:38] Professore: C'è un ulteriore problema molto grosso di questo metodo, che secondo me fa cose che non sono propriamente di responsabilità al customer.
+
+[01:04:53] Professore: Un pochettino, features and buy, invidia di caratteristiche.
+
+[01:04:58] Professore: Questo metodo dovrebbe essere di rental.
+
+[01:05:01] Professore: Sta lavorando.
+
+[01:05:04] Professore: Sta lavorando su attributi di customer?
+
+[01:05:14] Professore: Sta lavorano su attributti di rental, sta lavorando attributi di movie?
+
+[01:05:20] Professore: Allora la prima cosa molto interessante però è che nel momento in cui io guardo questo metodo, nessuno mi ha ancora fatto questa osservazione, mi rende conto di castare un sbagliato.
+
+[01:05:32] Professore: Mentre nelle classi target ci manca una cosa cruciale.
+
+[01:05:34] SPEAKER_06: Si, la dipendenza su...
+
+[01:05:36] Professore: Ci manca un'indipendenza tra... Customer e Movie.
+
+[01:05:41] Professore: Customer e movie.
+
+[01:05:42] Professore: Quindi anche se il customer non ha un attributo in tipo movie, ma nel metodo al statement richiama 50 volte delle informazioni che sono nella classe movie e quindi alla fine io ritrovo che queste tre classi sono tutte quante fortemente accoppiate.
+
+[01:05:59] SPEAKER_00: Però questo secondo me è dovuto più che altro
+
+[01:06:04] SPEAKER_00: Il prezzo deve essere nel rental, non nel movie.
+
+[01:06:09] SPEAKER_00: Io posso dare un prezzo consigliato nel movie però il prezzo specifico del rental.
+
+[01:06:14] SPEAKER_00: Mettiamo due negozi che fanno un prezo diverso per quel film e mettendo il prezio dove deve stare si toglie questo apportamento.
+
+[01:06:23] Professore: Allora io vorrei partire da un'altra cosa.
+
+[01:06:27] Professore: Noi qui non stiamo andando a risolvere un problema sintattico, ci mancano tutti i titoli, ma noi qua stiamo risolvendo il problema di design.
+
+[01:06:33] Professore: E io mi immagino, auspico fortemente, che ognuno lo risolve in modo leggermente diverso.
+
+[01:06:39] Professore: Quindi ognuna di noi può identificare con un bag smell una relazione leggeramente diversa e proporre soluzioni divergenti.
+
+[01:06:47] Professore: Non c'ho la soluzione, non stiano dimostrando il teorema, ma stiamo cercando di migliorare un concetto un po' astratto di ugualità.
+
+[01:06:57] Professore: Vendere i pedagli obiettivi dipende da cosa intendiamo o per qualcosa sentiamo noi come problema principale peggiore.
+
+[01:07:08] SPEAKER_06: Lo switch, per esempio, rispetto al legno di Demetra, abbiamo una vetena...
+
+[01:07:13] Professore: Quindi secondo me abbiamo vari livelli di problemi.
+
+[01:07:16] Professore: Primo sicuramente urla questo metodo che sta facendo troppe cose e quindi sicuramenti dobbiamo cominciare a estrarre dei pezzi.
+
+[01:07:26] Professore: Poi il problema è che nel momento in cui io li estraggo, dove li mettiamo?
+
+[01:07:30] Professore: Li mettiamo da sotto o li vogliamo delegare altrove?
+
+[01:07:36] Professore: Altra cosa che abbiamo visto già parecchie volte in questo corso, ogni volta che io ho uno switch su un tipo, sto urlando anche un accadimento di programmazione a un certo ritmo.
+
+[01:07:52] Professore: Quindi se io in una classe
+
+[01:07:55] Professore: Mi vado a mettere delle costanti o una enumeration per identificare un tipo.
+
+[01:08:03] Professore: Sto applicando il mondo oggetto-riente ad una tipica pratica di programmazione proprio old style.
+
+[01:08:12] Professore: Quindi, avere all'interno di una classe un set di tipi
+
+[01:08:24] Professore: Che comportano questi?
+
+[01:08:32] Professore: Perché ha avuto necessità di mettere queste tre costanti?
+
+[01:08:37] SPEAKER_06: Per distinguere i tre tipi di movie che esistono.
+
+[01:08:39] Professore: Perché li vuole distinguere?
+
+[01:08:40] SPEAKER_06: Perché hanno prezzi diversi per lo stesso...
+
+[01:08:43] Professore: Perché hanno un comportamento divergente, stesso funzionalità, ma comportamento in base al metodo.
+
+[01:08:51] Professore: Usare in questo esempio la definizione proprio da manuale del concetto di superclasse e sottoclasse.
+
+[01:08:57] Professore: Io ho tipi che fanno in modo differente le stesse cose, e allora probabilmente qui la cosa che proprio curva di essere fatta è il futuro della gerarchia, dove movie probabilmente è una cosa estratta, e movie in qualche modo però adesso in maniera
+
+[01:09:21] Professore: Divergente, immagina di identificare soluzioni, abbia un modo per calcolare il costo.
+
+[01:09:36] SPEAKER_01: Allora più semplice non arrivare.
+
+[01:09:39] Professore: E allora questo è il problema del back smell, perché il back smell io lo posso tenere a livello locale sintattico renaming della variabile, ok?
+
+[01:09:50] Professore: Lo posso vedere, ma io continuo e avanzo e posso arrivare al punto che sposto pezzi.
+
+[01:09:59] Professore: E tra parentesi è esattamente quello che lei ha detto all'inizio della lezione quando ha detto ma io mi posso trovare che il test non funziona più perché ho mosso le cose.
+
+[01:10:07] Professore: Esattamente qui dobbiamo fare qui.
+
+[01:10:09] Professore: E questo però richiede un livello di astrazione un po' più alto che magari un pochino per tutta una classe d'acqua ci può aiutare bene a ragionare.
+
+[01:10:23] Professore: Allora, come operiamo?
+
+[01:10:29] Professore: Adesso il punto forte da capire è che se devo andare a parlare in una situazione di questo tipo io non posso fare la mega trasformazione cosmica che da questo codice faccio un miliardo di bonifiche e arrivo alla versione perfetta.
+
+[01:10:46] Professore: Non è refactoring.
+
+[01:10:47] Professore: Refactoring è un passettino a volte
+
+[01:10:51] SPEAKER_00: La prima cosa fondamentale per poter fare i rifacchi è avere un meccanismo che mi garantisca l'external behavior.
+
+[01:11:22] Professore: Io lancio, mi sono creato nel frattempo una classe starter, questa l'ho fatta io, main, dove mi creo un nuovo customer e al customer vado ad aggiungere una serie di rental specificando che alcuni sono regular per due giorni altri sono new release, altri sono children e così via.
+
+[01:11:39] Professore: E quindi poi vado a stampare questo.
+
+[01:11:43] Professore: Adesso
+
+[01:11:52] Professore: Mi lancio, non conoscete ancora ambienti di test automatico che mi comparano automaticamente le stringhe, supponendo che questo funzioni correttamente e che l'ho controllato a manina sul foglio di carta e mi trovo con questi numeri, questo me lo salvo da parte e per esempio inizio a fare la prima modifica.
+
+[01:12:22] Professore: che sul nome del metodo, qui a destra, Refactor Renin.
+
+[01:12:29] Professore: Come lo vogliamo chiamare per esempio?
+
+[01:12:50] Professore: Print customer rental status.
+
+[01:12:57] Professore: Funziona?
+
+[01:12:59] Professore: Non lo so, potrebbe essere che questo metodo era richiamato da cada parte e non funziona più.
+
+[01:13:04] Professore: Rilancio l'esecuzione, ottengo un nuovo output, confrontiamo 23536253197
+
+[01:13:17] Professore: Sta continuando a computare in maniera identica.
+
+[01:13:21] Professore: Sto avendo una situazione in cui ho modificato la qualità interna del codice, ma il comportamento esterno è assolutamente identico.
+
+[01:13:30] Professore: Come lo so perché sto comparando in manina di altro il comportamiento esterni.
+
+[01:13:37] Professore: Sono certo che la cosa funzioni?
+
+[01:13:42] SPEAKER_06: No.
+
+[01:13:42] SPEAKER_06: C'ho un solo test.
+
+[01:13:45] Professore: Che succede se la lista è vuota?
+
+[01:13:52] SPEAKER_00: Funziona.
+
+[01:13:54] Professore: E' che ne ha certezza che ha controllato a foro leggendo, eppure che non ci stava da nessuna parte qualche potenziale in un pointer se la vista era nauta?
+
+[01:14:05] Professore: Il foro in teoria, o per come era scritto, evitava...
+
+[01:14:10] SPEAKER_06: Non ho visto bene.
+
+[01:14:11] Professore: Lo so, poi io lo so.
+
+[01:14:13] Professore: Allora ora andiamo a guardare, dovrebbe star funzionando perché i rentals partono da qui.
+
+[01:14:16] Professore: Ok?
+
+[01:14:21] Professore: Quindi potrebbe essere safe rispetto alla lista controllata sul procedimento interno.
+
+[01:14:26] SPEAKER_06: Ma movie può avere, deve avere, cioè rental deve avere per forza movie?
+
+[01:14:30] SPEAKER_06: Perché sennò può esserci un null pointer exception in switch.
+
+[01:14:34] SPEAKER_06: Quindi dobbiamo controllare anche quello.
+
+[01:14:36] SPEAKER_03: Rental?
+
+[01:14:38] SPEAKER_06: Ogni rental ha per forze un get movie, cioè get movie è sempre not null?
+
+[01:14:44] SPEAKER_06: Dico, dobbiamo controllare anche quello.
+
+[01:14:45] Professore: Sì, devo fare un rental.
+
+[01:14:49] Professore: Proviamo questa cosa.
+
+[01:14:51] Professore: Se in start io voglio fare come prima riga ripasso null null piccola 4 faccio un'esecuzione
+
+[01:15:19] Professore: Questo per esempio non è probabilmente un bad smell, questo è più un bug bar potenziale security breach.
+
+[01:15:30] Professore: Sto andando a leggere un valore senza averlo trovato che non era un halo e dall'altra parte io accetto la creazione.
+
+[01:15:36] Professore: Questo è sbagliato perché in realtà il costruttore se riceve un halo lo dovrebbe bloccare e deve creare due ram.
+
+[01:15:43] SPEAKER_06: Ok, allora... Eh, professore conviene annullare perché così perdiamo il...
+
+[01:15:49] SPEAKER_06: Ah no, l'aveva duplicata la linea.
+
+[01:15:51] Professore: Eh, è stato pochino il problema.
+
+[01:15:53] Professore: Ok, ehm... Qual è l'altro problema?
+
+[01:16:05] Professore: Perché lo switch fa schifo?
+
+[01:16:06] Professore: Ehm...
+
+[01:16:12] Professore: Perché se aggiungo un nuovo film, diventa un casino.
+
+[01:16:17] Professore: Se aggiungi un nuovo filma devo modificare la classe Movie e devo modificarla classe Render.
+
+[01:16:27] Professore: Scusate, la classe Casting.
+
+[01:16:32] Professore: Allora, il crudo cruciale per render, ma strumento per calcolare...
+
+[01:16:39] SPEAKER_06: Il costo.
+
+[01:16:41] Professore: Dove sta?
+
+[01:16:43] Professore: Sta qua, sta qua o sta qua?
+
+[01:16:47] SPEAKER_06: Sta in rental.
+
+[01:16:48] Professore: Lo posso mettere in movie?
+
+[01:16:51] SPEAKER_06: No.
+
+[01:16:51] Professore: Non lo posso mettare in movie perché ho bisogno dei giorni di affitto.
+
+[01:17:03] Professore: Posso mettere qualcosa al movie?
+
+[01:17:09] SPEAKER_06: A parte la gerarchia di classi no.
+
+[01:17:13] SPEAKER_06: Io ho pubblicato sul gruppo del materiale didattico il codice ASIS, quindi in versione 0.
+
+[01:17:40] SPEAKER_03: Se è un release per bambini la cosa si coprita.
+
+[01:17:44] SPEAKER_03: Allora...
+
+[01:17:44] SPEAKER_03: Il collega?
+
+[01:17:45] SPEAKER_03: No, lei...
+
+[01:18:10] SPEAKER_06: Ho spiegato perché lo switch sull'autoclassi e sul price code, però poi la logica sul prezzo è dentro alla... Senza usare reflection.
+
+[01:18:36] Professore: Anche a cose che dobbiamo arrivare sulle cose estreme, potrebbe anche diventare però che mettiamo il metodo in movie e in movie il metodolo diventa un parametro.
+
+[01:18:55] SPEAKER_00: Per esempio come i giochi.
+
+[01:18:58] SPEAKER_00: Per l'esempio.
+
+[01:19:00] SPEAKER_02: Non mi rinunzio.
+
+[01:19:13] Professore: Allora, un consiglio in generale sul refactoring cercate di farlo fare al mondo della macchina altrimenti quanto più codice scrivete a mano tanto più
+
+[01:19:36] Professore: Però un attimino soltanto, parliamo di un attimo per passi in cui vogliamo andare a imparare.
+
+[01:19:41] Professore: Io l'ultimo attivo è sparato con il fatto che io vorrei sempre continuare a pensare, ma a paura di aver pensato qualcosina, potrebbe trovare poi il capitato.
+
+[01:19:51] Professore: Però prima di modificare codice, un po' mi diceva un collega, ma su codice funziona?
+
+[01:19:56] Professore: Ora, prima di codificare un codice non funziona, ma ci ragioniamo un pochettino su quale sono le alternativi.
+
+[01:20:31] Professore: Abbiamo una proposta di dire che il metodo è astratto, la classe è astratta e ho delle sottoclasse potenzialmente aggiungibili.
+
+[01:20:38] Professore: Che ci metto qua dentro?
+
+[01:21:01] Professore: Quindi sta proponendo Calculate Price con Days Rented, astratto.
+
+[01:21:31] Professore: E' un problema che riguarda una situazione in cui nessuno possa capire la faccia, però lo vedo l'ultimo degli smell da andare a risolvere in questo momento.
+
+[01:21:49] Professore: Cioè ci sta benissimo, ogni volta che abbiamo una situazioni con i sottoclassi la faccio e li guardo benissimo però andiamo un attimo a capire meglio
+
+[01:22:00] Professore: Allora, l'esempio ovviamente è fatto all'arte, cioè un problema non banale.
+
+[01:22:06] Professore: Ma se dovessimo raggiungere in maniera strana il calcolo del costo del bolleggio, di stare in film o in bolliggio?
+
+[01:22:16] Professore: Nella legge.
+
+[01:22:18] Professore: Allora probabilmente dal punto di vista concettuale...
+
+[01:22:24] SPEAKER_06: Questo si chiama input, non lo so.
+
+[01:22:27] SPEAKER_06: No, questo è reale.
+
+[01:22:28] SPEAKER_06: Ma questo com'è sottoperto in questo rich?
+
+[01:22:33] SPEAKER_03: Ok, in questo mi restituisce la stringa oppure print.
+
+[01:22:40] Professore: Che cosa fa questo?
+
+[01:22:41] Professore: Questo deve calcolare il vostro costo, deve calcularlo ai punti, deve stamparlo, che deve fare?
+
+[01:22:47] SPEAKER_03: Quale di queste tre cose dovrebbe fare?
+
+[01:22:49] SPEAKER_03: Tutte e tre?
+
+[01:22:54] SPEAKER_06: Allora, qual è il problema?
+
+[01:22:55] SPEAKER_06: Qui!
+
+[01:23:22] Professore: Prima di tutto bisogna fare almeno due cose, calcolare i costi e stamparlo.
+
+[01:23:30] Professore: Tra parentesi, sempre parlando così del brainstorming, quando si fanno i factor necessari per il brainstorming se questo deve stamparlo dovrebbe anche essere un provider to string.
+
+[01:23:44] Professore: Quindi potrei anche fare un metodo to string che si richiama un metode privato
+
+[01:23:51] Professore: Non c'è una soluzione giusta o sbagliata, stiamo mettendo su piatto varie soluzioni.
+
+[01:24:02] SPEAKER_02: Adesso io parlo di un diritto del più stringo e se non commentalo bene dovrebbe essere problematica per chi va dopo.
+
+[01:24:12] Professore: Lo stringo è di un noleggio che cosa mi aspetta che possa fare?
+
+[01:24:18] SPEAKER_02: Sì lo sappiamo
+
+[01:24:20] SPEAKER_02: Quello che c'è scritto lì però significa che è una persona esterna, che non sa i momenti come sono fatti e delle cose magari può anche...
+
+[01:24:30] SPEAKER_02: In ogni caso, il primo che devo contare su questo libro, Getter & Upstart,
+
+[01:25:05] SPEAKER_06: Allora, non so se questa cosa...
+
+[01:25:31] Professore: Non sono in questa ruota che mi riesci a fare una domanda, ho il cadestro, hai fatto il MOOC.
+
+[01:25:38] SPEAKER_03: Il MOOC che cosa vengo a fare?
+
+[01:25:40] SPEAKER_03: Nel senso che non sono tardi per un fattore.
+
+[01:25:43] SPEAKER_03: Ho nel classico ci striscono fondamenti sviluppati dai miei vari target.
+
+[01:25:48] SPEAKER_03: Declare il classico per l'audition target di questo big drive.
+
+[01:25:51] SPEAKER_03: Aspetta, facciamo invece un...
+
+[01:26:02] SPEAKER_00: Grazie mille.
+
+[01:26:02] SPEAKER_00: Grazie a tutti.
+
+[01:26:26] SPEAKER_03: Tutto quello che sta nel conto.
+
+[01:26:28] SPEAKER_07: Mi dovrei prendere l'entalla per la stessa cosa.
+
+[01:26:31] SPEAKER_03: E il forno in tuta si spegne sopra questa bianca?
+
+[01:26:34] SPEAKER_06: E io non voglio spostare il foro però.
+
+[01:26:38] SPEAKER_06: No, probabilmente però il forro è per il cibo.
+
+[01:26:43] SPEAKER_02: Tu mi senti bene o non ti senti male?
+
+[01:26:58] SPEAKER_07: Però iniziamo da là.
+
+[01:27:27] Professore: Pensiamo che questo lo mettiamo sotto.
+
+[01:27:33] Professore: Allora, The Factor Extract Width.
+
+[01:27:37] Professore: Questo extract width guardate che è naturale anche dal nome qui sopra.
+
+[01:27:44] Professore: Ok.
+
+[01:27:58] Professore: Allora, la prima cosa adesso quindi, il getrentallamount lo ho spostato fuori.
+
+[01:28:08] Professore: Continua a funzionare?
+
+[01:28:09] Professore: 2 3 5 3 6 5 3 9 7 Quindi già spostando questo da fuori
+
+[01:28:28] Professore: Questo anche lo sposterei, la parte dei punti facendo Refactor, Extract Minute, Get, Frequent Render Points,
+
+[01:28:57] Professore: lanciamo un attimo ancora l'esecuzione 19.7 sta funzionando ancora ok
+
+[01:29:26] SPEAKER_03: Cosa?
+
+[01:29:27] SPEAKER_06: Sì, però io vorrei dire una cosa, che questa logica sia parametrica.
+
+[01:29:31] SPEAKER_06: Io vorrei che questa
+
+[01:29:55] Professore: Adesso, NewTarget Trust.
+
+[01:30:32] SPEAKER_03: Ok.
+
+[01:30:40] Professore: Che cosa ha fatto?
+
+[01:30:43] Professore: Mi ha spostato in random qua dietro.
+
+[01:30:47] Professore: Quindi ho spostando tutto lo switch da qua dentro a qua dentro e adesso abbiamo questa situazione.
+
+[01:30:57] Professore: Rilanciamo l'esecuzione, questo casino ha rovinato le cose?
+
+[01:31:02] Professore: No.
+
+[01:31:04] Professore: Ve la sentireste di fare un refactoring di questo tipo senza quest'output?
+
+[01:31:10] Professore: E' fondamentale avere uno strumento che ci dica, che ci faccia controllare questa situazione.
+
+[01:31:16] Professore: Ok.
+
+[01:31:22] Professore: E mo' dobbiamo ragionare se intruendo in tavola
+
+[01:31:31] Professore: Questo switch non lo possiamo.
+
+[01:31:40] SPEAKER_06: Allora qui con Reflection potremmo fare Instant Software, però sarebbe più valente a quello che abbiamo adesso, magari.
+
+[01:31:49] SPEAKER_07: Questo è diverso, per me è un valore.
+
+[01:31:51] SPEAKER_07: Quale case?
+
+[01:31:52] SPEAKER_07: Invece non c'è una valore qui.
+
+[01:31:59] Professore: Qual è lo svantaggio di spostare questo metodo dentro a MUBI, da un punto di vista di coesione e appropriamento?
+
+[01:32:10] Professore: Ah no, scusate.
+
+[01:32:13] Professore: Voi pensate che tra l'altro c'è un'altra cosa?
+
+[01:32:17] Professore: C'abbiamo ancora quel GetMUBI, GetTitle in riferimento a MUDI, quindi ancora la dipendenza ce l'abbiammo per tutta la customer e tutto.
+
+[01:32:30] SPEAKER_06: Se lo spostiamo dentro e gli passiamo Get Days Record come parametro, lui non crede niente che un Internet che è stato da poco non c'è in modo di ricamato ovviamente.
+
+[01:33:01] SPEAKER_02: Invece di, come parlavo, il gesto paracortico.
+
+[01:33:11] SPEAKER_02: Sono tutto ecchi.
+
+[01:33:13] SPEAKER_02: Ascolta.
+
+[01:33:15] SPEAKER_02: Inveche di fare solo prima mano, è stato che l'idea del movie è diventata una cassa cadatta.
+
+[01:33:22] SPEAKER_02: No, ma lui non vuole fare niente.
+
+[01:33:24] SPEAKER_02: Oltre a inventarlo.
+
+[01:33:26] SPEAKER_02: Invesce di prima mano di farlo.
+
+[01:33:30] SPEAKER_02: Ci passiamo anche qui, dove dato che sarà l'argomento che ho pensato per essere notato quando è già stato scoperto l'oggetto MUBI, saprà già dentro che MUBI è e quindi non abbiamo bisogno del glitch.
+
+[01:33:46] SPEAKER_01: Vediamo in un attimo oltre il canale.
+
+[01:33:49] Professore: Al momento quello non è visto proprio, vero?
+
+[01:33:50] Professore: L'unica cosa perché a prima scelta dell'esercizio di prezzo il poliziotto è andato correttamente nel suo schermo, te lo devo dire chiaro.
+
+[01:33:57] Professore: Quindi abbiamo responsabilizzato meglio, adesso questo qui ha un entro nella parte dei punti che secondo me anche se si può spostare qua dentro e se spostiamo qua dentro i punti la cosa sta cambiando immediatamente perché potremmo arrivare poi direttamente in questa sua competenza.
+
+[01:34:17] Professore: Dobbiamo poi... io non lo so fare.
+
+[01:34:18] Professore: Allora, questo per esempio in ogni caso è un ottimo esempio di trade off.
+
+[01:34:27] SPEAKER_06: Quest'ultima potremmo andare ad utilizzare proprio la pasta Rental e poi passargli il tipo di movie che vi è inventato.
+
+[01:34:43] SPEAKER_06: In questo modo possiamo vedere la distinzione tra i tipi senza averlo tutti e non dobbiamo passare però il valore del prezzo dentro.
+
+[01:34:56] SPEAKER_06: E poi per ogni nuova tipologia dovremmo una diversa gestione del prezzo per ogni MUMI, si cambia qualcosa nella logica?
+
+[01:35:05] SPEAKER_06: Cambia in maniera molto grande?
+
+[01:35:08] Professore: Allora, sì, io vi posso proporre anche un'altra alternativa.
+
+[01:35:15] Professore: Allora qual è il problema?
+
+[01:35:16] Professore: In questo momento ci stiamo bloccando perché non capiamo il costo del noleggio che vale un massimo di MUMI se devo andare qui al nolegge con il MUMI.
+
+[01:35:25] Professore: E se lo metto nel nubi, qual è lo svantaggio?
+
+[01:35:28] Professore: Lo svantaggio è che in teoria questa classe non la posso utilizzare in un altro progetto perché a questo punto qui dentro io ho emendato il codice il concetto di rental quindi sto in difficoltà.
+
+[01:35:42] Professore: D'altra parte però
+
+[01:35:45] Professore: Il comportamento di Rental non dipende solo da Rental ma dipende principalmente dall'autorità, anche se però io troverei più corretto localizzare questa responsabilità con Rental.
+
+[01:35:58] Professore: Probabilmente è una cosa che potrebbe banalmente significare vecchia e se questo invece viene chiamato Ruby lo chiamiamo Rented Ruby.
+
+[01:36:09] Professore: Se questo è un Rended Ruby sto esplicitando il concetto di un Ruby che fa
+
+[01:36:14] Professore: Non è giallo e a questo punto un minimo ci sarebbe meglio pezza colore, assolutamente.
+
+[01:36:22] Professore: Però io credo che in questo caso per forza ce ne dobbiamo uscire con un compromesso.
+
+[01:36:28] SPEAKER_06: Però per Punto Rental diventa una classe, una middle man class, perché l'unica cosa che dice è quanti giorni sono passati e che gli tanto vale mettere tutto il rente.
+
+[01:36:40] Professore: Bene, che cosa vogliamo fare?
+
+[01:36:42] Professore: Se questo è un
+
+[01:36:44] Professore: Allora, dipende dall'interpretazione.
+
+[01:36:45] Professore: Ripeto avanti con osservazione perché...
+
+[01:36:49] SPEAKER_06: Se facciamo rented movie al posto di movie e ci mettiamo dentro il calcolo del prezzo, letteralmente movie fa quasi tutto e rental l'unica cosa che fa è tenere braccia di quanti giorni dura il rental di un rented movie, quindi diventa una classe di mezzo.
+
+[01:37:05] SPEAKER_05: La puoi collassare, dice.
+
+[01:37:07] SPEAKER_06: La possiamo collassale.
+
+[01:37:08] SPEAKER_06: E se la collassiamo quale è lo svantaggio?
+
+[01:37:11] SPEAKER_06: Che poi abbiamo...
+
+[01:37:13] SPEAKER_06: Rented movie diventa sia la logica di business del rental, sia poi tutte le caratteristiche data.
+
+[01:37:21] SPEAKER_03: Se io devo inserire due joseph lo squadro, che succede?
+
+[01:37:27] SPEAKER_03: Cioè due noleggi lo squadrono.
+
+[01:37:28] SPEAKER_06: Eh avrò due rented movie per...
+
+[01:37:31] SPEAKER_06: Avrò una duplicazione degli oggetti non necessaria.
+
+[01:37:34] Professore: Quindi a questo punto se, perché la relazione è uno a uno ma non con cardinalità esattamente uno-uno-uno
+
+[01:37:43] Professore: Ma ha una caratteristica molto differente.
+
+[01:37:45] Professore: In realtà, questo è solo un argomento, questa è una notte.
+
+[01:37:48] SPEAKER_06: E io l'avevo cancellato infatti.
+
+[01:37:50] SPEAKER_03: I saloni stanno dicendo 0-1, ma questo non è 0-9, questo... Un movie può avere un movie rental.
+
+[01:37:57] Professore: Un movie... Ogni rental ha un movie, ma un movie è asterisco.
+
+[01:38:04] Professore: Asterisco e un movie.
+
+[01:38:06] Professore: E qui c'è nessuno.
+
+[01:38:07] Professore: In qualche modo, che cosa stiamo dicendo?
+
+[01:38:08] Professore: Che la classe rental...
+
+[01:38:11] Professore: E' la classe di appoggio di una relazione interna elettrica, con almeno un attributo su web-based.
+
+[01:38:21] Professore: Quale è il giuramento pubblico?
+
+[01:38:32] Professore: C'era già mappato dall'associazione.
+
+[01:38:35] Professore: L'associazioni che rappresenta esattamente questo.
+
+[01:38:37] Professore: Io qua dentro c'ho proprio l'attributo pubblica
+
+[01:38:44] Professore: Sì, ma è la situazione che c'è in questo momento alla lavagna.
+
+[01:38:48] Professore: Cioè il codice attuale sta marcando esattamente questo scenario.
+
+[01:38:51] Professore: Io di rental vado a dire switch dico di movie, file list lo fai restart e invece io vorrei capire se posso arrivare a una soluzione che è movie di calcoli da solo questo in base al tuo sottotitolo castato lì per farlo, questo strato.
+
+[01:39:08] SPEAKER_06: Curiosità.
+
+[01:39:11] SPEAKER_05: Ma disamount nello switch, quando proprio il primo... per esempio Movie regola far disammount più uguale 2.
+
+[01:39:21] SPEAKER_05: Disamount sarebbe il costo base che poi ci va...
+
+[01:39:27] SPEAKER_05: Perché più ugua le due?
+
+[01:39:29] SPEAKER_05: Cioè non si suppone che è zero all'inizio.
+
+[01:39:33] Professore: Perché probabilmente ho sbagliato a copiare, perché c'era uno zero all'inizio...
+
+[01:39:36] SPEAKER_05: Perché se disamount è il prezzo per tipologia... ...perché disamaut viene fatto a zero... Eh, se parte da zero io non posso ipoteticamente...
+
+[01:39:49] Professore: Non mi serve proprio.
+
+[01:39:51] SPEAKER_05: Eh, non mi serve, quindi io potrei dare a ogni tipo...
+
+[01:40:04] Professore: Questo non lo tengo come parametro, questo ce l'ho come variabile locale.
+
+[01:40:08] SPEAKER_05: Non possiamo quello che penso spostare, visto che abbiamo un prezzo per tipologia di film, spostiamo il prezzo di default di ogni tipologia all'interno di movie.
+
+[01:40:19] SPEAKER_05: Quindi ogni film ha il suo prezzo de base e poi dopo... Sì, ma c'è un problema di mapping.
+
+[01:40:27] Professore: Allora, se un film c'ha il prezo del noleggio, io non sto rappresentando un film.
+
+[01:40:34] Professore: Io sto rappresentando il filtro noleggiabile.
+
+[01:40:37] Professore: Allora, se accetto quest'ottica e questo non è la rappresentazione astratta del concetto di MUBI, ma è la presentazione astrata del MUBI con un nuoveggio, e d'altra parte questo è anche un po' implicito nel concetto del costo a 3 secondi, a questo punto potrei spostare intanto il costo marzialmente più tempo.
+
+[01:40:58] Professore: Però dipende che cosa voglio fare in una stazione.
+
+[01:41:01] Professore: Questo per me è un movie generico, che lo posso utilizzare anche per rappresentare il mio ragazzo di film, o è un Movie rentable e quindi ci devo mettere una logica interna?
+
+[01:41:14] Professore: Sta a me decidere.
+
+[01:41:16] SPEAKER_07: Un altro contatto, c'è qualcuno?
+
+[01:41:17] SPEAKER_07: In questo caso potremmo fare un movie separato.
+
+[01:41:21] SPEAKER_07: Il movie è davvero tanto di rente.
+
+[01:41:23] SPEAKER_07: Però se si tratta della rente, qui diventerà veramente difficile.
+
+[01:41:27] Professore: E' un compromesso in effettiva, perché fa il composto ad esempio per farci ragionare tanto sulle enne non simili a prima vita.
+
+[01:41:41] Professore: Posso fare l'interfaccia però qua per esempio c'è un title che è una stringa che c'erano tutti quanti sicuramente se c'ho i sottotitoli questo price fold scompare ma title mi resta
+
+[01:41:53] Professore: Quindi c'è assenso come classe astratta perché ho almeno un attributo concreto a svegliarmi.
+
+[01:42:01] SPEAKER_02: Intanto stavano parlando, diciamo lì, di delimini in cui sono liberati che sono attraverso… No no no no!
+
+[01:42:11] Professore: Sono tutti rettapol, sono andato a rappresentare un old style roccio di un altro film.
+
+[01:42:16] Professore: Quindi i film sono tutti rettapol.
+
+[01:42:18] Professore: E allora?
+
+[01:42:24] SPEAKER_02: Allora, mi carico anche questo su Flix e ci vediamo in versione 2.
+
+[01:42:31] SPEAKER_02: Ci vediamo giovedì
+
+[01:42:45] Professore: Allora, giovedì voglio fare due cose.
+
+[01:42:47] Professore: Uno, compriamo questo e due vorrei che un po' di volontari mi facciano vedere come hanno fatto le emissioni di genetrosi.
+
+[01:42:55] Professore: Ok?
+
+[01:42:55] Professore: Quindi continuiamo con questo.
+
+[01:42:57] Professore: Questo chiude la parte che andrà nella prima prova intercorso.
+
+[01:43:03] Professore: Questo ci sarà nella prima prima prova del corso.
+
+[01:43:06] Professore: Vi posso dare un piccolo frammento di codice e dire ci sveglia o che vedi sveglia?
+
+[01:43:11] Professore: Come appare il resto di questo profilo di codici?
+
+[01:43:13] Professore: Quindi la prima prova di intercorso che sarà o l'11 o il 12, il 12 o il 13, ancora non abbiamo fissato con l'uno l'altro giorno, arriverà a includere la parte di refactoring e si ferma il refactor.
+
+[01:43:29] Professore: Quindi quello che poi vedremo diciamo venerdì e inizio settimana prossima ci sarà.
+
+[01:43:35] SPEAKER_00: Grazie mille, capito l'anno.
+
+[01:43:37] SPEAKER_00: Nell'intercorso ci saranno...
+
+[01:43:41] SPEAKER_00: Second diagram, UML...
+
+[01:43:43] Professore: Tutta la parte di analisi dei requisiti e requirement engineering.
+
+[01:43:47] Professore: Il concetto di system design per la costruzione di architettura per le nostre architetti.
+
+[01:43:52] Professore: Costruzione per piovento.
+
+[01:43:56] Professore: C'è dismal refactoring in tutto.
+
+[01:43:59] Professore: Con esercizi con almeno una domanda di teoria su questi argomenti.
+
+[01:44:03] Professore: Esercizio tipo quelli che abbiamo già fatto lì dopo,
+
+[01:44:07] Professore: Seguers, class, vocup e cosa vi vede su Vpressed.
+
+[01:44:13] Professore: E un piccolo frammento di codice di cui vi chiederò se va bene o se vi sta qualcosa da modificare.
+
+[01:44:19] Professore: Molto più breve di questo che ci va sulla paginetta dove vi chiedo di fare... No, più in pochino si riesce a giustificare il perché.
+
+[01:44:27] Professore: E una domanda di domenica.
+
+[01:44:29] Professore: Questa sarà tipicamente la mia propria questione.
+
+[01:44:30] Professore: Ok?
+
+[01:44:33] Professore: Va bene!
+

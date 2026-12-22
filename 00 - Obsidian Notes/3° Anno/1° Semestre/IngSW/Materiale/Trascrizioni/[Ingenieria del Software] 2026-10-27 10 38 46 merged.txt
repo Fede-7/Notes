@@ -1,0 +1,1474 @@
+[00:03] Professore: In particolare stavamo vedendo in dettaglio discorsi di scalabilità e di disponibilità.
+
+[00:27] Professore: Il sistema funziona rispetto al totale, normalmente si misura in tanti nuove, ne abbiamo discusso l'altra volta, e avevamo detto che esistono vari modi per avere la probabilità.
+
+[00:42] Professore: Il principale è quello lì, di avere ridondanza, che è anche il titolo di Anzoni, che ha scritto un segnale particolarissimo aeronautico.
+
+[00:50] Professore: In generale la ridondenza, avevo detto, si deve avere con due meccanismi, un meccанismo di
+
+[00:59] Professore: Ho un approccio Active-Passive-Fileover in cui uno opera e l'altro o è spento oppure è acceso quando fa nulla, semplicemente fa un mirror delle operazioni del primario, oppure un altro scenario di active-active-fileover che da un lato mi permette di bilanciare scarico tra le due macchine che fanno sempre il proprio lavoro
+
+[01:22] Professore: Ma questo mi può rendere un pochettino più complicata la sincronizzazione delle operazioni che stanno facendo queste due macchine.
+
+[01:33] Professore: Avevamo parlato sul concetto di osservabilità, di heartbeat e quindi la possibilità che le macchine sapessero ognuna dell'auto nell'aerodinamico o meno per poter ripartire e quindi solo supportare lo scenario di auto a questo punto.
+
+[01:51] Professore: E poi abbiamo iniziato a parlare del grosso progetto di avere ridondanza e alta fidabilità relativamente ai dati.
+
+[01:58] Professore: E c'era una fattura che la trovo, il concetto di andare a fare un vertical scaling di database relazionale.
+
+[02:07] Professore: Che cos'è uno scaling verticale?
+
+[02:11] Professore: Scaling verticale.
+
+[02:14] SPEAKER_04: Andare ad aumentare...
+
+[02:18] Professore: Il database internazionale è ovviamente banale per fare uno scaling verticale, cioè un server più grosso, ma su database relazionate fare scaling orizzontale, che vuol dire orizzotale, aggiungere server in parallelo invece diventa molto complicato perché per le proprietà acide di un database interazionale andare a suddividere
+
+[02:48] Professore: Dati su più server diventa praticamente impossibile riuscire a continuare ad avere le proprietà ACID garantite.
+
+[02:59] Professore: Attenzione, abbiamo anche accennato più porte, ci sono maree di domini applicativi di cui le proprieté ACID non mi rapportano assolutamente niente.
+
+[03:09] Professore: Quindi posso avere delle situazioni dove queste proprietà sono cruciali, come il sistema bancario,
+
+[03:18] Professore: Ci sono altri scenari in cui invece questa situazione è del tutto inutile ed è solamente un'idea di giustificato.
+
+[03:31] Professore: Giusto per l'informazione, esistono comunque dei meccanismi di replica di database relazionale ma questi sono comunque uguali nelle significhe di verificazione.
+
+[03:42] Professore: Ad esempio, un approccio che si può fare è un approaccio master-slave dove io posso mettere tutte le macchine che iniziano insieme ad operare ma di queste una sola può gestire le scritture.
+
+[03:58] Professore: Vi ricordo che nei datamini relazionali uno dei problemi cruciali è l'aggiunta di nuove informazioni che abbiamo già parlato sulla rete ruota, ogni volta che devo fare un insert e devo controllare
+
+[04:09] Professore: Che poi la specifica chiave normale non c'è ancora, e se ne arrivasse una richiesta di drive su due macchine contemporaneamente o pseudo contemporaneamenti potrebbe diventare molto complicato garantire l'unicità di chiave che potrebbe assegnare la stessa chiave a due record, uno per mobile, uno in simulazione e soprattutto.
+
+[04:30] Professore: Come risolvo questo?
+
+[04:31] Professore: Posso risolvere dicendo che una sola macchina scrive e le altre sono dirittori.
+
+[04:38] Professore: In tal caso non ho il problema del conflitto sulla chiave primaria, ovviamente ho un problema che potrei avere mancata consistenza.
+
+[04:50] Professore: Io posso vedere che qua scritto, contemporaneamente leggo e quello che ho scritto qua non lo leggo qua sopra.
+
+[04:57] Professore: Però perlomeno in questo modo ho risolto il problema delle difficoltà che posso avere sulla scrittura e sull'univocità
+
+[05:13] Professore: In generale questo approccio va bene nel momento in cui io ho una situazione molto sbilanciata, in cui ho tante letture e poche scritture, e allora tutto sommato questo può essere un compromesso a ripetere, quindi la presa relazionale alla fine è quella che abbiamo sempre di comprensibile.
+
+[05:32] Professore: Cloud approach è quello che vi dicevo un attimo prima, due macchine che l'etona seguono una macchina.
+
+[05:38] Professore: In questo caso la gestione dell'allineamento tra le basi di dati può diventare un problema non facilmente gestibile per non dire pressoché insolvabile.
+
+[05:52] Professore: Cloud approach invece è quello delle federazioni di database o dello sharding di database.
+
+[05:57] Professore: Due approcci leggermente diversi che però sottintendono lo stesso concetto.
+
+[06:02] Professore: L'idea di fondo è che io, invece di avere database replicati su più macchine, prendo il mio database e lo divido a livello di tabelli o di dati su più Mac in modo da potenzialmente accelerare le operazioni.
+
+[06:23] Professore: Quindi un singolo, largo database può essere split, diviso su multiple databases, ognuna delle quali farà qualcosa nella base.
+
+[06:34] Professore: Qual è secondo te uno svantaggio grosso che viene in una situazione di questo tipo, in cui tabelle sono fisicamente risiedenti su macchine diverse?
+
+[06:49] SPEAKER_00: La tendenza adesso per dire che una macchina se si rompe o non è disponibile o per qualsiasi motivo non è raggiungibile o problemi di coerenza.
+
+[07:02] Professore: Ci stiamo girando intorno, perché secondo me una parola di quattro lettere è una linguistica che... Come inizia?
+
+[07:11] Professore: In inglese.
+
+[07:13] SPEAKER_04: No, no, no.
+
+[07:16] SPEAKER_04: Rejoin.
+
+[07:17] Professore: Rejoin.
+
+[07:18] Professore: E' un grigio, macchine separata.
+
+[07:21] Professore: Andà a fare un join.
+
+[07:23] Professore: È stato pubblicato e è ancora più nervoso.
+
+[07:26] Professore: Ci siamo già fatti un'idea che un join non è più che una ricerca...
+
+[07:31] Professore: di record all'interno di un'altra collezione dati, se questi stanno fisicamente anche su macchine diverse la latenza può diventare insormontabile quello problema e quindi posso provare una situazione in cui fare join può divintare molto e tanto complicato.
+
+[07:49] Professore: L'altro problema è che diventa ovviamente difficile quindi far rinforzare tutto ciò che è collegato alle join, il concetto di foreign key, e in generale diventa complicato
+
+[08:01] Professore: Anche garantire che, con tutto il carico pseudo bilanciato, se io ho la tabella dei prodotti, che sono milioni di prodotti e la tabela dei venditi che sono mille utenti, che io divido su due pagine, non serve a niente.
+
+[08:13] Professore: Non sto solamente complicando la vita in maniera più veloce.
+
+[08:17] Professore: L'altra alternativa è quella lì dello sharding.
+
+[08:21] Professore: Lo Sharding significa che io prendo una mega tabellona con tanti dati e la suddivido
+
+[08:28] Professore: In base a qualche criterio da un punto di vista di tuple, quindi le prime tuple che rispettano un certo criterio, per esempio da A ad M, le metto da una parte e queste altre su un'altra e così via.
+
+[08:42] Professore: Quindi il concetto di Sharding è il concerto di distribuzione di dati tra più database affinché ogni database gestisca solo un soluzione finale.
+
+[08:53] Professore: Dalla volta ovviamente anche se la UMS
+
+[08:57] Professore: Fascia Enterprise supportano in parte questa nota, comunque in auditezza sono tanti.
+
+[09:03] Professore: Questo per farci capire è Federation Shopping e la vera differenza che esiste tra le varie famiglie di database.
+
+[09:13] Professore: MySQL gira da solo, bello per fatti suoi, gratis, vado a prendere ora con il pago migliaia di euro a licenza però c'è un bel supporto
+
+[09:23] Professore: Comunque devo buttare in sangue la programmatura, ma comunque sono ben sottoposti a queste cose.
+
+[09:28] Professore: Quando parlo di database, di fashion enterprise, intendo dire che il BMS mi supporta parzialmente queste feature.
+
+[09:37] Professore: Anche in questo caso, lasciatevi i problemi di bilanciamento, i gioie, i cosiddetti altri progetti, e basti dati relazionali, proprio per il modello matematico fondazionale, non si prestano ad essere parallelizzati.
+
+[09:54] Professore: Magistrale, in primo semestre sarà pressoché dedicato a fare il corso di Ad-Rafid, Ad-Basis, modulo e materiale.
+
+[10:04] Professore: Si parlerà vicino al metodo di questo, come funziona l'UVMS internazionale e come possiamo cercare di accelerare.
+
+[10:12] Professore: Un terreno dell'alternativa universitaria, dove vi ho indicato la slide, è il concetto di denormalizzazione.
+
+[10:17] Professore: Che cos'è la normalizzazione di una base di navigazione?
+
+[10:27] Professore: Questo non lo ascoltiamo più.
+
+[10:32] Professore: Cos'è la normalizzazione di una base di dati relazionale?
+
+[10:37] SPEAKER_04: Prima forma normale, seconda forma normale...
+
+[10:46] Professore: La normalizzazione.
+
+[10:47] Professore: Voi avete fatto normalizzazioni?
+
+[10:50] Professore: Sì.
+
+[10:50] Professore: Prima non volevo.
+
+[10:53] Professore: Prma forma normale.
+
+[10:55] Professore: Seconda forma Normale.
+
+[10:56] Professore: Terza forma normale
+
+[11:00] Professore: Posso mettere all'interno di un attributo due valori?
+
+[11:07] Professore: Ecco, in lingua altra abbiamo fatto una riforma romana.
+
+[11:15] Professore: In generale, la normalizzazione delle basi di dati...
+
+[11:20] Professore: L'obiettivo cruciale è evitare la ridondanza.
+
+[11:25] Professore: Qual è ancora il concetto fondazionale della presa internazionale?
+
+[11:30] Professore: Quello delle relazioni e soprattutto il concetti di avere una botta scritta ogni dato.
+
+[11:37] Professore: Se io so che Sergio Di Martino ha fatto un esame di Ingegneria del software nel 2005, tenendo il corso nel 2005 e nel 2026
+
+[11:49] Professore: Io non voglio scrivere due volte Sergio Di Martino Ingegneria del software 2025, ma lo voglio escrivere una volta solo.
+
+[11:58] Professore: Perché?
+
+[12:00] SPEAKER_02: Se volessi cercare il professore Di Martina all'interno del database mi ritroverei 30 risultati di professori Di Martini e professori De Martino
+
+[12:19] SPEAKER_02: Sarebbe poi confusionario.
+
+[12:21] Professore: Non è che il database internazionale nasce per essere ordinato e legato in quei fiori vivi.
+
+[12:28] Professore: Nasce perché tutto quello che state dicendo, in realtà, intende un mega problema molto più forte.
+
+[12:37] SPEAKER_03: E' poi nettamente più scalabile se ho una sola volta...
+
+[12:42] SPEAKER_03: Cioè, se abbiamo più istanze dello stesso dato, no?
+
+[12:53] Professore: Se io ci ho scritto da una parte che l'utente 1, 2, 3 si chiama Pippo e Pippu punto dico nome e dall'altra parte ciò che ha proposto Ingegneria quindi Ingegnieria
+
+[13:14] Professore: Con chiave ABC e qua dentro c'è scritto ANZI.
+
+[13:20] Professore: Questa è una tabella, questa è un'altra tabella e poi c'ho una tabela NL di appoggio che dice 123 ABC 2026.
+
+[13:33] Professore: Quindi tabella A, tabella B, tabellla di appoggio di N in relazione tra i B con le forenchi
+
+[13:48] Professore: Questo è il set minimale di informazioni.
+
+[13:51] Professore: Se fico brutto nel mio corso di ingegneria, anche un anno dopo io devo scrivere uno o due tre a WC2027.
+
+[13:57] Professore: Devo provare un momento per avere una chiave qua dentro che può essere anche più ridotta, ma comunque è l'ultimo dei problemi.
+
+[14:07] Professore: Questo è un database normalizzato.
+
+[14:11] Professore: Ho l'indondanza di informazioni su database?
+
+[14:15] Professore: No.
+
+[14:16] Professore: Se queste tre insieme formano la chiave, questo è il set minimale di informazione per rappresentare...
+
+[14:25] Professore: Attenzione perché questa è una possibile alternativa.
+
+[14:29] Professore: Perché io potrei anche fare un'altra strategia e avere un database denormalizzato
+
+[14:39] Professore: In cui io dono fondamenti in questo casino.
+
+[14:45] Professore: E ho un unico mega tabellone, dove qua dico Ingegneria 2026.
+
+[14:51] Professore: Posso anche buttare su un certo di chiave.
+
+[14:57] Professore: E poi c'ho qui un po', un po'...
+
+[15:07] Professore: Allora, la risposta correttissima è dipende.
+
+[15:15] Professore: Questo è denormalizzato o ridondanza di informazione
+
+[15:37] Professore: Ha un vantaggio molto interessante.
+
+[15:39] Professore: Se io devo sapere i docenti che corso hanno venuto e in che anno, io qua non devo fare giorni.
+
+[15:46] Professore: L'operazione su questa tabella mi costa quanto la riduzione della tabella, perché ho di ende rispetto alle sue.
+
+[15:54] Professore: Anche il dataparto con i modelli di prima invece diventava imprevedibile.
+
+[16:00] Professore: Devo andare a prendere il prodotto cartesiano e faccio le cose.
+
+[16:02] Professore: Quindi ho un'enorme accelerazione di prestazioni.
+
+[16:08] Professore: Quindi questo mi vuole piacere.
+
+[16:10] Professore: Perdo il spazio?
+
+[16:11] Professore: Perdo lo spazzo va bene, ma ormai i terabyte che ti portano a presso, quindi se ci stanno dieci caratteri in più posso sopravvivere.
+
+[16:21] Professore: C'è un problema.
+
+[16:23] Professore: Ogni volta che devo fare una modifica al nome o al corso sono nelle strutture.
+
+[16:36] Professore: In realtà c'è un problema molto più drammatico.
+
+[16:41] SPEAKER_04: È proprio la modifica della tabella in sé.
+
+[16:45] SPEAKER_03: Se io voglio aggiungere una...
+
+[16:54] Professore: Il problema, ragazzi, è la coerenza.
+
+[16:57] Professore: Se faccio una modifica e non la faccio a tutte le nulle
+
+[17:03] Professore: Io mi trovo che magari una stessa informazione, una volta ha un nome e una volta non.
+
+[17:08] Professore: E quale è quello giusto?
+
+[17:11] Professore: Nel database relazionale, avendo l'informazione una volta, quella è la verità.
+
+[17:18] Professore: Se io qua ho un'informazioni ridondata n volte e non ho coerenza tra le cose, che succede?
+
+[17:26] Professore: Allora...
+
+[17:28] Professore: Il vero vantaggio fondazionale della propresa relazionale è che io non ho la rinnovanza dei dati.
+
+[17:37] Professore: E non avendo la rinnonanza, io non so il problema di poter avere mancanza di coerenza tra i dati Nel momento in cui io denormalizzo, io accetto di avere copie in qualche modo mutime dello stesso dato
+
+[17:57] Professore: Ma questo risponde al rischio di incoerenza.
+
+[18:01] Professore: Quindi in questo caso, una coerenza nell'industrializzazione potenziale può essere un bello casino.
+
+[18:11] Professore: C'è un altro aspetto interessante.
+
+[18:15] Professore: Immaginiamo che siamo stati molto bravi e non siamo coerenti.
+
+[18:18] Professore: Una domanda.
+
+[18:20] Professore: Ho il database denormalizzato, come in questo suo caso.
+
+[18:22] Professore: Se voglio fare una coerenza
+
+[18:27] Professore: I corsi che ha tenuto questo docente nei vari anni, abbiamo detto, è un'operazione standard.
+
+[18:35] Professore: Il problema però molto forte è che se io devo fare un'intervento di data che è leggermente diverso da quello che ci sta qua dentro, posso andare in bella difficoltà.
+
+[18:48] Professore: Perché poi andare a fare aggiornamenti o qualcosa di questo con altra roba, come il mare lupo,
+
+[18:57] Professore: L'alternativa finale che ho, che alla fine è una delle differenze che hanno tra le tappese e per SQL, è che in qualche modo io ho tutti i dati messi tutti quanti presente.
+
+[19:10] Professore: Che significa leggere un'unica mega immensa tabella e poi nella frattempo scrivere un codice con una Java o un linguaggio distributizzato.
+
+[19:26] Professore: Guardaci, sguardaci, non c'è una scoperta che è perfetta.
+
+[19:32] Professore: Basta!
+
+[19:32] Professore: Devo capire cosa fare.
+
+[19:35] Professore: Al giorno d'oggi ci sono molti studenti che si stanno un po' abbandonando i database internazionali.
+
+[19:43] Professore: Abbandonato quale?
+
+[19:45] Professore: I database interazionali...
+
+[19:47] Professore: Non relazionale ti stanno abbandorando?
+
+[19:50] Professore: Abbandono è un parolone, però ce n'è.
+
+[19:52] Professore: Si preferiscono...
+
+[19:54] Professore: Cosa preferiscono?
+
+[19:55] Professore: Un'unità nazionale.
+
+[19:58] Professore: Allora, io in questo momento so bene che c'è una... però con la mia percezione personale c'era un fiorire di varie soluzioni.
+
+[20:07] Professore: Quale sia questa nostra statistica che ricamano la diffusione, sicuramente c'é stato un momento in cui tutti hanno abbracciato il mondo nazionalle.
+
+[20:17] Professore: Adesso secondo me si sta trovando un po' di ruoli meri per tempo.
+
+[20:23] Professore: C'è stato un momento in cui non si vuole rafforzare se dobbiamo mettere una applicazione per definizione.
+
+[20:32] Professore: Sono personalmente testimone di vari progetti aziendali grossi falliti, quasi falliti per l'utilizzo di database non prelazionali perché alla fine richiedono una quantità di effort a livello di codice per portarne a scavare i dati o per avere coerenza con le date che un database reazionale può preparare.
+
+[20:52] Professore: Quindi, un database non relazionale...
+
+[20:55] Professore: Allora ragazzi, valutate le vostre competenze e prendetevi conto di quali sono i vostri punti di forza.
+
+[21:07] Professore: Un database non-relazionare in cui io semplicemente ho una meta infinita e mezza tabella immaginate in Excel++ in cui semplicmente ci dico tutto dentro, qualunque capra è in grado di usarlo.
+
+[21:23] Professore: Ma poi è un bel problema riuscire a recuperare i dati giusti, soprattutto a recuperarli in tempi utili che non ci vogliano settimane per avere l'informazione da una tabella.
+
+[21:34] Professore: Un database relazionale chiede il corso almeno di 9 cfv per cominciare a capirlo.
+
+[21:41] Professore: Quindi in questo momento è molto facile dire, no ma io uso il MySQL perché la conosco tutto il tempo e lo studia di sé.
+
+[21:48] Professore: Grazie perché non sa niente del database relazione.
+
+[21:52] Professore: Allora, la conoscenza che avete di basi di dati relazionali è estremamente valido all'interno del vostro pubblico e non esattamente nell'azienda.
+
+[22:03] Professore: Aziende che abbracciano strategie non SQL molto spesso stanno semplicemente nascondendo una mancanza di conoscenze del mondo relazionale e delle portate oggettuali, diciamo, del mondo nazionale, che però sono un enorme investimento perché io
+
+[22:20] Professore: Ho un po' di difficoltà nella maggiorizzazione, ma una volta che l'ho fatto poi posso scoprire i significati svantaggi dopo.
+
+[22:26] Professore: Tenete presente questo punto.
+
+[22:29] Professore: Va bene, ritorniamo al concetto di denormalizzazione.
+
+[22:31] Professore: Questa è la denormalizazione.
+
+[22:34] Professore: Improving performance, unexpensive driving performance e ovviamente della normalizzazione Comincio ad avere coperti tanti dati, nel caso più tabelle, questa può essere una tabella, magari posso fare una tabela, non lo so, dei...
+
+[22:50] Professore: Vendi, pagati, dice un uomo e poi il mio uomo è inese, ci trapagata?
+
+[22:54] Professore: E quindi capite che a questo punto potete avere N di queste mega tabellone ognuna delle quali ha tanti dati replicati.
+
+[23:04] Professore: E il problema fondamentale è chi in data consistent diventa replicato.
+
+[23:12] Professore: Facciamo stare, non su quel database, cosa fanno con quel database?
+
+[23:18] Professore: Dicono, ok io doffo direttamente un supporto a questo modo generale di lavorare.
+
+[23:25] Professore: Vi ho già accennato, database relazionali significa tutti i database che si appoggiano concettualmente al data model relazionale e utilizzano SQL come standard di interrogazione.
+
+[23:41] Professore: NoSQL è una famiglia enormemente ampia ed enormemente in evoluzione
+
+[23:48] Professore: Di database che hanno una cosa in comune di non usare i datamod razionali, ma sono tra di loro molto divergenti.
+
+[23:57] Professore: Ed esistono database non relazionali che hanno degli obiettivi e comportamenti diversi tra di noi.
+
+[24:04] Professore: In questo momento si sta parlando molto dei database vettoriali, che sono database che vanno a salvare le informazioni sotto forma di vettori
+
+[24:13] Professore: Che diventano eccezionali se dobbiamo andare a fare operazioni, per esempio, di intelligenza artificiale dove devo andare a confrontare o a ricercare vettori.
+
+[24:22] Professore: Io non cerco per singola chiave ma dopo un vettore tipo mi dai tra i milioni di vettorii che hai quello che è più simile a questo?
+
+[24:31] Professore: È una cosa molto carina ma molto piniccia.
+
+[24:35] Professore: Pensare di fare un sistema bancario o la gestione esami con un database vettoriale è un suicidio.
+
+[24:42] Professore: Quindi, ad oggi una delle scelte fondamentali dell'architetturale è capire quale soluzione prendere.
+
+[24:52] Professore: Nel momento in cui i database no sequel accettano di non avere più il data model relazionale sotto, in qualche modo stiamo dicendo che cedono le proprietà ASIC
+
+[25:09] Professore: E lo fanno molto spesso offrendo invece le qualità BASE, dove vanno la norma informatica, ci sono anche gli acronimi che possono dire BASICALLY AVAILABLE, cioè il sistema è sempre disponibile, SOFT STATE, lo stato del sistema può cambiare anche senza input, questo è una cosa abbastanza interessante, e soprattutto c'è la EVANGEL CONSISTENCY.
+
+[25:36] Professore: Ora che ne abbiamo già parlato, che significa eventual o eventual in inglese?
+
+[25:41] Professore: Non significa eventuale, ma eventual significa attendere, prima o poi succederà.
+
+[25:49] Professore: E questo è l'esempio che abbiamo intravisto l'altra volta, nel momento in cui ho un database con cinque nodi, su un nodo scrivo un valore, adesso io ho una consistenza, ho cinque modi in cui
+
+[26:04] Professore: In uno il valore di questa tupla è 2 e negli altri è 1.
+
+[26:11] Professore: Adesso ci vuole il tempo che questo database si sincronizza.
+
+[26:15] Professore: Quindi io ho consistency, ma eventually, prima o poi, e non bisogna dire niente, se io ho 1000 nomi sparsi in giro nel mondo, ci può anche volere un quantitativo di tempo...
+
+[26:32] Professore: Dancibile umanamente, affinché di tutto si assesti.
+
+[26:37] Professore: E nel frattempo, mentre tutti ci stanno assistendo, magari sono arrivati a me mila altre scritture sfruttate da belle e ci vediamo come un uomo a un proprio stato interno.
+
+[26:46] Professore: E con calma tutto si cerca poi di allineare, ma eventuali, prima o poi...
+
+[26:53] SPEAKER_03: Non so se è un esempio che hai visto, però ho visto che è interessante garantire una latenza decente in tutto il mondo.
+
+[27:02] Professore: Questo è un concetto di crescita di livello che per fare Netflix non è proprio questo qui.
+
+[27:11] Professore: Per ora ragioniamo a livello come un dato semplice e alfa-rometrico, ma il concetto in fondo che condividono tutti i database così vuole dire io ti garantisco la valabilità attraverso una ridondanza sui limiti
+
+[27:31] Professore: In ogni luogo ha un proprio stato interno.
+
+[27:36] Professore: Cioè, immaginate che io ho n database dello stesso concetto e una tutta database ha il proprio set di informazioni.
+
+[27:43] Professore: In alcuni domini sarebbero lì e immaginare se era da me.
+
+[27:46] Professore: Io faccio il noto degli esami fatti a Monte Sant'Angelo, c'è qui vicino a Monte San Angelo, quello del centro storico e quella stagionale.
+
+[27:54] Professore: Ognuno ha un set di esami registrati sul primo polvo sedere quando si allinea.
+
+[28:01] Professore: Allora, dipende dal contesto.
+
+[28:03] Professore: Se per esempio ogni nodo è un nodo di un servizio di software network, mi fa benissimo che questo ha rappresentato alcune informazioni che ho postato e poi con calma le dice tutti gli altri, gli altri utenti stanno arrivando qui qua e prima o poi si appara l'ultima.
+
+[28:22] Professore: Tanto nel mio feed, nel social network, ma quando mai riuscirò a capire se la notizia è arrivata prima o dopo,
+
+[28:31] Professore: Il concetto fondamentale è che i NoSQL Database sono uno strumento eccezionale, immensamente superiore ai NoSQL in alcuni domini e per conto di database relazionali sono immensamente superiori a NoSQL.
+
+[28:53] Professore: Per l'impostazione che abbiamo dato in Federico II alla magistrale il primo semestre di base di dati è come
+
+[29:01] Professore: Funziona un attraverso internazionale dentro e come ne miglioro le prestazioni.
+
+[29:06] Professore: E il secondo semestre c'è un altro esame obbligatorio, l'intero semestre se ci riferiamo a capire su come funzionano i nostri due termobases.
+
+[29:14] Professore: Per noi è fondamentale che uno studente magistrale abbia queste competenze.
+
+[29:19] Professore: Non mi ricordo di cui abbiamo già parlato, ci faremo probabilmente all'inizio novembre
+
+[29:25] Professore: Una bella chiacchierata di uscita, magistrale sì e magistrale no, come funziona il vero-uscita e come funzionava la base, lo facciamo ogni anno all'interno del corso Ingenieria del software.
+
+[29:36] Professore: Ha sempre un discreto interesse per gli studenti.
+
+[29:43] Professore: Esistono tanti tipi di nostri web databases, alcuni che per esempio utilizzano degli approcci chiave valore
+
+[29:49] Professore: Altri tipo mondo DB che utilizzano una metafora del documento come informazione fondamentale.
+
+[29:58] Professore: Un'altra cosa che stiamo ragionando comunque con un approccio tabellare, ma i database non si quellano.
+
+[30:06] Professore: Molti perdono il concetto di tabella.
+
+[30:09] Professore: Io posso dire un'altra
+
+[30:23] Professore: Linee diverse hanno informazioni diverse.
+
+[30:26] Professore: O ancora, linee diversi hanno un numero di campi diverso.
+
+[30:30] Professore: In un database NoSQL, tipo MongoDB, in ogni lingua io posso andare a salvare un file JSON, non so quanto sia chiaro, come immaginate, un file con informazioni, una sequenza di testo differente, ma proprio differente in termini di attributi.
+
+[30:48] Professore: Quindi più o meno, se lo guardo da lontano, tutte le duple possono avere dimensioni diverse.
+
+[30:57] Professore: Ogni riga ha un certo numero di attributi differenti, cioè è un contenitore di dati.
+
+[31:04] Professore: E poi sono fatti miei nel linguaggio di interrogazione, tipicamente nel linguaggi di programmazione, andare a recuperarmi l'altra parte dentro.
+
+[31:16] Professore: E anche, immagino che possiate cominciare a comprendere, anche fatto algoritmi e strutture dati, che se io ho un approccio di questo tipo non strutturabile alcun poco, io qualunque richiesta debba fare non è che posso fare molto altro che non leggermi seguenzialmente tutto.
+
+[31:33] Professore: E se questi sono gigabyte di dati ogni query mi richiede una lettura di gigabyte d'informazione.
+
+[31:38] Professore: Con una base di dato internazionale io posso utilizzare degli strumenti di accelerazione
+
+[31:43] Professore: Allora, se devo fare...
+
+[32:15] Professore: Se l'informazione è strutturata, vado su correlazione.
+
+[32:19] Professore: Se l´informazione non è strutturata, ho la singola informazione e di scartissimo valore, vago su correnazione.
+
+[32:29] Professore: Ve l´ho già detto in relazionale al problema dell'ascio, costa.
+
+[32:33] Professore: Ogni insedimento di una nuova riga mi costa il controllo che quella chiave non ci sia già.
+
+[32:39] Professore: Io non posso avere questo suggerimento.
+
+[32:41] Professore: Ogni post che vado a fare su un social network, non mi pare che sia una chiave, non c'è abbastanza conto.
+
+[32:47] Professore: Cioè sarebbe totalmente irrealistico.
+
+[32:50] Professore: Per un social-network devo avere un contenitore di emollenza e importazione, tale per riuscire a gestire questo.
+
+[32:59] Professore: Quindi, non voglio assolutamente dire che il relazionale è la soluzione a tutti i mali del mondo, perché ci stanno tantissimi casi dove il relazione non funziona, ma
+
+[33:11] Professore: Oppure, un esempio che già vi ho fatto, devo alocare le costruzioni della corsetta mattina o devo alocare le posizioni di un veicolo.
+
+[33:19] Professore: Ma come mi importa se perdo un punto?
+
+[33:20] Professore: Allora non mi importa proprio di avere dati con l'info asciutto.
+
+[33:27] Professore: Ok?
+
+[33:28] Professore: Allore io salvo alcun coso e appendo la riga e si sveglia.
+
+[33:34] Professore: Quindi c'è da raggiungere su questo approccio.
+
+[33:36] Professore: L'altra cosa
+
+[33:37] Professore: Queste soluzioni vettoriali, i database vettoriali, permettono di fare il redditual di vettori così insimilati con degli approcci in qualche modo di distanza tra i vettoni.
+
+[33:56] Professore: La metafisica è stata fatta per la geometria, un minimo simile a distanza fra i vetti.
+
+[34:03] Professore: Se un vettore con 100 dimensioni
+
+[34:07] Professore: Il database relazionale fa una ricerca per spazio, quello che è più vicino a quello che sto cercando.
+
+[34:22] Professore: Quindi ci sono tanti ambiti in cui il database relazione non funziona.
+
+[34:27] Professore: Il punto focale è che anche il bravo ingegnere del software sceglie consapevole di quello che sta facendo.
+
+[34:36] Professore: Ho questo problema, questo è il valore del dato, questa è B e la necessità di avere acidi.
+
+[34:41] Professore: Sì o no?
+
+[34:42] Professore: Allora faccio questa scelta.
+
+[34:43] Professore: Non è che prendo Relazionale o MongoDB per focaccia.
+
+[34:48] Professore: Ingegneria del software e programmazione distribuite.
+
+[34:51] Professore: La data per systems in modo oculare.
+
+[34:55] Professore: E attenzione, era all'inizio della slide, la scelte del data model è la sceltta più impattante che c'è sul sistema.
+
+[35:05] Professore: Togliere un mondo di P per mettere un relazionale, togliere un relazionale per mettire un mondo in P è imbattante, tanto.
+
+[35:14] Professore: Per quanto sia provare a fare DAO come chiedevi, ma la quantità di codice da modificare è tanta.
+
+[35:20] Professore: Ha senso usare più tipi in uno stesso software?
+
+[35:23] Professore: Assolutamente.
+
+[35:24] Professore: Ci sono anche il concetto di avere, lo vedremo proprio tra molti, più modi differenti di salvare i dati in base alla tecnologia dei dati assolutamente eccellenti.
+
+[35:34] Professore: E lo vedremo tra un attimo quando parliamo dei microsedizi, come ognuno può salvare in modo diverso.
+
+[35:43] Professore: Se devo fare l'eletto degli utenti, quindi tutta la tabella degli utente, che è una tabella?
+
+[35:48] Professore: Cioè, come la fanno?
+
+[35:50] Professore: I posta, butto la connessa che sono generata, vabbè.
+
+[35:53] Professore: Ok.
+
+[35:54] Professore: Altro problema cruciale è l'elettricità del software.
+
+[35:55] Professore: Quindi,
+
+[36:03] Professore: Punto sulla parte di dati, a capo parleremo di un altro argomento cruciale nella definizione delle aziende.
+
+[36:11] Professore: La scelta di avere un'architettura singola o asingola.
+
+[36:17] Professore: Allora immaginiamo, partiamo da un esempio così che avremo problemi.
+
+[36:23] Professore: Sto facendo Instagram ma in una Instagram.
+
+[36:25] Professore: Allore posto un video
+
+[36:33] Professore: Che succede?
+
+[36:35] Professore: Secondo voi che succede come operazioni di processing nel momento in cui ho posto un video sui social network?
+
+[36:47] SPEAKER_04: Devo condottire il video in un formato streaming.
+
+[36:53] Professore: Ok.
+
+[36:56] Professore: Vabbè, nessuno di noi lo sa che cosa succede dentro lo social network, però da informatici proviamo a ragionare come lo faremo.
+
+[37:04] Professore: Una prima cosa è che il video deve essere in formato streammabile.
+
+[37:09] Professore: Potrei anche ragionere, sto dicendo io una cosa, che dato un video me ne salvo varie versioni.
+
+[37:17] Professore: Se sto da un cellulare me ne piglio una bassa risoluzione e un'altra risolzione.
+
+[37:23] Professore: Diversi codec.
+
+[37:24] Professore: Che fai per Android con i codici?
+
+[37:28] Professore: Qualc'altra idea di processing che si fa, no?
+
+[37:33] SPEAKER_03: Ovviamente devo...
+
+[37:35] SPEAKER_03: Cioè, dei tag.
+
+[37:37] Professore: Eh, questa qua può essere interessante, un concetto di tagging.
+
+[37:40] Professore: Magari un tagging automatico, magari io processo il video con un meccanismo, con una soluzione di AI per dire ma che ci sta in tasca video?
+
+[37:47] Professore: Persone?
+
+[37:48] Professore: Sì?
+
+[37:50] Professore: Grande fratello.
+
+[37:51] Professore: Oggetti?
+
+[37:52] Professore: Cosa?
+
+[37:53] Professore: Posso provare a interpretare tutte queste cose.
+
+[37:56] Professore: E quanto ci mette?
+
+[37:59] Professore: Ci mette parecchio tempo.
+
+[38:01] Professore: E questa cosa può diventare un po' complicata, perché... Questa roba richiede 30 secondi.
+
+[38:14] Professore: Io che faccio?
+
+[38:14] Professore: Lascio il cellulare dell'utente bloccato per 30 secondini finché l'invocazione del metodo save video Instagram.
+
+[38:24] Professore: No, ma dovrebbe essere, volete vedere un video?
+
+[38:26] Professore: Sì.
+
+[38:26] Professore: Diciamo di caricare un video in 4K che è grande e ci vuole mezz'ora.
+
+[38:29] Professore: Eh, però... Comunque... Io qua sto parlando di uno che segue!
+
+[38:31] SPEAKER_04: Cioè, io sto carichando il video...
+
+[38:52] Professore: Per capirci meglio, dato che abbiamo un formalismo che tutti quanti padroneggiamo molto bene, io faccio un sequence diagram di questo.
+
+[39:04] Professore: Upload video al diciamo server.
+
+[39:11] Professore: Il server all'interno, ma la parte più fine, per esempio è il SEO multiple format
+
+[39:31] Professore: Allora, qual è il punto di fondo?
+
+[39:32] Professore: Il punto di fundo è asincronismo.
+
+[39:58] Professore: Attenzione che immagino voi finora abbiate lavorato esclusivamente con programmazione sincrona.
+
+[40:06] Professore: Abbiamo introdotto, non introdotta, ma introdottata in due soluzioni.
+
+[40:11] Professore: Fino a ora abbiamo programmato solo simbolo.
+
+[40:16] Professore: Voi avete una riga di codice, questa è la rotazione del metodo, la riga successiva va in esecuzione esclusivamente quando il metodo ha finito di volontà.
+
+[40:26] Professore: Se questo metodo che sto richiamando richiama altri mille metodi, io devo aspettare in tutta la catena e posso riprendere solo quanto voglio.
+
+[40:36] Professore: Questo modo di lavorare è facile, è intuitivo,
+
+[40:42] Professore: Ma non lo posso applicare in contesti grossi.
+
+[40:47] Professore: C'è un altro problema, che questo lo sta facendo l'utente ma magari questo lo possono fare mille utenti in contemporanea e io magari posso trovarmi anche un'altra cosa, io posso anche trovarvi che ci sono dei picchi calcol completamente differenti della giornata, io
+
+[41:08] Professore: Tutti quanti stanno a pranzo e bevono un po' di cappelli perché si stanno mangiando e quindi danno 50.000 video contemporaneamente, poi c'è la notte dove non succede niente.
+
+[41:17] Professore: Allora io potrei anche ragionare su uno schermo intelligente per non andare a pagare tante risorse cloud che faccio con dynamic provisioning, come stiamo raccontando, dove questa parte qui che magari richiede minuti e minuti di comunicazione me la spalmano per la partenza.
+
+[41:36] Professore: Il concetto in generale è che io qua devo dargli un feedback in tempo ragionevole e questo feedback non necessariamente è collegato a quello che faccio.
+
+[41:42] SPEAKER_03: Allora, all'interno della mia architettura software
+
+[42:05] Professore: Devo andare a trovare un meccanismo che mi permetta di spezzare, in qualche modo, la computazione.
+
+[42:14] Professore: Cioè di aumentare un asincronismo.
+
+[42:23] Professore: Attenzione, questo è diverso, questo é streaming, questo č il formato del file.
+
+[42:27] Professore: Io qua sto dicendo che ho n metodi da chiamare e qua sto mettendo un liste di programmazione o una sequenza di n metri
+
+[42:35] Professore: La cui brava conti di valutazione è che non ho capiglioni e non posso dire che l'invocante, il collage sta appeso aspettando che questa cosa finisca.
+
+[42:51] Professore: Io lancio la richiesta da un cliente, l'oggetto Diana Jones
+
+[42:59] Professore: E il codec in qualche modo che mi rimanda un pezzettino alla volta compatibilmente con quello che sto facendo.
+
+[43:05] Professore: Io qua invece sto dicendo ho bisogno di computare tante cose contemporaneamente e tipo salvo il database, processo questa cosa, controllo del dato incorretto e così via.
+
+[43:18] Professore: Tante cose magari slegate dalla parte multimediale.
+
+[43:22] Professore: Qua sto facendolo sempre multimediali ma ha ragione in questo senso.
+
+[43:25] Professore: Computazioni devo fare un molino.
+
+[43:27] Professore: Io nel monifico devo controllare che il software funziona o non funziona, così via.
+
+[43:33] Professore: Tanto controllo contemporaneamente, ma qua io gli devo dare una risposta quanto prima.
+
+[43:41] Professore: Questa esigenza è un'esigenza molto forte all'interno dell'architettura del software moderno, soprattutto nello scenario
+
+[43:50] Professore: Io ho un numero arbitrario di file che mi possono fare delle richieste computazionali con un carico imprevisibile e non li posso lasciare là a peso.
+
+[44:04] Professore: Qual è la soluzione?
+
+[44:06] Professore: La soluzioni è l'assincronismo, in particolare questa soluzio è che io non posso lasciarli a peso ma devo spezzare queste cose, quindi io non voglio questa unnecessary latency
+
+[44:21] Professore: Questa parolina adesso io me la racconto, ma non mi aspetto che la implementiate.
+
+[44:36] Professore: Se la riuscite a implementare all'interno del progetto vi fate una bellissima esperienza di programmazione, ma vado ad introdurre un concetto di complessità per niente banale.
+
+[44:48] Professore: Se ci riuscite bene, ma se non ci ruscite, tranquillamente la soluzione che andate a realizzare arriva, se fate bene, alla massima valutazione possibile.
+
+[44:58] Professore: Quindi stiamo parlando di qualcosa di un di più che però voglio che almeno concettualmente e teoricamente vi sia capito.
+
+[45:06] Professore: Allora, in tutti i scenari su cui posso avere delle catene di computazioni troppo lunghe e rumori altamente stretti
+
+[45:19] Professore: Ci metto in mezzo un separatore, la cosa più facile da dire è un buffer che in qualche modo utilizzando un approccio produttore-consumatore mi sgancia quello che sta succedendo.
+
+[45:37] Professore: L'idea di fondo è questa.
+
+[45:41] Professore: Io ho N consumatori del dato
+
+[45:47] Professore: Il mio video da processare dovrebbe essere salvato in uniformato, processato dalle IAE e quello che voglio.
+
+[45:53] Professore: E contemporaneamente ho un numero variabile di produttori di richieste.
+
+[46:03] Professore: Tutte le richiesti vengono mandate in dei buffer, in dei QB.
+
+[46:09] Professore: Vado alla richiesta e immediatamente questo gruppo dice va a mettere a posto la presa in carica, vai avanti.
+
+[46:16] Professore: E quindi questo è sganciato e può passare a fare la costruzione.
+
+[46:20] Professore: Immediatamente, nel momento in cui la richiesta è stata presa in carica sul server, io ho una risposta di plastogestione.
+
+[46:30] Professore: Adesso, la richiesa del producer viene accolata da questa parte e viene estratta in base a quello che mi serve.
+
+[46:40] Professore: E quindi ho che la mia...
+
+[46:45] Professore: A pronto video si trasforma in un messaggio che vi mando in una coda, in più code, io non so bene, è un'ecotipo, non è anche questo, su un server, immaginiamo prima che ci sia una sua, e i vari consumer rimangono a prendere la coda e a processarla.
+
+[47:05] Professore: In questo modo, completamente slegato, ci produce il dato dal tempo che ci vuole realmente a processare.
+
+[47:14] Professore: Attenzione, un consumer per esempio potrebbe essere salvato dall'intero database.
+
+[47:19] Professore: Un altro potrebbe fare tutti i controlli che vuole.
+
+[47:23] Professore: Insomma, il concetto è, io ho informazioni, mi collego a un server, gli mando il mio pacchetto, la mia informazione, il server risponde, ok, ti apposto, me lo vedo io, l'ho presa in carico e poi il server internamente gestisce questo meccanismo.
+
+[47:44] Professore: Questo meccanismo prende il nome di code di messaggio e, forse avete visto qualcosa in un sistema operativo di code dei messaggi, è una parolina che mi muova, SGQ.
+
+[47:56] Professore: E il software che gestisce questa cosa, ragazzi, la buona notizia, è che viene gestita abbastanza automaticamente.
+
+[48:08] Professore: Cioè quindi non è che potete farvi voi una struttura dal Vodafone o da qualunque altra cosa.
+
+[48:12] Professore: Ma esistono dei software che offrono delle API, intenzionalmente le metti in coda e le elimina dalla coda, che permettono di attuare il messaggio e consumarlo.
+
+[48:26] Professore: Questi software prendono di message broker.
+
+[48:32] SPEAKER_00: Ma la coda è fuori dal dispositivo o è nel dispositivo?
+
+[48:36] SPEAKER_00: È sul server.
+
+[48:37] SPEAKER_00: Questo è il server, quindi...
+
+[48:42] Professore: Chiamano un servizio verso il server.
+
+[48:46] Professore: Se attraverso le REST API lo scrivete la settimana prossima, a che prospiro è?
+
+[48:52] Professore: Quindi io chiedo una cosa al server per mandare gli dati.
+
+[48:57] Professore: La mia richiesta arriva sul server e la prima cosa che fa è uscire in una coda di richieste.
+
+[49:05] Professore: Io ricevo la risposta, ok l'ho presa in carico e quindi ho costruito, sono sganciato
+
+[49:11] Professore: Il mio metodo, l'amministrazione di metodo riceve subito una risposta.
+
+[49:15] Professore: L'ho presa in carico e posso schiattare una nota su un intervento.
+
+[49:18] Professore: Più o meno come questo cellulite ci serve e ci mettono ok o un errore 400 o quello che sia, errore 440, erroro 500, quando sono a carico, non mi ricordo.
+
+[49:30] Professore: Non lo riesco a gestire, gli do subito la risposto, ma comunque mi sgancio.
+
+[49:34] Professore: E adesso il mio messaggio è stato accodato insieme a tutti gli altri titoli attivati.
+
+[49:40] Professore: E sarà processato, cosa interessante, secondo una politica.
+
+[49:46] SPEAKER_00: E non ha senso farlo anche in locale?
+
+[49:50] SPEAKER_00: Cioè avere un doppio meccanismo sia una queue locale che comunica poi con la queue sul server?
+
+[49:55] Professore: Allora, è quello che fanno a stragrande maggioranza dei nostri cellulari.
+
+[50:00] Professore: Se io ho Instagram su un mio cellulare, Instagram ha in qualche modo un meccano locale
+
+[50:09] Professore: E' un caso molto particolare.
+
+[50:10] Professore: La stragrande maggioranza...
+
+[50:40] Professore: Qui la coda possiamo dire una sola cosa, sono offline e non riesco a fare niente.
+
+[50:46] Professore: E quindi accorgo dove lo sto facendo e anche comprendo qualcosa del genere appena ricordo che sono online mandandolo.
+
+[50:55] Professore: Però è un caso particolare.
+
+[50:57] Professore: Nella stragrande maggioranza dei casi il concetto è questo.
+
+[51:00] Professore: Io mi collego dando un pacchetto informativo dicendo fai qualche cosa che non lo sai più.
+
+[51:07] Professore: Questo si accuoda e poi ci sei.
+
+[51:10] Professore: Ok?
+
+[51:10] Professore: Adesso, su questo concetto esistono tante, tante linee di miglioramento.
+
+[51:19] Professore: Allora, software più comuni, RabbitMQ e RabbitMessageCube è il più popular source programma di questo tipo.
+
+[51:33] Professore: Installare queste cose in generale è abbastanza un bagno di sangue, però RabbitMUQ è quello che è salutare per lo sangue.
+
+[51:41] Professore: Esiste in AWS, OpenAzure, un servizio di message brokering offerto da Amica, Microsoft e Cloud.
+
+[51:50] Professore: Grazie a me tutti voi lo potete installare anche sul vostro portatile locale per simulare tutto questo.
+
+[51:58] Professore: I message broker sono oggetti decisamente inutili di dialogo.
+
+[52:06] Professore: Cosa fanno i message broker?
+
+[52:08] Professore: Il problema è che
+
+[52:11] Professore: includono un bel po' di logica.
+
+[52:14] Professore: Cioè, io ho questo concetto produttore-consumatore ma dato un pacchetto che mi arriva a chi lo devo occupare?
+
+[52:22] Professore: Chi è il consumatore per questo pacchettino?
+
+[52:24] Professore: Nel momento in cui arriva il messaggio upload video che va a finire in una coda di messaggi poi chi è che lo dovete scodare?
+
+[52:39] Professore: Allora, quello che devo definire vengono chiamati dei meccanismi di routing.
+
+[52:45] Professore: A dire, dato questo pacchetto di questa richiesta e di questo tipo, i consumatori sono A, B o C.
+
+[52:52] Professore: Nella richiesta di tipo 2, i consomatori sono C, D e E.
+
+[52:57] Professore: Ad esempio, da un paccheto vi posso dire salvano prima o seconda la pesca, poi contemporaneamente fanno un processing collegato.
+
+[53:06] Professore: Poi, tramite un controllo di qualunque altro tipo, quindi dato un tipo di richiesta che sta facendo il mio client, io devo definire le rotte, i percorsi verso i vari consumatori di quel specifico messaggio.
+
+[53:25] Professore: E quindi, per esempio, smistare, quindi dire, ah, questo messaggio che mi sta arrivando è di questo tipo, ok, allora lo faccio a qualcuno.
+
+[53:33] Professore: Attenzione che possono essere anche delle cose
+
+[53:36] Professore: L'utente Amazon Prime fa priorità rispetto all'utene normale lo processo prima.
+
+[53:42] Professore: Quello su Instagram che ha la spuntina, la stellina blu, lo processo primo.
+
+[53:47] Professore: Quindi posso definire quello che voglio qua.
+
+[53:49] Professore: Adesso entriamo nei classici meccanismi che unisco da sistemi operativi e algoritmi di strutture dati in cui definisco delle polisi di vario tipo per gestirli.
+
+[54:04] SPEAKER_02: Quindi il concetto che devo aiutare è semplicemente che esistono questi messaggi,
+
+[54:33] Professore: Il Simple Queue Service è il meccanismo di accodamento che ingiustisce, quindi consente l'impianto di realizzare e ricevere un numero di messaggi per una componente di software senza perdere di realtà.
+
+[55:03] Professore: Ad esempio, una cosa interessante che fanno molte message queue è che io sono e il client ognuno dei quali invia verso il mio server dei pacchetti delle richieste.
+
+[55:32] Professore: E nel server abbiamo detto che la prima cosa che ci sarà è questa sorta di mega-tubo dove io accodo tutti i miei messaggi per gestirli.
+
+[55:42] Professore: Molte message che ho, per esempio, la prima che fanno è come ricevono il messaggio se lo salvano.
+
+[55:50] Professore: Che succede se toglievo la corrente?
+
+[55:53] Professore: Questo io lo deposito a posto con un peso in carico proprio perché ho la corrent e ho perso il messaggio.
+
+[55:57] Professore: No.
+
+[55:57] Professore: Allora molti message quello che fai è lo salvo.
+
+[56:02] Professore: Posso vedere che cosa succede e poi a questo punto smisto, in base alle policy, alle qualità che ho definito, verso gli enti consumatori, che erano agenti del processo di attenzione, che possono essere anche, che questo messaggio va prima qua, poi ritorna in coda e va qua, e così via.
+
+[56:22] Professore: Quindi posso avere un meccanismo vario, la policy probabilmente mia per implementare i lavori che sono utilizzati.
+
+[56:32] Professore: Questo è un programma, questo qui arriva e viene messo nella memoria del server, per questo lo salvo, ma tutto questo sta girando almeno le message giù all'interno dello server.
+
+[56:56] Professore: Qualcuno di questi possono essere componenti che ancora stanno sullo server o stanno distribuiti in giro per cloud
+
+[57:02] Professore: Ok?
+
+[57:02] Professore: Ma il concetto di fondo è come arrivo alla richiesta, io la prendo in carico e faccio i miei diari per le mi chiamate da remoto, ma appena arrivo a una richiesta la prima cosa che faccio è che la metto in coda, la salvo subito di una qualche forza di resistenza e poi questa cosa comincia a passare dentro la butta e si vede com'è qua l'importanza della richiesta.
+
+[57:26] Professore: No, spero che sia chiaro.
+
+[57:30] Professore: E se la mia architettura software deve avere questo approccio, è una cosa che io voglio definire a giorno zero.
+
+[57:36] Professore: Perché definire un'architetture normale, sincrona come abbiamo fatto finora il nostro progetto di object verification e poi dire, ah no, qua ci sto combattendo troppo tempo, devo individuare una messaggigliù.
+
+[57:49] Professore: Perciò prima applicare tutte le cose che non c'è.
+
+[57:51] Professore: No, per finire ad acquistare i memory
+
+[57:59] Professore: E' in memory, quindi se spengo il server è in memory per su tutto.
+
+[58:03] Professore: Questo è proprio per essere semplice.
+
+[58:07] Professore: Il database in memory mi va benissimo per processare, per fare querying con i tempi di latenza della RAM invece che del disco.
+
+[58:15] Professore: Compatibilmente con la dimensione della RAM, quindi mi permette di processare e filtrare molto rapidamente ma non mi offre la persistenza.
+
+[58:22] Professore: Quindi l'in memory del database era ok.
+
+[58:27] Professore: Ok?
+
+[58:31] Professore: Cosa molto interessante, questo concetto fa benissimo abbraccetto con coesione e accoppiamento perché a questo punto io vi ho annunciato tutto.
+
+[58:45] Professore: Ognuno semplicemente legge e scrive su un passo condiviso ignorando gli altri.
+
+[58:54] Professore: L'unico che ha una visione di tutti i collegamenti che ci sono
+
+[58:59] Professore: E il meccanismo di routine che si fa qua dentro.
+
+[59:02] Professore: Questo pacchetto deve andare a questo, questo a quest'altro e così via.
+
+[59:06] Professore: Quindi, disaccoglie micro servizi e lavora l'applicazione in maniera basata su eventi.
+
+[59:12] Professore: A questo punto, altra cosa interessante, questo li mette qua dentro quando si generano dentro cose semplici.
+
+[59:25] Professore: Clienti, ci sono cose di per l'unico, lo vedete subito.
+
+[59:31] Professore: In generale, single point service è abbastanza interessante.
+
+[59:43] Professore: Funzionalità ok.
+
+[59:44] Professore: Quest'è Fort Ordering, un po' di FIFO.
+
+[59:59] Professore: La dimensione del piloto può cambiare, se ho bisogno di accodare cose grosse devo cambiare l'ottimismo.
+
+[01:00:08] Professore: Retain messaggi in Youtube for up to 14 days.
+
+[01:00:13] Professore: Tanto tempo, questa roba...
+
+[01:00:18] Professore: Va bene, allora...
+
+[01:00:27] Professore: Comunque vari message broker variano per il fatto se, come e quando salvano i messaggi, come i messaggi sono consumati, come gli test routing.
+
+[01:00:45] Professore: Qui ci saranno l'esempio del social media che ho parlato prima, quindi come io subito faccio una request e subito ottengo la response
+
+[01:00:56] Professore: L'applicazione, la prima cosa che fa è mandare il messaggio all'interno della message queue e a questo punto poi sarà gestito.
+
+[01:01:11] Professore: Il software ad hoc più famoso come message queue è Apache Kafka.
+
+[01:01:18] Professore: Installare Apache Kafka penso che da solo vi possa garantire
+
+[01:01:27] Professore: Una laurea in informatica e un immenso progetto che è Distributed Event Streaming Platform.
+
+[01:01:39] Professore: Ad oggi comunque la soluzione, non so, ha 27 banchi subiettili e praticamente tutte le manifestazioni sono facenti.
+
+[01:01:50] Professore: No, no, no.
+
+[01:01:51] Professore: La base di pratica è uno degli strumenti
+
+[01:01:54] Professore: Base e base di informatica a alto livello con aziende grosse, perché è la soluzione più grossa esistente per chi vuole farsi messi giù in casa, quindi non manager dal provider cloud ma che mi ha già scritto.
+
+[01:02:10] Professore: Facciamo 5 minuti di pausa e riprendiamo con i nuovi servizi.
+
+[01:02:32] Professore: Ok?
+
+[01:02:33] Professore: Questo è il funzionamento della virtualizzazione.
+
+[01:02:44] Professore: Adesso che ho detto questo è una bellissima figata, mi permette di fare tante cose belle tra cui vi svincola dall'hardware
+
+[01:02:52] Professore: E seguo l'hardware regolato dall'advisor, lo seguo stessa, a questo punto l' hardware che si può usare in un universo è questo qui.
+
+[01:03:05] Professore: Io posso avere sempre questa confinanzia e ho un advisor che mi simula un certo tipo di hardware, mi collego il test col premoto che sta regolando, chiedendo al sistema operativo c'è il prestato quello che voglio fare.
+
+[01:03:20] Professore: In più abbiamo anche detto, questa è una cosa bellissima perché mi ha vinto Dynamic Provisioning.
+
+[01:03:27] Professore: Che vuol dire Dynamic Provisoning?
+
+[01:03:31] SPEAKER_03: Allocate risorse in base alla richiesta.
+
+[01:03:34] Professore: Che le risorse che mi vengono allocate variano in base alle richieste.
+
+[01:03:38] Professore: Se io ho un certo quantitativo di richiesti che questa macchina non riesce più a gestire, posso invidere una nuova macchia che mi dà questo servizio.
+
+[01:03:51] Professore: Ok, questo è il vostro caso che va in delle onde allargando e riducendo le onde.
+
+[01:03:58] Professore: Però voglio capire un attimino con voi una cosa.
+
+[01:04:03] Professore: Ma qual'è il tempo di start up di una macchina nuova in un finale di denaro in cui lo dicevi?
+
+[01:04:12] SPEAKER_02: Qual'è l'tempo di avvio?
+
+[01:04:14] Professore: Cioè, se io mi rendo conto che sto arrivando ad un momento critico in cui le rivieste stanno arrivando a saturare la mia capacità effettiva di servere il tuo strumento, dico, devo farne una più grande.
+
+[01:04:25] Professore: E guarda, tu hai detto che è andato neanche qualche minuto.
+
+[01:04:29] Professore: Ci vuole qualche minuta.
+
+[01:04:31] Professore: Perché?
+
+[01:04:32] Professore: All'ultima che devo copiare, supponendo che ogni immagine sia fungata su un meccanismo di resistenza, c'è...
+
+[01:04:44] Professore: Ma per farlo partire che cosa deve succedere?
+
+[01:04:47] SPEAKER_04: Una richiesta all'altre e cosa deve partire?
+
+[01:04:55] Professore: Cioè una catena.
+
+[01:04:55] Professore: Deve partire tutto quello che gli permette di avere questa faccenda, che è storto a morto, stringendo, stringendosi, mi viene da dire il sistema operativo.
+
+[01:05:05] Professore: Cioè ogni volta che voglio avere una nuova risorsa io devo aspettare il tempo che impatta il sistema
+
+[01:05:14] Professore: In sistema operativo server, qua possiamo parlare di minuti.
+
+[01:05:18] Professore: Quindi posso avere i scenari di carico che sta accadendo o anche i sceneri di affidabilità, se ho prodotto un server e ne devo fare 3-1 di backup, posso avere minuti!
+
+[01:05:30] Professore: E perché non minuti?
+
+[01:05:32] Professore: Perché io ho il tempo di attesa che fa quel sistema operatico e tutto ciò che gli servizi mi serve a far funzionare la mia applicazione.
+
+[01:05:42] Professore: Ok?
+
+[01:05:45] Professore: Ma mi serve veramente?
+
+[01:05:51] Professore: Cioè, riformo un ruolo per l'uomo.
+
+[01:05:54] Professore: Mi serve avere un sistema operativo però con il macchino?
+
+[01:05:57] Professore: No.
+
+[01:05:57] SPEAKER_04: Possiamo usare nemmeno il cronato e prenderlo dalla memoria che c'è in testa.
+
+[01:06:03] SPEAKER_04: Inizialmente no.
+
+[01:06:04] SPEAKER_02: Perché va a segnere uno crono.
+
+[01:06:06] SPEAKER_02: Contra il crona, no?
+
+[01:06:07] SPEAKER_02: Si tiene che non fa così, si tiene che ne passerebbe solo uno che funzioni per tutte le...
+
+[01:06:12] Professore: Però potrei anche ragionare su avere un sistema operativo e questa divisione non farla a livello di altri, ma farla parecchio più solo.
+
+[01:06:29] Professore: Ovviamente, tanto per cambiare il nostro corso, questa soluzione dipende più grande quanto una casa.
+
+[01:06:39] Professore: Ma io quello che potrei fare è
+
+[01:06:41] Professore: Io potrei avere una seconda strategia, dove io ho un hardware, sull'hardware io ci metto un sistema operativo e sopra questo io ci vedo con puntini interrogativi che mi dà N ambienti di esecuzione totalmente isolati.
+
+[01:07:08] Professore: Adesso, se questa cosa funzionasse, la mia immagine che io vado a distribuire non è tutto lo stack di 10 giga di Windows Server più la mia applicazione, ma sono tutte le mie applicazioni.
+
+[01:07:28] Professore: Ma questo però ha una serie di problemi da capire.
+
+[01:07:31] Professore: Perché questo era bello?
+
+[01:07:34] Professore: Questo era bella perché
+
+[01:07:35] Professore: Io avevo una separazione proprio fisica dalle macchine.
+
+[01:07:39] Professore: Se questa applicazione faceva una schifenza che addirittura portava, immaginiamo, al crash del sistema operativo, moriva questa macchina.
+
+[01:07:51] Professore: In questo scenario, per quanto posso provare a isolare, ma comunque sto condividendo il sistema operatico, un crash catastrofico potrebbe portare alla morte di tutti.
+
+[01:08:04] Professore: Però dipende sempre, perché se io comunque con le librerie faccio delle operazioni... ...elettronate, perché ognuno utilizza quello che c'è interno.
+
+[01:08:12] Professore: Sì, ma sempre potete trovare l'aspirazione di fare uno scenario che possa farlo...
+
+[01:08:17] Professore: Cioè, se ho il crash del sistema operativo, qua muore tutto.
+
+[01:08:20] Professore: Qua, sul crash del sistem operativo sopravvivo tutti gli altri.
+
+[01:08:25] Professore: Quindi, se io fossi disposto a barattare un poco di isolamento
+
+[01:08:34] Professore: Per una maggiore reattività potrei avere una soluzione abbastanza interessante.
+
+[01:08:44] Professore: Per far crashare il sistema operativo non è tanto semplice, ne abbiamo già parlato un po' di lezioni fa, quante volte vi è crashato il sistema in ultimo mese?
+
+[01:08:55] Professore: A me personalmente zero.
+
+[01:09:00] Professore: Però, come penso, c'è un altro problema che è sciare lo sviluppo dell'estrema.
+
+[01:09:05] Professore: Io vorrei anche bucare in maniera non nuova e non visibile il sistema operativo e andare a fare un cappio altrui.
+
+[01:09:17] SPEAKER_04: Mi sembra anche questa una cosa abbastanza difficile, andare in banca di memoria.
+
+[01:09:22] SPEAKER_04: I segmentation quote ci si è gradito molto.
+
+[01:09:26] Professore: Soprattutto con l'EA, vedeste che è successo lo simulacro PHP?
+
+[01:09:33] Professore: Il bombardamento di 43 mi piace.
+
+[01:09:35] Professore: Se vi devo assumere il down per PHP o per... 5-5.
+
+[01:09:38] Professore: È la prima passata.
+
+[01:09:48] SPEAKER_02: La decisione è l'attacco agro di 48 ore che colpì lo presidente di Paese dell'Occidente.
+
+[01:09:54] SPEAKER_02: Non so quale dei tanti possa volerlo.
+
+[01:09:57] Professore: A qualche giorno fa c'è stato il problema di VHT, che hanno prodotto due numerabilità con le IAI, hanno prodottuto delle caratteristiche pubblicissime nel gruppo di Vietnami, in cui hanno fermato tutto.
+
+[01:10:07] Professore: L'uso di tre quarti dei server della pubblica amministrazione italiana in cui vi entriamo a giudizio.
+
+[01:10:12] SPEAKER_00: E se Grepassi si è fermato per far connessione al massimo?
+
+[01:10:14] Professore: Grazie, grazie.
+
+[01:10:17] Professore: Per una volta che è giustificato.
+
+[01:10:22] SPEAKER_02: Volevo spiegare gli altri.
+
+[01:10:23] SPEAKER_02: E gli stai parlando perché era bloccato?
+
+[01:10:26] SPEAKER_00: Può mai essere che il segreto possa funzionare e gli altri no?
+
+[01:10:29] SPEAKER_00: No.
+
+[01:10:30] SPEAKER_00: Allora...
+
+[01:10:30] SPEAKER_00: Non c'è mai.
+
+[01:10:31] Professore: Ma, con il suo raccontato donno, non è la stessa cosa di Giova?
+
+[01:10:42] SPEAKER_00: Per favore.
+
+[01:10:44] SPEAKER_00: Sì.
+
+[01:10:47] SPEAKER_04: Quindi un esercizio che può suonare.
+
+[01:10:54] Professore: Sostanzialmente crea una serie di box, una linea di serie di boxes che si isolano.
+
+[01:11:00] Professore: Guarda, mentre ci scrivessi G2M, G2N ci dà una virtual machine in cui io posso eseguire coaching.
+
+[01:11:12] Professore: Con che piccolo?
+
+[01:11:16] SPEAKER_04: Vincolo che ho delle parti di memoria... Ciao, ciao!
+
+[01:11:22] Professore: Un vincolo principale è quello che posso eseguire solo codice.
+
+[01:11:25] Professore: Ciao!
+
+[01:11:27] Professore: Non mi piace questo libro.
+
+[01:11:29] Professore: Voglio andare oltre.
+
+[01:11:31] Professore: Io voglio la possibilità di eseguire codice, programmi eseguiti in qualunque tipo nel mio sistema operativo ma in un contesto isolato.
+
+[01:11:44] Professore: Vi faccio un altro esempio.
+
+[01:11:46] Professore: Se voi sulla vostra macchina dovete installare Postgres, che succede?
+
+[01:11:52] Professore: Avete installato Postgres?
+
+[01:11:54] Professore: Sì.
+
+[01:11:55] Professore: Installate Postgres che installa il vostro sistema operativo con le mie dipendenze, chiavi di registro, vinguaccia tutto il sistema operatico.
+
+[01:12:04] Professore: Se avete mai provato ad installare Oracle, nel momento in cui installate Oracle, avete tutta una macchia riformatata per tornere Oracle.
+
+[01:12:12] Professore: Cioè quando installate un programma normalmente
+
+[01:12:16] Professore: Il programma ha una grande interazione con il sistema operativo e tutto quello che c'è sotto.
+
+[01:12:22] Professore: Io voglio entrare in questo, io voglio che il mio sistema operatico sotto resti sempre liquido e vergine senza nulla e voglio avere degli ambienti di esecuzione in cui posso far girare Postgres, Tomcat, RabbitMQ, qualunque eseguibile
+
+[01:12:44] Professore: Ma questo esecutivo deve girare in un ambiente separato dove c'è il suo spazio su disco, che questa è una virtualizzazione dello spazzo reale e questa cosa qua dentro che fa girare, permettetemi gli nixiani non vi afferrete, ma deve girarne una XE qua dentro, non deve avere alcun impatto sul sistema operativo.
+
+[01:13:08] Professore: Io voglio lanciare un ambiente bello e pronto che mi permetta di far funzionare
+
+[01:13:14] Professore: Un eseguibile, n eseguitivi, senza caricare il sistema operativo.
+
+[01:13:24] Professore: Io voglio che il provider cloud non mi offra una macchina di regime piallato, ma mi offre una macchine con un sistema operativi con uno strato di virtualizzazione dove io posso far girare un mio programma e questo programma gira isolato
+
+[01:13:43] Professore: E ignora totalmente la macchina dove sta, l'hardware dove sta e quali sono gli altri hardware installati.
+
+[01:13:52] Professore: Questo spazio come diventa accessibile?
+
+[01:13:56] Professore: Diventa accessibili attraverso protocolli di rete.
+
+[01:14:00] Professore: Offre delle chiamate con più interagire.
+
+[01:14:05] Professore: Ma se ci ragionate, Postgres come funziona su questo pc?
+
+[01:14:12] SPEAKER_03: Tramite protocolli di rete.
+
+[01:14:14] Professore: Voi non lanciate i vostri prezzi sulla vostra macchina.
+
+[01:14:17] Professore: PG Admin, dove c'è il prezzo?
+
+[01:14:21] Professore: Localhost.
+
+[01:14:22] Professore: 5-4 euro.
+
+[01:14:23] Professore: 5 4 euro e poi si collega in localhost in rete alla vostra Macchina Quindi sto dicendo che già oggi io ho sulla mia macchia
+
+[01:14:38] Professore: Delle applicazioni a cui non accedo direttamente impugnando il metodo, ma li accedono attraverso un protocollo di rete.
+
+[01:14:45] Professore: Io voglio semplicemente forzare un po' di più questo percorso, creando degli spazi virtuali concettualmente un po simili allo Java in forma sfida perché mi nasconde l'arco da sotto che posso girare.
+
+[01:15:00] Professore: E poi un'ultima cosa, vediamo la domanda, che questa roba giri qua dentro
+
+[01:15:06] Professore: Indipendentemente dal sistema operativo sottostante.
+
+[01:15:09] Professore: Cioè questa roba può girare su Linux, su Windows, su Mac, perché questo strato mi nasconde e mi virtualizza il sistema operatico.
+
+[01:15:23] Professore: Non sto più virtualizzando l'hardware, ma sto virtualizzano il sistema
+
+[01:15:35] Professore: Ho creato un ambiente di containerizzazione.
+
+[01:15:45] Professore: Questi oggetti vengono chiamati container.
+
+[01:15:50] Professore: Quali sono i software di containerizazione?
+
+[01:15:53] Professore: Il software più famoso è Docker.
+
+[01:15:57] Professore: Qui ho spostato di un livello
+
+[01:16:04] Professore: La virtualizzazione.
+
+[01:16:06] Professore: Non voglio più virtualizzare l'hardware, perché è bellissima la virtualizzazioni dell'hardwares, ma il problema è che io ogni volta c'ho 9-10 nonni che hanno N sistemi operativi che girano e ogni volta che devo accenderla normalmente devono avere un nuovo sistema operativo.
+
+[01:16:21] Professore: Io non voglio piu questo.
+
+[01:16:22] Professore: Io voglio mettere qualcosa sopra il sistema operative.
+
+[01:16:26] Professore: Voglio sempre fare una scartezione completamente scalata, ma la voglio fare astraendo il sistema.
+
+[01:16:34] Professore: Ok?
+
+[01:16:35] Professore: Quale domanda?
+
+[01:16:37] SPEAKER_04: Per ogni partezione si vede come se avesse tutta una predisposizione, quella che io gli ho dato.
+
+[01:16:46] SPEAKER_03: In quel caso il container come si veda?
+
+[01:16:50] Professore: Il container?
+
+[01:16:51] Professore: No, no, no.
+
+[01:16:52] Professore: Io ti decido quanto spazio del disco fisico dargli, quanti parametri e quanti processori dargli.
+
+[01:16:58] SPEAKER_00: Quindi lui si vederà come tutto?
+
+[01:17:00] Professore: No!
+
+[01:17:01] Professore: Lui si vedrà come quello che è io
+
+[01:17:03] Professore: A domenica di questa macchina vi sto dando questo fatto.
+
+[01:17:06] Professore: Quindi è l'ambiente solo per quelle eseguibili?
+
+[01:17:08] Professore: L'opera decide che questo eseguitile ha 2 persone e 2 gb di RAM, che questo ha 16gb di ram e che questo non è la giusta.
+
+[01:17:16] Professore: Però ovviamente qualsiasi chiamata magari di sistema deve essere...
+
+[01:17:21] Professore: Devo fare il solito passaggio?
+
+[01:17:23] Professore: E' una macchia manuale, quindi sto facendo sempre lo stesso.
+
+[01:17:27] Professore: Era per capire come si vede nell'ambient...
+
+[01:17:33] Professore: Questa parte qui è diciamo pressoché obbligatoria all'interno dell'ingegneria del software, nel progetto.
+
+[01:17:46] Professore: Voglio che realizziamo il progettio utilizzandolo continuamente.
+
+[01:17:57] Professore: In ambito Windows
+
+[01:18:00] Professore: L'ambiente di virtualizzazione si chiama Docker Desktop, è quello che state vedendo in questo momento.
+
+[01:18:07] Professore: Docker Desktop è un software che vi sta virtualizzando il sistema operativo.
+
+[01:18:14] Professore: In realtà, punto a favore degli luxiami, docker sta simulando Linux in autosistema operativo, infatti per girare il Windows ha bisogno di un VSA che falla da tutto.
+
+[01:18:30] Professore: Adesso, che ci faccio a questa roba?
+
+[01:18:33] Professore: Ci posso fare delle cose molto più carine.
+
+[01:18:46] Professore: Perché questo mi abilita, da software sta, a fare delle cosa buone.
+
+[01:18:55] Professore: Questa adesso è la strategia di contenibilizzazione del prodotto.
+
+[01:19:01] Professore: Allora, non ne ho idea ma è free per uso personale, quindi docker desktop lo potete installare legalmente sulla vostra macchina.
+
+[01:19:18] Professore: Allora...
+
+[01:19:20] Professore: Voglio installare MySQL sulla mia macchia?
+
+[01:19:23] Professore: No, installo MySQL, ma vado in docker, vado...
+
+[01:19:28] SPEAKER_00: E' esploso il proiettore.
+
+[01:19:35] SPEAKER_04: Non c'è mai un ambiente virtuale di parte di Python, non sono esagerati i container?
+
+[01:19:47] Professore: Non ho idea di questo a livello filosofico.
+
+[01:19:49] Professore: Non so quanto necessari siano e soprattutto se non invece una cosa di Java, la Java in come machine non è un container, perché la Java come machine ripeto ha il vincolo grosso che sta regolando Java, io invece voglio
+
+[01:20:09] Professore: Però sono separati da tutti?
+
+[01:20:13] Professore: Sì.
+
+[01:20:14] Professore: Cosa?
+
+[01:20:14] Professore: Dipende, se non insinuiamo...
+
+[01:20:42] Professore: Allora, mentre provo a parlare di questo, vi voglio far capire una prima cosa.
+
+[01:20:48] Professore: Docker esce con una sorta di App Store.
+
+[01:20:53] Professore: Quindi la prima cosa fondamentale, su Docker io ho a disposizione un App Store dove trovo di tutto per lo sviluppatore.
+
+[01:21:04] Professore: Mi serve Postgres, mi scarico il container
+
+[01:21:12] Professore: Di Postgres, allora.
+
+[01:21:19] Professore: Proviamo uno spingimento di percezione.
+
+[01:21:25] Professore: Quindi, ho all'interno di...
+
+[01:21:29] Professore: Non penso che ci capire nulla.
+
+[01:21:31] Professore: Comunque, ho un... vado su molto.
+
+[01:21:35] Professore: Ho una marea sterminata di container dove c'è di tutto.
+
+[01:21:40] Professore: Voglio Postgres
+
+[01:21:42] Professore: Voglio un LLM locale?
+
+[01:21:45] Professore: Voglio l'ambiente di esecuzione per qualunque linguaggio di programmazione?
+
+[01:21:51] Professore: Trovo quello che voglio.
+
+[01:21:52] Professore: Quindi, con i container riesco ad avere degli elementi belli e pronti da mettere all'interno del mio sistema che definisco quando accendere e quando spegnere.
+
+[01:22:11] Professore: Cioè io posso crescere qua sopra, ma se spengo questo container, il posto che si è spento non mi sta ricominciando di sopra.
+
+[01:22:19] Professore: Il posto dove avete installato la vostra macchina sta sempre da sotto come un servizio.
+
+[01:22:25] Professore: Qua invece scendo e spengo in base a quello che mi serve.
+
+[01:22:29] SPEAKER_04: Questo è vero, anche i deploy di qualsiasi app si fa tramite un docker su qualsiesi servizzo.
+
+[01:22:36] Professore: Ecco un attimo, perché questa è un passaggio successivo.
+
+[01:23:13] Professore: Questo offre una cosa estremamente interessante.
+
+[01:23:20] Professore: Allora, uno, la mia applicazione quando io voglio iniziare a programmare non mi salvo la mia macchina di elementi che mi appesa il disco del PC ma io mi scarico un'immagine, un' immagine di Postbox
+
+[01:23:41] Professore: Ed è spenta, disattiva.
+
+[01:23:44] Professore: Poi vado in Docker e qui per esempio più o meno posso vedere ciò Postgres, poi il bottoncino Play, premo su Play e parte Postgres.
+
+[01:24:02] Professore: Parte a questo punto come applicazione su che risponde a
+
+[01:24:08] Professore: 127-001-5432 e sto là in attesa, senza consumare risorse.
+
+[01:24:16] Professore: Posso scaricarmi sulla mia macchina come voglio, varie versioni.
+
+[01:24:19] Professore: Voglio controllare se il sistema che sto realizzando funziona con differenti versioni di Postgres.
+
+[01:24:25] Professore: Mi posso scaricare localmente ncontainer e l'app ci permette di usare.
+
+[01:24:33] Professore: E poi c'è lo scrittino che configura la macchia.
+
+[01:24:37] Professore: A questo punto però io posso fare anche un'altra cosa, vi sto dicendo esiste una sorta di marketplace, di app store dove io trovo decine di migliaia di immagini da scaricare, è una cosa carina e posso anche contribuire.
+
+[01:24:55] Professore: In realtà posso fare una cosa interessante, posso rilasciare una mia immagine
+
+[01:25:03] Professore: Ad esempio, io posso realizzare il mio progetto di object orientation come composizione di due immagini, una che è Postgres e un'altra che è Java, che anche lei può girare qua dentro, aggiungo un ulteriore stato, fa niente, e qua c'è la mia
+
+[01:25:30] Professore: Applicazione che comunica attraverso protocolli di rete con JVC, comunica con la mia macchina e tutto questo sta girando su Docker e sta girano su un sistema operativo ignoto al mio sistema.
+
+[01:25:51] Professore: La cosa carina che posso fare è dire ok guarda, su questo dove c'è la mia applicazione dentro
+
+[01:26:00] Professore: Io lo salvo e lo rendo disponibile su macchina.
+
+[01:26:05] Professore: E a questo punto tu che vuoi eseguire la mia applicazione, ti scarichi questa e te la fai funzionare.
+
+[01:26:12] Professore: E finché c'è un postgres a disposizione che risponde ad una certa porta puoi utilizzare l'applicazione su qualunque macchino, su qualsiasi strumento, basta che la macchia abbia dopo installato.
+
+[01:26:29] Professore: Posso fare anche un'altra cosa.
+
+[01:26:31] Professore: Posso creare uno script di composizione di microservizi, che si chiama Docker Compose e dire guarda è uno script questo dove scrivo guarda che fa funzionare il mio progetto di Object Relation
+
+[01:26:59] Professore: Ti devi scaricare tra l'automatico, fra lo pubblico e l'Automatico dalla Marketplace di questa immagine più questa.
+
+[01:27:09] Professore: Questa me la configuri per questo IP, questa si collega a questo IP e le due partono insieme.
+
+[01:27:17] Professore: Quindi io posso scaricara immagini di applicazioni di base, creare una mia immagine di quello che voglio
+
+[01:27:28] Professore: Comporre insieme, a livello di script, in automatico poi dopo, un'applicazione come un'unione di N macchine, macchina virtuale, N spazi virtuali, N container che sono eseguiti.
+
+[01:27:50] Professore: Dove eseguono questi container?
+
+[01:27:52] Professore: Sulla mia macchia, una da parte di un animale, 10 stanze,
+
+[01:27:58] Professore: Su 10 server Amazon e questo su un server Google?
+
+[01:28:00] Professore: Come lo può fare?
+
+[01:28:02] Professore: Sta girando tutto, parlando attraverso i protocolli di rete, con una astrazione rispetto al sistema web.
+
+[01:28:13] Professore: Allora oggi la containerizzazione è considerata uno dei modi più efficaci per riuscire a realizzare il software.
+
+[01:28:24] Professore: Requisito per il progetto di Ingegneria del software
+
+[01:28:28] Professore: Almeno, minimo proprio così.
+
+[01:28:32] Professore: Però in realtà io adesso posso fare un ulteriore passaggio.
+
+[01:28:37] Professore: Non rilascio la mia app monolitica dentro un microservizio ma quello che faccio è dire aspetta, ma la mia App è a sua volta composta da vari elementi.
+
+[01:28:55] Professore: Questa per esempio è la mia
+
+[01:28:59] Professore: Questo è un mio vecchissimo sistema magazine scritto in C-Sharp, il mio sistema vecchio che pericolo qualche altra parte.
+
+[01:29:27] Professore: E a questo punto posso ottenere che la mia applicazione è una composizione di N servizi, la cui dimensione può diventare il quale piacere.
+
+[01:29:41] Professore: Micro servizi.
+
+[01:29:44] Professore: Ognuno dei quali ha un'altissima coesione, perché fra l'accusatello e il collega qua, questo è solo avvenuto qui.
+
+[01:29:53] Professore: E se io sto in crisi nel quale ci stanno mille mila studenti che si stanno avvolgando contemporaneamente, io lancio n istanze solo di questo, non di tutto.
+
+[01:30:04] Professore: Quindi organizzo l'applicazione per moduli ognuno dei quali totalmente astratto rispetto al sistema operativo sottostante, scritto in un linguaggio di collaborazione che voglio
+
+[01:30:20] Professore: Il più adatto a quello specifico task.
+
+[01:30:24] Professore: E questo mi garantisce un livello di scalabilità completamente diverso.
+
+[01:30:29] Professore: Io quando devo scalare e accendere una nuova macchina, potrei anche con i genitori, io andivo ad accenderti il nuovo sistema operativo.
+
+[01:30:34] Professore: Ma in una macchia, immaginate Amazon che ha mille server tutti belli e pronti già con Docker installato, semplicemente devo fare esibire questo.
+
+[01:30:44] Professore: Adesso quanto è nel tempo per far partire la vostra applicazione?
+
+[01:30:53] Professore: Un paio di secondi, esattamente a questo punto.
+
+[01:30:55] Professore: Siamo scesi da minuti a secondi.
+
+[01:31:00] Professore: Non mi va mai un temato la sessione se dovesse crashare una macchina con una macchinata.
+
+[01:31:05] Professore: Cioè non ho alcun problema di accendere e scalare.
+
+[01:31:09] Professore: Adesso lo scheduling è al livello di seconda.
+
+[01:31:12] Professore: Quindi, architetture, ambiti, servizi, condizioni.
+
+[01:31:18] Professore: Grazie all'utilizzo di software come Docker,
+
+[01:31:21] Professore: Oppure, scusate, un altro archivio fondamentale.
+
+[01:31:32] Professore: Kubernetes, la versione enterprise di Docker molto più complicata perché fa in qualche modo più o meno le stesse cose a un livello più grosso permettendo di raffinare molto di più le policies.
+
+[01:31:47] Professore: Io riesco ad astrarre
+
+[01:31:49] Professore: A virtualizzare il sistema produttivo.
+
+[01:31:52] Professore: Riesco a lanciare, a mettere sulla mia macchina, a scaricare sulla mia immagini di container standard che girano sui poker e vengono utilizzate attraverso controlli in beta.
+
+[01:32:07] Professore: Posso realizzare la minima reattivazione come una collezione di n moduletti ognuno dei quali scritto nel modo più adeguato, nel linguaggio più adecuato
+
+[01:32:19] Professore: E fa il minimo indispensabile per lo specifico problema.
+
+[01:32:23] Professore: Le garantisce scalabilità, riusabilità e costruzione.
+
+[01:32:29] Professore: Altra cosa, tornando alla domanda che è arrivata parecchio tempo fa in questa lezione, qualsiasi un Postgres, ma in realtà ognuno di questi micro servizi potrebbe avere anche la sua persistenza locale di dati.
+
+[01:32:42] Professore: E quindi potrei avere, per esempio, questo ciasso con un DNS NoSQL, questo gira con Confluence, questo non ha DAV ma lo salva su Center, su File e così via.
+
+[01:32:54] Professore: Quindi mi garantisce un poliglottismo del linguaggio, della persistenza data.
+
+[01:33:03] Professore: È bellissimo questo sistema?
+
+[01:33:06] Professore: No!
+
+[01:33:06] Professore: Come tutte le cose di Ingenieria del software, ha un bello scoccio da pagare.
+
+[01:33:10] Professore: Se io realizzo un'intera applicazione come micro servizi, io non ho più una chiamata di metodo normale, io scrivo oggetto, punto o qualche cosa.
+
+[01:33:19] Professore: Ma tutto si trasforma in una chamata a ristegnare prototipi regole che generano latenza, difficoltà in ordine di scrittura di codici, difficolta in ordina di testi e debatti.
+
+[01:33:31] Professore: Quindi il microservizio è un abilitatore a nuove
+
+[01:33:38] Professore: Non è che un'applicazione di 50 righe di codice da spezzo su 20 microservizi.
+
+[01:33:48] Professore: L'operente indotto dalla comunicazione di rete, invece che dall'invocazione di metodo che abbiamo sempre fatto di tutta, è bagno di sangue da gestire e quindi rallenta molto la struttura del codice.
+
+[01:34:04] Professore: Voglio che un minimo padroneggiate questo, mi farebbe molto piacere avere un'applicazione che abbia almeno tre microservizi, uno di persistenza e un paio applicativi, in modo che vi dimostriate che sapete far comunicare i microservizzi e concorre insieme ai microservici, ma in generale dovete ragionare con molta attenzione a capire se il microservizo è perfo o meno, perché non avrebbe il modo da tutto statico e giurato nel pericolo.
+
+[01:34:34] Professore: Ok?
+
+[01:34:34] Professore: Con questo chiudiamo la parte di System Design.
+
+[01:34:39] Professore: Adesso alle prossime lezioni passeremo a fare Object Design, quindi alcuni concetti che abbiamo già visto in programmazione oggetti, li prenderemo per incontri e poi vedremo anche cose più avanzate.
+

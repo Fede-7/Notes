@@ -1,0 +1,1440 @@
+[00:01] Professore: Quindi quasi sicuramente sarà tra l'11 e il 13 novembre e dobbiamo capire più o meno dove fermarci, quindi vediamo dove arriviamo intorno al 3 novembre, l'ultima lezione possiamo considerare di avanzamento.
+
+[00:20] Professore: Poi vediamo un attimino, quindi il dettaglio preciso non ve lo so dire, quindi posso darvi la traccia dell'anno scorso ma non garantisco che arriviamo allo stesso punto dell'ano scorso.
+
+[00:31] SPEAKER_09: Ok, chiaro.
+
+[00:31] SPEAKER_09: Grazie mille.
+
+[01:32] SPEAKER_09: Iniziamo a questo punto.
+
+[01:36] Professore: Lezione di ieri abbiamo finito la panoramica che ci interessava sui concetti di cloud computing, quindi abbiamo capito che stiamo parlando di scenari in cui possiamo fittare risorse computazionali
+
+[01:53] Professore: In termini infrastrutturali semplici o in termini più evolutivi, piattaforme di supporto allo sviluppo software, un database, un motore di un web server e così via.
+
+[02:08] Professore: Oppure possiamo arrivare a chiedere fino a servizi completi, tipo per esempio un servizio mail, un servicio tipo Office 365 o cose del genere.
+
+[02:18] Professore: Ignorando totalmente dove queste risorse risiedono fisicamente, in the clouds appunto, ma sfruttiamo queste risorsse semplicemente pagando quello che abbiamo, quello che consumiamo.
+
+[02:32] Professore: Sono degli scenari abbastanza interessanti.
+
+[02:38] Professore: Vi invito caldamente a sperimentare, ripeto avete a disposizione un plafond di 100 euro su 100 dollari mi pare su Azure per vedere le piattaforme Microsoft.
+
+[02:52] Professore: Amazon permette di avere un certo numero di ore di computazione non banale per ogni account che si crea quindi per ogni indirizzo email che avete potete creare un nuovo account quindi avete modo di
+
+[03:03] Professore: Giocare, sperimentare e iniziare a capire come funziona questo mondo che rappresenta ormai la quotidianità nello sviluppo e nel deployment di applicazioni software.
+
+[03:19] Professore: Allora, data questa informazione nella lezione di oggi volevo farvi capire, come possiamo montare un po' meglio insieme tutte queste informazioni per riuscire a capirle quali sono delle
+
+[03:32] Professore: Soluzioni architetturali ad oggi un po' più moderne e soprattutto andare a capire l'ulteriore sviluppo tecnologico che abbiamo, che è quello dei container, che rappresenta un ulteriore step avanti rispetto al mondo del cloud computing.
+
+[03:54] Professore: Stiamo parlando sempre di software architecture, la lezione di oggi sarà tutta dedicata a
+
+[03:59] Professore: Ragionare su una serie di scelte a valle della conoscenza che abbiamo adesso acquisito dell'esistenza di possibilità di avere risorse computazionali in qualche modo on demand.
+
+[04:11] Professore: Le software architecture sono tutto ciò che ha a che fare quindi con decisioni principali, queste cose abbastanza importanti.
+
+[04:21] Professore: La definizione dell'architettura software ha un impatto fondamentale su 6 attributi che oggi cercheremo di capire in dettaglio.
+
+[04:35] Professore: Richiedono significativamente operazioni di scelte decisionali da parte del software architect.
+
+[04:43] Professore: In particolare quelle che sono molto impattate dall'architettura sono scalabilità, disponibilità, consistenza, performance, latenza e throughput.
+
+[04:56] Professore: Scalabilità è una parola che abbiamo già incontrato.
+
+[04:59] Professore: Abbiamo detto che
+
+[05:00] Professore: Un sistema software in generale è scalabile se aumenta le performance in una maniera che è proporzionale a un'aggiunta di risorse.
+
+[05:08] Professore: Quindi quanto più aggiungo risorse computazionali, tanto meglio si comporta questo sistema.
+
+[05:20] Professore: Normalmente la scalabilità è intesa come uno scenario di un'aggiunta di tecnologie
+
+[05:26] Professore: Più unità di lavoro, ci metto un secondo computer, cimetto un terzo server vicino per offrire il servizio che sto realizzando, ma può essere anche gestita mettendo delle unità più potenti.
+
+[05:38] Professore: Io piuttosto che metterci un secondo server faccio un upgrade hardware al primo server.
+
+[05:47] Professore: Cercando di capire abbiamo uno scenario che prende il nome di questi keyword
+
+[05:53] Professore: Abbastanza importanti che dovete tenere a mente.
+
+[05:56] Professore: Scalabilità orizzontale, quando io aumento il numero di nudi su cui la mia piattaforma, il mio sistema software è deployato.
+
+[06:07] Professore: Quindi una scalabilità orizontale significa prima avevo un sol server, adesso ce ne metto un secondo, un terzo, un quarto e così via.
+
+[06:13] Professore: Quindi devo prevedere un software che sia in grado di operare in maniera più efficace su
+
+[06:23] Professore: Devo capire se quindi riesco a sfruttare questo parallelismo indotto dalla disponibilità di avere più potenza computazionale, intesa come più server.
+
+[06:33] Professore: Per contro l'alternativa è scalabilità verticale, semplicemente dato un computer io do un computer più potente su cui ospito le macchine.
+
+[06:44] Professore: E infine ho anche quella che si chiama scalabilità diagonale, in cui combino le due cose e parto da un sol computer e invece poi successivamente nel tempo all'aumentare delle richieste posso sia aumentare le performance del singolo computer, sia aumentere il numero di nodi messi a disposizione.
+
+[07:03] Professore: Ne abbiamo già un po' discusso di questo insieme di alternative, anche se noi avevamo dato questi nomi espliciti.
+
+[07:10] Professore: Quindi ripeto, scalabilità orizzontale, metto più computer uno a fianco all'altro.
+
+[07:16] Professore: Scalabilità verticale, aumento la dimensione computazionale del mio computer.
+
+[07:24] Professore: Avevamo già accennato in aula, quindi in questo momento date le vostre tipiche competenze che avete di informatica.
+
+[07:32] Professore: Quale scalabilita riuscite a sfruttare meglio?
+
+[07:35] Professore: Cioè il vostro software, quale scalabilità potrebbe sfruttare più facilmente?
+
+[07:43] SPEAKER_09: Verticale.
+
+[07:44] SPEAKER_09: La verticale?
+
+[07:45] SPEAKER_09: Quella regionale.
+
+[07:48] Professore: Fatemi capire, uno ha detto verticale, uno regionale, perfetto.
+
+[07:50] SPEAKER_03: Proprio per il discorso che abbiamo detto della difficoltà che abbiamo nello sviluppare software che utilizzano al massimo la potenza di un singolo dispositivo.
+
+[08:03] SPEAKER_03: Aspetta, ma noi però non sono d'accordo.
+
+[08:04] SPEAKER_03: Allora, capiamo un attimino.
+
+[08:07] Professore: Scalabilità verticale significa, io prima avevo un processore...
+
+[08:31] SPEAKER_09: No, se non voglio sfruttare tutta la potenza dell'hardware che ho a disposizione, no.
+
+[08:41] SPEAKER_03: E' proprio il discorso che abbiamo fatto ieri, la maggior parte dei software non vengono sviluppati per usare al massimo l'hardwork che hanno a disposizioni.
+
+[09:00] Professore: Però se io ho semplicemente un processore che ha una frequenza di clock più elevata, il mio software andrà più veloce?
+
+[09:09] Professore: Sì.
+
+[09:11] Professore: Devo fare qualcosa?
+
+[09:13] SPEAKER_09: No.
+
+[09:14] Professore: Quindi in linea di massima, una scalabilità verticale fin tanto che è limitata a aumento delle performance del processore, aumento in termini però di single core, single thread, aumento la quantità di RAM...
+
+[09:28] Professore: Non devo fare assolutamente niente, quindi qualunque nostro software che abbiamo sviluppato finora lo mettiamo su una macchina più potente dovrebbe in qualche modo, più o meno, e questo è il punto fondamentale, riuscire a trarre vantaggio da questa disponibilità di maggiore potenza computazionale sulla singola macchia.
+
+[09:50] Professore: Poi se lo fai in maniera lineare all'aumento di clock, se lo fa in maniere lineare rispetto all'augmento di memoria o meno è un altro fatto.
+
+[09:57] Professore: Però diciamo in generale la scalabilità verticale è qualche cosa che ci viene abbastanza gratis.
+
+[10:01] Professore: Cioè aumenta quanto è carrozzato il pc su cui sto facendo girare il mio software e mi aspetto di avere un aumento più o meno proporzionale in termini di performance, di throughput del mio software.
+
+[10:18] Professore: La scalabilità orizzontale, invece, è qualcosa di parecchio più complicato.
+
+[10:21] Professore: Scalabilità orizontale significa che io devo permettere al mio software di trarre vantaggio di avere più istanze.
+
+[10:29] Professore: Su alcuni software questo anche è abbastanza gratuito, su altri software la cosa potrebbe essere un po' più complicata.
+
+[10:36] Professore: Se avete, se state cominciando a vedere, qualcuno che mi racconti un pochettino, per esempio, qual è lo scenario in merito alle tecnologie web?
+
+[10:45] Professore: Se io ho una web application e ci metto un secondo web server, che succede?
+
+[11:12] SPEAKER_03: Ok, devo sicuramente fare in modo di dividere le richieste.
+
+[11:15] SPEAKER_03: Ieri abbiamo visto o separando i servizi fisicamente su server diversi oppure fare in mondo di dividre proprio le richiese tra i due server.
+
+[11:26] SPEAKER_03: Quindi sì, devo fare delle modifiche a livello software io per sfruttare al massimo l'aggiunta del nuovo server.
+
+[11:33] SPEAKER_03: L'avete fatto proprio ieri con il professor Starace?
+
+[11:36] SPEAKER_03: No, no, l'abbiamo visto noi.
+
+[11:38] SPEAKER_03: Tutte le architetture per dividere o i servizi tra i due server o appunto il modello vecchio che prevedeva quindi il server monolitico presente completamente su un solo server e quindi dividere solo le richieste.
+
+[11:52] SPEAKER_03: Ok.
+
+[11:55] Professore: Sentiamo qualche altra osservazione.
+
+[11:57] Professore: Chi era?
+
+[11:57] Professore: Grauso che stava dicendo qualcosa?
+
+[12:00] SPEAKER_06: Sì, no avrei detto lo stesso, cioè quello che si è trattato nel corso.
+
+[12:06] SPEAKER_05: Professore mi scusi, probabilmente anche una configurazione con diversi server, con i DNS che riesce a fare load balancing su più macchine può consentire diciamo una migliore gestione del traffico, offrire più banda senza dover cambiare effettivamente l'hardware?
+
+[12:32] Professore: Ezio, ripetiamo un attimino perché non ho capito granché.
+
+[12:37] Professore: Allora, io sto dicendo, io ho un web server, mi rendo conto che questo web server non ce la fa a gestire le mille mila richieste che mi stanno arrivando al giorno, ce ne metto un secondo.
+
+[12:49] Professore: Devo fare delle modifiche software al mio software?
+
+[12:53] SPEAKER_05: Basta configurare i DNS in modo che distribuiscano su più macchine le richieste.
+
+[13:03] Professore: Devo trovare un meccanismo per smistare il traffico su N macchine, però questo è più un punto di vista da reti, da ingegnere informatico, noi invece da informatici softwaresti che cosa ci troviamo a dover fare?
+
+[13:17] Professore: Ci aspettiamo che ci siano delle differenze all'interno del mio software?
+
+[13:22] SPEAKER_05: No, il software dovrebbe essere lo stesso distribuito su più macchine.
+
+[13:26] SPEAKER_05: L'unica cosa è che bisogna gestire anche la sincronizzazione con i dati.
+
+[13:31] SPEAKER_05: Bisogna vedere un po' la permanenza, come la si gestisce.
+
+[13:34] SPEAKER_05: C'è un unico data center a cui poi tutte le macchine si collegano.
+
+[13:38] SPEAKER_05: In quel caso magari bisogna fare un discorso sulla sincranizzazione oppure...
+
+[13:45] Professore: Allora, sono d'accordo nel senso che nel momento in cui io...
+
+[13:49] Professore: Se ragioniamo su delle... l'abbiamo già visto in aula due o tre lezioni fa, non mi ricordo bene.
+
+[13:56] Professore: Se io prendessi la vostra applicazione di programmazione oggetti, object orientation e la distribuissi su più macchine...
+
+[14:05] Professore: La cosa non funzionerebbe tanto perché avrei n istanze totalmente separate che non condividono i dati, quindi dovrei trovare un modo per metterci dietro un database centralizzato da qualche parte.
+
+[14:16] Professore: Questo è un punto di domanda perché comunque alla fine stiamo introducendo un collo di bottiglia.
+
+[14:21] Professore: Forse qualcosina potrebbe iniziare a funzionare.
+
+[14:24] Professore: Se andiamo in uno scenario web le cose potrebbero essere un po' più facili.
+
+[14:28] Professore: Se io devo mostrare tutto ciò che principalmente va in modalità di lettura dati
+
+[14:34] Professore: Dal server verso degli utenti potrebbe trarre più o meno gratuitamente grosso beneficio dalla disponibilità di un secondo, un terzo, un quarto server perché queste operazioni le posso fare in parallelo per lo meno in lettura.
+
+[14:48] Professore: Nel momento in cui ho anche delle scritture le cose si complicano un pochettino perché devo capire come quanto sia fondamentale garantire consistenza su quello che stanno vedendo tutti quanti gli altri.
+
+[14:59] Professore: Allora approfondiamo un po' questi argomenti per capire che cosa sta avvenendo fuori.
+
+[15:05] Professore: Il primo punto fondamentale che aveva già introdotto il vostro collega, nel momento in cui io introduco scaling orizzontale o diagonale, quindi quando ho più di un computer, io devo mettere in piedi un meccanismo per far sì che data una richiesta di un client questa richiesta vada allocata non più al singolo server, perché in passato era facile, io avevo un indirizzo IP e quindi dicevo ok connettiti a questo indirizzio IP
+
+[15:33] Professore: E fruisci del servizio, invoca questo servizzo, questa pagina o quello che sia.
+
+[15:41] Professore: Nei momenti in cui ho più server, devo introdurre un meccanismo di smistamento del traffico.
+
+[15:48] Professore: Questo prende il nome di load balancing, che normalmente è una componente hardware
+
+[15:54] Professore: Che andiamo a, nel senso potrebbe essere un server ulteriore che andiamo ad ammettere, il cui compito è quello di smistare il traffico tra i server.
+
+[16:07] Professore: Normalmente tale componente viene chiamato load balancer, che può utilizzare varie strategie.
+
+[16:13] Professore: Ad esempio posso semplicemente smistar in maniera random ogni richiesta verso un server e a questo punto statisticamente dovrei distribuire abbastanza equamente il traffigo.
+
+[16:25] Professore: Oppure, se il load balancer fosse a conoscenza del carico che ha ogni server, per ogni nuova richiesta questa potrebbe essere svistata verso il server che in quel momento ha il carico inferiore, in modo di nuovo da bilanciare.
+
+[16:42] Professore: Round Robin 1.1.1 e così via.
+
+[16:46] Professore: Ragionare invece su vari layer TCP, per capire ad esempio mando il carico verso il server che è geograficamente più vicino al client.
+
+[17:01] Professore: Ragionando a livelli più alti del protocollo della pila, i soci ragionando al livello di cookie, di sessione, manteniamo
+
+[17:14] Professore: Standard una sessione, strategie varie che possiamo andare a introdurre.
+
+[17:21] Professore: Quindi lo scenario tipico che abbiamo è che nel momento in cui arrivano N richieste, magari immaginate N smartphone che vogliono accedere a un servizio, il servizzo viene mandato tutto quanto verso un unico server,
+
+[17:36] Professore: Un load balancer appunto, quindi che ha un indirizzo IP tipicamente pubblico, il cui compito è quello lì poi di smistare la chiamata verso uno degli N.000 worker che posso avere dietro, che in quel momento soddisfa la strategia di bilanciamento di carico che sto andando a implementare.
+
+[17:56] Professore: Ovviamente in questo scenario devo fare attenzione perché il load balancers
+
+[18:00] Professore: Da un lato un bottleneck, nel senso che potrebbe non riuscire a smistare con la frequenza richiesta e quindi a quel punto potrei ragionare sulla necessità di avere più livelli di load balancer.
+
+[18:15] Professore: Un load balencer iniziale che smista su load balancers successivi che smistano su i server attuali.
+
+[18:22] Professore: E l'altro problema fondamentale è che se ho un single load balacer mi posso trovare uno scenario di single point of failure.
+
+[18:29] Professore: Ezio, ritornando al discorso che stava facendo lei, lei praticamente stava dicendo di sostituire questa strategia con delle regole sui DNS.
+
+[18:40] SPEAKER_05: Giusto?
+
+[18:42] SPEAKER_05: Sì, è un'opzione possibile.
+
+[18:44] SPEAKER_05: In questo modo evitiamo di avere un unico dispositivo che fa da collo di bottiglia.
+
+[18:50] Professore: Però qual è lo svantaggio nel demandare al DNS la gestione di questo?
+
+[18:55] SPEAKER_05: E poi non abbiamo nessun controllo su come viene gestito.
+
+[18:59] Professore: Perfetto, che a questo punto se io lo faccio fare al DNS, quindi a un servizio di... avete fatto il DNS tra reti e web?
+
+[19:12] Professore: Sì professore, sia TechWeb sia... Perfitto, quindi conoscete bene il concetto di DNS, sapete che in qualche modo...
+
+[19:21] Professore: I margini per andare a operare con delle strategie specifiche possono essere abbastanza limitati.
+
+[19:27] Professore: Load balancing invece è una possibilità che se introdotta la posso gestire io direttamente.
+
+[19:33] Professore: Andatevi a vedere i vari servizi offerti dai provider cloud e load balancing è un servizio più o meno di base che offrono tutti quanti permettendo di definire le strategie di bilanciamento del carico all'interno di un mio set di risorse cloud che sto andando a
+
+[19:53] Professore: Però questo mi sta in qualche modo complicando l'architettura ed è un punto focale che io devo andare a decidere nella mia architettatura software nel primo momento in cui io inizio a ragionare.
+
+[20:06] Professore: Quindi quando io vado a definire il mio software, a monte della definizione dell'archidettura, devo dire voglio un'archditettura che possa operare in parallelo ipotizzando l'sistenza di un load balancer?
+
+[20:21] Professore: Probabilmente sì, potrebbe essere una soluzione.
+
+[20:23] Professore: Ovviamente questo richiede un bel po' di lavoro ulteriore per riuscire a gestire il tutto.
+
+[20:31] Professore: Però mi apre la possibilità a una scalabilità orizzontale successiva.
+
+[20:38] Professore: Questo potrebbe esser un bel punto di ragionamento all'interno del progetto di quest'anno.
+
+[20:42] Professore: Ce lo metto?
+
+[20:42] Professore: Non ce lo meto?
+
+[20:43] Professore: Perché sì?
+
+[20:43] Professore: Perché no?
+
+[20:44] Professore: Qual è l'overhead indotto dall'avere un load balancer in termini di tempo, in termi di tempi di sviluppo del software.
+
+[20:55] Professore: Quindi questo per esempio è un ottimo punto di riflessione dove siete liberissimi di prendere le scelte che volete.
+
+[21:03] Professore: L'altro punto cruciale molto collegato al discorso della scalabilità orizzontale e verticale è la disponibilità, la availability di un software.
+
+[21:12] Professore: Ne abbiamo già parlato anche questo in maniera superficiale, però comunque abbiamo già introdotto il concetto dicendo che la valability è per quanto tempo un servizio è app e funzionante e disponibile rispetto al totale del tempo.
+
+[21:30] Professore: Quindi la proporzione del tempo di un sistema o di un servizo che è operational e accessible.
+
+[21:36] Professore: Ovviamente la valabilità
+
+[21:41] Professore: Un requisito molto importante da tenere in considerazione per lo specifico problema che abbiamo davanti.
+
+[21:47] Professore: Alcuni sistemi possono non avere particolari esigenze di avalability se non, per esempio, uno scenario al massimo perdita del cliente o dell'utente.
+
+[22:01] Professore: In altri scenari, potenzialmente anche safety critical, l'avalability deve essere assolutamente garantita sempre.
+
+[22:07] Professore: Io non posso avere il software dei
+
+[22:10] Professore: Delle torri di controllo di un aeroporto che non funziona perché sto facendo aggiornamenti o cose del genere.
+
+[22:16] Professore: Ci sono alcuni scenari su cui la variabilità deve essere pressoché sempre disponibile, quindi massima.
+
+[22:25] Professore: Sistemi safety critical e così via.
+
+[22:27] Professore: Cosa può portare a un sistema che non è più disponibile?
+
+[22:32] Professore: Problemi software, quindi tipicamente un mio errore per esempio nel software che porta a un crash dell'applicazione o anche a un problema in qualche punto dello stack software, un problema del sistema operativo, nella virtual machine, nel database o quello che sia.
+
+[22:50] Professore: Ho un altro problema anche che mi...
+
+[22:54] Professore: Impatta significativamente la availability e questo ovviamente è collegato al punto di prima della scalabilità, un workload eccessivo.
+
+[23:01] Professore: Il sistema non ha abbastanza risorse computazionali per servire tutte le richieste che sta avendo e quindi alcune richiesten vengono o accodate o addirittura perse, non servite e quindi chi viene accodato o entra nell'elenco delle richiesti perse ha l'impressione che il servizio non sia disponibile.
+
+[23:20] Professore: Ovviamente poi ci sono anche problematiche di connessione, hardware fault, però diciamo qui abbiamo un po' meno margini per quanto comunque è una cosa da ragionare.
+
+[23:29] Professore: Quantificazione della availability l'abbiamo intravista ieri quando abbiamo parlato di S3, la availability viene quantificata come il rapporto tra uptime e downtime quindi la percentuale tra up time e downtime e normalmente viene intesa come un numero di nove quindi un servizio con il 99.99% di availability viene descritto come 4-9 e dipende capiamo un attimino come è la situazione un servilizzo che ha
+
+[24:00] Professore: Una valability del 90% vuol dire che 36 giorni all'anno è down.
+
+[24:13] Professore: 2,9 significa che 3,65 giorni l'anno sono down, quindi c'è un 1% di possibilità sull'anno che il sistema sia down.
+
+[24:23] Professore: Accetto che il mio software possa essere down tre giorni su 365?
+
+[24:30] Professore: Se la vedo dall'altro punto di vista sto dicendo che il mio software è up 362 giorni su 365, è comunque una bella possibilità.
+
+[24:41] Professore: 3-9 significa che accetto 8 ore di down all'anno, 4-9 accetto 52 minuti di down l'anno.
+
+[24:51] Professore: Ad esempio S3 che avevamo visto ieri
+
+[24:54] Professore: Garantiva un scenario a 4-9, se vi ricordate era 99.99%, significa che su un anno statisticamente ho al più una cinquantina di minuti che il servizio non è disponibile.
+
+[25:10] Professore: Posso aumentare significativamente 5-9 significa 5 minuti all'anno di downtime, 6-9 31 secondi all''anno di downtown e così via.
+
+[25:21] Professore: Quindi la prima cosa fondamentale io devo
+
+[25:24] Professore: C'è una domanda?
+
+[25:27] Professore: De Gennaro?
+
+[25:29] SPEAKER_04: Sì, proprio.
+
+[25:30] SPEAKER_04: Non mi sarebbe possibile pure arrivare a 0 secondi all'anno.
+
+[25:36] Professore: Allora, mi immagino che 0 sia abbastanza complicato.
+
+[25:43] Professore: Ci sono situazioni, come abbiamo visto ieri per esempio su...
+
+[25:48] Professore: La durabilità dei dati, però comunque ci sono scenari di servizi che possono salire ulteriormente.
+
+[25:57] Professore: In realtà, come vedremo tra un attimo, sta tutto a me, cioè sono io softwareista, architetto, che decido in base all'architettura del software che sto andando ad organizzare il livello di availability che voglio ottenere.
+
+[26:12] Professore: Perché questi numeri li ottengo
+
+[26:15] Professore: Facendomi dei conti e soprattutto mettendo a disposizione più risorse.
+
+[26:20] Professore: Quante più sono le risorse in parallelo, se io metto 10 server che sono sparsi su 10 nazioni nel mondo, che utilizzano magari soluzioni differenti, potrei trovarmi in uno scenario che ho un numero di 9 consistente.
+
+[26:38] Professore: Sto pagando però uno scenario abbastanza complicato.
+
+[26:45] Professore: In qualche modo costoso dal punto di vista di risorse.
+
+[26:52] Professore: Cerchiamo di capire come posso avere una availability e come availability in qualche modo è molto collegato con scalability.
+
+[27:02] Professore: Allora, la availability tipicamente io la riesco ad ottenere attraverso un meccanismo di ridondanza.
+
+[27:15] Professore: Qualunque questo sia, dall'hardware fino alla mia applicazione.
+
+[27:20] Professore: E provo a risolvere questi problemi attraverso ridondanza.
+
+[27:24] Professore: Ci metto un secondo computer, un terzo computer e così via.
+
+[27:26] Professore: E vediamo cosa succede.
+
+[27:29] Professore: Anche in questo caso da analista software devo prendere una serie di scelte importanti, cruciali che mi permettano di ragionare con attenzione su quale strategia di
+
+[27:46] Professore: Allora, la prima strategia viene chiamata strategia attiva-passiva.
+
+[27:54] Professore: In qualche modo io ho un server primario che sta operando e che serve tutti i miei client e nel momento in cui questo server dovesse rompermi,
+
+[28:13] Professore: Io faccio partire un server secondario, quindi un server di backup che sta lì a operare.
+
+[28:20] Professore: Quindi il secondo server è tipicamente passivo nel senso che non opera, non sta lù a gestire delle risposte ma è pronto a intervenire esclusivamente in presenza di problemi.
+
+[28:39] Professore: Datemi un po' qualche punto di vista su questa situazione.
+
+[28:42] Professore: Quindi, io ho un server primario che serve tutte le richieste dei client e un server secondario di backup che è lì pronto a intervenire.
+
+[28:52] Professore: Datemi qualche punto de vista sul cosa voglia dire pronto e se questo è una strategia efficace, come, quando e perché.
+
+[29:00] SPEAKER_04: Allora...
+
+[29:03] SPEAKER_04: Cioè, vuol dire pronto nel senso che io lo immagino che sia istantaneamente...
+
+[29:06] SPEAKER_04: Se il server primario si rompe, istantanamente il secondo è già pronto per sostituirlo.
+
+[29:13] SPEAKER_04: Non devo neanche aspettare troppo.
+
+[29:15] SPEAKER_04: Cioè non ho i tempi di attesa lunghi.
+
+[29:17] SPEAKER_04: Poi, professore, una cosa che mi viene in mente è il fatto che comunque il secondo sta lì.
+
+[29:22] SPEAKER_04: C'è occupa spazio, occupa risorse e quindi...
+
+[29:27] SPEAKER_04: Il fatto che, ok, in secondo è un backup, cioè è solo in caso di emergenza, ma comunque rimane lì e sfrutta le risorse dell'azienda in questo caso.
+
+[29:36] Professore: Ok, allora, De Gennaro, buona osservazione, quindi io sto avendo un server secondario che in qualche modo sta lì a drenare costi, a dlenare risorse, però qua ci devo un attimino ragionare perché se sto parlando di uno scenario tradizionale ha perfettamente ragione, se sto
+
+[29:59] Professore: Secondo me dovremmo un pochettino approfondire meglio, e dovrebbiamo soprattutto approfondere meglio il concetto di dire sta lì pronto.
+
+[30:05] Professore: Che vuol dire sta là pronto?
+
+[30:08] SPEAKER_06: Cioè in ascolto, osservano.
+
+[30:12] Professore: Allora, se sta lù pronto vuoldire che io ho questa macchina accesa operativa, allora sto sprecando un mare di costi, ho duplicato i costi.
+
+[30:25] Professore: Se questa macchine invece è spenta e deve partire
+
+[30:29] SPEAKER_09: Se la prima cade, non ho costi, ma...
+
+[30:40] SPEAKER_03: Ci vuole più tempo per far sì che parta.
+
+[30:42] SPEAKER_03: In realtà però comunque i costi dell'hardware che ho dovuto sostenere, quindi comunque lo spreco a prescindere.
+
+[30:48] Professore: Ciò non dipende.
+
+[30:49] Professore: Allora, correttissimo quello che ha detto, il problema cruciale dell'active passive è che se il secondario non è sempre acceso...
+
+[30:56] Professore: Io devo aspettare il tempo che salga.
+
+[30:58] Professore: E per esempio, se sto parlando di un sistema operativo, un Windows Server, un Linux, ci metterà un paio di minuti a partire e quindi a questo punto vado almeno nello scenario 5.9 perché comunque sto parrando che non ce la faccio a stare in 31 secondi app e running a sostituire solo uno scenario che probabilmente è tra 4 e 5.
+
+[31:21] SPEAKER_08: Anzi, probabilmente più 4 o 5.
+
+[31:24] SPEAKER_08: Dobbiamo anche considerare che
+
+[31:26] SPEAKER_08: C'è modo di farlo accendere automaticamente quando quell'altro ha un problema?
+
+[31:56] Professore: Il secondario se il primario va giù, e questo è da capire come lo implemento, però posso ragionare su un wake up online, quindi un server che parte in base a un segnale che riceve sulla rete.
+
+[32:08] Professore: Normalmente anche molti portatili hanno un wakeup online come servizio.
+
+[32:14] SPEAKER_08: Ma anche i fissi?
+
+[32:16] Professore: Certo, e la situazione si semplifica notevolmente se sto ragionando su uno scenario cloud.
+
+[32:22] Professore: Se i computer non sono miei ma se i computer sono di Amazon potrei ragionare su una situazione a dire ok fai partire un altro se il primo si blocca.
+
+[32:34] Professore: Però secondo me da un punto di vista di nuovo di analisti software stiamo ragionandogli in maniera troppo
+
+[32:40] Professore: Legata all'hardware è troppo poco invece legata a quello che realmente noi dovremmo fare.
+
+[32:45] Professore: Se io domani mattina vi chiedo, ok implementate un sistema che funziona su due server in cui ce ne sta uno primario e uno secondario, quali sono i problemi da un punto di vista software che abbiamo?
+
+[33:01] SPEAKER_09: Innanzitutto il server deve essere sempre aggiornato
+
+[33:06] SPEAKER_08: Su entrambi i computer deve essere sempre sincronizzato?
+
+[33:12] Professore: Questo è un bel problema.
+
+[33:13] Professore: Allora, il primo punto fondamentale, il secondario che deve partire e sostituire in qualche modo il primario, deve riprendere da dove stavamo o riprende da un punto in qualche
+
+[33:35] Professore: Se io sto provando a fare un acquisto su Amazon e crascia il server su cui sto facendo l'acquisto, parte il secondario.
+
+[33:46] Professore: Il secondario deve trovarsi col carrello pieno con gli oggetti che ci avevo appena messo?
+
+[33:51] Professore: Oppure ho perso la sessione e devo ricominciare da zero?
+
+[33:56] Professore: Questa ovviamente è una scelta cruciale di design.
+
+[34:00] Professore: Non c'è una risposta, ma dipende dal problema che ho davanti.
+
+[34:03] Professore: In base al problema che io davanti, devo ragionare in modo diverso.
+
+[34:08] Professore: Come posso fare ad esempio a far sì che il secondario possa partire e sostituire in toto il primo?
+
+[34:19] SPEAKER_09: Per esempio conservando il carrello.
+
+[34:23] SPEAKER_09: Ogni sessione viene salvata all'interno del database.
+
+[34:30] Professore: Devo ragionare su un meccanismo di condivisione di informazioni e questo scenario in cui il secondario deve partire sostituendo istantaneamente e continuando il flusso di lavoro che c'era, implica un punto fondamentale che il secondário non può essere spento ma il secondàrio deve essere acceso e deve replicare tutte le operazioni che sta facendo il primario.
+
+[34:56] Professore: In tal caso
+
+[34:57] Professore: Se qualunque richiesta arriva al primario, io la copio anche sul secondario e nel frattempo ho un database dietro condiviso, posso fare un passaggio dal primario al secondario abbastanza indolore.
+
+[35:14] Professore: E quindi forse così, cacciando tanti soldi, posso avere un primo punto.
+
+[35:20] Professore: C'è un'osservazione?
+
+[35:21] Professore: Grauso?
+
+[35:22] Professore: Sì, non lascio neanche.
+
+[35:24] SPEAKER_06: Qualora il problema che ha causato la rottura del primo, del primario, fosse una richiesta generata in un certo modo, poi morirà anche il secondario e anche il terziario.
+
+[35:39] Professore: Il punto cruciale, modo da capire, quindi un problema l'abbiamo tolto da mezzo, ma abbiamo un altro problema.
+
+[35:45] Professore: Come faccio a capire che cosa è successo e quando un server è morto?
+
+[35:51] Professore: Perché il punto di domanda fondamentale da capire qua è, che intendo per è morto il server?
+
+[35:59] Professore: Perché se intendo che si è rotto, si è bruciato l'alimentatore, si é bruciata una stecca di RAM, si č rotto il cavo diretto, sė rotto l'hard disk, io posso avere dei meccanismi che in qualche modo mi vanno a dire questo computer č morto.
+
+[36:17] Professore: Ma quale può essere un livello di problemi molto più subito e complicato da capire?
+
+[36:23] SPEAKER_06: È una richiesta che il server non ci aspettava, una richieste che non è stata gestita correttamente.
+
+[36:29] SPEAKER_06: E che problema comporta?
+
+[36:32] SPEAKER_09: È la non gestione, quindi il crash.
+
+[36:39] SPEAKER_09: Un'eccezione.
+
+[36:40] Professore: Datemi qualche altro punto di vista.
+
+[36:41] Professore: Non necessariamente state...
+
+[36:43] Professore: Andando su una visione un po' troppo estrema, perché invece qua ci sta da ragionare parecchio.
+
+[36:47] SPEAKER_04: Mi scusi, potrebbe ripetere la domanda?
+
+[36:53] Professore: Allora, quando attivo il secondario togliendo da mezzo il primario?
+
+[37:00] Professore: La riformulo così la domande, è la stessa cosa che stavo dicendo prima.
+
+[37:04] Professore: È facile dire quando io ho un crash hardware del primario, ma posso dire tante altre cose.
+
+[37:10] SPEAKER_04: Quando il primo è...
+
+[37:13] SPEAKER_04: Oddio, non lo so.
+
+[37:14] SPEAKER_04: Mi viene in mente quando il primo è in sovraccarico.
+
+[37:16] SPEAKER_04: Non so se il termine è giusto da dire.
+
+[37:19] Professore: Questo potrebbe essere un altro punto da capire.
+
+[37:21] Professore: Sovracgarico, abbiamo detto che io posso avere alta availability quando ho un problema di carico.
+
+[37:26] Professore: Però attenzione, se i due server sono uguali, se il primario sta schiattando, lo spengo e passo al secondario, non risolto assolutamente nulla.
+
+[37:32] SPEAKER_05: Professore, a volte si usano delle tecniche di consenso distribuito tra i server per far sì che si coordinano soli, diciamo.
+
+[37:44] Professore: Ok, ma stiamo parlando di uno scenario molto avanzato che tra parentesi vediamo tra pochi minuti.
+
+[37:52] Professore: Però, Ezio, ancora non ho capito bene.
+
+[37:58] Professore: Allora, ve la pongo io in maniera molto più semplice.
+
+[38:02] Professore: Immaginiamo che l'utente inserisce un valore e porta il software che avete scritto
+
+[38:11] SPEAKER_09: A un loop infinito, non esco da un while.
+
+[38:16] SPEAKER_09: Che succede?
+
+[38:18] SPEAKER_09: Ah che al secondario non si è terminato di riconoscere dove entrare.
+
+[38:21] Professore: Eh ok, capiamo meglio.
+
+[38:24] SPEAKER_05: Ezio che stavo dicendo?
+
+[38:26] SPEAKER_05: Nel senso che è difficile poi distinguere una richiesta lunga da una richiesto bloccante che ha mandato.
+
+[38:32] SPEAKER_05: Ecco questo vero problema.
+
+[38:33] SPEAKER_05: Problema nothing problem diciamo.
+
+[38:41] Professore: Il problema cruciale è che io posso avere un fallimento hardware, io posso vedere un crash del sistema operativo, ok, abbastanza raro, però parliamoci chiaro tra di noi informatici.
+
+[38:53] Professore: Quante volte c'è stato un crash hardware o un crash nel sistema operativi rispetto a quante volte si è bloccata l'applicazione che stiamo scrivendo noi?
+
+[39:03] SPEAKER_09: Perché magari...
+
+[39:06] SPEAKER_04: In generale, mi immagino che ci sia una netta sproporzione tra questi due eventi.
+
+[39:14] SPEAKER_04: La quantità di situazioni bloccanti
+
+[39:26] Professore: Dovute al nostro software sia abbastanza più elevata in termini di frequenza rispetto a un crash hardware o dello stack sottostante web server, sistema operativo, quello che sia.
+
+[39:39] Professore: Che per l'amor di Dio sono sempre possibili e questo ci porta a un problema abbastanzo complicato che io devo mettere in piedi e di nuovo torno col cappello di software architect.
+
+[39:49] Professore: Qual è il problema principale che io ho da software architect?
+
+[39:53] Professore: Il problema principale è che io devo mettere in piedi un meccanismo di osservabilità del mio software, che mi permetta di capire se il mio software sta funzionando correttamente o meno.
+
+[40:09] Professore: Adesso, di nuovo senza arrivare a scomodare il problema della fermata, io posso ragionare su dei meccanimismi di monitoraggio, ad esempio
+
+[40:22] Professore: Una Java Virtual Machine permette di controllare un'altra Java Virtual machine.
+
+[40:29] Professore: Io posso avere sul mio stesso PC due Java Virtual Machines in esecuzione, una in cui gira il mio programma tipo il vostro progetto di Object Orientation ad esempio e un secondo programma Java con una seconda Virtual Machine in eseguzione che quello che fa è controllare quello che succede nella prima.
+
+[40:46] Professore: Ad esempio controllare se la prima ha generato qualche exception non gestita
+
+[40:52] Professore: Se c'è stato qualche error nella virtual machine principale non gestita o anche banalmente, no per niente banalamente scusate, ma in maniera più complicata capire se la prima virtual machine sta diventando non più responsive perché magari si è piantata all'interno di un loop infinito perché ho sbagliato a considerare la condizione di uscita dal while.
+
+[41:15] Professore: Però spero che capiate che questo ha un impatto sull'architettura software molto molto importante.
+
+[41:22] Professore: Altra soluzione ancora, che viene molto spesso applicata, è quella che un server, un'applicazione, in qualche modo ogni operazione che fa la comunica in qualche
+
+[41:52] Professore: Controlla in qualche modo la relazione tra richieste che arrivano al primario e scrittura nel file di log della mia applicazione.
+
+[42:00] Professore: Immaginate che nell'applicazione ogni operazione che fate, ogni operazioni su database, ogni operaione che fa il controller magari, non solo fa quell'operazione ma scrive in un file di logo che l'ha fatta.
+
+[42:14] Professore: In tal caso, controllando la correlazione tra richieste in input e scrittura nel file di log, io posso capire se il mio sistema è responsivo o meno.
+
+[42:26] Professore: Ci sono trade-off, ci sono drawback di questa proposta, di questa soluzione?
+
+[42:30] SPEAKER_08: È una cosa lentissima e non risolve la sua problematica.
+
+[42:35] Professore: C'ha un impatto computazionale molto elevato.
+
+[42:39] Professore: C'è una situazione in cui io devo scrivere di volta in volta su file, sapete che la scrittura è di vari ordini di grandezza temporale più lenta rispetto all'operazione fatta in memoria e quindi questo è un bel bottleneck.
+
+[42:53] Professore: Però ovviamente questo mi sta dando una soluzione di controllo.
+
+[43:05] SPEAKER_09: Devo un attimo interrompere la condivisione perché la devo rilanciare.
+
+[43:13] SPEAKER_09: E mi dovete dare un attimo.
+
+[43:24] SPEAKER_03: Nel momento in cui il secondo server serve solo in caso di emergenza, è possibile fare in modo che diventi un controllore di quello attivo?
+
+[43:34] SPEAKER_03: Nel movimento in cui primo cade diciamo questo meccanismo di controllo venga perso
+
+[43:39] SPEAKER_03: Per far sì che il secondo diventi l'esecutore principale.
+
+[43:43] SPEAKER_03: Sì, esattamente questa è la situazione.
+
+[43:47] Professore: Allora dunque, adesso vi condivido YouTube.
+
+[43:54] Professore: Vi sto vedendo un attimo la pubblicità di Prime Video, finirà prima o poi.
+
+[44:02] Professore: Non voglio YouTube Premium.
+
+[44:04] Professore: Stiamo saltando la velocità.
+
+[44:10] SPEAKER_00: Ogni età è quella giusta.
+
+[44:12] Professore: Scopri le soluzioni Axap su protezione.axap.it Allora, vi faccio vedere uno youtuber molto interessante, Ian Somerville, l'autore del nostro libro di testo che ci spiega una delle più complesse e secondo me affascinanti architetture ad altissima availability
+
+[44:40] Professore: Dove io ho un numero di 9, adesso vedrete, molto molto elevato, che è il sistema di flight control degli aerei e degli Airbus.
+
+[44:54] Professore: È un video abbastanza vecchio del 2013, ma da un punto di vista, prima cosa, il sistema è ancora assolutamente così e...
+
+[45:05] Professore: È un sistema estremamente affascinante da un punto di vista di architettura software e hardware che è stata considerata.
+
+[45:14] Professore: Vi spiego un attimino il problema, che comunque sarà ben dettagliato all'interno di questo video, però ve lo spiego prima io così possiamo andare un po' più veloci sulla prima parte del video che dura una decina di minuti.
+
+[45:27] Professore: Allora, fino a anni 80-90 più o meno,
+
+[45:35] Professore: I aerei erano controllati in maniera meccanica dai piloti, cioè quando il pilota muoveva la cloche c'erano dei cavi o c'era delle aste in ferro che in qualche modo muovevano le superfici di controllo sulle ali e sulla coda dell'aereo in maniere corrispondente all'operazione che faceva il piloto.
+
+[45:55] Professore: Molto simile concettualmente ai freni di una bicicletta dove c'è proprio un cavo di ferro
+
+[46:03] Professore: La leva del freno all'operazione che fa l'attuatore sulla ruota.
+
+[46:11] Professore: Questo sistema però ha tutta una serie di svantaggi.
+
+[46:15] Professore: Su aerei grandi, aerei tipo un 747, quindi aerei enormi, io devo avere chilometri praticamente di cavi
+
+[46:25] Professore: Con tanto peso, e sugli aerei il peso è uno dei problemi fondamentali, sto parlando di cavi di ferro, cavi fisici che muovono superfici grandi, sbariati metri quadri, quindi devo avere dei cavi molto grossi e spessi.
+
+[46:42] Professore: Ho un problema di sforzo che deve fare il pilota, ma ho anche un altro problema più complicato.
+
+[46:49] Professore: Ho il problema che se il pilosa per qualche motivo
+
+[46:53] Professore: Da un input, un'operazione in qualche modo non corretta, potrei avere una reazione sulle superfici di comando che potrebbe portare potenzialmente a una rottura dell'aereo perché per esempio ho dato un input troppo brusco.
+
+[47:15] Professore: Allora...
+
+[47:18] Professore: Negli anni 80-90 si iniziò a ragionare su un sistema di fly-by-wire.
+
+[47:23] Professore: Vola attraverso cavi, ma non cavi meccanici, bensì attraversa cavi elettronici.
+
+[47:29] Professore: Vuol dire che il pilota dà un input su una cloche, ma questa cloche è assolutamente identica concettualmente a un joystick di un computer e infatti non ci sono collegamenti mezzanici o idraulici
+
+[47:43] Professore: Tra la cloche e le superfici di comando, ma tutti gli input vanno a un computer, il computer processa questi input, capisce se l'input che sta dando il pilota è compatibile con il momento e con lo stato attuale dell'aereo, ad esempio la velocità che ha, la quota che ha e solo in tal caso opera sulle superfici.
+
+[48:11] Professore: Movimento della cloche di, dico un numero a caso, 15 gradi a bassa velocità comporta un certo movimento degli alettoni, lo stesso movimento ad alta velocità, ad alta quota, comporta una movimento differente.
+
+[48:25] Professore: Quindi mediare l'impresa del pilota sugli attuatori attraverso un computer mi porta molti vantaggi.
+
+[48:34] Professore: Peso, tolgo da mezzo questi cavi metallici enormi che mi servivano prima.
+
+[48:41] Professore: Possibilità di avere più facilmente ridondanza e soprattutto controllare che quello che sta dando il pilota non sia un problema per l'attuale stato dell'aereo.
+
+[48:55] Professore: Ovviamente mi immagino sia chiaro da capire che questo sistema deve vagamente essere high availability, non posso avere per 5 minuti all'anno che il piloto fa qualcosa e l'aerio non risponde, quindi io devo avere un sistema a valutazione.
+
+[49:11] Professore: Estrema availability, una availability pressoché prossima al 100%.
+
+[49:17] Professore: E in questo video, Jan Sommerville, uno dei più grandi ingegneri del software e uno delle più grandi persone dal punto di vista di didattica di Ingegneria del software, ci descrive il Flight Control Systems dell'Airbus, nato negli anni 90 ma ad oggi ancora implementato così com'è.
+
+[49:36] Professore: Allora io faccio partire il video, avete sentito prima l'audio della pubblicità che ci stava?
+
+[49:43] Professore: Mi chiamo Somerville e in questo video parlerò dell'organizzazione del sistema di controllo dei voli sull'aerobus 330-340 serie di aereo.
+
+[49:48] Professore: Questo sistema di
+
+[50:12] SPEAKER_01: È un buon esempio di come la redundanza e la diversità sono usate in software e hardware per assicurare la rilevanza.
+
+[50:19] SPEAKER_01: Gli Airbus sono i maggiori produttori commerciali europei ed erano i primi produtti commerciali a introdurre quello che si chiama controllo da via per l'aeroporto.
+
+[50:32] SPEAKER_01: In un sistema da via, non ci sono connessioni idrauliche dirette tra il coppietto
+
+[50:41] SPEAKER_01: Invece, la manipolazione dei controlli dal pilota causa che i segnali elettronici siano generati, interpretati da un computer, che poi manda altri segnalini agli attuatori che sono associati con le superfici del volto e li fa muovere.
+
+[51:02] Professore: Il vantaggio di questo approccio è che diminuisce il peso dell'aeroporto, che migliora la sua efficienza di combustibile e permette anche di mediare il computer in modo da
+
+[51:30] SPEAKER_01: Le azioni di pilota che potrebbero mettere stressi sull'aeroframe sono controllate e a volte stoppate.
+
+[51:38] SPEAKER_01: Si riduce il lavoro dei piloti, c'è meno da fare, il computer toglie alcune delle azioni che prima avevano dovuto essere portate fuori dai piloti loro stessi.
+
+[51:51] SPEAKER_01: Contribuisce alla sicurezza dell'aeroframma perché il computer disalza le azioni pilota
+
+[52:00] SPEAKER_01: Questi sistemi sono essenzialmente essenzionali per la manutenzione dell'aeroporto in volo, e quindi devono essere sistemi di toleranza dei falsi.
+
+[52:17] SPEAKER_01: Cioè, devono poter continuare l'operazione anche se accadano falsi di hardware e software.
+
+[52:28] SPEAKER_01: Allora, sta dicendo una cosa molto interessante.
+
+[52:34] SPEAKER_01: Sta dicendo quindi che il sistema deve essere assolutamente fault tolerant.
+
+[52:42] SPEAKER_01: Ovviamente fault tolerant è
+
+[52:55] Professore: Il sistema deve sempre funzionare.
+
+[52:56] Professore: Come lo fanno?
+
+[52:57] Professore: La prima cosa è semplicemente replicando sensori, computer e attuatori.
+
+[53:00] Professore: Quindi tutto è perlomeno replicato.
+
+[53:01] Professore: Ezio, vai.
+
+[53:26] SPEAKER_05: Professore, mi scusi, ma in questo caso la fault tolerance non rientra più nella resilience e nella availability?
+
+[53:35] SPEAKER_05: È sfumata.
+
+[53:39] Professore: È resiliente a tante...
+
+[53:41] Professore: In realtà... Che differenza c'è tra resiliency e availability?
+
+[53:48] Professore: Nel senso che il resiliency è la capacità di sopravvivere a... Sì, anche se è il pre-covid.
+
+[53:56] Professore: Qui non è propriamente un self recovery, o meglio, però se la vediamo così anche il secondary server che parte sostituendo il primary è un self-recovery.
+
+[54:12] Professore: Io vedo molto sfumata la distensione tra resilienza e availability, forse un po' più semantica che realmente concreta nelle implementazioni.
+
+[54:26] Professore: Allora, la prima cosa molto interessante che sta dicendo qui, e adesso abbiamo la prima strategia software, sta diciendo che io ho una ridondanza di sensori.
+
+[54:38] Professore: Gli aerei hanno praticamente almeno il doppio se non tripla ridondenza di sensore su tutti i sensori critici.
+
+[54:47] Professore: Per esempio la velocità dell'aereo per informazioni critiche viene letta contemporaneamente da tre sensori posti in tre posti diversi dell'aeleo.
+
+[54:56] Professore: I attuatori sono ridondati, i computer sono ridonati.
+
+[55:01] Professore: And providing graceful degradation in event of a system failure.
+
+[55:07] Professore: Quindi in caso di un fallimento io non ho uno scenario on-off ma ho uno scenario di graceful degradation.
+
+[55:15] Professore: Il sistema offre meno funzionalità ma in una strategia graceful non bruscamente smette di funzionare ma riduce quello che è in grado di fare.
+
+[55:27] Professore: In questo degraded state, essential facilities remain available, permettono comunque ai piloti di volare e atterrare.
+
+[55:34] Professore: Ad esempio, adesso dico io una sciocchezza però giusto per capirci, il pilota automatico magari non funziona più ma comunque resiste un certo meccanismo di supporto al volo e quindi l'aereo continua a essere gestibile.
+
+[55:51] Professore: Quindi questo è molto interessante il concetto di graceful degradation.
+
+[55:56] SPEAKER_01: Continuiamo a sentire.
+
+[56:17] Professore: Quindi, abbiamo cinque computer in parallelo.
+
+[56:20] Professore: Noi prima avevamo visto uno scenario di active-passive dove c'è un active
+
+[56:27] Professore: Qui stiamo dicendo che sui computer ho quintupla ridondanza.
+
+[56:32] Professore: Ci sono cinque computer, quando in realtà me ne serve uno solo.
+
+[56:37] Professore: Quindi il sistema potrebbe sopravvivere alla perdita tranquillamente di quattro computer contemporaneamente e l'aereo potrebbe continuare a volare.
+
+[56:45] Professore: Quintupla
+
+[57:07] Professore: Questo è un altro punto interessante.
+
+[57:09] Professore: I cinque computer non sono uguali.
+
+[57:11] Professore: In realtà non è una quintupla ridondanza, ma è una ridondanza a 3 più 2.
+
+[57:15] Professore: Io ho tre computer primari e due computer secondari.
+
+[57:21] Professore: che fanno cose leggermente diverse.
+
+[57:25] SPEAKER_01: Quindi, i tre primari
+
+[57:49] Professore: Sono assolutamente quelli da full che fanno tutto quello che vogliono e sono ridondati fra di loro.
+
+[57:53] Professore: Nel caso si scassino tutti e tre i primari, entrano i secondari, anche loro ridondanti, e i secondali non hanno l'intero set di funzionalità offerte al pilota, ma garantiscono un insieme minimale di funzionale che permette comunque di far volare e di far atterrare l'aereo.
+
+[58:15] Professore: Quindi adesso stiamo capendo un po' meglio perché qui intupo la ridondanza.
+
+[58:19] Professore: Io ho tre computer primari, e tra poco capiremo perché mi serve un numero dispari di computer, e ho due computer secondari in cui uno è il backup dell'altro.
+
+[58:30] SPEAKER_01: Ci sono sistemi primari e secondari che usano diversi processori.
+
+[58:42] SPEAKER_01: I sistemi primari e secondari usano chipset da diversi produttori, in modo che in caso di fallimento di fabbricazione non sia replicato su tutti i computer.
+
+[58:55] Professore: Il primo punto cruciale è la diversità.
+
+[58:58] Professore: Io sto facendo che i computer primari ed i computer secondari hanno differenti processori, differenti chipset e sono designati e distribuiti da diverse compagnie.
+
+[59:11] Professore: Questo vuol dire che io sto andando a comprare cose da fornitori differenti.
+
+[59:18] Professore: I chip devono essere differenti in modo che se ci sia un bug hardware, cosa che può succedere, questo non accada contemporaneamente tra tutti i computer.
+
+[59:31] Professore: Questo serve a ridurre la probabilità che ci possa essere un common error
+
+[59:36] Professore: Nell'hardware che possa portare a un failure.
+
+[59:38] Professore: Quindi computer differenti, con chip e in generale tutta la componentistica elettronica differente tra di loro.
+
+[59:45] SPEAKER_01: Questo è un punto cruciale per noi architetti software.
+
+[01:00:07] Professore: Prima cosa, leggiamo un punto che ci sta scritto.
+
+[01:00:11] Professore: Primary e secondary computers run different software.
+
+[01:00:15] Professore: I secondary computers sono più semplici dei primary computers ed essendo più semplici diventano più facilmente testabili.
+
+[01:00:22] Professore: Io ho difficoltà, e questo lo vedremo tra un mesetto circa, a testare un software molto complesso.
+
+[01:00:30] Professore: Ma quanto più il software è semplice, tanto più diventa possibile testarlo.
+
+[01:00:34] Professore: Quindi se ho un software che mi garantisce il set minimale di funzionalità, riesco a testarlo molto meglio.
+
+[01:00:43] Professore: E poi c'è una prima frase molto interessante.
+
+[01:00:46] Professore: The software for each system has been developed by different teams.
+
+[01:00:51] Professore: Questo perché?
+
+[01:00:52] Professore: Perché io voglio garantire che un errore nei requisiti non possa essere propagato.
+
+[01:01:02] Professore: Se io ho dato una specifica e un team l'ha interpretata male in un certo modo, spero che questo errore non sia stato interpretato male anche da altri team.
+
+[01:01:14] Professore: E in realtà tra poco vedremo che questo concetto poi lo propaghiamo ulteriormente.
+
+[01:01:18] SPEAKER_01: ...more extensively validated because of its lower complexity.
+
+[01:01:23] SPEAKER_01: The architecture of the computers in the Airbus is what's called a self-monitoring architecture...
+
+[01:01:31] SPEAKER_01: dove ogni computer ha in effetti due canali, ognuno con il suo proprio processore.
+
+[01:01:39] SPEAKER_01: La stessa software esegue su ogni canale e quando una computazione è fatta i risultati sono comparabili.
+
+[01:01:47] SPEAKER_01: Se i risultsi sono uguali si assume che la computazione sia corretta, se no si assume qualcosa di sbagliato e questo computer chiude e trasferisce automaticamente il controllo
+
+[01:02:03] Professore: Quindi questa è anche molto carina la cosa, tra poco lo vediamo con un diagramma.
+
+[01:02:07] Professore: Io ho tre primari e due secondari, ma all'interno di ogni computer io ho una duplicazione di tutte le operazioni computazionali.
+
+[01:02:17] Professore: Quindi in realtà è come se fossero sei più quattro computer.
+
+[01:02:21] Professore: All'interna di ogni il computer io dato l'input che dà il pilota
+
+[01:02:26] Professore: Computo quale deve essere l'output verso gli attuatori e lo computo in parallelo su due canali.
+
+[01:02:33] Professore: Ripeto, è come se ogni computer internamente avesse due sottocomputer completamente indipendenti e slegati.
+
+[01:02:39] Professore: E alla fine della computazione io confronto il risultato tra i due canari all'interno dello stesso computer.
+
+[01:02:46] Professore: Se il risulatto è lo stesso, plausibilmente l'operazione è stata computata correttamente
+
+[01:02:53] Professore: Se ho discrepanza di risultati, il computer si autospegne passando il controllo a un altro.
+
+[01:03:03] SPEAKER_01: Questo diagramma vi mostra cosa succede.
+
+[01:03:06] SPEAKER_01: Un segnale d'input è svitato in modo che sia sendo attraverso ogni canale.
+
+[01:03:12] SPEAKER_01: La computazione è portata fuori e un comparatore controlla che queste sono le stesse e, infatti, che sono state portate fuori allo stesso tempo.
+
+[01:03:28] Professore: Tenete presente che c'è anche la problematica che tutto questo va fatto in real time, quindi c'ho anche la dimensione temporale che deve essere considerata.
+
+[01:03:36] Professore: Amalfitano?
+
+[01:03:39] SPEAKER_08: Professore proprio riguardo a questo, stando considerando un sistema di volo dove chiaramente in un sistema embedded
+
+[01:03:48] SPEAKER_08: I comandi devono essere tempestivi, questo overhead computazionale non è un problema.
+
+[01:03:55] Professore: Se volano da tanti anni immagino di no.
+
+[01:03:59] Professore: È correttissima la sua osservazione.
+
+[01:04:01] Professore: Mi immaginavo che queste operazioni possano essere sicuramente c'è un overhead ma immagini che tutto sia dimensionato affinché il ritardo indotto sia nella frazione dei millesimi di secondo e quindi praticamente non percepibile che non porta reali
+
+[01:04:19] Professore: Ha problemi nella gestione dell'output.
+
+[01:04:24] Professore: Quindi comunque è interessante il fatto che il comparatore dà un risultato di output, che è uno dei due, più uno status per dire sto andando bene o sto andendo male.
+
+[01:04:34] Professore: Questo per ognuno dei primary e per oignuno dei secondary.
+
+[01:04:41] SPEAKER_06: E questa architettura com'è concretamente realizzata?
+
+[01:04:44] SPEAKER_06: Cioè nel senso a livello hardware tutto ciò è giusto?
+
+[01:04:48] Professore: È tutto hardware specifico, non è hardware off the shelf.
+
+[01:04:56] Professore: Tra l'altro deve essere anche un hardware speciale perché deve essere in grado di resistere a estreme sollecitazioni di pressione e temperatura.
+
+[01:05:09] Professore: C'è un ulteriore problema molto forte a bordo degli aerei che sono le radiazioni solari.
+
+[01:05:15] Professore: Volando oltre in alto nell'atmosfera ho meno filtro e quindi ho anche le radiazioni solari.
+
+[01:05:24] Professore: Non moltissimo tempo fa successe una cosa che ci fu uno switch di un bit su un aereo dovuto a radiazione solare e questo portò dei problemi senza alcuna criticità finale, però comunque...
+
+[01:05:38] Professore: È un altro problema da considerare fortemente.
+
+[01:05:41] Professore: Quindi non è assolutamente hardware off the shelf, ma stiamo parlando di hardware specifica all'etailer per il problema.
+
+[01:05:48] SPEAKER_06: Mi chiedo per curiosità quanto siamo andati in fondo?
+
+[01:05:51] SPEAKER_06: Cioè qual è il massimo layer raggiunto prima che appunto non ci fosse nessun server, nessun computer di break up?
+
+[01:06:04] SPEAKER_06: In che senso?
+
+[01:06:05] SPEAKER_06: Non ho capito la domanda.
+
+[01:06:07] SPEAKER_06: Nel senso...
+
+[01:06:10] SPEAKER_06: Qual è il livello massimo registrato fino ad ora di penetrazione di questo sistema?
+
+[01:06:16] Professore: Di problemi non ne ho idea, però comunque il video finisce, facciamo uno spoiler, dicendo che ad oggi non è noto alcun problema catastrofico dovuto al software.
+
+[01:06:25] Professore: Quindi questo sistema forse è over-engineered, però ad oggi, o meglio quando è stato fatto il video, però io non ho conoscenza alcuna di problemi successivi, questo sistema...
+
+[01:06:36] Professore: Potrebbe essere sovradimensionato, ma sicuramente non è noto alcun problema su questa classe di aerei legata al software.
+
+[01:06:47] SPEAKER_01: ...by different manufacturers and the software in each of the channels is diverse.
+
+[01:06:55] SPEAKER_01: It was developed by different teams, hence reducing the likelihood that there will be a common problem in each channel.
+
+[01:07:05] Professore: Questa la rileggiamo un attimo ragazzi perché è interessantissima.
+
+[01:07:08] Professore: Torno indietro.
+
+[01:07:11] Professore: Dei due channel, quindi non solo i computer sono diversi tra di loro, ma i due channel hanno processori differenti.
+
+[01:07:19] Professore: The software for the different channel in each computer has been developed by different teams using different programming languages.
+
+[01:07:29] Professore: Perché secondo voi?
+
+[01:07:31] SPEAKER_05: Così gli edge case non coincidono.
+
+[01:07:35] Professore: Dettagliamo meglio?
+
+[01:07:38] SPEAKER_05: Se per esempio nel caso del software c'è un problema dovuto a una struttura particolare del dato perché non è stato concepito bene, è difficile che lo stesso problema si verifichi in due software prodotti da due software house diverse che non hanno contesto l'una del lavoro dell'altra.
+
+[01:07:57] Professore: E perché è differente programming languages?
+
+[01:07:59] Professore: Questa è la parte che più mi interessa invece.
+
+[01:08:01] SPEAKER_05: Perché anche il compilatore e tutti i bug che sono relativi alla pipeline, che non dipende direttamente da chi scrive il codice ma da chi mantiene l'infrastruttura, evitiamo che ci possa essere un problema comune che magari è del linguaggio e che emerga durante una situazione di volo.
+
+[01:08:23] Professore: Perfetto, esattamente.
+
+[01:08:25] Professore: Quindi il problema cruciale è che io
+
+[01:08:27] Professore: Non solo devo garantire che il mio software sia, tra virgolette, esente da bug ma anche che non ci siano dei bug indotti dal compilatore cosa probabilissima.
+
+[01:08:38] Professore: Il compilatore è un software come tutti gli altri estremamente complesso e il compilato può tranquillamente contenere dei bug al suo interno che traduce male il mio codice sorgente per situazioni particolari e quindi a questo punto come aumento la fallibility, come aumento, la fault tolerance del mio sistema
+
+[01:08:57] SPEAKER_01: Imponendo linguaggi di programmazione differenti su soluzioni, su computer differenti.
+
+[01:09:17] Professore: E questo alla fine è lo schema generale quindi io ho tre primary
+
+[01:09:22] Professore: Multichannel self-monitoring architecture and combines it
+
+[01:09:52] SPEAKER_01: in un'architettura come quella che si vede in questa foto, dove abbiamo il fallback dai primari computer ai backup primari e finalmente ai secondi flight control computer.
+
+[01:10:05] SPEAKER_01: Ma tutte queste sono architetture multichannel.
+
+[01:10:09] SPEAKER_01: Quindi vedete che ci sono molte varie computazioni che vengono eseguite simultaneamente.
+
+[01:10:18] SPEAKER_01: Inoltre la software in ogni canale è diversa
+
+[01:10:29] Professore: Ok, quindi primary e secondary utilizzano differenti versioni e ho due versioni di software per il primary e due versione per il secondary per i due channel.
+
+[01:10:44] Professore: E quindi dato lo stesso input io ho quattro software
+
+[01:10:49] Professore: Uno per ogni canale nei sistemi primari e uno per ogni in seconda.
+
+[01:10:52] SPEAKER_01: Questo può copiare con errori comuni attraverso i sistemi principali e secondari.
+
+[01:11:06] SPEAKER_01: Il sistema di controllo del volante può essere riconfigurato dinamicamente per copiarsi con la perdita di risorse del sistema.
+
+[01:11:21] SPEAKER_01: C'è un altro punto nelle slide che non dice, che è molto interessante.
+
+[01:11:37] Professore: Quindi il sistema si riconfigura automaticamente in grado di sopravvivere a qualunque fail.
+
+[01:11:43] Professore: Inoltre io ho questa configurazione dinamica che switcha
+
+[01:11:48] Professore: Via via più giù a mediazioni software sempre più semplici.
+
+[01:11:55] Professore: Quindi ho il normal mode of operation dove ho un control plus reduction workload, ho la alternate mode dove ho minimo al computer mediator e control, cioè i computer fanno veramente il minimo, e poi si intravede sotto i sottotitoli ho la direct mode,
+
+[01:12:14] Professore: Operational mode, dove ho no computer mediation of pilot commands, sempre nello scenario che vuol dire il computer non intraprende ulteriori azioni al di là di semplicemente ribaltare verso gli attuatori gli input che stanno dicendo.
+
+[01:12:31] Professore: Quindi passo sempre attraverso il computer, ma riducendo via via sempre di più la...
+
+[01:12:39] Professore: La quantità di funzionalità che offro ed ecco quindi il graceful degradation che posso scendere come livello di servizi offerti ma non è che spengo la quantità
+
+[01:13:09] SPEAKER_01: Perché c'è un sistema di backup che fornisce la stessa informazione.
+
+[01:13:13] SPEAKER_01: In conclusione, il sistema di controllo dell'aeroporto è un buon esempio di come l'hardware e il software redondanti sono usati per raggiungere la tolleranza dei errori.
+
+[01:13:27] SPEAKER_01: È basato su una redundanza quintile, 5 computer, dove ogni computer ha due canali, tutti lavorando con processori e software diversi.
+
+[01:13:37] SPEAKER_01: Ok.
+
+[01:13:38] SPEAKER_01: Allora...
+
+[01:14:07] Professore: Ovviamente qui stiamo parlando di un sistema estremo, qui è probabilmente uno dei massimi esempi di safety criticalness.
+
+[01:14:18] Professore: Stiamo parrando di un system che se fallisce porta alla morte di centinaia di persone e quindi non ci possiamo permettere una cosa del genere.
+
+[01:14:25] Professore: E' probabilmente l'estremo che possiamo ipotizzare in termini di high availability.
+
+[01:14:34] Professore: Però secondo me didatticamente è molto molto formativa questa parte, perché veramente ci fa capire una marea di strategie che sono messe in atto per cercare di sopravvivere a problemi hardware e software che possono venire fuori.
+
+[01:14:49] Professore: Grauso?
+
+[01:14:51] SPEAKER_06: Volevo fare un'osservazione carina.
+
+[01:14:55] SPEAKER_06: Diciamo che il fatto di diversificare per minimizzare il rischio è un'interfaccia implementata sia nel mondo,
+
+[01:15:08] SPEAKER_06: Assolutamente sì, sono pienamente d'accordo.
+
+[01:15:17] Professore: Ovviamente teniamo presente che dobbiamo fare i conti con la realtà economica della situazione in cui ci muoviamo.
+
+[01:15:24] Professore: Un Airbus viene venduto a centinaia di milioni di euro e quindi si possono permettere di avere cinque computer ognuno con all'interno
+
+[01:15:31] Professore: Due canali totalmente differenti, in uno scenario informatico la cosa magari non può andare esattamente come una software house tradizionale, però strategicamente è molto importante e il concetto anche di diversificare hardware, software e cose del genere è una strategia estremamente efficace per riuscire ad aumentare la availability che abbiamo.
+
+[01:15:59] Professore: Qualc'altra osservazione?
+
+[01:16:00] SPEAKER_09: Oppure continuiamo?
+
+[01:16:05] SPEAKER_09: Ok, allora.
+
+[01:16:08] Professore: In qualche modo quindi, scusate, tornando alle slide, stavo dicendo possiamo avere uno scenario di active-passive dove io ho uno che funziona e gli altri che computano di backup e partono solo se il primary è un failure o partendo da zero.
+
+[01:16:29] Professore: O semplicemente computando in parallelo ma prendendo il controllo solo se il premio arriva giù.
+
+[01:16:35] Professore: Un'alternativa invece è un active-active failover dove io ho due o più istanze che operano in parallel, esattamente nella stessa maniera del secondary scaling e quindi a questo punto tutti quanti stanno operando in
+
+[01:16:54] Professore: Sopravvivere alla perdita di un sistema senza avere problemi particolari, perché semplicemente ne spengo uno e ne attivo un altro.
+
+[01:17:02] Professore: A questo punto io ho due domande per cercare di vedere chi è ancora sveglio.
+
+[01:17:06] Professore: Il primo è, secondo voi l'Aribas è un active-passive o un activeactive?
+
+[01:17:16] SPEAKER_09: Beh, activeactive.
+
+[01:17:18] SPEAKER_09: Activeactive.
+
+[01:17:18] Professore: Trandi!
+
+[01:17:18] Professore: No ragazzi, no ragazzi è un passive.
+
+[01:17:22] Professore: Io ne ho uno che computa.
+
+[01:17:24] Professore: E se il primo viene meno passo al secondo, se il secondo viene meno posso al terzo e così via, ma non ho tutti in parallelo.
+
+[01:17:31] Professore: Lo diceva a un certo punto, diceva se lo status va KO in qualche modo passo al successivo.
+
+[01:17:37] Professore: Quindi sono tutti accesi, tutti computano in parallelno, ma intraprendono l'operazione.
+
+[01:17:43] Professore: L'active-active che vantaggio mi dà?
+
+[01:17:49] SPEAKER_09: Meno costo computazionale su un singolo...
+
+[01:17:54] Professore: Sto avendo una suddivisione, sto unendo il concetto di availability con scaling, cioè sto suddividendo il mio carico di lavoro su più istanze computazionali e quindi a questo punto posso ridurre i miei costi perché posso avere delle macchine in qualche modo più piccole, posso avere due macchine piccole invece che una grande, perché sto splittando il mio workload su più computer.
+
+[01:18:18] SPEAKER_03: Allora, credo che in sistemi real-time sia molto più complicato come approccio, no?
+
+[01:18:26] Professore: Esattamente questo è il punto su cui volevo arrivare come prossima domanda, ma allora se l'active-active è così bello, perché esiste l' active-passive?
+
+[01:18:32] Professore: Perché evidentemente l'activ-active deve avere dei problemi.
+
+[01:18:43] SPEAKER_09: Il costo raddoppiato?
+
+[01:18:46] SPEAKER_09: Cioè proprio qua...
+
+[01:18:48] Professore: Perché abbiamo detto il costo non necessariamente è raddoppiato, perché posso avere due computer più piccoli, quindi potrebbe anche essere un vantaggio economico.
+
+[01:18:58] SPEAKER_07: Noi immaginiamo una situazione dove, per esempio, ci stanno un sistema multitread, lì la sincronizzazione è un disastro.
+
+[01:19:07] SPEAKER_07: Non credo sia impossibile avere...
+
+[01:19:11] Professore: Allora, il problema cruciale sugli active-active è la sinchronizzazione, la coerenza dei dati.
+
+[01:19:19] Professore: Immaginate un sistema active-active, per esempio un sistema bancario.
+
+[01:19:25] Professore: Questo è un server e questo è un altro server.
+
+[01:19:27] Professore: Sul primario si collega uno a un bancomat e preleva tutto quello che ha sul conto corrente.
+
+[01:19:33] Professore: Allo stesso istante si presenta un'altra persona a un altro bancomato e pre leva o fa una qualunque operazione a prendere tutti gli altri soldi.
+
+[01:19:41] Professore: Sto banalizzando l'esempio.
+
+[01:19:44] Professore: Io devo avere un meccanismo...
+
+[01:19:46] Professore: La condivisione delle informazioni è istantanea.
+
+[01:19:50] Professore: L'active-active mi va benissimo se sto facendo il sito dell'università che è di ridolli dove devo accedere e vedere le informazioni, non c'è nessun problema, ma se il sistema mi sta andando a rappresentare un contesto, una dinamica dove ho dei dati cruciali, delle informazione cruciali e la consistenza del dato è cruciale,
+
+[01:20:11] Professore: Allora la situazione può diventare molto complicata sull'active-active e quindi i problemi di sincronizzazione possono diventate molto più incasinati.
+
+[01:20:19] Professore: E mi è molto più facile andare a fare un active-passive e dire vabbè spengo prima e accendo il secondo, piuttosto che dire io ho n computer che operano in parallelo e mi garantisco una sincranizzazione semantica dell'informazione tra tutti questi n computer.
+
+[01:20:36] Professore: De Gennaro.
+
+[01:20:38] SPEAKER_04: Una cosa che mi era venuta in mente è che anche l'active active può essere una questione di sicurezza, nel senso che se hai un ipotetico attacco potrebbe avvenire su più computer, in questo caso contemporaneamente.
+
+[01:20:53] Professore: Se sono tutti attivi, se sono tutti quanti uguali, assolutamente sì, c'è questo ulteriore problema.
+
+[01:21:02] Professore: C'era una mano alzata che è scomparsa?
+
+[01:21:05] SPEAKER_03: Sì prof, volevo sollevare anche il problema della sicureza.
+
+[01:21:08] SPEAKER_03: È già stato detto quindi.
+
+[01:21:10] SPEAKER_03: Assolutamente.
+
+[01:21:11] SPEAKER_05: Professore, in questi casi si possono usare anche strutture dati lock-free oppure conflict-free, replicated data types?
+
+[01:21:22] Professore: È ovvio che esiste una soluzione, ma semplicemente il problema è che diventa molto più complicato implementarlo.
+
+[01:21:30] Professore: Devo andare a utilizzare delle struttura dati, dei meccanismi di sincronizzazione, di lock, quello che sia,
+
+[01:21:37] Professore: Che gestiscano la concorrenza in maniera esplicita.
+
+[01:21:39] Professore: Quindi di nuovo il problema è cruciale per me, software architect, software designer, perché se ho uno scenario primary secondary, alla fine sono tra virgolette nella mia comfort zone, io sto operando come ho sempre sviluppato software, io ho una istanza che funziona e questo è.
+
+[01:21:55] Professore: Se io voglio avere un active-active con scrittura del dato che deve essere poi letta in maniera consistente,
+
+[01:22:03] Professore: Devo iniziare a pormi una marea sterminata di problemi che normalmente non gestisco.
+
+[01:22:08] Professore: Quindi l'active-active ha il vantaggio che mi garantisce scalabilità, mi garantisce availability, ma allo scotto c'è sempre il trade off da pagare.
+
+[01:22:17] Professore: Il trade off in questo caso è che io, software analyst,
+
+[01:22:21] Professore: Devo gestirmi esplicitamente in qualche modo, qualunque esso sia.
+
+[01:22:24] Professore: Avete fatto un esame di sistemi operativi?
+
+[01:22:26] Professore: Farete un esami di tecnologie e programmazione avanzate al secondo semestre che tratterà proprio questo?
+
+[01:22:31] Professore: Ma devo farlo io come software architect.
+
+[01:22:34] Professore: Quindi è una caratteristica che devo definire nell'architettura dal primo momento perché a quel punto tutto quello che segue sarà significativamente impattato.
+
+[01:22:43] Professore: E se io parto con un'archidettura active-passive switchare poi a un active-active diventa un bagno di sangue
+
+[01:22:50] Professore: Perché devo per esempio cambiare tutte le strutture dati della mia applicazione.
+
+[01:22:54] Professore: Immaginate l'effort che ci sta per cambiare una cosa del genere all'interno di un intero progetto software.
+
+[01:22:59] Professore: Quindi non sto dicendo che non è possibile da fare, esistono mille mila soluzioni per farlo e vi avete anche già studiate parecchie, ma è un problema che devo iniziare a gestire esplicitamente.
+
+[01:23:14] Professore: E quindi a questo punto andiamo nel concetto legato un poco al video, legato a tutto quello che stiamo dicendo di osservabilità e monitoraggio.
+
+[01:23:21] Professore: Quindi, devo ragionare su tutta una serie di cose e il primo punto fondamentale è che devo capire che un componente è fallito.
+
+[01:23:32] Professore: E come lo posso fare?
+
+[01:23:33] Professore: Con il concetto di Heartbeat, che in qualche modo l'abbiamo già accennato prima, significa che primary e secondary, per esempio, si devono scambiare delle informazioni.
+
+[01:23:45] Professore: Un tipico esempio di informazioni viene chiamato in ambito informatico heartbeat, battito cardiaco, che è un concetto del tipo sono vivo, tu sei vivo?
+
+[01:23:56] Professore: Una sorta di ping che si scambiano.
+
+[01:24:00] Professore: I computer.
+
+[01:24:01] Professore: Vi racconto un'altra cosa che pure è carina, in alcuni contesti i computer primary e secondary hanno, in contesti server però normali, non sto parlando di cose esoteriche tipo l'Airbus, il computer primario ha una scheda di rete, il
+
+[01:24:25] Professore: Con un cavetto collegato tra di loro, e l'unica cosa che si scambiano è questo Earthbit attraverso questo cavetto, che è se vivo, sono vivo, se vivo sono vivo.
+
+[01:24:34] Professore: Una sorta di ping costante tra i due computer, che nel momento in cui non va più a buon fine, quindi il secondario chiede al primo se vivo o se questo non risponde, il secondário parte, nel momento quando l'Earthbit non dà segni di vita.
+
+[01:24:51] Professore: Periodic signal source checks per verificare l'operazione.
+
+[01:24:54] Professore: L'Earthbit che vi ho fatto come esempio è a livello hardware, ma lo posso fare, come accennavo prima, anche a livelo software.
+
+[01:25:02] Professore: Vado a monitorare se su un file di log sto scrivendo qualcosa o meno costantemente e compatibilmente con le richieste.
+
+[01:25:09] Professore: Ciotola.
+
+[01:25:09] SPEAKER_09: Sì prof, prima in realtà mentre...
+
+[01:25:17] SPEAKER_03: Mentre guardavamo il video ci ha detto che c'era un motivo per il fatto che i computer principali erano tre dispari.
+
+[01:25:25] Professore: Poi non so se me lo sono perso io, ma...
+
+[01:25:34] Professore: Allora, lo scenario dei computer dispari viene gestito normalmente come in realtà ci sta un ulteriore strato alle mezze nel momento in cui io comincio ad avere discrepanza da computer.
+
+[01:25:44] Professore: Se ho un computer che mi dice A e un computer
+
+[01:25:48] Professore: Qual è la risposta giusta?
+
+[01:25:50] Professore: A o B?
+
+[01:25:52] Professore: A questo punto, se io ne ho un terzo C che mi dà una risposa A o D, io capisco quale posso escludere.
+
+[01:25:59] Professore: Quindi nella slide finale in realtà si possono fare parecchi approfondimenti sull'argomento.
+
+[01:26:04] Professore: C'era una slide in cui c'erano tutti i computer collegati con un filter alla fine ed era questo qui uno scenario in cui con un numero dispari di computer io posso sopra capire
+
+[01:26:18] Professore: Se ne avessi solamente due, io l'unica cosa che posso fare è un detect di un problema o una discrepanza del dato, ma non so quale è giusto.
+
+[01:26:29] Professore: Se ne ho tre e qualora la terza computazione corrisponde a una delle due, ho un'elevata probabilità che sono riuscito a individuare chi è che sta computando male e sopravvivo in un degraded mode con gli altri due.
+
+[01:26:43] Professore: Quindi molto spesso si utilizza uno scenario di computazione con numero dispari per riuscire a sopravvivere e discriminare chi è che sta computando male.
+
+[01:26:51] Professore: In caso di significativa discrepanza di tutto, o se il terzo mi dà un altro valore ancora, spengo tutto e passo ai secondari.
+
+[01:26:59] Professore: Ok?
+
+[01:26:59] SPEAKER_03: I secondari non sono dispari perché appunto devono solo seguire quello che fa...
+
+[01:27:06] SPEAKER_03: Cose assolutamente criminali di base...
+
+[01:27:10] Professore: E soprattutto, esattamente, non devono fare calcoli avanzati e soprattutto i secondari mi servono semplicemente per permettere al pilota di scendere e atterrare senza dover fare cose strane.
+
+[01:27:17] Professore: L'autopilota che gestisce la rotta da solo e calcola la rota più efficiente.
+
+[01:27:22] Professore: Quindi ha una tipologia di computazione molto più semplice.
+
+[01:27:26] Professore: Ci poteva stare magari di metterne un terzo computer anche secondari, ma immagino si saranno fatte le loro considerazioni, i loro conti sul vantaggio e svantaggio di averlo e forse si sono resi conto che sui secondari
+
+[01:27:38] Professore: Per il set di task che fanno, basta due per atterrare quanto prima.
+
+[01:27:46] Professore: Allora, l'altro concetto fondamentale è quello della observability, che è un altro parametro cruciale che io devo introdurre all'interno del mio software.
+
+[01:27:59] Professore: Observability significa la capacità di un agente software esterno di controllare
+
+[01:28:08] Professore: Quanto il mio sistema sia responsive e intraprendere eventualmente azioni correttive.
+
+[01:28:15] Professore: Quindi esistono soluzioni come Open Telemetry o altre librerie, vi lascio solamente dei puntatori generici, poi sono argomenti un po' più da magistrale, però per me è importante che voi almeno sappiate l'esistenza di questi problemi, che permettono di capire se
+
+[01:28:35] Professore: Un sistema è vivo a livello applicativo, non a livelo hardware o di sistema operativo, ma al livello di software che ho fatto io e questa è la parte un po' più complicata.
+
+[01:28:47] Professore: L'altro punto che abbiamo già discusso, how much time richiede il secondary instance per partire e quindi possiamo avere hot standby o cold standby e la gestiamo in vario modo.
+
+[01:29:07] Professore: Iniziamo ad accenare qualcosa, ma poi la riprendiamo martedì perché questo è un altro argomento pure parecchio interessante.
+
+[01:29:20] Professore: Sto più o meno capendo quali possano essere i problemi delle iniziali strategie risolutive per gestire alta disponibilità sulla parte computazionale
+
+[01:29:32] Professore: Ma la parte del dato è altrettanto complicata da gestire.
+
+[01:29:37] Professore: Alla fine, quando abbiamo parlato del primary o secondary, vi ho detto immaginiamo che ci sia un database qui dietro che in qualche modo permette un passaggio dello stato delle informazioni da un primary a un secondary.
+
+[01:29:50] Professore: Però alla fine se ho n soluzioni qui e un database dietro, sto semplicemente spostando di un livello il problema della availability
+
+[01:30:00] Professore: Ma se si scassa il server su queste database, sono punto e da capo.
+
+[01:30:03] Professore: Quindi in realtà non ho risolto assolutamente nulla.
+
+[01:30:06] Professore: E devo capire come andare a garantire valabili anche all'interno di uno scenario di dati.
+
+[01:30:14] Professore: Scaling data presenta problemi non banali.
+
+[01:30:21] Professore: Tant'è che alla magistrale c'è un intero semestre dedicato a questo.
+
+[01:30:25] Professore: Allora...
+
+[01:30:28] Professore: Scalare orizzontalmente istanze può essere in qualche modo non complicatissimo, lo abbiamo visto.
+
+[01:30:36] Professore: Metti un nuovo server, mettici un load balancer e se non ci sono sincronizzazioni particolari abbiamo fatto, ma scalare dati in maniera orizzondale è un po' più complicato.
+
+[01:30:47] SPEAKER_09: E la domanda fondamentale è posso distribuire un database relazionale su due computer?
+
+[01:31:03] SPEAKER_09: Mi aspetto una risposta da qualcuno.
+
+[01:31:10] SPEAKER_05: Sì, professore, esistono delle architetture di database distribuite.
+
+[01:31:15] SPEAKER_09: Io volevo chiedere se potrei ripetere la domanda.
+
+[01:31:18] Professore: Posso distribuire su più computer un database relazionale?
+
+[01:31:23] Professore: Certo, la mia domanda è stata specifica.
+
+[01:31:25] Professore: Relazionale.
+
+[01:31:26] Professore: Certamente esistano soluzioni di database distributed, ma la mia Domanda era specifica, è un database.
+
+[01:31:31] Professore: Relazione può essere
+
+[01:31:33] SPEAKER_09: E se la risposta è no?
+
+[01:31:39] SPEAKER_05: Con lo sharding, se non mi sbaglio con lo shharding è possibile farlo anche con i database relazionali.
+
+[01:31:47] SPEAKER_05: Perché lo sharden?
+
+[01:31:51] SPEAKER_05: Dividere... le tabelle vengono divise in partizioni che si chiamano shards e vengon orchestrate tramite un middleware che
+
+[01:32:04] SPEAKER_05: Nasconde la complessità ai client.
+
+[01:32:06] Professore: Allora, al di là di complicazioni tipo lo sharding che vediamo tra qualche slide, in generale la risposta è no.
+
+[01:32:16] Professore: Io non riesco efficacemente a distribuire un database relazionale su più computer.
+
+[01:32:22] Professore: Però io vorrei una rispuesta motivata.
+
+[01:32:26] Professore: Io vorrei che da informatici voi cominciasse a vedere il database DBMS
+
+[01:32:32] Professore: Come un software normalissimo che sottostà tutte le leggi che abbiamo studiato ad algoritmi e in generale a sistemi operativi e quindi capire qual è il problema.
+
+[01:32:58] SPEAKER_09: Allora...
+
+[01:33:02] Professore: Allora, un primo problema io potrei... Primo punto però, un attimino partiamo da zero.
+
+[01:33:09] Professore: Io posso prendere un database e semplicemente duplicarlo su n macchine?
+
+[01:33:17] SPEAKER_08: Questo posso farlo, però il problema è sempre quello che abbiamo discusso prima per quanto riguarda la distribuzione di un database relazionale.
+
+[01:33:25] SPEAKER_08: Ho problemi perché tutte le operazioni devono...
+
+[01:33:29] SPEAKER_08: Ovviamente essere fatte con dei criteri, tutte le operazioni devono essere ACID e quindi garantire che in una distribuzione efficiente tutte le operaioni vengano fatte e concluse rispetto a una serie di regole mi sembra abbastanza difficile.
+
+[01:33:44] SPEAKER_08: Non conosco lo sharding che ha detto Ezio però mi viene in mente questo.
+
+[01:33:51] Professore: Ottimo punto di osservazione, dettagliamolo tra poco.
+
+[01:33:54] Professore: Grauso ci racconti qualcosa?
+
+[01:33:57] SPEAKER_06: Magari è una sciocchezza, però se isolassimo lo storing dei dati dalla struttura del database, perché sì, possiamo clonare la strutture del database ma non possiamo clorare lo storing di dati.
+
+[01:34:15] SPEAKER_06: Perché lì sarebbe un problema di simulazione.
+
+[01:34:18] Professore: Cerchiamo di capire quale è il problema.
+
+[01:34:20] Professore: Il problema cruciale è che mi diventa veramente complicato
+
+[01:34:26] Professore: Per non dire impossibile, prendere un database, copiarlo su n macchine che magari stanno in giro per il mondo e contemporaneamente garantire le proprietà ACID.
+
+[01:34:40] Professore: Vi faccio un esempio andando avanti parecchie di slide, poi ci torniamo, sharding ne parliamo come vedete, denormalizzazione, allora cerchiamo di capire qual è il problema.
+
+[01:34:49] Professore: Questo è il
+
+[01:34:56] Professore: X uguale 1 in una tupla diviso su 5 nodi in giro per il mondo.
+
+[01:35:05] Professore: Queste macchine sono tra di loro lontane e magari queste macchine hanno, non magari, hanno ovviamente una latenza di comunicazione.
+
+[01:35:16] Professore: Se arriva un qualcuno che su una macchina dice guarda X non è più 1 ma X vale 2,
+
+[01:35:25] Professore: X si aggiorna sul nodo 2 e a questo punto che succede?
+
+[01:35:30] Professore: Io devo distribuire questo aggiornamento a tutte le mie repliche, a tutte delle mie copie.
+
+[01:35:39] Professore: Ma questo aggiarnamento richiede del tempo.
+
+[01:35:43] Professore: Quindi io ho bisogno di tempo per aggiornare.
+
+[01:35:51] Professore: Se durante questo tempo
+
+[01:35:54] Professore: Che può essere millisecondi o decimi di secondo, dipende dalla distanza.
+
+[01:36:01] Professore: Ma se per esempio stiamo operando in uno scenario finanziario con transazioni ad altissima frequenza, un decimo di secondo può fare veramente la differenza su soldi?
+
+[01:36:11] Professore: Io posso trovarmi in una situazione che chi fa una query allo stesso istante temporale, chi fa une query su un nodo legge un dato e chi fa un query su altro nodo, legge altro dato.
+
+[01:36:24] Professore: Ho perso la consistenza.
+
+[01:36:27] Professore: Quindi io non posso avere consistenza nel momento in cui io distribuisco l'informazione.
+
+[01:36:42] Professore: Alla magistrale vi studierete un teorema che si chiama CAP-teorem, che vi prova che questo non può essere fatto.
+
+[01:36:51] Professore: O meglio, che io non posso avere contemporaneamente consistenza e partizionamento del dato.
+
+[01:37:01] Professore: L'unico modo che mi permette di avere consistenza è che nel momento in cui mi arriva una scrittura, io devo bloccare tutti i nodi, spegnerli
+
+[01:37:20] Professore: Non permettere a nessuno di leggere, quindi nel momento in cui mi arriva una scrittura x uguale 2, prima di scrivere x ugale 2 io mando a tutti i nodi un'informazione a dire bloccate perlomeno questa tupla, non può essere letta da nessuno, aggiornatevi tutti quanti e solo quando tutti avete
+
+[01:37:48] Professore: Mi notificate che l'avete aggiornato e ci sblocchiamo tutti contemporaneamente.
+
+[01:37:53] Professore: E anche su questo contemporaneamento ci sarebbe da dire qualcosa.
+
+[01:37:57] Professore: Quindi, nei database io non posso avere contemporaneemente consistenza e partizionamento unito a availability.
+
+[01:38:11] Professore: Consistency, availability, partitioning, CAP, TORM.
+
+[01:38:16] Professore: Di queste tre proprietà io ne posso avere solo due contemporaneamente e si può dimostrare.
+
+[01:38:25] Professore: Quindi se voglio consistenza e partizionamento l'unico modo è cedere sulla availability, io devo spegnere i server.
+
+[01:38:36] Professore: Oppure se io voglio Consistenza e Availability devo non partizionarle
+
+[01:38:42] Professore: Che è come funzionano normalmente i database relazionali.
+
+[01:38:45] Professore: Oppure, se voglio availability e suddivisione, devo perdere la consistenza, cioè la C della proprietà, ACID.
+
+[01:38:55] Professore: Che è quello che fanno i database non relazionale.
+
+[01:38:58] Professore: Ma non posso avere tutte e tre contemporaneamente.
+
+[01:39:02] Professore: Quindi, ad oggi, se torniamo indietro
+
+[01:39:08] Professore: Sullo scenario dello scaling di un database relazionale delle proprietà acide, il problema di fondo è che io non ho strategie per avere una replica dell'informazione su n dati.
+
+[01:39:25] Professore: Posso fare delle strategie alternative, che a questo punto ci vediamo la prossima settimana, tra cui per esempio lo sharding, che vuol dire io non replico i dati su n macchine, ma quello che faccio è
+
+[01:39:38] Professore: Quindi divido i dati su n macchine, per esempio gli studenti dalla A alla D li metto sul server, dalla D alla N su un altro e dalla N alla Z su unaltro ancora in modo da avere uno split di carico su tre computer, ma questo mi complica tanto la vita su altre cose.
+
+[01:40:03] Professore: Quindi ad oggi...
+
+[01:40:05] Professore: In generale non ci sono strategie possibili per suddividere, per partizionare e parallelizzare un database relazionale senza cedere alle proprietà ACID.
+
+[01:40:19] Professore: Quindi nelle architetture ad alta availability e scalability il partizianamento del dato è un problema assolutamente cruciale e aperto che dettagliamo un pochettino meglio martedì.
+
+[01:40:34] Professore: Ci aggiorniamo a martedì, spero in presenza, vi farò ovviamente sapere informazioni, non ho alcun aggiornamento al riguardo, quindi capiremo quale sarà l'organizzazione per la settimana prossima.
+
+[01:40:46] Professore: Buona giornata.
+
+[01:40:49] SPEAKER_08: Per gli esami, per gli eventuali orali, ora forse non so se è giusto anche chiedere a lei, però dobbiamo sempre aspettare i prof, c'è una regola di massima che si sta cercando di...
+
+[01:40:59] Professore: Io so esattamente quanto sapete voi dalla mail che ha ricevuto il rettore.
+
+[01:41:02] Professore: In maniera alquanto strana non abbiamo capito, ma noi coordinatori non siamo stati coinvolti in questa scelta.
+
+[01:41:10] Professore: Io l'unica cosa che so è quella che avete ricevuti anche voi come mail, in cui si dice che la didattica è ferma e gli esami si fanno regolarmente in presenza.
+
+[01:41:18] Professore: Quindi ad oggi gli esani sono regolaremente in presença, così come le istituzioni di laurea.
+
+[01:41:22] Professore: Non ho informazioni contrarie né nessun ulteriore aggiornamento rispetto alla mail che avete Ricevuto anche voi.
+
+[01:41:29] SPEAKER_08: Grazie mille professor.
+
+[01:41:31] Professore: Pronto clienti, forse dalla settimana prossima potrebbe ricominciare tutto normale.
+

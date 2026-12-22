@@ -1,0 +1,1426 @@
+[00:03] Professore: Allora ragazzi, oggi facciamo il primo passo all'interno del ciclo di diverso.
+
+[00:17] Professore: Quindi nella lezione scorsa ci siamo fatti una posizione generale su cosa vuol dire l'insieme delle fasi che portano allo sviluppo del software, di un software e di un programma
+
+[00:33] Professore: No, non un programma, perché il programma è qualcosina che io faccio meramente per me stesso o poco più.
+
+[00:47] Professore: Noi vogliamo fare un prodotto software, qualcosa di sviluppato in modo industriale con un processo che richiede tanti fasi, ognuna delle quali ha delle competenze ben precise.
+
+[01:02] Professore: E quindi l'altra volta abbiamo visto il software process e il software development life cycle.
+
+[01:10] Professore: E l'altro aspetto fondamentale che abbiamo visto nella lezione scorsa, abbiamo capito che se vogliamo fare un software di qualità, in realtà la qualità è una parola molto ampia e inclusiva di una marea di concetti.
+
+[01:25] Professore: Ed è impossibile avere un software che sia di alta qualità per qualunque degli attributi di qualità che abbiamo visto l'altra volta.
+
+[01:33] Professore: Ma il bravo software engineer, il bravi professionista dell'informatica, è la persona che, per il problema che ha davanti, riesce a capire quali sono le caratteristiche di qualità da andare a massimizzare.
+
+[01:47] Professore: Nella lezione scorsa, quando abbiamo parlato dei software del roadmap life cycle, abbiamo
+
+[01:54] Professore: I passi necessari, nella lezione di oggi iniziamo quindi con la prima parte, con il primo passo che ci accompagnerà diciamo per almeno un paio di settimane.
+
+[02:04] Professore: Quindi giocheremo e cercheremmo di capire quali sono le difficoltà, quali solo le strategie che nel corso degli anni, dei decenni generazioni informatici prima di noi hanno provato a puntare giù
+
+[02:21] Professore: Cercare di minimizzare i danni in questa fase del ciclo di minore software.
+
+[02:25] Professore: Quindi quali sono le attuali best practice per fare la raccolta dei requisiti?
+
+[02:30] Professore: Già vi ho accennato la volta scorsa, collettivamente quando abbiamo a che fare con il concetto di raccolto dei requisit, addirittura abbiamo una sorta di sottodisciplina, parliamo di Ingegneria dei Requisiti, una branca dell'ingegneria del software specializzata nell'uscita
+
+[02:48] Professore: Capire dalla testa del cliente o dell'insieme di persone, due volte queste code, cosa vorrebbero che il software facesse e fatto questo noi provare a scrivere in modo tale che il team di sviluppo lo possa fare in maniera quanto più precisa possibile.
+
+[03:09] Professore: Partiamo con uno dei più antichi libri di ingegneria del software
+
+[03:16] Professore: Il Micro-Lemont fu uno dei primissimi di Ingenieria del software che poi introduce un concetto assolutamente attuale per Tokyo.
+
+[03:20] Professore: Nessuna altra parte
+
+[03:39] Professore: Nel lavoro concettuale è così difficile come stabilire e definire i siti tecnici dettagliati.
+
+[03:47] Professore: E questa poi è la cosa più importante di tutto.
+
+[03:50] Professore: Nessuna altra parte può rovinare il sistema risultante se fatta male, nessun'altra parte è più difficile e debile da sistemare dopo.
+
+[04:01] Professore: Un conto è che io devo sistemare un algoritmo che funzionichia bene in maniera subottima, mi metto o dico l'algoritmo
+
+[04:09] Professore: Ma se un requisito intero, una funzionalità intera è stata capita male o peggio ancora, un attributo di qualità è stato stimato male, ci sono casi in cui faccio prima a buttare l'intero progetto e a rinunciare da capo con un danno enorme per quanto riguarda la software house.
+
+[04:28] Professore: Quindi vi porterò
+
+[04:33] Professore: Nella lezione di oggi, nella lezione dell'umano e in particolare successive, tutta una serie di esempi per cercare di convincerti di quello che vi sto dicendo e di quanto in realtà la parte di coding per certi versi sia facile rispetto alla parte di capire un altro essere umano cosa va trovando, soprattutto nello scenario che l'altro essere umani è il primo che non ha più paura di idea su cosa vuole.
+
+[05:00] Professore: Per riuscire a capire un po' meglio i requisiti dobbiamo però introdurre un poco di terminologia e provare a focalizzarci meglio per capire bene come raccogliere e strutturare l'informazione.
+
+[05:12] Professore: In generale, i requisit software requirements sono una descrizione di quello che il sistema dovrebbe fare in termini di servizi da offrire
+
+[05:27] Professore: Il sistema deve permettermi di iscrivermi a un appello ad esami, ma sotto dei vincoli.
+
+[05:37] Professore: Io posso fare questa funzionalità con dei vingoli.
+
+[05:41] Professore: Lo devo fare in uno scenario basato su web, quindi lo devo fare all'interno di un browser.
+
+[05:48] Professore: Lo devo fare solo per gli studenti della Federico II, non voglio che uno studente della Sapienza si può iscrivere all'appello di Ingenieria del software di Federico III.
+
+[05:59] Professore: Voglio che l'appelo sia prenotabile anche per uno studiente d'altono.
+
+[06:03] Professore: Sto andando a definire dei vincoli.
+
+[06:06] Professore: Vogliono che l´elenco degli studenti che si possa iscriverli all'esame venga trattato conformemente alla GDPR.
+
+[06:15] Professore: Altro vincolo.
+
+[06:16] Professore: Quindi sto andando a definire tutta una serie di vincoli reali, concreti, che qualunque sistema di prenotazione esame deve andare a soddisfare.
+
+[06:24] Professore: Quindi non è soltanto cosa devo fare, ma anche quali sono i vincolini.
+
+[06:30] Professore: E mi immagino che la parte dei vincolo per certi versi sia un po' nuova per voi.
+
+[06:35] Professore: Finora quali son stati i vincoli che i docenti pregressivi hanno dato ai nostri corsi?
+
+[06:39] Professore: Non deve esplodere.
+
+[06:39] SPEAKER_06: E poi qualche funzione particolare che ci richiedeva di essere fatta.
+
+[06:41] SPEAKER_06: E vincoli?
+
+[06:41] Professore: Non pensano alla buonistica, non pensano a via vera.
+
+[06:44] SPEAKER_04: Penso che il docente di object recognition avrebbe bisogno di un vincolo.
+
+[07:04] SPEAKER_04: Qualcuno ce l'avevamo nel progetto qualche mese fa.
+
+[07:11] SPEAKER_04: Cosa?
+
+[07:14] Professore: Deve avere DAO, per esempio questo era un micro.
+
+[07:18] SPEAKER_04: La struttura che era controllo e reti di embargo.
+
+[07:21] SPEAKER_04: Il linguaggio da utilizzare.
+
+[07:23] Professore: Il lenguaggio, potevano fare progetti in php o c.
+
+[07:28] Professore: No.
+
+[07:29] Professore: Avevate un vincolo operativo ben preciso che il vostro software doveva essere fatto in giallo.
+
+[07:36] Professore: Che doveva parlare con un database, non potevate salvare i dati su un file o su cloud.
+
+[07:42] Professore: Quindi avevate tutta una serie di vincoli.
+
+[07:45] Professore: Li avete in qualche modo suggeriti evidentemente, però attenzione, è una parte totalmente diversa rispetto a cosa deve fare il sistema.
+
+[07:53] Professore: Da un lato cosa, dall'altro come deve fare.
+
+[07:55] Professore: Ok?
+
+[07:58] Professore: Abbiamo già fatto tutta una serie di esempi finora.
+
+[08:01] Professore: Attenzione, ci sono tutta un serie di vincoli fondamentali che forniranno il rischio di performance.
+
+[08:06] Professore: Il sistema deve garantire, non deve scoppiare pur avendo 10 mila accessi concorrenti.
+
+[08:14] Professore: Immaginate se quando dovete fare il sito dell'INPS o di qualche grande ente pubblico che magari fa delle operazioni che improvvisamente tutti devono collegarsi per fare un lavoro.
+
+[08:25] Professore: Oppure, esempio...
+
+[08:28] Professore: Sì, ma è sempre ancora più palestino.
+
+[08:30] Professore: Anche possiamo parlare male di altri software che non siano seguiti.
+
+[08:36] Professore: Ticket One.
+
+[08:36] SPEAKER_04: Però è il nostro preferito.
+
+[08:38] Professore: Una volta a lezione si deve nominare.
+
+[08:41] Professore: Ticket One è un altro che ha avuto belli esempi in presenza di concetti stiziosi o qualcosa del genere e andava giù per riuscire a gestire la nuova ricerca.
+
+[08:57] SPEAKER_06: Vincoli evidentemente non gestiti, non fatti correttamente.
+
+[09:03] SPEAKER_06: Questi siti che in teoria dovrebbero prevedere la mole di carico elevata, è possibile a priori fare qualcosa però... Assolutissimamente, la domanda molto interessante del collega dice ma su questi siti con una mole di calico immensa, TicketOne e il progetto di Orly scoppiato per ore,
+
+[09:24] Professore: Si può fare qualche cosa?
+
+[09:25] Professore: Certo che si può fare qualcosa, lo vedremo all'interno del corso.
+
+[09:28] Professore: La manogna scalabilità è uno dei keyword fondamentali per far sì che un software sia in grado di scalare.
+
+[09:36] Professore: E dove facciamo scalabilità la faremo non su un computer che sta sotto la scrivania o sul posto portatile, ma andremo a fare in cloud sfruttando i server di Amazon o di Google o Microsoft affinché se sto arrivando al carico massimo gestibile da un server mi faccio partire un secondo, poi un terzo e poi un decimo con centesimi.
+
+[09:56] Professore: Allora, terminologia.
+
+[10:03] Professore: Allora, la prima cosa importante da capire è che il requisito è un termine molto ampio che imita tante cose differenti, come abbiamo già visto, sia stiamo parlando di cosa deve fare, sia quali sono i vincoli, ma in realtà anche il livello a cui viene utilizzato può essere un po' differente.
+
+[10:24] Professore: A poco che un requisito può essere una descrizione molto di alto livello,
+
+[10:29] Professore: Molto spesso parliamo di user requirement o come deteniamo tra poco di business requirement e questi requisiti generici che magari ci racconta l'utente dicendo ah vorrei fare una registrazione, ok.
+
+[10:45] Professore: Partiamo subito con un esempio concreto.
+
+[10:48] Professore: Arriva uno studente e dice ok vorrei un nuovo software che mi permetta di fare la prenotazione di un appello.
+
+[10:57] Professore: Io mi immagino, ed è un requisito chiaro, che lo studente deve fare l'esame e per farlo ha bisogno di prenotarsi con Ampere.
+
+[11:05] Professore: Mi immaginò, e per certi di essi ragazzi questo è il merito dell'informatica, che a partire da questa descrizione ognuno di noi lascia una soluzione completamente differente in termini di interfaccia, in termine di implementazione, in termin di architettura.
+
+[11:19] Professore: Ma in generale dire voglio potermi prenotare ad un esame
+
+[11:26] Professore: Non basta uscire a specificarlo e dettagliarlo molto meglio affinché il team di sviluppo possa lavorare.
+
+[11:41] Professore: Ma la cosa fondamentale è che io devo riuscire prima cosa a sviscerare questa richiesta del cliente, dell'utente, affinche poi io possa strutturarla in una sequenza di passi
+
+[11:55] Professore: Il cliente capisce e accetta.
+
+[11:59] Professore: Io posso anche implementare un sistema bellissimo, lo porto al cliente e il cliente dice no ma non hai capito niente, io volevo che la prenotazione fosse fatta con Neuralink, con la commissione telepatica.
+
+[12:12] Professore: Nel momento in cui requisite così vago, voglio prenotarmi, ho bisogno di altro, non mi basta e fermarmi
+
+[12:23] Professore: Ha un accordo col cliente su voglio il sistema che mi permetta di prenotarmi.
+
+[12:28] Professore: E' molto probabilmente fonte poi di contenzioni successivi, io imprimetto la cosa, no ma non volevo così, no, ma capiamo.
+
+[12:36] Professore: Quindi, uno user requirement, qualcosa che vuole il cliente, deve essere preso dall'ingegnere dei requisiti e trasformato in quelli che si chiamano system requirements.
+
+[12:50] Professore: Cioè, un
+
+[12:53] Professore: Dettaglio più operativo, più strutturato e formalizzato che mi fa capire meglio cosa fare.
+
+[13:01] Professore: Ad esempio User Required, il sistema migliore per generare un record di quante persone sono registrate a un corso ogni mese.
+
+[13:12] SPEAKER_06: Può essere il numero, i nomi, qualsiasi cosa.
+
+[13:16] Professore: E allora a questo punto cominciamo a spezzarlo, a dettagliarlo.
+
+[13:21] Professore: Per esempio potremmo dire
+
+[13:24] Professore: Quando?
+
+[13:25] Professore: Corsi e robot mentre i record dovrebbero essere generati l'ultimo giorno lavorativo di ogni mese.
+
+[13:31] Professore: Il record dovrebbe essere generato per ogni corso che mostra un totale del numero nel mese corrente, la media dell'età o cose del genere.
+
+[13:43] Professore: L'accesso deve essere distretto solamente al gestore del corso.
+
+[13:48] Professore: Tutti lo possono vedere?
+
+[13:50] Professore: E così via.
+
+[13:51] Professore: Quindi, in generale, dato un generico fabbisogno, allora, questa è un'altra cosa, la traduzione di requisito italiano è un po' difficile da mappare, ci direi guarda, scusate, è un pò difficile da manfare perché da un lato è più fabbiso-gno e dall'altro invece stiamo dicendo proprio per termine dettaglio che cosa mi serve.
+
+[14:14] Professore: Questo è un fabbisonio dell'utente, cosa vorrei in desiderata dell' utente?
+
+[14:19] Professore: Questo lo devo andare a spezzare in qualcosa di tecnico che comincia a diventare un ambito.
+
+[14:28] Professore: Questa fase, diciamo che in qualche modo l'ingegneria dei requisiti mira a fare questo, preincartire dalla testa dell'utente cosa vuole e trasformarlo in una serie di descrizioni, vedremo molto più tardi di questa,
+
+[14:48] Professore: Che mi vanno a raccontare in maniera non ambigua cosa voglio fare.
+
+[14:53] Professore: Quindi, in generale, user requirements normalmente vengono utilizzati come base per cominciare a contrattare quanto costa un software.
+
+[15:04] Professore: Tu mi dici verso il mio capo cosa vuoi?
+
+[15:06] Professore: Vabbè, a spalle voglio x mila euro per questo.
+
+[15:12] Professore: Ma nel momento in cui più o meno ci accordiamo, a quel punto poi
+
+[15:17] Professore: Abbiamo il system requirement che diventa il contratto reale di costo per essere fatto.
+
+[15:26] Professore: E qui l'obiettivo del system requirement è che la software house e il cliente capiscano e abbiano un agreement su cosa deve essere realizzato alla fine.
+
+[15:39] Professore: Molto spesso, per esempio nel caso dei software per la pubblica amministrazione, il documento dei requisiti
+
+[15:45] Professore: Questo documento può diventare parte integrante del contratto.
+
+[15:46] Professore: Quindi entrambe le parti si accordano, firmano col sangue che quello è quello che faranno e il cliente pagherà per avere quel senso.
+
+[16:15] Professore: L'AVS Engineering è la branca dell'ingegneria del software che ci vuole aiutare a fare questo step.
+
+[16:30] Professore: In questo esempio però manca una parte fondamentale, il sistema deve generare un monte di corsi.
+
+[16:37] Professore: Cosa manca?
+
+[16:38] Professore: Questo che cosa gli sta descrivendo?
+
+[16:44] Professore: Questa richiesta del cliente, che cosa sta chiedendo?
+
+[16:53] Professore: E' il risultato.
+
+[16:54] Professore: Cosa deve fare il software?
+
+[16:56] SPEAKER_06: Cosa lui si aspetta?
+
+[17:00] SPEAKER_06: Come?
+
+[17:00] Professore: Manca l'insieme di pingoli.
+
+[17:03] Professore: Quindi come lo devo generare?
+
+[17:05] Professore: Lo devo generale stampandolo su tavolette di argilla?
+
+[17:08] Professore: Lo stampare sul papiro?
+
+[17:10] Professore: Deve essere visto in realtà virtuale?
+
+[17:13] Professore: Mi manca qualunque informazione sui vincoli.
+
+[17:17] Professore: E quindi è questo qui.
+
+[17:21] Professore: Deformalizziamo un po'.
+
+[17:23] Professore: Quando parliamo di requisiti, quindi abbiamo ragazzi una visione ortogonale.
+
+[17:29] Professore: Da un lato stiamo guardando i requisiti a livello di granularità, dettaglio.
+
+[17:35] Professore: User requirements estremamente generici.
+
+[17:38] Professore: Tra poco in realtà ci metteremo sopra business requirements, user requirements.
+
+[17:43] Professore: E poi c'è una visione ortogonale rispetto a questa, che è invece cosa mi sta andando a raccontare questa frasetta che mi sta dicendo il cliente, l'utente e quello che sia.
+
+[17:55] Professore: In particolare possiamo distinguere i requisiti, rifacendoci fortemente all'ultima lezione, su tre tipologie di richieste.
+
+[18:06] Professore: Functional requirements, ragazzi questi sono keyword fondamentali da tatuare a fuoco che molto probabilmente verranno, a parte il fatto che sono proprio pure del progetto che dovrete fare da prima parte, ma mi immagino ci siano anche avviamenti all'interno dello scritto Ingenieria del software.
+
+[18:23] Professore: Cos'è un requisito funzionale?
+
+[18:25] Professore: È la parte che descrive le funzionalità che deve fare il sistema, quindi cosa il sistema deve fare.
+
+[18:34] Professore: I requisiti funzionali devono essere complementati, accompagnati da requisiti di qualità.
+
+[18:41] Professore: Una serie di aspetti di qualita li definisce l'ingegnere del software ma li definisce chiacchierando col cliente e quindi per esempio il cliente si deve raccontare quanto bene deve funzionare il sistema e il bravo ingegnero del software deve anche aiutare il client
+
+[19:01] Professore: A misurarsi la palla.
+
+[19:02] Professore: Io non posso dire, oh il software che giri perfettamente per un miliardo di clienti.
+
+[19:07] Professore: Ok, vuoi fare che gestisci un miliaro di connessioni?
+
+[19:11] Professore: Preparati a spendere cifre finite.
+
+[19:14] Professore: Non posso avere un software che gestisce un miliano di conlessioni se ho mille euro di budget totale.
+
+[19:19] Professore: Quindi devo riuscire a ragionare sui quali per i quali metterlo in maniera realistica.
+
+[19:26] Professore: Performanza dell'avviso, tutte le marmine che abbiamo visto nella lezione scorsa su
+
+[19:30] Professore: Qualità.
+
+[19:33] Professore: E più abbiamo una serie di vincoli che non necessariamente sono legati all'aspetto di qualità.
+
+[19:41] Professore: Io all'interno, per esempio, qui devo dire guarda io già sto usando altri software e questi software si appoggiano su Oracle.
+
+[19:49] Professore: Quindi io non voglio mettere un nuovo server, utilizzo l'Oracle che già ho e quindi a questo punto mi sta dando un constraint tecnologico dicendo
+
+[19:59] Professore: Il sistema che vai a sviluppare per questo motivo deve utilizzare questa specifica tecnologia.
+
+[20:04] Professore: Oppure, ho già decoiato in cloud Amazon queste cose, anche quello che andrei a fare deve essere decoiata in Cloud Amazon, bla bla bla e così via.
+
+[20:14] Professore: E l'altro aspetto cruciale, vincoli legali.
+
+[20:19] Professore: Di nuovo, ripeto, in Europa qualunque cosa abbia a che fare con un dato minimo sensibile di detrazione, deve essere comprato con la GDPR.
+
+[20:28] Professore: Sulla legge sulla privacy e quindi a questo punto i dati devono essere gestiti in un certo modo, non posso vedervi o farvi vedere all'interno della mia azienda.
+
+[20:37] Professore: Devo applicare una serie di vincoli sul dato che sto gestendo.
+
+[20:44] Professore: Spesso su molti libri tra cui il nostro libro di testo, i quality requirements e constraint vengono chiamati insieme
+
+[20:55] Professore: Complemento ai funzionali e quindi non functional requirement.
+
+[21:01] Professore: Quindi molto spesso abbiamo questa istruzione massima dicendo le visite funzionales sono cosa deve fare il sistema, le visiti non funzionalis tutto il resto di informazioni che mi da l'utente che non è strettamente legato a cosa sta facendo il software, quindi quali sono aspetti di qualità, quali vincoli e così via.
+
+[21:28] Professore: Questa descrizione mi sembra netta e chiara, in realtà come spesso accade nell'ingegneria del software non è proprio così chiarissima.
+
+[21:40] Professore: Perché se io vi dico al sistema possono accendere solo gli utenti della Federico II, è una funzionalità, è un vincolo, è l'ambiente di mezzo, è entrambe le cose.
+
+[21:58] Professore: Quindi alcuni statement, alcune affermazioni saranno chiaramente etichettabili, altre diventano un pochettino più grigie.
+
+[22:10] Professore: Un po' di esempi.
+
+[22:15] Professore: La prima.
+
+[22:17] Professore: Funzionale.
+
+[22:18] Professore: Funzione funzionale, igualità, vincolo.
+
+[22:21] Professore: Che cos'è quella prima frase?
+
+[22:23] Professore: Funzionala.
+
+[22:28] SPEAKER_00: Deve essere strutturata.
+
+[22:29] Professore: Allora, mi dettagli prego la tua situazione.
+
+[22:37] Professore: Ovviamente deve anche funzionare perché io devo poter farlo sulla macchina, però io per farlo devo essere regolato.
+
+[22:47] Professore: Ah no, è roll, allora no.
+
+[22:49] SPEAKER_06: Allora, molto interessante.
+
+[23:15] Professore: L'avevo scritta pensando che fosse assolutamente banale come requisito funzionale, però l'osservazione del collega è molto carina e già questo ci sta cominciando a far capire l'ambiguità che sta venendo fuori.
+
+[23:27] Professore: Cioè, il sistema deve permettere a uno studente di registrarsi a un corso.
+
+[23:34] Professore: Cos'era lo studente?
+
+[23:36] Professore: E quindi devo essere giocato?
+
+[23:39] Professore: Allora, diciamo probabilmente...
+
+[23:42] SPEAKER_04: Così come è formulata, no?
+
+[23:43] SPEAKER_04: Sembra che si è già alloccato.
+
+[23:45] SPEAKER_04: Dovrebbe essere il tema, dovrebbe... Questa ragazzi è un problema super, se tra lei e lui no.
+
+[23:52] Professore: E allora, se domani questo software lo trova una software house gestito da lei e a lei, io ottengo due cose diverse.
+
+[23:59] Professore: E il cliente a chi parla?
+
+[24:00] Professore: Cioè, il clienti avrà un'opinione.
+
+[24:03] Professore: O magari io posso essere bravo a guidarlo a acquistare un' opinione che magari quella che lo fa...
+
+[24:09] Professore: Risparmiare lavoro e guadagnare più soldi.
+
+[24:12] Professore: Però, in generale, è proprio questo quello che sta venendo fuori.
+
+[24:16] Professore: Dov'è il problema?
+
+[24:17] Professore: Il problema è tutto questo.
+
+[24:19] Professore: È linguaggio naturale.
+
+[24:20] Professore: E linguaggio naturalo è ambiguo.
+
+[24:22] Professore: È natura.
+
+[24:24] Professore: Non è codice.
+
+[24:25] Professore: Il codice fa una cosa e il suo vede l'altra.
+
+[24:28] Professore: Invece un linguaggio naturale o di uno di noi ci può dare una situazione diversa.
+
+[24:31] Professore: Il 95% dell'errore nel Trequest deve completarsi entro un secondo.
+
+[24:39] Professore: E' un aspetto politico, o comunque perlomeno è sicuramente non funzionale, come se lo vogliamo vedere come politico o vincolo, anche qui un pochettino grigio, però comunque non è un aspetto di cosa deve fare, ma è un'informazione su come deve essere educato il servizio.
+
+[25:05] Professore: Avete il 95% che deve funzionare.
+
+[25:08] Professore: Attenzione che anche questo è un'altra lezione della scorsa, di lunedì.
+
+[25:14] Professore: Ma come lo misuro?
+
+[25:18] Professore: Lo provo tre volte e mi basta?
+
+[25:21] Professore: Il cliente vuole che io lo provi un miliardo di volte?
+
+[25:25] SPEAKER_06: Si fanno dei test.
+
+[25:26] Professore: Si fano dei test?
+
+[25:27] Professore: Quanti?
+
+[25:29] Professore: E chi paga questi test?
+
+[25:32] Professore: I clienti.
+
+[25:33] Professore: Quindi io vado al cliente e dico ok, questa funziona un'altra.
+
+[25:37] Professore: Io penso che la vaga la software house, quindi la softwarehouse paga la personcina che sta davanti al computer a battere i cassetti e fare tutti i test per riuscire a garantire questo.
+
+[25:47] SPEAKER_06: Ci sono anche delle software house esterne che fanno test a foro delle grezze.
+
+[25:53] Professore: Affittarmi persone in giro per il mondo che facciano questo a costi ridicoli, però questo non costa.
+
+[26:01] Professore: Per me è sempre più una cosa di dovere.
+
+[26:03] Professore: Diciamo si basa proprio sui clienti e quanto è importante come diciamo, dico vincono anche questi clienti.
+
+[26:12] Professore: In base a questo io sono tenuto quanto va generalizzato.
+
+[26:18] Professore: Il collega sta dicendo un'altra cosa molto interessante, ripeto un po' più a alta voce tutti quanti quello che ha detto.
+
+[26:22] Professore: Sì, prima di, cioè per capire quanti soldi investirci e quanto tempo, non c'è tempo qua nel mio esercizio, devo parlare con il cliente per capirle quanto è importante questo discorso, così io posso capire qual è il soprattutto in, non so, in una cosa di tecnica.
+
+[26:41] Professore: Sono perfettamente d'accordo.
+
+[26:43] Professore: Questa affermazione del vostro collega però sta sottintendendo una cosa estremamente importante, cioè che la parte di ingegneria dei requisiti è interativa.
+
+[26:54] Professore: Il cliente vi dice una cosa, io torno a casa in azienda, mi metto a lavorare con il team, ma no, io questa non l'ho capita.
+
+[27:02] Professore: Allora ritorniamo al cliente e facciamocelo spiegare.
+
+[27:05] Professore: Questo anche deve essere qualcosa di totalmente nuovo per la vostra visione.
+
+[27:09] Professore: Voi per ora siete stati abituati a dire che arrivava una situazione di requisiti e quella era, e non era in qualche modo discutibile.
+
+[27:15] Professore: In realtà, come vedremo tra poco quando parliamo del processo di rivoluzione dei requisiti, come faccio queste cose, ci renderemo conto che l'iteratività è un po' il cuore di tutto questo.
+
+[27:25] Professore: Quindi io in continuazione andrò a scorciare il cliente finché non convergiamo verso una definizione che ci va bene a tutti.
+
+[27:33] SPEAKER_06: In maniera limitata dovremmo fare la stessa cosa con il progetto?
+
+[27:36] Professore: Allora, non so ancora.
+
+[27:41] Professore: A me sarebbe piacere riuscire ad avere un minimo di interazione, è esattamente lo stesso problema però che vi dicevo già in merito alla croma e percorso, la facciamo se riesco ad avere una risorsa che mi aiuta molto.
+
+[27:55] Professore: Ok?
+
+[27:58] Professore: Il backend deve essere implementato in Java
+
+[28:01] SPEAKER_06: C'è un'altra cosa molto interessante.
+
+[28:30] Professore: I requisiti funzionali io li scrivo con il cliente, quindi sono scritti con una persona che non è tecnica.
+
+[28:43] Professore: Io non posso buttarmi in formalizzazioni fatte con linguaggi strani, non posso fare un automa per descrivere tutti gli stati in cui si trova il sistema
+
+[28:57] Professore: Se devo parlare con il salumiere che vuole informatizzarsi il sistema rispetto a quel salumiero, non è il suo contesto, non ha il suo domenico.
+
+[29:05] Professore: Quindi mi devo adattare al linguaggio naturale ma soprattutto il concetto è che quello che scrivo deve essere comprensibile a persone non tecniche.
+
+[29:16] Professore: Per contro i functional requirements sebbene anche leggibili dal cliente
+
+[29:25] Professore: I system requirements sono pensati principalmente per ampliare il processo successivo e per dare l'impasto a chi deve poi realmente implementare il sistema.
+
+[29:36] Professore: Quindi abbiamo anche un doppio livello di linguaggio, uno più orientato sui requirement utente al cliente che deve dialogare con me e un altro invece un po' più orientata verso i tecnici
+
+[29:56] Professore: Vediamo un po' di cosiddette critiche.
+
+[30:02] Professore: Ok, c'è un ulteriore problema sui requisiti non funzionali o costretti.
+
+[30:11] Professore: C'è una pericolata che sta arrivando in questo telefono.
+
+[30:20] Professore: I requisiti Non funzionalità da chi vengono specificati?
+
+[30:26] Professore: Immaginiamo che domani mattina voi veniate assunti in FIAT a Pomigliano per lavorare sullo sviluppo software di... A Pomigliano, per esempio, fanno molto i quadri di Gordo delle Vetture.
+
+[30:41] Professore: Abbiamo parecchi nostri laureati che stanno lavorando in Fiat a Pomignano o in Vionato, o in Palazzo Fianco, sempre a Pomighiano.
+
+[30:50] Professore: Se io devo svilupare un software per una vettura, se devo svillupare uno software per un aereo,
+
+[30:56] Professore: Sono delle rumine non banali, perché il dominio nel quale il software è sviluppato comporta necessariamente delle regole di scrittura di quello che sto facendo.
+
+[31:14] Professore: Se devo fare un software in ambito aeronautico che va su un aereo civile, il software deve essere scritto e testato in un certo modo
+
+[31:23] Professore: Tutto quello che faccio deve essere documentato in un certo modo.
+
+[31:26] Professore: Cioè, ci sono una serie di vincoli non funzionali che non vengono necessariamente dal prodotto ma possono venire dall'organizzazione o possono venirli fuori da third party regulators.
+
+[31:39] Professore: Vuoi fare il software e navigare un auto?
+
+[31:41] Professore: Lo devi certificare secondo la specifica DO-178 che è stata creata negli Stati Uniti.
+
+[31:47] Professore: Immagino che nessuno di voi, manco l'institution giustamente, sappia cos'è sta roba.
+
+[31:51] Professore: Ma se parli di un'azienda che ha a che fare con il mondo aeronave o spaziale è il pane quotidiano.
+
+[31:57] Professore: Quindi non solo io e il cliente che dice cosa deve fare, ma devo anche considerare aspetti di fonti esterne.
+
+[32:06] Professore: La GDPR è un altro esempio molto terra terra.
+
+[32:09] Professore: Qualunque software tratti dati personali deve essere compliant con la GDPR.
+
+[32:13] Professore: Voi sapete che cos'è in dettaglio la GDPr?
+
+[32:18] Professore: No, immagino di no e non mi aspetto che nessuno di voi l'abbia mai visto.
+
+[32:22] Professore: Però il concetto, se andate a lavorare con dati di cittadini europei in software che sta deployato, però lo dovete gestire.
+
+[32:30] Professore: Chi gestisce, chi ha accesso ai dati, chi li conserva, come li conservo, che dati biometrici vado a conservare e così via.
+
+[32:37] SPEAKER_06: Per esempio in un'azienda...
+
+[32:44] Professore: Questo è un ulteriore aspetto interessante, organizational requirements.
+
+[32:53] Professore: Gli organizational requirements possono essere cose del tipo sviluppi software ma applicando queste regole e queste convenzioni nella struttura del codice.
+
+[33:05] Professore: Le variabili le scrivo in un certo modo con la lettera maiuscolare, i metodi con la minuscola.
+
+[33:11] Professore: Il metodo di getter e setter, non è variabile, setter non è variable.
+
+[33:15] Professore: Non è un vincolo che mi sta dando il cliente, non un vinciolo di legge, ma è un vinculo che magari ho all'interno della mia software house affinché tutto il software più o meno sia assomigliato.
+
+[33:27] Professore: E comunque non funzionano, assolutamente.
+
+[33:30] Professore: Sto dicendo come devo andare a realizzare qualcosa, non cosa deve fare il software.
+
+[33:35] Professore: E qui in generale poi arriviamo a questo specchietto che mi fa piacere che voi in qualche modo ricordiate abbastanza bene la vita per i suoi personaggi, quindi i miei requisiti non funzionali possono venire o dal prodotto specifico, o dalla localizzazione, perché qua sto andando a mettere in essere il software, o dai requisiti esterni tipo leggi, requisiti etici, requisitti registrativi e così via.
+
+[34:08] Professore: Io sto facendo un software che deve trasmettere i dati all'agenzia delle entrate o dei vincoli molto precisi sul formato interscambio, per esempio.
+
+[34:25] Professore: In generale cosa vorremmo dai requisiti di un software?
+
+[34:32] Professore: Che i requisiti siano chiari e facili da comprendere
+
+[34:37] Professore: Non ambigui, completi, questa è una parte molto interessante, consistenti.
+
+[34:46] Professore: Io vorrei che tutti i requisiti tra di loro, raccolti tutti quanti, mi descrivano completamente il dominio delle cose da fare e che nessun requisito sia in contrasto uno con l'altro.
+
+[35:00] Professore: Non devo mettere nei requisiti cose inutili.
+
+[35:02] Professore: Il requisito lo sto scrivendo ma serve veramente?
+
+[35:05] Professore: O è...
+
+[35:06] Professore: Una cosa dell'utente che non ci attecca assolutamente niente?
+
+[35:11] Professore: Posso realizzare la mia prenotazione attraverso Neuralink?
+
+[35:15] Professore: Non lo so, ma in generale il requisito può essere realisticamente implementato con i numeri di budget tecnologici da davanti?
+
+[35:27] Professore: Su tracciabilità ci torneremo un po' più avanti.
+
+[35:30] Professore: E un'altra cosa fondamentale su cui batteremo molto all'interno di questo corso, un requisito deve essere
+
+[35:36] Professore: Verificabile.
+
+[35:38] Professore: Io vorrei poter rispondere in maniera booleana, true-false, sì questo requisito è, qualunque sia, funzionale o non funzionare, sì, questo requisitio è rispettato, no, non è rispetato.
+
+[35:52] Professore: E io non vorrei mai una situazione in cui per me è risfettato e per il cliente no.
+
+[35:57] Professore: Quindi io devo scrivere il requisito in maniere non ambigua affinché il requisitto sia verificabile
+
+[36:05] Professore: Cioè, ripeto, è cruciale che il requisito possa essere immediatamente valutato in maniera positiva o negativa se il software lo implementa bene.
+
+[36:18] Professore: Allora, esempio di quanto questa cosa bella a chiacchiere ma un po' più complicata in realtà.
+
+[36:27] Professore: Non so se qualcuno di voi ha mai avuto il piacere di stare negli Stati Uniti.
+
+[36:32] Professore: Questo è il modo con cui
+
+[36:35] Professore: Negli Stati Uniti vengono espressi per ferie stradali.
+
+[36:39] Professore: Quindi negli Stato Uniti non utilizzano pittogrammi come noi, noi abbiamo il triangolino col simbolo dei bambini mentre invece questo è l'equivalente del nostro triangolo rosso con i bambin.
+
+[36:56] Professore: In qualche modo quindi stiamo dicendo school speed limit 20 when children are present.
+
+[37:04] Professore: Allora, questo cartello si presta a un po' di interpretazioni differenti.
+
+[37:30] Professore: Questo viene da un articolo scientifico di Ingegneria del software che si chiamava I demoni dell'ambiguità, parlavano appunto di linguaggio naturale.
+
+[37:39] Professore: Allora, l'altra cosa interessante che dice il collega significa are present.
+
+[37:45] SPEAKER_06: Nella zona?
+
+[37:46] Professore: Ma quanto è grande la zona?
+
+[37:52] Professore: Qui, io sto cambiando colore.
+
+[37:54] Professore: La mia telecamera frontale rileva un bambino a 300 metri quadrati
+
+[37:59] Professore: Lontano, in mezzo a un campo che sta giocando a pallone.
+
+[38:02] Professore: Deve rallentare?
+
+[38:04] Professore: Questo è un altro punto interessante, ma... Che significa Chibren?
+
+[38:11] Professore: Dice Ale lo posso ammazzare?
+
+[38:14] Professore: Neger muore e Chibret no.
+
+[38:16] Professore: E quindi devo mettere un sistema di riconoscimento dell'età all'interno del software?
+
+[38:22] Professore: C'è un altro appunto molto interessante.
+
+[38:26] Professore: Cosa c'è scritto?
+
+[38:27] Professore: Mi traducete in italiano?
+
+[38:29] Professore: Quando è presente, quindi... No, no.
+
+[38:30] Professore: Quando sono presenti.
+
+[38:33] Professore: Durale!
+
+[38:34] Professore: Sono presenti!
+
+[38:35] Professore: Quindi se c'è un bambino, il signo è avanzabile?
+
+[38:39] SPEAKER_06: Sì, tra l'altro vuol dire che il limite si applica solo se sono presentati i bambini oppure se i bimbi possono andare a prenderli.
+
+[38:46] Professore: Allora, questo sì, questo può dire...
+
+[38:48] Professore: Ah, ok, molto interessantissimo.
+
+[38:52] Professore: Il collega sta dicendo...
+
+[38:56] Professore: Se non ci sono i bambini, quindi costruire gli strumenti?
+
+[38:59] SPEAKER_05: Sì, in America sì.
+
+[39:02] SPEAKER_05: Ci hanno il fatto che...
+
+[39:03] Professore: Però anche qui si apre un altro punto.
+
+[39:07] Professore: Ma perché esista questo cartello?
+
+[39:11] SPEAKER_04: Per indicare l'affettuamento.
+
+[39:15] Professore: Perché c'è uno studio scolastico.
+
+[39:18] Professore: Continua a estrapolare.
+
+[39:22] Professore: E quindi?
+
+[39:23] Professore: Quanto sei vicino ad una scuola?
+
+[39:29] SPEAKER_04: Vabbè, solitamente per legge.
+
+[39:30] SPEAKER_04: Poi abbiamo fatto una sezione, cioè non è vero che...
+
+[39:34] SPEAKER_04: Questo è per la velocità, non per metterlo sotto.
+
+[39:36] SPEAKER_04: Cioè...
+
+[39:37] SPEAKER_04: Metterlo sotto non c'è scritto nulla.
+
+[39:38] SPEAKER_04: Forse è più tanto un presente.
+
+[39:39] SPEAKER_04: Grazie, grazie.
+
+[39:50] Professore: C'è un'altra grossissima amicuità in questo cartello.
+
+[39:58] SPEAKER_04: Sì, quella poi è la speed limit della scuola, è la scuota che non fa niente.
+
+[40:02] SPEAKER_04: No, ma anche dove è presente?
+
+[40:04] Professore: Cioè, se stai vicino alla scuora, devi stare accanto... Vabbè, questo è molto interessante.
+
+[40:09] Professore: Grazie per aver guardato il video, se vi è piaciuto lasciate un mi piace e iscrivetevi al canale.
+
+[40:36] SPEAKER_05: Allora, da quello che so per legge americana, solo in settimana.
+
+[40:42] SPEAKER_05: Cioè se è fuori tipo weekend che non vanno a scuola, non vale.
+
+[40:47] SPEAKER_05: Ma poi se sei sotto i venti...
+
+[40:54] Professore: C'è un cartello che a prima vista ci sembrava chiarissimo, e tra virgolette con buon senso tutti non lo sapremmo interpretare da guidatori attenti e prudenti.
+
+[41:21] Professore: Ma se lo vedo tra l'altro è che un algoritmo diventa complicato e quindi in generale quando parlo di requisiti espressi in linguaggio naturale, una cosa che a buon senso sembra tranquilla, immagino che il legislatore americano avesse sicuramente buonsenso quando ha raccontato questo, ma parlo su un algoritmo deterministico impedibile
+
+[41:48] Professore: Per implementare sulla vettura comincia a diventare abbastanza complicato.
+
+[41:55] Professore: E quindi, esattamente tutte le domande che ci stavano a singolare al plurale, il 17° del rosso ammazzare, per sempre di dire si applica solamente quando la scuola è in funzione o no.
+
+[42:05] Professore: Quindi, se può interessarvi, nelle slide, spero di ricaricarvi più tardi, vi lascio anche i link direttamente a tutto l'articolo, io vi ringrazio.
+
+[42:15] Professore: Ok, quindi cosa stiamo capendo?
+
+[42:16] Professore: Stiamo capiendo che raccogliere visiti in linguaggio naturale può diventare un ginebraio, può diventarne una cosa abbastanza complicata e non posso accontentarmi
+
+[42:43] Professore: Il cliente che mi racconta questo potrebbe avere una sua personale interpretazione di quello che mi sta dicendo totalmente differente da quella che mi aspetto.
+
+[43:00] Professore: Facciamo un altro esempio un po' più nerd.
+
+[43:04] Professore: Voglio realizzare un sistema che permette di
+
+[43:13] Professore: A un utente di far partire o fermare il servizio su una macchina remota.
+
+[43:19] Professore: Quindi, lancio un servizzo su una Macchina Remota o fermo un servizzio su Una Macchia Remota.
+
+[43:26] SPEAKER_06: E questo può voler dire tante cose, viene stoppato senza salvare dove salvare, come il modo in cui viene Stoppato e se ci sono cose attorno che dipendono da quella macchino mi stanno venendo in mente.
+
+[43:39] SPEAKER_04: Ma poi quali user devono essere?
+
+[43:40] SPEAKER_04: Cos'è user?
+
+[43:45] Professore: E proviamo a ragionare anche su un altro aspetto.
+
+[43:47] Professore: Il sistema deve essere per forza locale, può essere anche cloud.
+
+[43:52] Professore: Ok, cosa vuol dire remote in generale?
+
+[43:55] Professore: Cominciamo a ragionarne anche su situazioni linte, perché le situazioni limite poi sono le situazione più problemose di tutte.
+
+[44:04] Professore: La differenziazione tra chi avvira e chi...
+
+[44:10] Professore: Chi fece e chi ferma.
+
+[44:12] SPEAKER_06: No, ma vorrei vedere per esempio se può essere fermato sempre, cioè se sta facendo dei calcoli...
+
+[44:17] Professore: Posso fermare sempre, ma mi permette di una cosa molto più banale.
+
+[44:22] Professore: Ma che succede se faccio start in un servizio che già è in esecuzione?
+
+[44:27] Professore: O stop in un service che è già fermato?
+
+[44:30] Professore: Ok?
+
+[44:31] Professore: Non è banale, tu mi capisci?
+
+[44:33] SPEAKER_04: Infatti però io mi pensavo...
+
+[44:35] Professore: Allora, faccio stop in uno service che già esiste, rifiuto o esetto.
+
+[44:39] Professore: È una scelta di base che ha un'interpretazione totalmente differente.
+
+[44:44] SPEAKER_06: Cioè, è un restart... Mi penso, io penso start e start, restart e restituto, non so, nella mia idea...
+
+[44:54] Professore: E quindi lei cosa farebbe?
+
+[44:55] Professore: Se già in esecuzione non fa niente?
+
+[44:59] Professore: Dà un allarme all'utente a dire, voglio arrivare, sta funzionando?
+
+[45:03] Professore: Però questa è l'idea mia.
+
+[45:05] Professore: Ok, istantaneamente...
+
+[45:07] Professore: Allora, ci sono tante situazioni.
+
+[45:10] Professore: In generale, cosa che abbiamo già detto, che succede sul problema di
+
+[45:38] Professore: Quindi in generale il concetto è quando ha a che fare con requisiti espressi in linguaggio naturale male assoluto perché non mi posso fermare a quello, quello è il punto di partenza del lavoro, non di arrivo del lavoro dell'ingegnere dei requisiti.
+
+[45:55] Professore: Facciamoci un attimo qualche minuto di pausa.
+
+[46:00] SPEAKER_06: Allora, vediamo con... iniziamo a raccontare un pochino come...
+
+[46:25] SPEAKER_04: Ultimo punto cruciale su cui voglio espandere un po' quanto tempo.
+
+[46:27] SPEAKER_04: I requisiti devono essere verificabili, testabili nel progetto lo stesso.
+
+[46:31] SPEAKER_01: I Requisiti devano essere in qualche modo
+
+[46:54] Professore: Controllatevi, cioè io devo determinare in maniera non ambigua, non soggettiva se il software rispetta o meno, suddista o meno un dato necessario.
+
+[47:04] Professore: Se non è così, developers e clienti si avvicineranno e cominceranno a fare storie su quale è la situazione.
+
+[47:13] Professore: Quindi io devo avere abbastanza dettagli da essere non ambighi ed identificabili
+
+[47:18] Professore: E soprattutto, questa è la parte importante sul quale adesso voglio abbattere, ogni requisito non funzionale deve essere quantitativo.
+
+[47:30] Professore: Io non posso dire che voglio un sistema veloce, io non posso dare voglia a un sistema scalabile.
+
+[47:37] Professore: Che significa veloci?
+
+[47:39] Professore: Per me velocesi significa gestisce tre connessioni contemporaneamente entro un quarto di ora.
+
+[47:45] Professore: Per il cliente veloce significa che deve gestire un miliardo di tempi in 3 millisecondi.
+
+[47:50] Professore: Allora, non posso utilizzare un oggettivo qualitativo, ma devo utilizzare una quantificazione.
+
+[48:00] Professore: Quindi, esempio...
+
+[48:03] Professore: Devo utilizzare delle metriche specifiche.
+
+[48:05] Professore: Non parlo di velocità generica, ma parlo del carico, parlo risposta al secondo, tempo medio di risposto, fps...
+
+[48:15] Professore: Insomma, parli di numeri.
+
+[48:18] Professore: In modo che io dico il software deve girare a 30 fps su una macchina con GeForce 3050.
+
+[48:26] Professore: Questo è diverso da dire il sistema deve essere veloce.
+
+[48:33] Professore: In generale, quindi, ricordatevi che questo sarà molto importante per me come chiave di valutazione all'interno del progetto, dove sarà poi, dato il problema generale che vi raccontiamo, andare a specificare requisiti non funzionali, definirli e esplicitarli in maniera che siano quantitativi, in maniere che tutti quanti possiamo dare una risposta
+
+[49:04] Professore: Una definizione quantitativa che porta a una valutazione booleana.
+
+[49:22] Professore: Riassumendo quindi totalmente lo specchietto, riequisiti a vario livello di astrazione
+
+[49:30] Professore: Generico goal, ad esempio, voglio ridurre gli appuntamenti dentali delle persone che si sono scordate di un appuntamento dentale del 30% nel prossimo anno.
+
+[49:42] Professore: Quindi, un'azienda, un cliente definisce un suo obiettivo di business per fare più soldi.
+
+[49:49] Professore: Come lo facciamo?
+
+[49:51] Professore: Attraverso user requirement.
+
+[49:53] Professore: Ad esempio, i pazienti devono ricevere il reminder per gli upcoming appointment
+
+[50:00] Professore: Di nuovo però, sicuramente sto trasformando una missione di business che è come l'azienda possa fare più soldi in un requisito che un software deve implementare, ma estremamente astratto perché lo vado a dettagliare in un insieme di system requirements.
+
+[50:16] Professore: Il sistema deve mandare il reminder 24 ore prima, il 99% dei reminder deve essere mandato in 2-5 minuti dallo schedule time e così via.
+
+[50:25] Professore: Quindi questo è il...
+
+[50:29] Professore: La gerarchia che abbiamo all'interno del mondo degli esercizi.
+
+[50:35] Professore: Non è comune.
+
+[50:36] SPEAKER_04: Non capisco l'ultimo, so che è un esempio ma...
+
+[50:39] Professore: Il 99% dei reminder deve essere mandato al messaging service entro 5 minuti dal tempo schedulato.
+
+[50:45] Professore: Posso avere una coda, se io mando magari un miliardo di messaggi si accodano...
+
+[50:50] SPEAKER_04: Ah, o l'1% può cadere fuori da questa sinistra, ho capito quello.
+
+[50:54] SPEAKER_04: Ok?
+
+[50:54] SPEAKER_04: Ok.
+
+[50:56] Professore: Adesso cerchiamo di capire concretamente come possiamo raccogliere i requisiti.
+
+[51:02] Professore: Quindi, il processo ingegnerica dei requisiti, la sequenza di passi, la metodologia di ingegnere dei requisit.
+
+[51:10] Professore: Allora, il Processo di Ingegneria dei Requisiti si passa su una serie di pass.
+
+[51:17] Professore: Il primo passo fondamentale è la Requirement Elicitation.
+
+[51:23] Professore: Un po' complicato d'altro modo in italiano
+
+[51:25] Professore: Esplicitare i requisiti, a volte in italiano si dice anche raccolta dei requisiti.
+
+[51:27] Professore: Quindi io voglio per prima cosa andare a parlare con il cliente o chi per esso e capire cosa vuole.
+
+[51:44] Professore: Fatto una requirement elicitation, io comincio ad analizzare questo documento
+
+[51:51] Professore: Per andare verso la generazione del system requirement.
+
+[51:57] Professore: E l'altro punto cruciale, io devo sempre fare una validazione dei requisiti.
+
+[52:02] Professore: Ricordatevi, cosa per niente semplice, che i requisiti non devono essere contrastanti tra di loro.
+
+[52:09] Professore: E nel momento in cui mi trovo che intervisto, parlo con 10 persone, ognuna delle quali mi racconta una cosa, già che ogni singola persona non si può tradire, è complicato.
+
+[52:18] Professore: Ma che n persone non si contraddichano tra di loro è praticamente impossibile.
+
+[52:22] Professore: Quindi, compito del BRAVO Requirement Engineer è validare costantemente il documento che si sta facendo alla ricerca di contraddizioni.
+
+[52:34] Professore: In presenza di contraddizione o di problemi che vengono rilevati in fase di validation
+
+[52:39] Professore: Torno al Required Specification, nel caso torno dal cliente a dire se questa cosa non l'ho capito e tu mi hai detto A e lui mi ha detto B, che vogliamo fare?
+
+[52:47] Professore: E quindi continuiamo a lavorare, quindi ho una macro descrizione, user e system required, fino ad arrivare alla fine, dopo N.000 iterazioni, al mio documento di requisiti, di contenuti, requisiti funzionali, requisitti non funzionali, scritto a livello del sistema, con sotto la firma mia e la firmo del cliente.
+
+[53:09] Professore: E questo è il punto di partenza da cui si potrà partire a sviluppare software.
+
+[53:16] Professore: Quindi, punto cruciale, è un processo interativo che coinvolge n volte interazioni con i clienti, anche per striscerare, io raccolgo delle cose, torno nell'azienda, ci metto a ragionare con tutto il team, ci accorgiamo delle incongruenze e poi andiamo avanti.
+
+[53:37] Professore: Quindi esplicitiamo prima cosa il business requirement, poi user e poi system e ogni interazione ha varie fasi.
+
+[53:46] SPEAKER_06: In questa fase sono coinvolti anche gli sviluppatori?
+
+[53:51] Professore: Allora, in questa fase ci sono coinvolte anche gli sviluppatori.
+
+[53:54] Professore: Ragazzi questo è un processo di massima che in realtà dipende tantissimo dalle dimensioni dell'azienda.
+
+[54:00] Professore: Se parlo di Microsoft io probabilmente avrò mille ingegneri televisivi che lavorano solo loro e non sono persone
+
+[54:07] Professore: Con un background specifico in Requirement Engineering.
+
+[54:10] Professore: Se vado in una software house di 5 persone, non faccio niente, quindi è difficile andare a specificare.
+
+[54:17] Professore: Formalmente Requirement Engineering è un ruolo che è una via in mezzo, mi aggiungo anche questa cosa che può essere interessante, è un aspetto abbastanza multidisciplinario, a metà tra informatica e psicologia.
+
+[54:31] Professore: Io devo riuscire a
+
+[54:32] Professore: Devo parlare col cliente ad avere una erotica di cacciare dalla sua testa quello che sta pensando, cioè devo in qualche modo avere empatia con il cliente per riuscire a capire veramente cosa vuole.
+
+[54:48] Professore: Ok?
+
+[54:50] Professore: E qui parto da una fase, qui ho sempre le sedation specifiche e valutazione sui tre livelli, fino all'arrivo al documento finale.
+
+[54:59] Professore: Adesso
+
+[55:02] Professore: L'elicitation per molti è considerata la parte più critica e adesso ce ne facciamo un bello esempio concreto.
+
+[55:10] Professore: Però ho bisogno un attimo di formalizzare una parolina già accennata nella lezione scorsa, l'elicitation lo facciamo con il stay gold, cioè il punto cruciale da pure dire è ma chi mi dice come deve essere fatto il software?
+
+[55:25] Professore: E soprattutto un altro problema,
+
+[55:28] Professore: Persone con ruoli differenti avranno visioni molto diverse.
+
+[55:33] Professore: Se io voglio fare una nuova funzionalità di Segmas, se parlo con l'addetto della segreteria che magari deve caricare dei dati, lui mi chiederà di automatizzare e semplificare quanto più possibile quella parte.
+
+[55:47] Professore: Ma se parlo con il suo capo che magari deve gestire il budget, lui dirà no, io voglio focalizzare meno possibile perché io vogliono spendere meno possibile di soldi.
+
+[55:55] Professore: E quindi ecco che stakeholder diversi mi danno illusioni contrastanti di quello che deve fare il sistema.
+
+[56:02] Professore: Quindi la prima cosa, parlo di stakeholder, cioè tutte le persone o rappresentanti di gruppi di persone coinvolti
+
+[56:12] Professore: tipicamente end user del software, persone che utilizzeranno il risultato del software management e eventualmente anche se ci sta technical staff.
+
+[56:27] Professore: E il punto cruciale è che i stakeholder non sanno bene cosa vogliono soprattutto se sto andando ad informatizzare per la prima volta a offrire un servizio nuovo
+
+[56:38] Professore: Se io mi sveglio una mattina e dico ok, da domani mattina voglio fare una funzionalità nuova, io mi troverò in una situazione abbastanza complicata.
+
+[56:47] Professore: E questa cosa io adesso ve la mostro concretamente.
+
+[56:53] Professore: Ve la mostrò concretamente con tre volontari.
+
+[57:02] Professore: Uno, lei è volontario, fuori dall'aula.
+
+[57:08] Professore: Lei volontaria fuori dall'aula e lei volontario fuori dell'aura.
+
+[57:16] SPEAKER_04: Danilo perché stai ancora qua?
+
+[57:18] SPEAKER_04: Fuori, devi andare, torna a casa.
+
+[57:26] Professore: Esempio che ovviamente è abbastanza interessante, chiediamo ai tre stakeholder che abbiamo individuato
+
+[57:37] Professore: di darci delle specifiche principalmente a livello dei user requirements, in qualche modo, per una nuova funzionalità di Secrepass che non esiste, che è la gestione dei filocini.
+
+[57:48] Professore: Sarebbe molto utile averla, ma non esista.
+
+[57:54] Professore: Essendo una nuove funzionalita, loro che sarebbero degli end user di questa funzionalit,a non sanno manco bene come funziona perché il processo dei filcini non lo hanno ancora analizzato bene.
+
+[58:07] Professore: Quindi adesso ci richiamiamo uno alla volta e diciamo dammi un elenco di requisiti per questa funzionalità così così quali.
+
+[58:18] Professore: Ok?
+
+[58:22] Professore: Allora...
+
+[58:30] Professore: Dunque, lei è la nostra stakeholder.
+
+[58:32] Professore: Buongiorno, ci facciamo una bella intervista.
+
+[58:34] Professore: Dobbiamo realizzare un'evoluzione di Segrepass che permetta di gestire i tirocini del corso di laurea attraverso la piattaforma.
+
+[58:44] Professore: È una funzionalità innovativa dove non abbiamo ancora stakeholder che abbiano esperienza su questo, immagino che lei non abbia esperienza nel tirocino.
+
+[58:53] Professore: Proviamo a ragionare insieme, quindi proviamo a fare una elicitation dei requisiti
+
+[58:58] Professore: Io sono l'equatoria di Ingenieria, lei lo stakeholder.
+
+[59:02] Professore: Non c'è una risposta giusta o sbagliata, lei adesso deve fare brainstorming e immaginare, dato che è il terzo anno, quello che potrebbe servirle in un sistema informatico per gestire online una richiesta di filoscimio.
+
+[59:18] Professore: Quindi lei è una studentessa del terzo anni dell'informatica, in teoria ha finito questo semestre, siete tutti quanti
+
+[59:27] Professore: Se avete fatto un'esame nel secondo anno, elegibili a partire con il 25.
+
+[59:30] Professore: E come lo facciamo?
+
+[59:33] Professore: Io non lo so, lei non lo sa, però proviamo a scrivere qualcosa.
+
+[59:37] Professore: Quindi, un attimo, stakeholder S1.
+
+[59:42] Professore: Grandiamo un pochettino.
+
+[59:46] Professore: Proviamo a raccontare come...
+
+[59:50] Professore: Allora, quello che stiamo provando a fare in questo momento è un'intervista aperta.
+
+[59:55] Professore: Cioè io sto chiedendo allo stakeholder, racconta.
+
+[01:00:00] Professore: L'alternativa che potremmo fare è io vengo con un set di domande, intervista chiusa.
+
+[01:00:07] Professore: Io ti chiedo questo, questo e questo e tu mi dai una risposta precisa su ogni singola funzionalità.
+
+[01:00:12] Professore: Iniziamo se si vuole anche sedersi, come preferisce.
+
+[01:00:15] Professore: Mi racconti lei come si immagina una funzionalita' nuova da aggiungere a Segrevas di Google.
+
+[01:00:23] Professore: Vi chiesto di uscire.
+
+[01:00:34] Professore: Allora, questa è la parte per me tatticamente molto importante.
+
+[01:00:39] Professore: Lei non sa come è fatto il filo scivolo e questo è lo scenario.
+
+[01:00:43] Professore: Se domani mattina TikTok o Instagram vogliono mettere una nuova funzionalità online, sta funzionalita nessuno sa com'è, se la devono inventare e quindi ci sta correttamente che neanche chi prova a chiedere qualche cosa sappia, quindi assolutamente
+
+[01:01:00] Professore: Spia serena che è normale se lei non sappia bene cosa fare, che può anche utilizzare una terminologia non totalmente pertinente.
+
+[01:01:08] Professore: Anzi, un'altra delle cose che mi immagino verrà fuori, perché viene fuori ogni anno, è che le tre persone utilizzeranno dei termini abbastanza differenti per riferirsi allo stesso concetto.
+
+[01:01:17] Professore: E poi sarà compito nostro riconciliare i vari punti di vista.
+
+[01:01:24] SPEAKER_01: Quindi richiesta di tirocinio...
+
+[01:01:31] Professore: Lo studente che vuole, in questo momento se voi volete fare una richiesta di tirocino interno, vi dovete fare un passaggio porta a porta per tutti i docenti a dire che il tirocini offri e il professore vi risponde.
+
+[01:01:50] Professore: Se volete farlo presso l'azienda andate sul sito del corso di laurea e guardate le aziende e mandate email a dire chi tirocine offre e valutare.
+
+[01:01:58] Professore: Questo è come funziona oggi, quindi totalmente basato su presenza, parlare di persona o mail da mandare.
+
+[01:02:08] Professore: Se lo volessimo automatizzare in qualche modo.
+
+[01:02:15] Professore: Immagino che prima cosa mi collego per esempio a CETO, quindi alla piattaforma...
+
+[01:02:29] SPEAKER_01: Allora, prima di tutto io metterei una sezione a parte del dittatino Cigno.
+
+[01:02:31] SPEAKER_01: Quindi c'è veramente un dittato Cignio dove fai io una ricerca tra i professori, quello che è mio Cigni...
+
+[01:02:59] Professore: Io studente.
+
+[01:03:00] SPEAKER_01: No, questa è più una domanda che sto facendo.
+
+[01:03:03] SPEAKER_01: Sì, sì.
+
+[01:03:03] SPEAKER_01: Quindi faccio io una richiesta, scelgo io cosa voglio fare e poi inviare la richiesta.
+
+[01:03:11] SPEAKER_01: Esattamente, esattamente.
+
+[01:03:14] SPEAKER_01: Quindi è una richiesa che io faccio all'università e l'universitaria deve poi tramite l'azienda accettare.
+
+[01:03:23] Professore: Può anche farlo dentro il tuo centro universitario o alla vita.
+
+[01:03:27] Professore: Come si immagina la schermata, che dati deve fare, quali sono i passi che lei si immagna per arrivare a fare questo?
+
+[01:03:34] Professore: Clicco, ci sono tutte le funzioni, si entra, la funzione di uscita e richiesta, magari noi...
+
+[01:03:56] SPEAKER_01: Ci saranno altre voci in base a... Ok, va bene.
+
+[01:04:00] SPEAKER_01: Cosa ottieni?
+
+[01:04:01] SPEAKER_01: Diciamo l'inserimento di tutti i dati, quindi l'azienda, magari anche il professore...
+
+[01:04:10] SPEAKER_03: I dati di filtro?
+
+[01:04:11] SPEAKER_03: Per filtrare, per ricercare?
+
+[01:04:26] SPEAKER_01: No, da inserire proprio per la richiesta.
+
+[01:04:29] SPEAKER_01: Inserisci richiesta e io invio la richiesto perché è appunto sul cuore che io ho già avviato.
+
+[01:04:35] Professore: No, il problema è che lei non sa che cosa fanno, cioè non ha già parlato con il docente, vuole sapere quali sono i riusciti.
+
+[01:04:41] Professore: Ah ok, vabbè quindi mi immagino un segreto migliorato.
+
+[01:04:44] SPEAKER_01: Esatto, tanto.
+
+[01:04:45] SPEAKER_01: Allora voglio ciò che...
+
+[01:04:54] SPEAKER_01: Ciò che posso fare, anche posso fare in chiesa, senza che devo andare io a cercarmelo dai professori o conformarmi.
+
+[01:05:03] SPEAKER_01: Vorrei già avere tutto su Segepass.
+
+[01:05:06] SPEAKER_01: E poi ovviamente...
+
+[01:05:07] SPEAKER_01: Sto capendo bene?
+
+[01:05:08] SPEAKER_03: Allora... Sì.
+
+[01:05:11] SPEAKER_03: Sì, e...
+
+[01:05:29] Professore: Clicca seleziona e scegli uno.
+
+[01:05:34] SPEAKER_01: Sì.
+
+[01:05:35] SPEAKER_03: Ok.
+
+[01:05:35] SPEAKER_01: Magari è anche qualcosa che mi rimanda sessuale, diciamo qualche stile dell'azienda, per avere più informazioni.
+
+[01:05:53] SPEAKER_03: Allora, un attimo.
+
+[01:05:57] SPEAKER_03: Ottimo, quindi...
+
+[01:06:05] SPEAKER_03: Grazie per aver guardato il video, se vi è piaciuto lasciate un mi piace e condividete con i vostri amici.
+
+[01:06:32] SPEAKER_01: Una posizione dove trovare le informazioni e poi una parte dove, una volta che hai scelto, fai effettivamente la risposta.
+
+[01:06:40] Professore: Ok, sì.
+
+[01:06:41] Professore: Però diciamo che per soli capi ha assolutamente senso questo scenario.
+
+[01:06:46] Professore: Ok?
+
+[01:06:47] Professore: Sì.
+
+[01:06:48] Professore: Grazie.
+
+[01:06:49] Professore: Sopravvissuta.
+
+[01:06:51] SPEAKER_04: Vabbè, per essere... comunque conta poco sul voto di esame, no?
+
+[01:06:54] Professore: Ma dici non i voti, no, di più.
+
+[01:07:00] SPEAKER_04: Fede se fa delle indicanze.
+
+[01:07:13] Professore: Le facciamo un'intervista perché vogliamo estendere Segrepass con una nuova funzionalità sperimentale che non c'è molto chiara, dove lo studente di informatica
+
+[01:07:24] Professore: che vuole partire con un tirocinno possa farlo in maniera informatizzata.
+
+[01:07:31] Professore: Oggi lo facciamo in maniere totalmente cartacea, se lo studente deve andare dal docente o cercare le aziende e contattarli per parlare di persona vorremmo informatizare questa parte.
+
+[01:07:43] Professore: Vorremmi invece che scrivesse quali da un punto di vista di studente
+
+[01:07:48] Professore: Quindi la user requirement con la prospettiva dello stakeholder di tipo studente, come si immagina una funzionalità di arrivare a scegliere e attivare un tirocinio con un professore o con un'azienda su Segrepass.
+
+[01:08:09] SPEAKER_00: Possiamo ragionare la versione proprio avanzata dove ci sono gli argomenti direttamente, non solamente che chiedo per vedere cosa c'è stato.
+
+[01:08:20] Professore: Cioè possiamo utilizzare, se c'era già un elenco, vorrei arrivare ad un elenko di argomentii in modo che posso scegliere e confermare l'azione del funzionario.
+
+[01:08:43] Professore: Allora, proviamo a raccontare come si immagina l'interazione per fare lo snorkeling.
+
+[01:08:52] SPEAKER_00: Aceria Segerwas e... Acerio Segui è inteso che c'è una sezione a parte per queste funzionalità dove sono presentate varie categorie in base a quello che si vuol dire, a cosa si vuole fare.
+
+[01:09:03] SPEAKER_00: La prima direi che questo è un snorkelino esterno, interno, quindi in base ad questo si vedrà se
+
+[01:09:11] SPEAKER_00: Mi confermi che sto interpretando bene quello che succede.
+
+[01:09:13] SPEAKER_00: Nel primo caso mi ha detto che metti in contatto di aziende
+
+[01:09:41] Professore: Per attivare, per avere eventuali informazioni sui dispositivi esterni.
+
+[01:09:53] Professore: Nel secondo caso ho un elenco di medici docenti che mi chiedono le informazioni sul tirocinico.
+
+[01:10:06] Professore: E a questo punto poi non è bello proseguire per meglio, quindi semplicemente ha un evento, un catalogo da cui vedere.
+
+[01:10:13] Professore: Ok.
+
+[01:10:15] Professore: Ci immagina altro o va bene così?
+
+[01:10:18] Professore: Va bene.
+
+[01:10:22] SPEAKER_05: Grazie.
+
+[01:10:26] SPEAKER_05: Sempre la schermata.
+
+[01:10:27] Professore: Allora, sì, sapevo lì...
+
+[01:10:29] SPEAKER_05: Non girciare.
+
+[01:10:30] Professore: Guarda come guarda, guarda come guada.
+
+[01:10:33] SPEAKER_05: Ok, puoi venire.
+
+[01:10:39] Professore: Stiamo facendo il tuo disser che vorremmo estendere 6 classi, producendo una funzionalità nuova non esistente ad oggi di automatizzazione nel processo di attivazione dei dispositivi.
+
+[01:10:51] SPEAKER_03: A volte lo studente va...
+
+[01:10:54] Professore: A farsi il giro dei professori per sapere i vari argomenti o contattare aziende, e poi programmare le scartoffie principalmente a mano o in maniera zero-manuale.
+
+[01:11:10] SPEAKER_03: Vorremmo automatizzare questo.
+
+[01:11:12] Professore: Vorrei che si raccombasse sulla prospettiva di stakeholder, utente finale, user di questa professionalità, come si può immaginare
+
+[01:11:25] Professore: Un funzionamento del sistema di risultati qua all'interno di sei classi aggiornate.
+
+[01:11:29] Professore: Quindi vorrei che mi dà conto un esempio di interazione, un esempio...
+
+[01:11:36] SPEAKER_06: Cioè, dobbiamo capire l'insieme di...
+
+[01:11:38] SPEAKER_06: Allora, innanzitutto mi verrebbe da dire, vorrei questa funzionalità fosse nella mia area personale, quindi vorrei ci fosse un'area personale che sia presente nel mio piano di studi
+
+[01:11:53] SPEAKER_06: E che quindi mi consenta di poi accedere dopo la terapia intera, che deve essere visualizzabile solo se ho completato gli esami del secondo anno, del primo ed il secondo anno.
+
+[01:12:06] SPEAKER_03: Quindi dopo che questa... Un attimo solo, in posizione dei classi, solo se oltre i tre principi giusti, aver completato l'esame di primo e secondo anno?
+
+[01:12:22] SPEAKER_06: Poi immagino...
+
+[01:12:23] SPEAKER_06: Immagino che ci sia una parte di modulistica, no prezzo da mettere automatizzato.
+
+[01:12:30] SPEAKER_06: Ok quindi immagino ci sia l'elenco a noi, tirocini interno e tirocine esterno.
+
+[01:12:38] SPEAKER_06: Quindi immagina che c'è una sezione per entrambi i diritti di tirocinio.
+
+[01:12:52] SPEAKER_06: Ok, quindi quella parte degli interni deve andare in idea dei professori che sono disponibili per i tirocini.
+
+[01:13:02] SPEAKER_06: Cosa consiste il tirocino con quel professore?
+
+[01:13:06] SPEAKER_06: Per la parte invece dei tirocine esterni mi immagino un'area simile a quella che c'è sul nostro sindaco, le aziende disponibli convenzionate e ciò che propongono.
+
+[01:13:22] SPEAKER_06: E poi ovviamente è selezionato ciò che vi interessa per entrambi i tipi di lavoro.
+
+[01:13:36] SPEAKER_06: Non so se è necessario mandare il curriculum, questo non ho visto ancora i regolamenti del curriculum, ma quindi tutto è necessaria per formalizzare la richiesta secondo le regole della demo.
+
+[01:13:50] SPEAKER_06: Selezionando ciò che voglio, il form per finalizzare la richiesta in base a tutte le regole che prevede l'Ateneo.
+
+[01:14:06] SPEAKER_03: Non so se questo form... non ho capito, un form da riempire?
+
+[01:14:12] SPEAKER_03: Doveva essere automatico.
+
+[01:14:13] SPEAKER_03: Io sono solo un implementatore che deve...
+
+[01:14:18] SPEAKER_06: Io immagino che comunque devo riempire perché devo mettere l'inizio e la fine, forse i giorni disponibili, non so quante volte devo ricontattare l'azienda, ci sono tante cose che mi devono riprendere a questo punto.
+
+[01:14:42] SPEAKER_06: Diciamo un forno dove c'è la possibilità di completare, dove in entrambi le selezioni del tirocino viene mostrato.
+
+[01:14:47] SPEAKER_06: Un forno da completare con disponibilità di inizio o a meno disponibilizzato l'inizio del tiroccino.
+
+[01:14:51] SPEAKER_06: Allora, ecco, andate all'inizo del tirocinio e poi magari finalizzare gli altri...
+
+[01:15:12] Professore: Allora, il processo che devo vedere però sta presupponendo che lei sta portando in formato telematico una cosa cartacea.
+
+[01:15:28] Professore: Se stiamo ipotizzando una cosa da zero non esiste.
+
+[01:15:30] SPEAKER_03: Quindi è lei che deve inventarsi le informazioni che dobbiamo gestire.
+
+[01:15:35] SPEAKER_06: Ok.
+
+[01:15:41] SPEAKER_06: Non è un esame, è semplicemente un'intervista.
+
+[01:15:46] SPEAKER_06: No no no, non sono, è veramente un intervisto.
+
+[01:15:50] SPEAKER_06: Magari la verifica di questi campi, la verificata possibile modifica di numeri di telefono, dei vari campi che possono essere...
+
+[01:15:59] SPEAKER_06: Quindi dati anagrafici e dati grafici.
+
+[01:16:02] SPEAKER_06: E dati angraficici, poi magari ci possiamo mettere... Ok, il sistema di dati analogici.
+
+[01:16:08] SPEAKER_03: Il sistema, dopo l'opera, deve permettere
+
+[01:16:12] SPEAKER_03: Quindi, obbligare a non trattare i dati in presenza, l'inserimento in presenze, errori di inserimento.
+
+[01:16:20] SPEAKER_06: Sì, poi magari, non so se è un po' una verificazione, ma magari ci può essere una situazione dedicata al caricamento del volume, delle competenze o degli esami.
+
+[01:16:30] SPEAKER_06: Era già stato parlato anche da altri?
+
+[01:16:33] Professore: Non lo so, questo era un altro avviso di...
+
+[01:16:40] SPEAKER_04: Ma Dani, comunque tu sei il incubo di qualunque sviluppatore.
+
+[01:16:42] SPEAKER_04: Non lo so, devo stare dall'altra parte.
+
+[01:16:43] SPEAKER_04: Vabbè poi vediamo.
+
+[01:16:43] SPEAKER_04: Mi dici tu nel caso.
+
+[01:16:44] SPEAKER_04: Allora...
+
+[01:17:07] SPEAKER_05: Ma no, lui avrebbe fatto tre pagine di direttive per un pulsante, non ti preoccupare.
+
+[01:17:09] SPEAKER_05: Ok.
+
+[01:17:09] SPEAKER_05: Allora...
+
+[01:17:09] SPEAKER_05: Puoi sederti.
+
+[01:17:18] Professore: Ha funzionato didatticamente?
+
+[01:17:20] Professore: Ho visto come tre persone abbiano espresso in maniera, prima cosa molto diversa a livello di dettaglio, ma anche in qualche modo come abbiano ipotizzato differentemente la cosa.
+
+[01:17:37] Professore: Allora, in generale c'è SEGRAS per esempio, aveva parlato di università del minuto con una sezione nuova, la distruzione tra i decimi interni e gli esterni
+
+[01:17:55] Professore: È abbastanza sfumata in alcune case, in altre più dettagliata.
+
+[01:18:01] Professore: Quest'anno la verità in generale, ammetto che comunque le implementazioni divergono significativamente perché lo studente lei ha dato principalmente una sorta di catalogo di mail da cui è accettato e invece lei ha detto nel dettaglio anche l'arco della sua aveva realizzato anche lei il video del curriculum, giusto?
+
+[01:18:25] Professore: È abbastanza interessante questo, perché alla fine forse la cosa più divergente di tutte, se ci ragioniamo da lontano, è il costo per implementare queste tre cose.
+
+[01:18:54] Professore: Cioè alla fine il collega lì ha chiesto un elenco di email, probabilmente una pagina che si alimenta da una propesa.
+
+[01:19:06] Professore: La collega invece ha chieso già qualcosina in più con informazioni, la possibilità interessante di andare sul sito dell'azienda che non ci stava qui.
+
+[01:19:17] Professore: Mentre invece lei ha dato parecchi dettagli su Twitter però la collega aveva aggiunto qualche informazione in più.
+
+[01:19:24] Professore: Questo è un esempio molto spicciolo in dieci minuti di elicitation.
+
+[01:19:30] Professore: Abbiamo parlato con tre persone, attenzione in questo caso oggi abbiamo un vantaggio interessante della stessa categoria perché ovviamente se io mi porto qua dentro un addetto della segreteria che oggi gestisce a male forma ci darà un elenco infinito sterminato di cose totalmente differenti e attenzioni adesso abbiamo un esempio interessante
+
+[01:19:53] Professore: Abbiamo situazioni divergenti.
+
+[01:19:56] Professore: Abbiamo una richiesta differente, la collega ha parlato di un menù nella funzione sinistra dove c'è tirocinio e poi richiesta, il collega lì ha parlati invece di una nuova sezione in segremasse generale e il terzo ha parlado di una sezione nell'area riservata nella sezione piano di studi.
+
+[01:20:23] Professore: Questo è un esempio tipico di requisiti in contrasto.
+
+[01:20:27] Professore: Ma lo devo mettere in menu di sinistra o lo devo metterlo nel piano di studio?
+
+[01:20:30] Professore: Ok, quindi adesso questa è la requirement elicitation 3 minuti d'intervista per ogni singola persona su una singola funzionalità.
+
+[01:20:41] Professore: Immaginatevi pubblicare questo per un sistema che abbia decine di funzionalita con diverse categorie di utenti.
+
+[01:20:49] Professore: Quindi io raccolgo
+
+[01:20:52] Professore: In questo momento ho fatto l'intervista aperta, ho preso la persona e ho detto raccontami qualunque cosa ti passerebbe adesso.
+
+[01:21:03] Professore: L'alternativa è intervista chiusa, sono io a fare domanda.
+
+[01:21:09] Professore: In che sezione dell'insegna passa questa nuova funzionalità?
+
+[01:21:16] Professore: La funzionalita deve essere sempre disponibile o si deve attivare solo quando hai raggiunto i derivi
+
+[01:21:22] Professore: I requisiti giusti.
+
+[01:21:22] Professore: Questa è una cosa molto interessante.
+
+[01:21:25] Professore: Ad esempio, scusate, ok, non ci sto prezzando, ti faccio preso il regno a volo.
+
+[01:21:31] Professore: È molto interessante la distinzione che è venuta.
+
+[01:21:34] Professore: Il collega sta dicendo che io l'area di Lucini la vedo solo quando ho i requisiti.
+
+[01:21:40] Professore: È un soccorso, d'accordo?
+
+[01:21:44] Professore: Perché io da studente che mi sto avvicinando ai requisiti, mi voglio iniziare a informare.
+
+[01:21:50] Professore: Allora io vorrei che magari il bottone via è disabilitato finché erano i requisiti.
+
+[01:21:58] SPEAKER_06: Io diciamo però specificato deve essere un'area simile a quella presente nello corso.
+
+[01:22:04] Professore: Lui ha detto l'abilitazione della... Io l'ho scritto proprio se ho capito male, la funzione deve attivarsi solo sui requisiti giusti.
+
+[01:22:11] SPEAKER_04: E di nuovo abbiamo una fortissima contraddizione.
+
+[01:22:16] Professore: Le proposte che è sempre presente
+
+[01:22:32] Professore: Sono corrette, però le proposte che è sempre presente, soprattutto nel suo caso di invio automatico, non dovrebbe essere così se non noi li visiti, cioè il sistema dovrebbe controllare.
+
+[01:22:43] Professore: Però adesso quello che stiamo facendo è in qualche modo un'unione.
+
+[01:22:47] Professore: Sto mettendo insieme i pezzi di un puzzle e ognuno mi sta dando una prospettiva interessante che metto insieme.
+
+[01:22:57] SPEAKER_05: Ma in questo caso non si vince anche il fatto che
+
+[01:23:01] SPEAKER_05: L'utente, cioè la persona che va a parlare e chiedere al programmatore di sviluppare qualcosa, magari non sa neanche lui bene cosa... perché non è un utente finale.
+
+[01:23:14] SPEAKER_05: Perché io studente so che voglio anticiparmi per vedere.
+
+[01:23:19] SPEAKER_05: Magari la persona ha pensato a creare questo sistema che è il politico non penserebbe mai al fatto che uno studente un anno prima magari vuole vedere.
+
+[01:23:32] SPEAKER_04: D'altro canto però per esempio Danilo, che non sa dietro Segrepass come è fatto, ha perso tempo a specificare per esempio che andavano cambiati i dati a posteriori all'interno del form, non sapendo magari che Segrepas quei dati già li ha all'inerno dell'anagrafica e non c'è nessun bisogno perché li prende da lì e magari...
+
+[01:23:51] SPEAKER_06: Per esempio io ho messo l'email, che posso voler mettere un email diversa?
+
+[01:23:56] SPEAKER_06: Io immagino...
+
+[01:23:58] SPEAKER_06: Queste cose così, ovvio che non posso cambiare nome e cognome.
+
+[01:24:02] Professore: Allora, vi aggiungo un'ulteriore cosa comunque.
+
+[01:24:08] Professore: Che cos'è a questo punto la fase di analisi dei requisiti?
+
+[01:24:12] Professore: Io da queste tre descrizioni, da queste interviste che ho fatto, devo arrivare a cacciare dei system required.
+
+[01:24:24] Professore: E adesso però io spero che mi venga...
+
+[01:24:26] Professore: Abbastanza chiaro questo esempio.
+
+[01:24:27] Professore: Un altro punto, in che modo abbiamo raccolto questi requisiti?
+
+[01:24:33] Professore: Linguaggio naturale e Word.
+
+[01:24:37] Professore: Ma cominciano ad essere un po' più chiari.
+
+[01:24:41] Professore: Ma io sono abbastanza convinto che da questo stiamo cacciando almeno 3-4 versioni differenti in termini di interfacce grafiche e di organizzazioni.
+
+[01:24:53] SPEAKER_06: La chiarezza sull'interfaccia grafica è nulla, non abbiamo specificato nulla.
+
+[01:24:57] Professore: E allora che cosa ci starebbe bene in questo momento?
+
+[01:25:07] Professore: Un mockup.
+
+[01:25:08] Professore: Se io direttamente, io adesso lo racconto in Word, ma se sempre i stakeholder parlavano, io provavo ad annunzare Apollo un mockup, probabilmente questo avrebbe aiutato tantissimo.
+
+[01:25:23] Professore: E a questo punto io metto la descrizione textuale come il vocab che genero, ma ripasso durante la descrizion, oppure posso fare un'altra cosa.
+
+[01:25:36] Professore: Nella fase di analisi, sto dicendo che sicuramente raccolta dei requisiti.
+
+[01:25:52] SPEAKER_03: Io raccolgo e in qualche modo analizzo e perché le analizzi?
+
+[01:25:55] Professore: Perché voglio scriverne una versione più dettagliata.
+
+[01:26:02] Professore: Quindi, raccolto, ci ragiono e caccio un output mio.
+
+[01:26:11] Professore: Adesso l'output mio dovrebbe essere una mia versione in cui ho messo insieme queste tre
+
+[01:26:19] Professore: Magari unito a 2-3 mock up o anche un'altra cosa.
+
+[01:26:25] Professore: Io non faccio un mock up, ma questa è una regola di base della vita quando uno deve fare delle proposte.
+
+[01:26:37] Professore: Se io vado dal cliente con un mockup e dico va bene questo, il cliente probabilmente dirà no e comincia a ricamarci sopra tanto.
+
+[01:26:47] Professore: Se io vado al cliente con due mock-up a dire questo o quello, lo vincolo ad una scelta tra due piuttosto che lasciarlo andare per la tangente dove lo chiede un miliardo di altre cose.
+
+[01:26:59] Professore: Quindi provo a dare un paio di descrizioni alternative grafiche più una descrizione testuale di massima e mi richiamo a questo punto queste cose magari anche insieme a dire tu hai detto questo, tu questo e tu questo, come la vogliamo fare?
+
+[01:27:15] Professore: Un ulteriore punto importante, finale, mi serve però una persona che scelta.
+
+[01:27:24] Professore: Immaginiamo questo momento, la collega mi ha detto che io lo voglio nel menù di sinistra, lui dice che lo voglia nell'area piena di studi e in due seconde non si riescono a mettere d'accordo.
+
+[01:27:34] Professore: Io che devo fare?
+
+[01:27:36] Professore: Serve all'interno dell'azienda, esatto, è una poca scienza, serve all' interno del cliente una figura
+
+[01:27:45] Professore: Spesso viene detto product owner, come dire product owner?
+
+[01:27:51] Professore: Il proprietario del prodotto.
+
+[01:27:55] Professore: Che alla fine ha il potere di dividere questi cubi.
+
+[01:28:01] Professore: Ok?
+
+[01:28:03] Professore: Ok, ci fermiamo così, ci vediamo domani e continuiamo a capire i vostri problemi.
+

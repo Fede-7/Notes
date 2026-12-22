@@ -1,0 +1,140 @@
+[00:01] Professore: 5 punti di ricordo, come abbiamo raccontato l'altra volta e 2 ore di esercizi alla lavagna su un racconto dei siti con tanti volontari che vorrebbero essere in grado.
+
+[00:18] SPEAKER_12: Allora, punti chiave in qualche modo che spero di avervi trasmesso in queste
+
+[00:43] Professore: Non posso sbagliare cosa si fa, lo posso fare automaticamente nel migliore dei modi possibili, ma se il cliente vuole una altra cosa, il cliento non mi parla.
+
+[00:51] Professore: Quindi capire cosa fare alla fine è la cosa più impattante sul successo, sul tralento, sul progetto.
+
+[01:02] Professore: Avevamo visto che
+
+[01:09] Professore: E' una parte dell'Ingenieria del software che si chiama Ingenierie dei requisiti e mira a raccogliere la utente e proporre una serie di strumenti normalisti per far risultare in maniera strutturale, in maniere discutibile e comprensibile al cliente quello che stiamo facendo.
+
+[01:29] Professore: Infatti fare la termina di soluzioni che proponiamo al corso dell'Ingegneria del Software
+
+[01:38] Professore: Sono tre strumenti fondamentali.
+
+[01:39] SPEAKER_12: Questo è il primo diagramma che posso mettervi da un lato, come ho detto.
+
+[06:53] SPEAKER_03: Qui non ce l'è più.
+
+[06:53] SPEAKER_03: No, voi ne avrete in merda, forza.
+
+[06:55] SPEAKER_03: Voi siete zanzi, mettetevi voi le aule di merda.
+
+[06:59] SPEAKER_03: Noi siamo pochi.
+
+[07:01] SPEAKER_03: Guardate come è bello.
+
+[07:02] SPEAKER_03: Loro la usavano quasi interamente.
+
+[07:05] SPEAKER_12: Ma infatti loro non lo sanno.
+
+[07:06] SPEAKER_12: Io sono entrato fatto uomo, tra segni e ingegneria del software.
+
+[07:48] SPEAKER_03: Allora, da arrivare ti arrivano, perché non è che siamo una flote, però tieni conto che
+
+[08:16] SPEAKER_08: Pagherai 2 euro a pacco per il fatto che l'Europa ha messo... No, perché ti dovrei prendere delle mercatine che non sono da nessun'altra parte, sono un po' sopra.
+
+[08:24] SPEAKER_08: Te l'ho detto, puoi prendere, però ti consiglio di utilizzare carte virtuali momentanee che non... A derivare ti arriva.
+
+[08:33] SPEAKER_07: Sì, è una vulnerabilità.
+
+[08:35] SPEAKER_12: Però tu non puoi garantire che la tua struttura web sia sicura.
+
+[08:44] SPEAKER_12: Sicuro non puoi garantirlo all'università, vuol dire che quando l'ho fatto bene.
+
+[08:50] SPEAKER_03: E anche se ho quel sorso?
+
+[08:51] SPEAKER_03: Soprattutto se ho questo sorso, ti garantirai.
+
+[09:18] SPEAKER_08: Vado sul proprio dispositivo ai cookie di sessione e uso quelli per accedere al proprio dispositivio.
+
+[09:23] SPEAKER_08: Come fate le crevasse?
+
+[09:24] SPEAKER_08: Sì.
+
+[09:24] SPEAKER_08: Le crevasso.
+
+[09:24] SPEAKER_08: E questo è quello che mi ha...
+
+[09:25] SPEAKER_08: Però li gestisci meglio.
+
+[09:27] SPEAKER_08: Cioè, lo sentite andata ben slocato.
+
+[10:11] SPEAKER_00: Sì, perché così non lo devi tenere tu, questo buio.
+
+[10:20] SPEAKER_10: Lo tieni utente?
+
+[24:22] SPEAKER_08: Ingegneria del software e reti
+
+[27:22] SPEAKER_08: E' proprio un catalogo a parte, perché se un giorno io mi sveglio e voglio visualizzare il catalogo dei giochi per trovare ispirazione, posso fare la stessa cosa magari tramite le stream, che io visualizzo le stream e poi da lì posso accedere ai giochi.
+
+[27:36] SPEAKER_08: Magari c'è un gioco che mi appassiona vedendo il video.
+
+[27:40] SPEAKER_08: Fare il processo inverso.
+
+[27:44] SPEAKER_08: Che poi, quando poi sviluppi li puoi collegare, però due cataloghi separati.
+
+[27:49] Professore: Allora,
+
+[27:53] Professore: L'utente non loggato.
+
+[28:22] SPEAKER_12: Poi devi fare specializzazione di erogato.
+
+[28:31] SPEAKER_08: Magari può commentare o scaricare il gioco, può fare molte più cose.
+
+[28:37] SPEAKER_08: Ecco il triangolino da utente perché è una specializzazione.
+
+[28:59] SPEAKER_08: Grazie.
+
+[29:44] SPEAKER_13: La sua libreria in generale.
+
+[29:45] SPEAKER_13: Il gestire, sì.
+
+[29:45] Professore: Gestione, sì, comprende visualizzare.
+
+[31:22] SPEAKER_08: Grazie a tutti.
+
+[35:44] SPEAKER_08: L'utente però è una cosa che vede.
+
+[35:50] Professore: Sì, ma il carrello è un mezzo per ottenere il fine.
+
+[35:56] Professore: Il fine è io voglio prendere il gioco più e metterlo nella mia libreria.
+
+[36:01] Professore: Non è che mi spiegano a chiedermi se ho bisogno di fare questa cosa nel carrello.
+
+[36:07] Professore: C'è chi lo fa.
+
+[36:08] Professore: E me la aggiungo in gioco.
+
+[53:28] SPEAKER_08: E' una persona che ci commissiona il progetto, diciamo.
+
+[53:34] SPEAKER_08: Idealmente
+
+[53:58] SPEAKER_08: Il professore non dovrebbe avere la possibilità di controllare tutto, cioè di fare tutto.
+
+[01:04:53] Professore: C'è un nome doppio?
+
+[01:05:03] Professore: No, non ce ne sta.
+
+[01:05:10] SPEAKER_08: No, abbiamo messo gestisci catalogo a utente, però poi dopo l'abbiamo cambiato perché l'hanno messo all'amministratura e utente avevamo messo visualizzano mille voti.
+
+[01:05:34] SPEAKER_12: La prima cosa da scrivere adesso è il goal.
+
+[01:05:42] SPEAKER_12: Attento dietro.
+
+[01:06:08] Professore: Pubblica il gioco, volo pubblicare il giogo.
+
+[01:08:21] SPEAKER_13: Penso poi quando è visualizzabile dipende dalla funzione visualizza catalogo.
+
+[01:12:49] SPEAKER_08: Complica il gioco, controlla le statistiche, gestisci il giogo e gestisce gli ads.
+
+[01:13:26] SPEAKER_08: Statistiche, gestisci gioco, gestisce ads?
+
+[01:16:01] SPEAKER_08: Diciamo che...
+
+[01:20:19] SPEAKER_08: Qua non c'è una sintassi formale, questo è uno strumento per comunicare e se si capisce di un solo modo
+
+[01:20:49] Professore: Grazie.
+

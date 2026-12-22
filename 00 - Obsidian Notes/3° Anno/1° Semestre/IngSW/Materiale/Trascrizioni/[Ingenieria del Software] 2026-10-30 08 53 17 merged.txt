@@ -1,0 +1,1252 @@
+[00:02] Professore: Cerco di presentare tre argomenti molto correlati con i loro.
+
+[00:06] Professore: Per riguardi a Clean Code, le slide queste sono in buona parte le stesse che avrei già messo due anni fa ma adesso le guardiamo, spero con una puntualità e una prospettiva abbastanza differente.
+
+[00:23] SPEAKER_03: Una piccola domanda riguardo all'azione, non so se si chiede o prende.
+
+[00:28] SPEAKER_03: Sì.
+
+[00:29] SPEAKER_03: Faremo anche qualcosa per quanto riguarda una migliore integrazione tra back-end e front-end, per capire lei come la intende?
+
+[00:38] Professore: No, la parte intellettuale del back- end e front end è altrimenti a vedere le dimensioni.
+
+[00:44] Professore: Per me d'altro l'intellettualità è per il costo.
+
+[00:48] Professore: Quindi io sono a posto con la visione generica e intelletturale.
+
+[00:51] Professore: Adesso in dettaglio dovete conoscere l'esempio
+
+[00:54] Professore: Tra back-end e front-end, quale cosa esporre il back- end e come ci riuscirà a farlo?
+
+[00:58] Professore: C'è la front- end, penso che è tecnologico quello che vedete qui, ma c'è anche il back end.
+
+[01:04] SPEAKER_03: Qua ci sono gli artisti scientifici del riguardo.
+
+[01:06] SPEAKER_03: No no no, semplicemente perché state veramente illustrando com'è... Si vuole un progetto di architettura generale per capire le strategie che potete usare voi.
+
+[01:17] SPEAKER_03: A breve faremo le vie ai resto, quindi sarà tutta quella...
+
+[01:20] Professore: Quella è una strategia principale che non so se farà fin tra due o tre anni.
+
+[01:24] Professore: Lezioni di oggi vediamo tre argomenti che sono completamente volerati tra di noi.
+
+[01:31] Professore: Clean code, bad smell e refund.
+
+[01:33] Professore: Sono tre concetti legati
+
+[01:54] Professore: Perché Clean Code significa avere un codice pulito, Clean Smear è il contrario di Clean Code.
+
+[02:01] Professore: Come trasformo un codici che puzza un codico di Smea in codice Clean attraverso Clean Code?
+
+[02:09] Professore: Quindi cerchiamo di capire come questi tre concetti si formano insieme per avere un Codice Pulita.
+
+[02:18] Professore: Partiamo dal concetto di Clean code
+
+[02:24] Professore: Oggi trattiamo due dei testi che sono probabilmente dei caps-out dell'Ingegneria del software.
+
+[02:33] Professore: Abbiatevi quel soldo e dite che il nostro libro di testi OpenCode è uno dei test che secondo me assolutamente vanno letto nella vita, cambia il modo in cui ci si approccia alla struttura di codice.
+
+[02:44] Professore: L'altro testo molto interessante è il testo che si chiama Refactoring di Mark Twain che anche
+
+[02:54] Professore: Da un punto di vista interessante, è un libro del 1999, quindi anche un libro discretamente vecchietto, però credo che sia quel libro che ha avuto un impatto fondamentale.
+
+[03:07] Professore: Oggi qualunque libro si può introdurre degli strumenti di refactoring, cioè immaginate voi proponete qualche cosa in un libro e tutti gli amici di un libro integrano quella cosa subito.
+
+[03:19] Professore: E' un fatto abbastanza importante.
+
+[03:22] SPEAKER_04: Dichiede factoring?
+
+[03:26] Professore: Ma quale è il concetto di questo libro?
+
+[03:40] Professore: Il libro del Tricode parte da un assunto fondamentale che spero adesso, dopo questa costruzione del software, comincia ad essere un po' più chiaro.
+
+[03:50] Professore: Il codice non è che lo scritto e finita lì
+
+[03:54] Professore: Ma il codice deve essere mantenuto.
+
+[03:56] Professore: Deve essere mantenuta nel tempo, potenzialmente negli anni, potenzialmente deve essere manutenuto da persone differenti da quello che hanno scritto.
+
+[04:04] Professore: Potenzialemente il codico deve essere anche mantenuto dagli stessi tra gli esami e il nostro ego tra dieci anni non può difficoltà di leggere i codici che dobbiamo scrivere.
+
+[04:20] Professore: Allora, poiché
+
+[04:24] Professore: Per fare manutenzione, scusate, perché per fare manutenzioni devo leggere codice?
+
+[04:29] Professore: Questo è un altro punto molto importante, non so quanto abbiate una visione.
+
+[04:35] Professore: Fare manutenzioni di un codice significa fare una modifica a un codce.
+
+[04:39] Professore: La parte più difficile della modifica ad un codcce è capire dove lo devo fare.
+
+[04:48] Professore: Ci stanno migliori studi che dimostrano che quando si va in manutenzia del software
+
+[04:54] Professore: Tra cui anche lo studio che vi ho ricordato in quel punto.
+
+[04:56] Professore: Il rapporto tempo tra tempo per leggere e tempo per scrivere codice è circa 9 o 10 ore.
+
+[05:04] Professore: Cioè io passo il 90% del tempo a capire dove fare la politica, quale sarà la conseguenza della politica e un oltre tempo a farla.
+
+[05:15] Professore: Tutto ciò che io posso fare per ridurre quella parte relativa al capire come fare politica
+
+[05:23] Professore: Sono solo le produttività migliori dell'azienda e potenzialmente un successo o un fallimento del progetto custodiale.
+
+[05:31] Professore: Quindi, l'intero assunto dell'Indoor Recode è, dato che in manutenzione io devo capire dove fare la modifica, devo semplificare la fase di comprensione.
+
+[05:40] Professore: Come l'ha fatto Ingrid, scrivere un codice più chiaro, più clean.
+
+[05:46] Professore: E a questo punto viene il punto cruciale, che tra parecchie si può aprire discorsi attuali molto interessanti.
+
+[05:52] Professore: Ma il codice per chi deve essere clean?
+
+[05:56] Professore: Nella impostazione originale del libro, il codico deve essere Clean per Umani.
+
+[06:01] Professore: Il punto anche importante che il testo ricorda è, nel momento in cui io scrivo in java, doc, hack, author, mi sto auto dichiarando di essere un autore, autore di persone che sono lettori, quindi per me chi legge il mio codice è un umano, me stesso nel futuro o un mio collega nel futuro.
+
+[06:21] Professore: In realtà adesso con l'AI è una cosa che può essere leggermente differente.
+
+[06:25] Professore: Cioè, per capire un po' qual'è l'impatto, tra quale ci diamo massime settimane e ci dobbiamo una nuova versione del tuo concorso che incontri all'epoca dell'AI.
+
+[06:33] Professore: Quindi non voglio ancora morire, voglio farlo ora.
+
+[06:37] Professore: Però, in particolare, l'assunto fondamentale di questo confronto è di dire che io risolvo di fare di fare con
+
+[06:50] Professore: Concep che sia più facilmente comprensibile da una macchina in manutenzione.
+
+[06:55] Professore: Come lo faccio?
+
+[06:56] Professore: Attraverso una serie di regole di base, che vanno da semplificare e utilizzare un naming, ad avere funzioni più piccole, a fare commenti in un certo modo, error naming e gestire delle classi definite in un cerchio.
+
+[07:11] Professore: Quindi, queste sono infatti le fondamenta che tra l'altro il tempo di realizzazione è molto lungo ma
+
+[07:19] Professore: I primi sei capitoli sono fondamentali.
+
+[07:23] Professore: Abbiamo già visto il ricordo, però probabilmente anche queste definizioni date dalle stessime persone della storia dell'informatica ci farà capire un po' meglio di nuovo con la maturità di oggi che cosa intendiamo.
+
+[07:35] Professore: Stroustrup, l'inventore del C++ dice I like my code to be elegant and efficient ovviamente essendo il C++ un risalto ad efficienza The logic should be straightforward to make it hard for bugs to hide
+
+[07:48] Professore: Clean code does one thing well.
+
+[07:52] Professore: Quindi, di nuovo un concetto in qualche modo single responsibility, il coach deve fare una cosa bene e deve avere una logica straight forward per rendere difficile il bug e l'ascoltersi.
+
+[08:07] Professore: Se io penso solo all'amministratore e cose del genere, sto creando uno spazio perfetto per avere il bug.
+
+[08:14] Professore: Per avere un codice straight forward e che faccia una cosa per bene
+
+[08:18] Professore: E' molto più semplice.
+
+[08:19] Professore: Clean code is simple and direct, reads like one written prose, aggredi in cui ci sono gli inventori di qualche modo di UML.
+
+[08:30] Professore: Dave Thomas, inventore di Eclipse, clean code can be read and answered by other developers, it has meaningful names, it provides one way for doing one thing, e non con lo stesso concetto, minimal dependencies, minimal iterations.
+
+[08:44] SPEAKER_02: La programmazione concordante anche lì è
+
+[08:48] SPEAKER_02: E lì è un po' più...
+
+[08:50] SPEAKER_02: Il gruppo concorrente è il nuovo numero.
+
+[08:54] Professore: Quindi, comunque, là è un pezzo di poco, però ripeto, tutto il mondo della programmazione concorrenza ce l'avrete al secondo semestre del corso di tecnologie di programmazione avanzata, dove una bella parte del semestre sarà dedicato a concorrezze, segmentazione, trading e cose del genere.
+
+[09:11] Professore: Con il professor Faedula che anche lui è molto fissato per gli aspetti di
+
+[09:18] Professore: Poi, Michael Fieders, Clean Code always looked like it was built by someone who cares.
+
+[09:27] Professore: Questa è anche molto carina un po' di funzione.
+
+[09:31] Professore: Mentore dell'Extreme Programming, mentore di Wikipedia.
+
+[09:34] Professore: On Clean Code it should be in your head.
+
+[09:36] Professore: It turns out to be pretty much what you expected.
+
+[09:38] Professore: Questo è un'altra cosa carina se c'è un nome che aspetta qualche cosa.
+
+[09:43] Professore: In generale il codice fa sempre in qualche modo...
+
+[09:51] Professore: Lascia un po' perplesso, ma GoodCode lascia meno perplessi di BadCode.
+
+[10:01] Professore: Altro punto cruciale che vi raccontavo, produttività nel tempo all'interno del progetto.
+
+[10:09] Professore: Man mano che un progett va avanti
+
+[10:12] Professore: Nel tempo io riduco la quantità di funzionalità che devo fare e divido in fili da zero, diamo anche sempre più una parte di modifiche che devo farne nel tempo.
+
+[10:22] Professore: E man mano che mi sposto da cose che devo fare da zero verso cose che dovevo fare come modifichi, mi trovo in una situazione in cui la mia produttività va via per tutti i giorni.
+
+[10:31] Professore: E si può arrivare fino a scenari in cui una produttiva in qualche modo veramente crolla
+
+[10:37] Professore: Questo grafico la conosco anche nello scenario dei microservizi, che magari è uno scenario di divisione o mantenere una produttività a qualche livello del tempo.
+
+[10:46] Professore: In qualche modo, quando io ho codice che comincia ad essere una stratificazione di NU da modifiche diventa sempre più complicato mantenere un impasso di produttiva costante.
+
+[11:07] Professore: Come possiamo cercare di risolvere?
+
+[11:10] Professore: In assoluto un punto cruciale per avere un clean code è being, quindi essere molto chiari nel nome che si va a dare a qualunque cosa.
+
+[11:21] Professore: Scrivere una variabile di una lettera con vicino il commento che spiega che cos'è quella variabile in una letterA è una delle cose più terribili che si possono fare nella programmazione.
+
+[11:31] SPEAKER_03: Vediamo l'esempio di... ma guarda quel joiner
+
+[11:36] Professore: E ci tengo un attimino a farvi notare questa cosa, io spero che sia assolutamente un'arena di genova nota.
+
+[11:43] Professore: Di Gennaro, prego.
+
+[11:44] Professore: Un attimo, un attimo...
+
+[12:06] Professore: Ingenieria, vuoi dire qualcosa?
+
+[12:18] SPEAKER_00: Dove stai parlando?
+
+[12:20] Professore: Si sta illuminando.
+
+[12:25] Professore: No, voi sentite?
+
+[12:27] SPEAKER_00: Molto.
+
+[12:28] Professore: Sì, ma io non lo sento.
+
+[12:30] Professore: Non c'è problema niente.
+
+[12:31] Professore: Ingeniera, cosa vuoi parlare per la prossima settimana?
+
+[12:34] Professore: Sì.
+
+[12:35] Professore: Immagini lui che non sta parlando, magari non gli funziona il microfono.
+
+[12:40] Professore: Ok, adesso funziona.
+
+[12:48] SPEAKER_00: No, stai riparando.
+
+[13:04] SPEAKER_02: Allora, domanda bellissima ed eccessiva, perché questo modo di scrittura BED è quello che si faceva negli anni 60 e 70.
+
+[13:14] SPEAKER_02: Quindi, perché allora c'erano estreme limitazioni sulla memoria degli utenti?
+
+[13:33] Professore: E salvare anche un singolo carattere di una variante che poteva permettere al compilatore di funzionare meglio e cose del genere.
+
+[13:40] Professore: Quindi abbiamo una generazione di informatici probabilmente ormai prossimi alla lezione, che però è nata ed è stata formata a programmare in questo modo dove ogni singolo
+
+[13:57] Professore: Corretta per il tempo proposta, ma naturalmente obsoleta a generazioni di numeri informatici.
+
+[14:04] SPEAKER_03: Tra l'altro prima, proprio come erano fatti i programmi, i processi erano molto più piccoli.
+
+[14:10] Professore: Proprio le panna... Era molto più più piccolo come capacità di calcolo, di prevenzione, come qualunque cosa.
+
+[14:15] Professore: Quindi diciamo anni 60, 70, 80 questo modo di programmare era in qualche modo obbligato e forzato.
+
+[14:26] Professore: E questo ha portato alla formazione di generazioni informatiche che lavoravano in questo modo.
+
+[14:31] Professore: Ma con le capacità di calcolo che abbiamo da almeno 25 anni in questa parte, è totalmente inutile e insignificante andare a salvare dei byte.
+
+[14:42] Professore: Soprattutto in questo momento, questo discorso che già affrontammo profondamente nel corso dell'applicazione oggetto reti, la differenza tra costo di hardware e costo in versione.
+
+[14:53] Professore: Negli anni 60, 70 e 80, hardware era il fattore predominante di costo in un software house.
+
+[14:59] Professore: Oggi un fatture di costi predominante sono gli stipendi delle persone.
+
+[15:04] Professore: Se io riesco ad accelerare la produttività del prodotto che stiamo creando noi tutti, so di quanto ne possa salvare i caratteri all'interno dell'area.
+
+[15:14] Professore: Quindi questo è quello che c'è dentro.
+
+[15:18] Professore: In generale ci vengo a farvi notare che questo approccio di scrivere variabili non comprensibili, è terribile perché ha un problema di fondo.
+
+[15:28] Professore: Se questa variabile è usata nel codice io mi sono dimenticato cos'è D e quindi per ricordare cosa è D devo cominciare a scrollare sopra e sotto e questa cosa mi fa totalmente impazzire a perdere tempo.
+
+[15:42] Professore: Quindi ogni variabile dovrebbe essere totalmente auto-iscrivibile con
+
+[15:46] Professore: I sistemi attuali, con le memorie attuale, con l'ottimizzazione che fa il compilatore oggi non cambia assolutamente nulla e quindi assolutamete non ha senso procedere.
+
+[15:57] Professore: Non c'è nessuna giustificazione concreta per uno scrivere codice tipo questo disegnato qui dentro.
+
+[16:05] Professore: Mettendo un altro esempio del tecnologo che si discuteva prima che lo fa in classe, una lista totalmente incomprensibile se questo codice che
+
+[16:15] Professore: È totalmente incomprensibile ed è, immagino, estremamente efficace nel nascondere il bug.
+
+[16:21] Professore: Questo pertanto spazio con bug supplied.
+
+[16:26] Professore: Se questo invece lo ragioniamo come Minesweeper e NB, nominiamo private sales e cose del genere, game board in due cilindri di strada, in un attimo capiamo tutto il codice e questo diventa totalmente...
+
+[16:39] Professore: Quindi, Intention of Illuminance
+
+[16:42] Professore: Nomi pronunciati di cui potremmo parlare con il collega.
+
+[16:47] Professore: Questo mi immagino che sia proprio la vicina del progetto, dove il team mi renderà obbligatorio operare in questo modo.
+
+[17:00] Professore: Può passare questa visione.
+
+[17:02] Professore: Funzioni, sulle funzioni, il concetto small element.
+
+[17:09] Professore: Pensate alla funzione piccola, dopo che l'avete pensata piccolo, pensatela ancora più.
+
+[17:13] Professore: Assolutamente qualunque funzione deve entrare all'interno di una schermata e cominciare a scrollare su e giù, che è qualcosa che assolutamente non vediamo.
+
+[17:22] Professore: Una qualunquere funzione che vada oltre 4, 5, 7, 10 codice potrebbe cominciar a essere un punto di ragionamento che dica ma forse la posso spezzare in qualche altro modo?
+
+[17:32] Professore: E qui adesso proprio ci agganciamo al processo di rifaccio, perché come questo possa essere complicato, può essere un problema.
+
+[17:39] Professore: In generale, functions should do one thing, well, should do it.
+
+[17:47] Professore: Assolutamente, concetto di singola responsabilità.
+
+[17:50] Professore: Altra cosa importante, un livello di astrazione all'interno di una singola funzione.
+
+[17:57] Professore: Un getHtml ha un livelli di astrazioni molto elevato perché sottintende molte cose che fa dal suo interno magari di chiamare qualche funzione
+
+[18:08] Professore: Un partner che mi passa qualche cosa a un livello più basso, che magari mi serve per arrivare a creare HTML.
+
+[18:16] Professore: Un app MSN di livello bassissimo.
+
+[18:19] Professore: Le funzioni devono avere un livelli di astrazione.
+
+[18:22] Professore: All'interno dello stesso codice meschiate, livelli d'astrazione ci fanno impazzire.
+
+[18:27] Professore: Se io faccio un gtcdml e al gtctml ci faccio una app MS N, vado in difficoltà.
+
+[18:34] Professore: In generale c'è una regola non scritta dell'informatica, che quando io vado a ragionare sulle tasse, io scrivo le funzioni dal livello più alto di astrazione al livello basso, scendendo via via nel calcio.
+
+[18:47] Professore: Quindi se ho un metodo che fa cose complicate questo metodo lo metto all'inizio e questo metodi si appoggia su tante funzioni magari private che stanno più giù e sempre più giu'.
+
+[18:58] Professore: Quindi in qualche modo quale è l'idea di fondo che deve essere chiara?
+
+[19:02] Professore: Io, lettore di quella classe, scendo solo se ne ho necessità.
+
+[19:08] Professore: Io scendo più giù solo se ho necessita' di capire come è fatta specificamente quella funzione di password rendering.
+
+[19:14] Professore: Se mi basta pathparser.renders, capisco che questo che sta dando il path name a misura, io non voglio leggermi per forza questo codice e non vogliono sprogarci attraverso questo codce.
+
+[19:29] Professore: Se il codice mi è chiaro, mi fermo lì e devo scendere, cioè devo passare sul codice perché lo voglio, non perché l'ho ordinato male.
+
+[19:41] Professore: Descriptive names questo è fondamentale, cercare di avere le funzioni che siano quanto più chiare possibili a livello di nome della funzione.
+
+[19:53] Professore: Una funzione deve specificare cosa fa
+
+[19:57] Professore: Deve appoggiarsi a degli standard.
+
+[19:59] Professore: Qualunque cosa che restituisca un booleano, mi aspetto che abbia un nome che inizia per IS o AS.
+
+[20:08] Professore: Is student eligible for borsa di studio?
+
+[20:12] Professore: E mi restituisce un boleano.
+
+[20:14] Professore: Has student benefits for qualche cosa?
+
+[20:17] Professore: Mi restituce un boleoano.
+
+[20:19] Professore: Ma mi sembra strano trovarmi un Get Student Benefit che mi restituisce un Boleano, è strano questo.
+
+[20:27] Professore: Quindi normalmente un getter viene lo spettro per i valori complessi, ISO, ASA o comunque altro.
+
+[20:37] Professore: In generale getter utilizzato in modo coerente, setter utilizzati in modo Coerente.
+
+[20:43] Professore: Il nome non prende niente e vi restituisce il valore.
+
+[20:48] Professore: Il setter prende qualche cosa ed è point.
+
+[20:50] Professore: Quindi in generale deve farsi a degli standard.
+
+[20:54] Professore: E l'altro punto importante è che poi vedremo tra due o tre settimane il concetto dei parametri di una funzione.
+
+[21:04] Professore: Quanto più una funizione prende tanti parametro, tanto più diventa pubblicata e da capire e da gestire.
+
+[21:15] Professore: Funzione ideale è zero ma a quel punto non serve neanche una funione, però la funzione ragazzi io quello c'è un concetto di
+
+[21:21] Professore: FDX, cioè una funzione informatica e trasformatore di dati.
+
+[21:26] Professore: Quanto più solidari che il piatto, tutto il pubblico fa un casino per gestire questa funzione.
+
+[21:30] Professore: Allora, piuttosto che avere una funizione che prende 10 parametri, io ho spesso il mio codice sulle funzioni, o provo magari a capire se quei 10 parameti mi possono trasformare in un progetto coerente, piutto che avere 10 frammenti di informazione.
+
+[21:48] Professore: Ogni volta che mi trovo un codice, una funzione che abbia tre o tre parametri, mi ispiro a accendere una mega lampadina in testa e dire che sta succedendo.
+
+[21:57] Professore: Non giustificare perché ne ho tre in più, da quattro non sono veramente prestato.
+
+[22:01] Professore: Vi aggiungo anche, come piccolo spoglio vi stavo dicendo, tra qualunque funzione prenda
+
+[22:07] Professore: Più di un paio di parametri diventa molto, molto complicato da testare perché in teoria, spoiler che non c'è nemmeno avanti, io quando vado a testare dovrei andare a ragionare sul prodotto cartesiano dei prezzi.
+
+[22:20] Professore: Domini in qualche modo delle funzioni.
+
+[22:22] Professore: Se io ho una funzione diffumita su due interi, in teorie dovrei ragionale sul produtto cartesiana di questi due interni, se ha una funizione su dieci interi e fa il conto dei cartesiani, dieci domini interi.
+
+[22:36] Professore: L'esempio che vi facevo, se è possibile cercare di trattare informazioni atomiche in oggetti, ad esempio un Mexico XXWY Radius,
+
+[22:57] Professore: Si presca molto a un'errata indonazione, magari scambiato in x e y.
+
+[23:03] Professore: Se io prima mi costruisco un point e poi capito un point locatus, ho meno possibilità di fare errori, è anche abbastanza dimostrato le funzioni lunghe con sequenze di parametri simili string string string, mi confondo.
+
+[23:20] Professore: Tra l'altro diventa anche molto più chiaro il x circolo xy gradus.
+
+[23:25] Professore: Che sono x e x?
+
+[23:27] Professore: Sono il centro, o sono lo spigolo in alto a sinistra, o lo spigo in basso a destra, questa X e questa Y.
+
+[23:34] Professore: Se io c'ho Mixed Circle Center Radius non ho alcuna dubbio.
+
+[23:42] SPEAKER_03: Costantemente gli di un minimo ci aiutano perché quando vado a chiamare la funzione...
+
+[23:48] Professore: L'idea è che ci aiuta perché ci fa vedere
+
+[23:52] Professore: Nella tip box il supporto se sto chiamando funzioni di libreria, ma se lei sta chiamandone le funzioni che ha scritto il suo collega che non ci ha messo un java doc che spiega... No, dico anche il...
+
+[24:08] SPEAKER_03: Quando chiamo i parametri mi fa vedere il nome della variante.
+
+[24:13] Professore: E' la speranza che il collega è stato chiaro.
+
+[24:16] Professore: Ma se faccio string s1, string s2 e string s3...
+
+[24:21] SPEAKER_03: Va beh, tra l'altro questo non vuol dire che io non mi possa confondere, ammettere comunque il contrario.
+
+[24:28] Professore: Però comunque, se invece io so che string s 1 e s 2 insieme non vi sia comune per fare un utilizzo
+
+[24:40] Professore: Commenti, in qualche modo il testo dice che i commenti sono un male necessario, ma i commentini sono una
+
+[25:00] Professore: Questa è una dimostrazione, un'assunzione di colpa a dire non sono riuscito a fare cose che mi piacciono.
+
+[25:05] Professore: Sono costretto a mettere dei momenti vicino che non si capiscono.
+
+[25:09] Professore: E quindi è in qualche modo una dichiarazione, una bandiera bianca che dice lo farò tutto come scrittore di film pubblico.
+
+[25:21] Professore: Non comment bad call per i private.
+
+[25:24] Professore: In generale i commenti possono aiutare ma il problema cruciale
+
+[25:30] Professore: I commenti sono difficili da mantenere, io posso trovare un problema di fondo che nel tempo il commento non è più allineato al codice.
+
+[25:46] Professore: Ho un bug che ho trovato in produzione e lo devo risolvere in 3 minuti, faccio la patch, compilo, committo e mando in producione
+
+[25:57] SPEAKER_03: Come raccontava Nicolè, un mio caro amico che ha lavorato a un progetto delle poste c'era un bel commento chiedendo Antonio.
+
+[26:09] Professore: No è incredibile!
+
+[26:11] Professore: Bellissimo!
+
+[26:12] Professore: I commenti sono effettivamente qualche cosa che può essere abbastanza deprimente e i commenti di nuovo possono potenzialmente, per esempio commentare un codice
+
+[26:25] Professore: Mi aumenta significativamente la quantità di cose da scrivere.
+
+[26:28] Professore: Come vedremo sempre tra un mese, io per ogni funzione ci devo scrivere vicino una funzione che la testerà, quindi avrei bisogno di un codice di test automatico di questo.
+
+[26:39] Professore: Se ci devo scegliere due elementi, sono tre cose che posso scrivere per ogni funzione che sto facendo e lo verrebbe con un cesto, è normale.
+
+[26:46] Professore: E c'è un altro punto cruciale.
+
+[26:48] Professore: In un blocco di codice, la verità ultima dove sta?
+
+[26:55] Professore: La verità ultima sta nel codice.
+
+[26:57] Professore: Quindi se io ho un commento che dice una cosa e il codice che dice un'altra, è il commento chi è disallineato ma da umano il primo pensiero è questo commento così sono io che lo sto capendo il codici.
+
+[27:10] Professore: E quindi ci si trova in una situazione in cui si butta il lungo del tempo a cercare di capire cosa sta succedendo.
+
+[27:15] Professore: Quindi in generale i commenti possono essere helpful ma i commenthi possono essere anche deboli.
+
+[27:25] Professore: Inaccurate comments, disallineati, are worse than no comment at all.
+
+[27:30] Professore: E' molto meglio trovarsi un codice non commentato che un codico con un commento che dice la cosa e il codice lo fa.
+
+[27:37] Professore: E quindi in generale, commento è used to compensate failure expressed with code e come prima instanza io cercherò di rifattualizzare piuttosto che commentare.
+
+[27:50] Professore: Classico esempio che, sicuramente l'ho già fatto vedere,
+
+[27:54] Professore: Modifichiamo il codice, direttamente questa condizione la mettiamo in un metodo più reale.
+
+[28:12] Professore: Inizio per ins, perché restituisci un valore coreano e in pro ins erige for benefits.
+
+[28:17] Professore: Questa riga qua sotto fa esattamente quello di sopra in maniera molto, molto più chiara e comprensibile.
+
+[28:24] Professore: Tra l'altro, tra questo mio mindset personalissimo, dove ognuno di noi ha un mindset diverso, io prima leggo il codice, prima ci ragiono due o tre nuove cose, poi passo a leggere il commento, non so quale sia...
+
+[28:38] Professore: Io prima ci ho perso tempo a capire come funziona, non l'ho capito a quel punto mi arrendo e guardo il commento, mi rendo conto che cosa voleva dire e ovviamente questo codice sotto fa proprio la stessa cosa in meno tempo che mi arriva il documento.
+
+[28:47] Professore: Va bene, comments, noise, totalmente chiudiamo i commenti.
+
+[29:04] Professore: Altro aspetto cruciale di Google è lo Rambling.
+
+[29:09] Professore: L'error handling è un altro, probabilmente uno dei punti crudali del complicare un codice.
+
+[29:19] Professore: Tutti i nostri linguaggi moderni utilizzano eccezioni che fanno larghissime utilizzate, il codice a sinistra e il codici a destra fanno esattamente la stessa cosa, quello a sinista
+
+[29:31] Professore: In ogni step va a fare un check a vedere se sta andando qualcosa bene.
+
+[29:36] Professore: Se va bene, va davanti altrimenti loga che è successo qualcosa di errato.
+
+[29:44] Professore: Il codice a destra fa esattamente la stessa cosa con i tre cache.
+
+[29:47] SPEAKER_03: Però tra parentesi pure il codice al destro c'ha i suoi problemi.
+
+[29:52] Professore: Anche il codici a destro ha i sui problemi?
+
+[29:55] SPEAKER_03: Io vedo tre metodi che vengono chiamati, che possono fallire tutti e tre.
+
+[30:01] SPEAKER_03: E' vero che nel GetMessage io poi andrò a vedere quale metodo ha fallito, però forse non è meglio mettere delle eccezioni che mi fanno... cioè che mi è più chiaro...
+
+[30:11] Professore: Potrei mettere tre eccezione e...
+
+[30:14] Professore: Allora...
+
+[30:15] SPEAKER_04: Ma c'è l'implementazione di quei tre metodi dentro?
+
+[30:17] Professore: Potrebbero essere specializzate... Potrebberono esserci anche tre eccessioni altrettanto se le sto fecciando tutte da parte con...
+
+[30:24] Professore: Però nell'onger si sta salvando di cose successive.
+
+[30:29] Professore: In ogni caso questo codice è
+
+[30:31] Professore: E questo qui in destra però è molto breve, ma c'è un altro vantaggio cruciale che gli film estati sono un altro rimanere assoluto dell'informatica.
+
+[30:47] Professore: I film estato diventano molto difficili da comprendere e molto difficilli da testare.
+
+[30:54] Professore: Ogni film estata aumenta la complessità del testo
+
+[30:57] SPEAKER_00: In questo caso questi sono if di controllo, basterebbe semplicemente invertire la condizione, invece di fare uguale fai diverso, così togli l'else.
+
+[31:08] SPEAKER_00: Quindi fai controllo controllo e continui.
+
+[31:11] Professore: Così si toglie la... Sì.
+
+[31:24] SPEAKER_00: Dico, nel caso degli finestati.
+
+[31:28] Professore: Invece di fare il costante.
+
+[31:29] SPEAKER_00: Esatto.
+
+[31:30] SPEAKER_00: Nel caso... Con i log così è meglio.
+
+[31:35] SPEAKER_00: Esattamente, con condizioni...
+
+[31:39] Professore: Ma in ogni caso, mi sarei portato oggi con il trifoli che, tra parentesi, alla magistrale studieremo al corso di software project management
+
+[31:50] Professore: Quanto più aumento i brecci dell'incodice, tanto più c'è una marea di problemi che si guardano adesso.
+
+[31:59] Professore: Sia in Stanza che in realtà, tutto sommato, in sequenza semplifica ma non immensissimamente il conto di un codice, in qualche modo, che è peggiore, per me, di parametri rispetto a quello di oggi.
+
+[32:20] Professore: Posso anche fare un altro problema molto importante in aula.
+
+[32:32] Professore: In aula, i punti di linguaggio e programmazione sono una brutta rogna perché possono generare un null pointer exception che è un tipo di eccezione unchecked.
+
+[32:48] SPEAKER_02: Che non viene controllata, che potrebbe non essere gestita esplicitamente.
+
+[32:56] Professore: Che continua l'eccezione unchecked?
+
+[32:58] SPEAKER_04: Perché noi dobbiamo farci credere che il compilatore non controlla se effettivamente stiamo catturando l'eccensione.
+
+[33:06] Professore: Un'eccessione unchecked è un tipo di eccezione che non obbliga a mettere tre cache.
+
+[33:13] Professore: Il null pointer non obblica a mettete tre cache
+
+[33:18] Professore: Ragioniamo allo contrario, Java può fare qualcosa di differente.
+
+[33:29] Professore: Si poteva avere un'eccezione check-ed per null point?
+
+[33:37] Professore: No, avremmo dovuto metterla quasi a tutte a questo punto.
+
+[33:42] Professore: Avevi dovuto mettere un try-catch per ogni variabile di un'unica istituzione e faceva riferimento allo giocatore.
+
+[33:51] Professore: Ogni reference a un oggetto potrebbe esser null, quindi l'unico modo per non farle accedere sarebbe stato per ogni utilizzo di oggetti fare un try catch.
+
+[34:02] Professore: Già già in questo momento è considerabile che i linguaggi più percorsi che ci stanno ad effetti immaginari della follia devono avere un linguaggio che vi dia un try
+
+[34:13] Professore: Di nuovo, se ragioniamo al linguaggio non come una cosa che accettiamo passivamente a dire ma io avrei potuto fare diversamente, su questo aspetto ci renderemo conto che nessuno conta e ci mette in un problema diversamente rispetto alla gestione delle anceche.
+
+[34:33] Professore: Qual è il problema del null?
+
+[34:37] Professore: Che se un metodo vuole o non vuole restituire null, io devo controllare se quel metodo deve essere restituito null.
+
+[34:43] Professore: E qui mi sono costretto a mettere delizio diverso da null per ogni cosa e questa cosa mi rende il codice molto legibile.
+
+[34:58] Professore: Allora, l'alternativa qual è?
+
+[35:03] Professore: Cercare quanto più possibile di non utilizzare null.
+
+[35:09] Professore: Vi ricordo che null
+
+[35:12] Professore: Ha un significato ambiguo nell'informatica che è diverso da non c'è niente.
+
+[35:18] Professore: Non c'ha niente di informazione.
+
+[35:21] Professore: Null è non lo so.
+
+[35:25] Professore: Provando a fare una regola.
+
+[35:26] Professore: Allora, se io dico get student by matricola, immaginare il metodo che faccio, get student or by postulare, e mi tolgo one list of students,
+
+[35:40] Professore: Se non mi trovo studenti di database, io non voglio restituire null, perché null significa non lo so.
+
+[35:49] Professore: Ma io voglio ristituire una collection, un produttivista, cioè mi sto dicendo guarda io ho cercato e il risultato che ho trovato è zero, è una lista vuota.
+
+[36:01] Professore: Una lista vuoto è una vista non null,
+
+[36:05] Professore: Quindi questo è un esempio per capire istantaneamente cosa fare in modo positivo e quindi in generale questo dovrebbe essere un mondo nuovo e ragionato.
+
+[36:09] Professore: Sono proprietari di Java, non mi ricordo se li hanno
+
+[36:36] Professore: Corsi dovrebbero essere small, perché questo è un concetto che sta passando per tutto il libro.
+
+[36:44] Professore: One responsibility, denoted by name, cercare di evitare nomi assolutamente insignificanti, super dashboard, che vuol dire?
+
+[36:55] Professore: Brief description of the class, del nome without using and or but, e cose del genere.
+
+[37:00] Professore: Quindi una classe dovrebbe avere qualche cosa di chiaro.
+
+[37:04] Professore: Una classe che ha questo insieme di attributi cos'è che mancherà totalmente come qualità?
+
+[37:11] SPEAKER_04: No, nessuno dei due lo ripetono.
+
+[37:17] Professore: Quali sono le due principali qualità di una classe che abbiamo visto?
+
+[37:23] Professore: Io dico che in qualche modo la posso anche chiamare tra le due principali agenti di qualità.
+
+[37:30] Professore: Coupling and cohesion è una mia impressione.
+
+[37:34] Professore: Se una classe ha 47 mila attributi, molto difficilmente sarà presto.
+
+[37:43] Professore: Quindi i singoli responsabili sono 200.
+
+[37:45] Professore: Quindi in generale il code deve essere facile da mantenere e come facciamo a mantenerlo?
+
+[37:52] Professore: Leggerlo, renderlo più facile da leggere.
+
+[37:55] Professore: Benefici in development for in the future anche per te stesso.
+
+[38:00] Professore: We are professional, we should do it well, we shoudl do it.
+
+[38:05] Professore: Ok?
+
+[38:06] Professore: Adesso... Cling on!
+
+[38:12] SPEAKER_02: Non c'era...
+
+[38:16] Professore: Allora, vi faccio vedere un esempio
+
+[38:24] Professore: Questo è uno dei più famosi esempi di caratteristiche.
+
+[39:06] Professore: Grazie per avermi seguito.
+
+[40:19] Professore: Codice che forse poteva implementare una qualche attenzione.
+
+[40:26] Professore: In particolare, il DEDROS c'ha... Aspettate un attimo però mi serve un altro file.
+
+[40:32] Professore: Qui abbiamo un attimino intanto perché mi serve una descrizione del problema.
+
+[40:37] Professore: E' un esempio didattico che anche in questo caso si faccia in qualche modo in tutti i corsi di ingegneria del software.
+
+[40:45] Professore: Allora, questa è la storia.
+
+[40:50] Professore: I am welcome to team del team della rosa dorata.
+
+[40:56] Professore: Come potete sapere siamo una piccola locanda in un'ottima location, in un importante città che è gestita da un friend di una persona fede che si chiama Edison.
+
+[41:11] Professore: Non solo siamo una locanda ma vendiamo e compriamo personalmente finest goods
+
+[41:18] Professore: Sfortunatamente i nostri goods si degradano costantemente in quality as they approach their sell-by date, quindi man mano che si avvicinano a una nuova discadenza questi oggetti si peggiorano di qualità.
+
+[41:33] Professore: Abbiamo un sistema software in place che aggiorna il nostro magazzino per noi.
+
+[41:37] Professore: E' stato svimpato da un tizio senza senso che si chiamava Leroy che ci ha lasciato per andare in tavolata parco e volo.
+
+[41:46] Professore: La scala informatica è aggiungere una nuova funzione al nostro sistema, così che possiamo iniziare a vendere la nuova categoria di beni.
+
+[41:53] Professore: Prima un'introduzione di come funziona il nostro sistema.
+
+[41:58] Professore: Tutti gli item hanno una data sell-in che indica il numero di giorni entro cui dobbiamo vendere, quindi la data di scadenza, entro quanti giorni un bene scade.
+
+[42:09] Professore: Tutto gli item ha una qualità che denota il valore dell'item.
+
+[42:14] Professore: Alla fine del giorno
+
+[42:15] Professore: Il nostro sistema abbassa entrambi i valori.
+
+[42:19] Professore: Ovviamente è passata una giornata, quindi quanti giorni mancano a scadenza si riduce di uno e quelli prodotti si degradano in qualche giorno e si abbassano anche la qualità.
+
+[42:28] Professore: Semplice no?
+
+[42:30] Professore: Beh aspetta perché adesso le cose diventano un po' interessanti.
+
+[42:33] Professore: Una volta che è passato l'ora di scadenze, la qualita si degrada twice al fasto, al doppio del tempo.
+
+[42:40] Professore: La qualità però non può mai diventare negativa.
+
+[42:43] Professore: Attenzione però perché il formaggio brie invecchiato in realtà migliora di qualità man mano che si avvicina la data di scadenza, ma la qualità non può mai arrivare oltre i 50.
+
+[42:58] Professore: Poi abbiamo un oggetto leggendario, Sulphuras, che essendo leggendaro non può essere né venduto o ridotto di qualitā e i pass per i backstage dei concetti
+
+[43:12] Professore: Come il primo impicchiato, in realtà migliora l'individualità man mano che ci si avvicina allo data del concetto e in particolare la qualità increase by view quando ci sono 10 o meno giorni al concetto di 3 quando siamo a 5 giorni dal concetto ma la qualita diventa esattamente zero al giorno del concerto.
+
+[43:35] SPEAKER_03: Questo infatti è veramente... per la prima volta sta dicendo
+
+[43:41] SPEAKER_03: Stai chiamando, fai 268 IF.
+
+[43:43] Professore: Fai 26 8 IF, piccolo spoiler, questo codice contiene esattamente 268IF.
+
+[43:51] Professore: Ok?
+
+[43:57] Professore: Abbiamo recentemente fatto una firma con un nuovo fornitore per oggetti maledetti che richiede l'autorizzazione del sistema di verifare.
+
+[44:07] Professore: Conjured item, degrading quality, twice as fast as normal items.
+
+[44:12] Professore: Sentiti libero di fare qualunque cambiamento al logometrico update quality e aggiungere qualunqu'altro codice fin tanto che tutto funziona correttamente.
+
+[44:24] Professore: Comunque non puoi alterare né la classe item né la proprietà item poiché questi appartengono alla bobbia di cui stai parlando e ti one-shot estantaneamente se fai questa modifica.
+
+[44:36] Professore: E perché lui non è il doesn't believe in theoretical analysis, cosa interessante.
+
+[44:44] Professore: In questa classe l'ho fatta io e nessun altro ci può mettere mano.
+
+[44:47] Professore: Esempio molto realistico in aziende informatiche, non penso che trovate il goblin nell'angolo di un watchdog, è un PM però questo, che dice questo è il codice che noi dobbiamo toccare in quest'area abbastanza.
+
+[45:02] Professore: Ah, e giusto per chiarirci, un item che non può mai avere la sua qualità da 850, ma comunque Sulfura, poiché è leggendario, ha una qualità che non si cambia mai.
+
+[45:13] Professore: Vai dove vuoi.
+
+[45:13] Professore: Ok?
+
+[45:16] Professore: Allora, questo è un Kata.
+
+[45:18] Professore: Kata, non so se avete mai sentito una parola giapponese che significa in qualche modo cello di sfida.
+
+[45:23] Professore: Su internet ci sta una marea pubblicata, tipo questi, molto molto carini.
+
+[45:28] Professore: Uno di questi potrebbe anche captarvi allo scritto Ingenieria del software.
+
+[45:33] Professore: Ok?
+
+[45:33] Professore: In qualche modo io ti do un codice e come c'è il rischio devi fare qualche miglioramento.
+
+[45:42] Professore: In particolare questo è il codice.
+
+[45:46] Professore: E questo codice, cosa interessante, funziona.
+
+[45:50] Professore: Cioè questo codici ad oggi
+
+[45:53] Professore: Implementa perfettamente quello che sta facendo.
+
+[45:56] Professore: Quindi abbiamo due classi, una classe Item e una classe Gigabrowse.
+
+[46:02] Professore: Nella classe Gigaborowse mi creo un vettore di item e poi c'è il mio metodo UpdateWorld che itera su tutto il vetture e comincia a dire se va il nome non è AgentBrier
+
+[46:21] Professore: Se il nome non è il backstage del concetto e se la qualità è maggiore di zero, e se il nome NON è sul forasse, allora riluci la qualita'.
+
+[46:33] Professore: Altrimenti, intanto che la qualitā è minore di 50 aumenta la qualitat' di 1.
+
+[46:43] Professore: Ma, se stiamo parlando del concette e il selendente è strettamente minore 11 e la qualitate' sempre minore 50, aumenta più un secondo.
+
+[46:53] Professore: E se la durata è minore di 6 giorni, aumenta di un terzo.
+
+[46:59] Professore: No, se la data è minora di 6 giorni, si fa quantità.
+
+[47:06] Professore: E se l'in è più difficile di 1, se l'sell in è minoresi di 0 e non è legge duplica... No, quello vale solo per se non è sulfuras.
+
+[47:17] SPEAKER_03: Se non è sulfuras.
+
+[47:19] SPEAKER_03: Eh, solo se non é sulfuras, questa è una qualità.
+
+[47:23] Professore: Altrimenti, altrimenti aumenta l'avvio.
+
+[47:24] Professore: Sono per il 20, l'ultimo.
+
+[47:50] Professore: Adesso quello che vi è richiesto è di modificare questo codice, cioè il task che vi ha richiestto è prendi questo codce e modificalo per raggiungere, come detto, una nuova categoria di hype.
+
+[48:07] Professore: Questo è la challenge che viene proposta.
+
+[48:16] SPEAKER_03: Noi non possiamo fare refactoring di nessuno di questo?
+
+[48:20] Professore: No, puoi fare tutto il metodo ma non puoi cambiare... Tutto questo può essere cambiato, non può essere la seconda classe che sta qui dentro che ha item, che ha un servizio.
+
+[48:34] Professore: Perché l'esercizio di ingegneria non potrebbe cambiare item?
+
+[48:37] SPEAKER_04: Perché ogni item potrebbe fornire il suo metodo di...
+
+[48:40] Professore: Allora, quale sarebbe il modo perfetto e ovvio per risolvere questo?
+
+[48:44] Professore: Fare polimorfismo e ogni oggetto si autoregola.
+
+[48:51] Professore: Ovviamente proprio il cuore deve essere autoreggio, non ognuno sa come scave.
+
+[48:56] Professore: Avere un gestore esterno è fatto apposta per sforzarvi altri.
+
+[49:02] Professore: Adesso che abbiamo capito un pochettino quale può essere la strategia, facciamoci un'ulteriore chiacchierata e prima di ritornare a questo, su cui ve lo lascerò come assignment,
+
+[49:14] Professore: Ragioniamo però su un altro aspetto cruciale.
+
+[49:19] Professore: Ma se io ritrovo un codice così schifosamente schifoso da valutare, che faccio?
+
+[49:26] Professore: Come opero?
+
+[49:27] Professore: Qual è la strategia in generale per andare a migliorare il mio codice?
+
+[49:33] Professore: E la strategica principale che voglio andare a fare è quella di riprendere i nomi di refactoring.
+
+[49:40] Professore: Il refactorings questo qui sta all'interno
+
+[49:43] Professore: Si chiama Refactoring Cata, cioè le cellule di refactoring.
+
+[49:47] Professore: Cerchiamo di capire questo valore.
+
+[49:50] Professore: Per subitare immagino che quando l'abbiamo intervista la formattiamo così.
+
+[49:56] Professore: Quindi Refactori è ben esterno.
+
+[49:59] Professore: Allora...
+
+[50:05] Professore: Questo è il marketing folder e mi fu che in bright code dei computer che erano in step
+
+[50:11] Professore: Un programma scritto dai humans che non lo stessero.
+
+[50:20] Professore: E questo è prima del produttore e probabilmente questa frase riassume perfettamente il concetto di Google.
+
+[50:26] Professore: E' facile scrivere un codice che convida, ma un codici che convide sia comprensibile quanto molto bello.
+
+[50:36] Professore: Martin Fowler in qualche modo è quello che ha come ambito informatico il termine di fattorizzazione.
+
+[50:43] Professore: Di fattoreizzazione lo troviamo, in matematica, come dire, fattori gialli.
+
+[50:48] SPEAKER_04: Esprimere tutto una formula di fatti diversa.
+
+[50:52] Professore: Sì, esprimersi una formula con fattoni differenti, qualche cosa però... Con lo stesso risultato finale.
+
+[50:58] Professore: ...con lo stesso fatto finale.
+
+[51:00] Professore: Ma Fowlner dice
+
+[51:03] Professore: In ambito informatico, rifaculizzare significa un cambiamento fatto dell'interna struttura del software per renderlo più facile da comprendere e modificare senza cambiare il suo servizio di comportamento.
+
+[51:20] Professore: Cambio internamente del codice per renderla più facile a comprendere ed amplificare ma non cambia il comportamento
+
+[51:31] Professore: Ristrutturare un software applicando una serie di refactor senza cambiare il suo comportamento.
+
+[51:40] Professore: Di nuovo torniamo all'esempio già intravisto prima, n number of rentals è 2, number of days is stars, number è uguale a n diviso m2, non sto capendo niente.
+
+[51:55] Professore: Number of rentals, number of days, average rate per day, number over rentals and average rate for days, totalmente comprensibile.
+
+[52:04] Professore: Questi due blocchi di codice che vedi lì sotto e qui sotto hanno una semantica differente, hanno un comportamento differente.
+
+[52:12] Professore: Fanno la stessa cosa ma quello di sopra lo fa in maniera totalmente incomprensibili a quello di sotto.
+
+[52:19] Professore: Il codice è sbagliato.
+
+[52:21] SPEAKER_03: Il number of dates non è una funzione.
+
+[52:25] Professore: Numero de...
+
+[52:28] Professore: Quasi.
+
+[52:35] SPEAKER_03: Ora, ora si.
+
+[52:36] Professore: Questo non è un rifacere.
+
+[52:41] Professore: Allora, quindi, il libro rifacerei viene considerato come un pilastro di un computer science background ed è un catalogo, in qualche modo, di piccole trasformazioni locali
+
+[52:55] Professore: che mi migliorano la qualità di un codice, che si possono eseguire sul codice spiegando proporzioni, trade-off e cose del genere.
+
+[53:04] Professore: E molto spesso poi i refactoring vengono anche presentati a coppie perché per esempio posso prendere un codce grande e spezzarlo in due piccoli o prendere due codici piccolini che sono tutti collegati da dentro e fonderli in uno grande.
+
+[53:21] Professore: Quindi abbiamo queste copie di cose.
+
+[53:24] Professore: Il libro in particolare presenta 22 quello che chiama bad smell.
+
+[53:31] Professore: In italiano potremmo dire un po' delle puzze.
+
+[53:34] Professore: Non voglio dire che è un errore, ma è qualcosa che deve spingermi ad accendere una lampadina e dire, ma posso fare qualche altra cosa?
+
+[53:44] Professore: Ripeto, non è un error o un bad smell, ci possono essere mille mila situazioni per cui io mi trovo obbligato a ragionare in un certo modo,
+
+[53:55] Professore: L'importante è che affronto le situazioni industriali e ci racconto, cerco di capire se devo fare il fatto o meno.
+
+[54:05] Professore: Allora, in generale quindi con Smerio sono limitati che potrebbe esserci problemi di design e il refactoring cerca di integrarlo.
+
+[54:15] Professore: In passato il refatoring era una cosa che si faceva a manina, ad oggi la stragrande maggioranza dei
+
+[54:21] Professore: E lì è direttamente il supporto prefactoring, e quindi se nel frattempo ci siamo mandati anche le soluzioni ai links...
+
+[54:33] SPEAKER_02: Anche senza IA ci sono alcune volte che gli dici magari potresti scrivere questa soluzione...
+
+[54:41] Professore: Allora, i prefactori sono trasformazioni meccaniche che
+
+[54:45] Professore: Le IDE garantiscono essere safe ben prima dell'AI, quindi non c'è nulla di metodistico in un prefactoring.
+
+[55:00] SPEAKER_02: Che dipende molto dall'IDE.
+
+[55:03] Professore: Scusate, questo è il mio prefacturing classico, ovviamente ad oggi ci sono invece belle modifiche a questa tecnologia.
+
+[55:13] Professore: Pieno a questo genere, una versione molto aggiornata di Gilded Rose.
+
+[55:18] Professore: C'è una cosa a aspettare, c'è un modo abbastanza patient, non riusciremo a fare così.
+
+[55:39] Professore: E così qui abbiamo anche il Gildred Rose, bello e pronto, nemmeno serve un po' giocare.
+
+[55:44] Professore: Allora, i refactor sono una cosa standard, tant'è che adesso per esempio Eclipse da anni e anni ha direttamente un menu prefactor dove c'è un elenco di cose che posso fare.
+
+[55:58] Professore: La cosa molto interessante è che questi refactor sono contestuali, quindi in base alla quantità di codice che ho selezionato mi trovo cose diverse.
+
+[56:05] Professore: Se seleziono un blocco IF faccio click destro, pago il menu refactor o una serie di operazioni, move, extract method, make static, extract interface.
+
+[56:16] Professore: Se seleziono per esempio il nome della classe e faccio clic destro, refactor, ho un evento diverso di cose, non c'ho più per esempio l'extract method che avevo prima.
+
+[56:27] Professore: In base al codice che sto selezionando posso fare cosa?
+
+[56:34] Professore: Ovviamente non posso estrarre un metodo di una classe o posso invece spostare un blocco if all'interno di un'altra.
+
+[56:47] Professore: Quindi, code smell indicazione che ci sono problemi, refactoring
+
+[56:55] Professore: Soluzione a questi cold smell, supporto diretto da parte di IBE.
+
+[57:05] Professore: Idea generale, sito Refactor in un'ultra su cui ci sposteremo tra un attimo.
+
+[57:10] Professore: Entro, io ho Dirty Cold pieno di bad smell, lo analizzo, identifico il bad smell faccio refactoring e dal refactor lo ottengo la Ferrari che è il mio cold smell e vado avanti finché
+
+[57:24] Professore: Un mondo di procedura.
+
+[57:25] Professore: Ed ecco come colliede insieme i tre concetti di Petty Smell e Refactoring in tutto il mondo.
+
+[57:31] Professore: Quindi, da un comice sport attraverso il refactoring.
+
+[57:42] Professore: Ok.
+
+[57:42] Professore: Ehm...
+
+[57:43] Professore: Allora, facciamoci cercare un po' di pausa.
+
+[57:47] Professore: Per risalto dal libro originario.
+
+[57:51] Professore: e ha una lista di modifiche, di refactoring per risolvere il problema dello specifico pop-up.
+
+[58:00] Professore: I pop-ups SMELL sono organizzati in categorie, in blue term, cose enormi, Object Orientation Abusers, Change Preventers, Dispensables e Couplers.
+
+[58:19] Professore: Quindi ho queste macro-categorie di problemi.
+
+[58:23] Professore: La prima macro-catagonia dei problemi sono i bloomer.
+
+[58:26] Professore: Bloomer ha code, micro dei classi, stendenti in crisi ed hanno una tale dimensione gigantesca che sono diventate ormai difficili da analizzare.
+
+[58:36] Professore: Attenzione perché normalmente questi smell non soffrono all'improvviso, ma più che altro si accumulano nel tempo e nel tempo man mano il programma evolve, soprattutto se nessuno si preoccupa del software.
+
+[58:49] Professore: Il più classico e giusto per capire anche la più comprensibile e pronta è l'Hondo Method.
+
+[58:55] Professore: L'Honda Method è un metodo che consente di ottenere migliori risorse di conto.
+
+[59:01] Professore: Generalmente, qualunque metodo più lungo di 10 linee dovrebbe iniziare a fare più domande, e questo secondo me è la definizione perfetta dell'interno di Spell, dovrebbe cominciare a chiedere domande.
+
+[59:16] Professore: Posso farlo con altra cosa?
+
+[59:20] Professore: E reason for the problem, e poi avete un posto filosofico come la del California, qualunque cosa entra ma non esce più, poiché è molto più facile scrivere codice che mettersi a leggere, questo scenario rimane non notato fin tanto che il metodo non è diventato try and be scoversided.
+
+[59:45] Professore: Mentally it is often harder to create a new method than hard code to exist in one.
+
+[59:52] Professore: Sto aggiungendo solo due linee, ma se aggiungi due linei oggi, due per un mese e due per otto mesi, ti troverò c'è che è impossibile.
+
+[01:00:01] Professore: Che cosa possiamo fare?
+
+[01:00:02] Professore: Qual è il refactoring?
+
+[01:00:05] Professore: A fronte di un metodo troppo lungo, il refactorino principale prende il nome di extract method.
+
+[01:00:13] Professore: Che vuol dire Extract Method?
+
+[01:00:16] Professore: Extract method significa hai un codice troppo lungo, mi creo un sottometodo, magari un dato che fattorizza quella parte.
+
+[01:00:27] SPEAKER_03: Questo c'è nel video?
+
+[01:00:29] Professore: Questo c è nel video e ad esempio se io ho questo blocco di codice che è ripetuto svariate volte, io lo seleziono, faccio click destro
+
+[01:00:43] Professore: Refactor Extract Method.
+
+[01:00:47] Professore: Adesso ho un metodo, ho un blocco di codice che mi sta aumentando la qualità se non hai un codice minore di 50.
+
+[01:00:55] Professore: Come lo chiamo?
+
+[01:01:02] Professore: Aspetto i suggerimenti.
+
+[01:01:11] Professore: ...
+
+[01:01:13] Professore: Increment item quality, già increment item quality mi piace, ma lo posso ulteriormente dire.
+
+[01:01:24] Professore: Quality app, no non mi piace la quality app, allora è quality app però...
+
+[01:01:37] Professore: Increment item quality è proprio una cosa netta, aumenta la qualità di un item.
+
+[01:01:44] Professore: Item up, che vuol dire app?
+
+[01:01:47] Professore: App, prima cosa cosa, item quality app già potrebbe andare meglio, però io voglio specificare che cosa di un'item sto migliorando.
+
+[01:01:56] Professore: Ma tranquillamente posso dire increment item quality... Tapped.
+
+[01:02:04] Professore: Se è passato il secondo parametro, il limite, questo può essere un'ottima osservazione.
+
+[01:02:26] Professore: Iniziamo a fare un primo passetto e poi capiamo che il bello è che l'optica del refactoring non è la
+
+[01:02:34] Professore: Modifica ultima definitiva suprema.
+
+[01:02:38] Professore: Ma è una sequenza costante, piccola, un distillato di eccole modifiche.
+
+[01:02:45] SPEAKER_03: Allora, vi voglio prima far vedere che succede.
+
+[01:02:48] SPEAKER_03: Quindi chiamiamo increment item quality.
+
+[01:02:51] Professore: Private.
+
+[01:03:01] Professore: Guardate che il metodo lo sta definendo come private e sta prendendo un indice, che anche questo è un po' strano perché potrei ragionare su qualcosa di differente.
+
+[01:03:21] Professore: Che cosa succederà?
+
+[01:03:22] Professore: Non so che cosa succede.
+
+[01:03:23] Professore: Di mettere in parametri sia quanto incrementare e limite.
+
+[01:03:27] Professore: Sì, è una cosa che era arrivata anche come suggerimento della nostra collega, che era increment quality, item quality, però un attimo uno alla volta, ripeto, possiamo fare varie modifiche.
+
+[01:03:39] Professore: Una modifica, increment item quality.
+
+[01:03:45] Professore: Ok.
+
+[01:03:47] Professore: E adesso...
+
+[01:03:52] Professore: Questo frammento è stato... per il secondo l'ho selezionato male... Sì, l' ho selezonato male.
+
+[01:04:05] SPEAKER_04: Questo va alla fine.
+
+[01:04:07] Professore: No, no, ecco, l ha fatto benissimo.
+
+[01:04:11] Professore: Notate che io l ho fatto da una parte, che era qui sotto, ma Eclipse ha capito queste righe di codice esattamente sintaticamente uguali
+
+[01:04:21] Professore: Dove erano e ovunque l'hanno modificato.
+
+[01:04:23] Professore: Quindi mi trovo adesso con 1, 2 e 3 modifiche.
+
+[01:04:28] Professore: E adesso già il mio codice si è un po' ridotto.
+
+[01:04:34] SPEAKER_03: Ho preso in questo caso due link che ero sostituito con una, quindi non è che noto un enorme... Io come faccio a sapere che io gli dice dell'item nell'array?
+
+[01:04:45] SPEAKER_03: Anche qua...
+
+[01:04:48] Professore: Allora...
+
+[01:04:49] Professore: Infatti, un nuovo valore.
+
+[01:04:51] Professore: Allora, questo io mi piace?
+
+[01:04:54] Professore: Destro, prefatto e indietro.
+
+[01:05:00] Professore: Lo richiamo item index.
+
+[01:05:07] Professore: Ok.
+
+[01:05:09] Professore: Oppure, direttamente posso fare che qui di basso... Che di basse sono?
+
+[01:05:19] SPEAKER_04: La prima cosa che avete fatto è scorporare il foto, professore.
+
+[01:05:27] Professore: Allora, qui io ho un vettore.
+
+[01:05:35] Professore: Un'altra cosa che io farei subito è sostituire questo array con una rivista che mi permetterebbe di operare con Forage.
+
+[01:05:44] Professore: Sì, che è la prima cosa.
+
+[01:05:49] Professore: Questo è il bello dei prefactory, ci stavano avvenendo svariate idee per migliorare questo codice e svariati epsilon idee, per migliore questo codce, ognuna delle quali atomica.
+
+[01:06:02] Professore: E alcune sono di minima difficoltà, altre un po' più complicate, un'altra cosa dove potrei ragionare ma
+
+[01:06:18] Professore: Tutto il blocco di for lo potrei spostare altrove, e quindi io itero su tutti gli oggetti dicendo che per tutti gli ogetti i degrees sono fuori.
+
+[01:06:30] Professore: Per non portare il passo alla volta a capire questo scenario.
+
+[01:06:36] Professore: Quindi, abbiamo capito il problema, per esempio, long method per smell, qual è il rifaccio rimastriciato?
+
+[01:06:44] Professore: Extract method.
+
+[01:06:45] Professore: Cioè,
+
+[01:06:46] Professore: Da un metodo lungo, dei frammenti li estraggo.
+
+[01:06:50] Professore: Notate che l'extract method è esattamente la cosa che, non ve l'avevo detta con questo nome, ma che abbiamo fatto qui.
+
+[01:07:03] Professore: Questo codice che era nel libro, l'ho trasformato in metodo.
+
+[01:07:11] SPEAKER_04: Ma la signatura del metodo update quality deve rimanere la stessa?
+
+[01:07:15] SPEAKER_04: No.
+
+[01:07:15] SPEAKER_04: Perché questo metodo fa due cose, non ha data solo la quality, aggiorna pure il...
+
+[01:07:17] SPEAKER_04: Questo metodo non fa solo la qualità, ma ha dei valori di abbastanza evidente.
+
+[01:07:21] SPEAKER_04: Assolutamente.
+
+[01:07:21] Professore: Allora, però, vi dico, andiamoci un attimo a guardare...
+
+[01:07:23] Professore: Altro problema, large class.
+
+[01:07:42] Professore: Nel momento in cui una classe richiede troppi metodi e campi, le classi partono piccole ma nel tempo diventano sempre più bloated.
+
+[01:07:53] Professore: Esattamente come nel caso del long method, normalmente è molto più facile aggiungere pensieri a una classe di state piu' che aggiungerne una nuova e quindi nel tempo la cosa aumenta.
+
+[01:08:05] Professore: Treatment?
+
+[01:08:06] Professore: Che cosa possiamo fare?
+
+[01:08:08] Professore: Extract the class!
+
+[01:08:09] Professore: L'ExtractClass è uno speculare di ExtractMethod, da una classe io seleziono dei metodi e li faccio diventare una nuova classe.
+
+[01:08:26] Professore: Altra cosa tipica, LongParameterList, l'abbiamo già visto.
+
+[01:08:33] Professore: I sintomi di un bad smell, ogni volta che vedo more than three or four parameters for a method, bad smell.
+
+[01:08:42] Professore: Una long parameter list può succedere per tanti algoritmi, perché per esempio vari algoritmo sono stati usati in un single method, per tante motivi diversi.
+
+[01:08:54] Professore: Cosa posso fare?
+
+[01:08:57] Professore: Posso fare soluzioni differenti e questa qui non è ovvia la soluzione da fare.
+
+[01:09:02] Professore: Questa qui cambia di volta in volta lungo, lo vedete già nel mio codice.
+
+[01:09:06] Professore: Dopo lo fate.
+
+[01:09:07] Professore: Però l'altro come sai lo metto su Teams.
+
+[01:09:10] Professore: E su Teams io voglio anche che facciano una cosa un po' difficile.
+
+[01:09:14] Professore: Allora, se io per esempio ho troppi parametri, quello che avevamo già visto nel libro di Green Code era Introduce Parameter Object.
+
+[01:09:24] Professore: Piuttosto che prendere
+
+[01:09:27] Professore: Start e end date, mi definisco il mio tipo date range e le due date stanno direttamente con date.
+
+[01:09:35] Professore: Quindi il refactoring introduce parameter object significa che io mi creo una nuova classe che mi va a mappare un serie di informazioni che mi serve per far funzionare la specifico metodo.
+
+[01:09:46] Professore: Ma non è l'unica soluzione perché posso fare anche un replace parameter di un documento call che vuol dire che per esempio
+
+[01:09:56] Professore: Alcune informazioni, invece che passarle come parametro, gliele faccio chiamare a lui.
+
+[01:10:04] Professore: Se questo metodo per funzionare ha bisogno di un'informazione, ma vi era detto che forse passare pure un parametrio, se io questa informazione l'ho appena ottenuta un attimo prima da un altro metodo, chiamatela tu.
+
+[01:10:19] Professore: E adesso però per la prima volta sto trovando una cosa strana.
+
+[01:10:22] Professore: Ho un problema e ho due soluzioni.
+
+[01:10:26] Professore: Quindi adesso la brava Ingegneria del software, dalla mia cassetta di imprezzi, deve capire qual è la città meglio per un problema specifico.
+
+[01:10:35] Professore: Continuiamo a guardarci qualche altro bell smell.
+
+[01:10:45] Professore: Passiamo, per esempio, all'ambito Object Irritation Abuser, alcuni l'abbiamo visto, SwitchString.
+
+[01:10:53] Professore: Abbiamo un Complex Switch Operator o una sequenza DIFF, come per esempio il caso del Gilded Rose.
+
+[01:11:01] Professore: Relative Rare Use of Switch Case è una delle cose di base dell'Object Orientation.
+
+[01:11:06] Professore: Ma quando è a che fare con uno switch sui tipi, effettivo polimorfismo e a questo punto
+
+[01:11:22] Professore: Replace type code with subclass, sostituisci quel check con una solito classe.
+
+[01:11:31] Professore: Replace conditional with polymorphism, replace in generale, se io c'ho class Bird, GetSpeed, Switch, European e questo Africa, quello che vado a fare è replace conditional with Polymorphs dove andrò a definire
+
+[01:11:51] Professore: Questa è la stratta e questa è la sottoclassica.
+
+[01:11:55] Professore: Notate anche che qui ci sono dei refactori molto simili, il replace type with subclass o con polimorfismo, è leggermente differente con le subclassi o delle sottopassi concrete, col polimorfismo c'è una classe estratta e quella di là di sotto concreta, quindi un po' da capire.
+
+[01:12:18] Professore: In generale tutto comunque
+
+[01:12:20] Professore: Scusate, continuiamo un attimo a capire i vari tipi.
+
+[01:12:28] Professore: Quindi questi qui sono quelli che stanno andando a violare problemi di object orientation, altri problemi tipici change preventers nel che rendono complicato fare manifesto.
+
+[01:12:48] Professore: Esempio
+
+[01:12:49] Professore: Ciò ti assaggeri.
+
+[01:12:50] Professore: Chirurgia metraica.
+
+[01:12:54] Professore: Ogni volta che devo fare una modifica al codice, mi trovo che devo andare a modificare tante classi in maniera molto nuta.
+
+[01:13:03] Professore: Significa che un'informazione coerente è stata scattata e distribuita da tante
+
+[01:13:09] Professore: E quindi probabilmente non lo fanno per le classi, probabilmente l'informazione che stiamo andando a modificare ogni volta nelle classi dovrebbe provare a concentrare da qualche parte singola.
+
+[01:13:21] Professore: Un altro problema tipico che posso vedere è il problema delle gerarchie parallele.
+
+[01:13:31] Professore: Ogni volta che
+
+[01:13:34] Professore: Creo una sottoclasse da qualche parte e mi trovo che devo creare anche una sotoclasse dall'altra parte.
+
+[01:13:39] Professore: Può essere una rappresentazione del mondo reale, può essere una situazione in cui forse ho un po' sbagliato con la gestione delle sottoplasse.
+
+[01:13:50] SPEAKER_03: Penso che una delle cose che dovremmo evitare è cambiare le signature, no?
+
+[01:13:56] SPEAKER_03: Dipende.
+
+[01:13:57] SPEAKER_03: Dipende, per il premio ci sta benissimo.
+
+[01:14:00] SPEAKER_03: Però per esempio una via di parametri è un po un casino.
+
+[01:14:04] Professore: Allora, se io cambio l'assegnamento pubblico nel progetto locale e se mi garantisce che lo cambi in futuro insegurare.
+
+[01:14:13] Professore: Se io assicuro un invocato dall'esterno...
+
+[01:14:16] SPEAKER_03: E' un casino!
+
+[01:14:17] SPEAKER_03: Per esempio io avevo un uomo, era quello il problema negli aeroporti.
+
+[01:14:25] SPEAKER_03: Se non sbaglio lei ci spiegò proprio all'inizio del semestre che c'è quel problema che è andare in blackout
+
+[01:14:31] SPEAKER_03: Ancora, penultima categoria di bad smell, dispensa prodotti sacrificabili.
+
+[01:14:54] Professore: Frammenti di codice che sono assolutamente tecnici e a questo punto abbiamo già fatto prima Extract Method.
+
+[01:15:07] Professore: Problemi di dead code, quindi codici morto o codici che non si intende nessuna parte del funzionamento dell'unicello.
+
+[01:15:17] Professore: Ultimo problema, situazioni di accoppiamento esagerato.
+
+[01:15:21] Professore: Questa è una cosa su cui volevo farvi dire
+
+[01:15:24] Professore: Feature and by.
+
+[01:15:26] Professore: Bibbia di caratteristiche.
+
+[01:15:28] Professore: Cioè, come capire questa cosa?
+
+[01:15:32] Professore: Questo... Qual è il problema?
+
+[01:15:35] Professore: Una classe che sta andando ad utilizzare in maniera eccessiva tipi o metodi di altre classi.
+
+[01:15:43] Professore: Quindi io ho un metodo nella mia classe ma questo metodo utilizza tantissima roba di un altro oggetto.
+
+[01:15:50] Professore: Forse magari anche più di quella mia
+
+[01:15:53] Professore: E allora probabilmente questo metodo è sbagliato a posizionarlo in una classe.
+
+[01:15:58] Professore: E quindi una possibile soluzione potrebbe essere di fatto un move method, che significa spostare questo metodolo da una classe ad un'altra classe.
+
+[01:16:07] Professore: Un abstract method.
+
+[01:16:09] Professore: Quindi ragionare su come posizionarlo correttamente.
+
+[01:16:14] Professore: Un metodo.
+
+[01:16:15] Professore: Altre istituzioni in qualche mondo che possono vendere e ovviamente è difficile che mai finita, se un metodo sta utilizzando tanta roba da un'altra classe o da due classi che sono accoppiate e quindi è un Googler.
+
+[01:16:28] Professore: Ok?
+
+[01:16:30] Professore: MessageCane l'abbiamo già visto con la legge di diretta, io li trovo tante in catena tra di loro.
+
+[01:16:36] Professore: Adesso.
+
+[01:16:37] Professore: Vabbè, sono rimasti quattro minuti quindi mi fermo qui.
+
+[01:16:43] Professore: Spero di ricordarvi un assignment su Teams dove vi lascio Jim Tedros.
+
+[01:16:51] Professore: Allora, su internet trovate non un miliardo di soluzioni di Jim Tedro.
+
+[01:16:59] Professore: L'assignment non è fonte di valutazione, quindi non vado a caricare cosa avete fatto, ma deve essere una percezione vera.
+
+[01:17:08] Professore: Sull'assign, in questo momento non abbiamo ancora visto niente in maniera avanzata
+
+[01:17:12] Professore: Voglio che facciate una cosa, mi dimostriate e vi dimostrate il ragionamento dei passetti successivi.
+
+[01:17:22] Professore: Quindi io voglio che mi prendete il codice, mi fate un refactoring e me lo situate come versione 1, dove mi spiegate, magari con ritmi di cinema o quello genere, che refactori avete fatto.
+
+[01:17:37] Professore: Il secondo, il terzo e il quarto, quindi voi quando ne volete fare quattro o cinque versioni, dove di volta in volta applicate un refactor diverso sul codice che è stato migliorato.
+
+[01:17:49] Professore: Questo qui è l'obiettivo didattico per me di forzarlo a fare la sequenza con i cassetti per ottenere un concetto molto più veloce.
+
+[01:17:59] Professore: Va bene, ci rivediamo settimana prossima continuando questo discorso e se possiamo introduciamo un concetto molto vicino a tutto questo che abbiamo visto che è il concetto di debito tecnico.
+
+[01:18:11] Professore: Quindi tecnica o debito può avere un problema.
+
+[01:18:16] Professore: Sì?
+

@@ -1,0 +1,538 @@
+[00:00] Professore: Allora, datemi un segno di vita che ci siete, che mi sentite.
+
+[00:05] SPEAKER_01: Sì, proprio.
+
+[00:07] Professore: Ok, e state anche vedendo lo schermo.
+
+[00:10] Professore: Allora la prima cosa ho caricato sul team le slide di tutto quanto visto finora su architetture più queste qui su cloud, quindi a questo punto c'è tutto su questi argomenti.
+
+[00:32] Professore: Ci siamo lasciati martedì che stavamo facendo una bella chiacchierata su virtualizzazione cloud e microservizi.
+
+[00:38] Professore: In particolare avevamo introdotto il concetto di come le macchine virtuali, emulando uno stesso tipo di hardware, avessero abilitato la possibilità di installare queste macchine visuali su qualunque computer in giro per il mondo offrisse uno strato di virtualizzazioni standard,
+
+[01:03] Professore: E questo quindi era diventato un abilitatore di quello che si chiama cloud computing, cioè la possibilità di avere risorse informatiche fornite come servizio in uno scenario in stile paper use.
+
+[01:20] Professore: Abbiamo parlato di scalabilità e elasticità e di come il cloud con il dynamic provisioning permette di allineare la capacità computazionale
+
+[01:31] Professore: che sto pagando con il carico di lavoro richiesto sulle mie macchine e i vantaggi soprattutto di business, che è una cosa del genere da.
+
+[01:43] Professore: Ci eravamo fermati l'altra volta introducendo i concetti IaaS, PaaS e SaaS.
+
+[01:47] Professore: In particolare eravano arrivati a presentare in dettaglio il concetto di IaaS infrastructure as a service cioè quella situazione quel modo di
+
+[02:00] Professore: Insomma, tutto ciò che è proprio risorse computazionali di base.
+
+[02:15] Professore: Abbiamo fatto però l'esempio a dire, ok, ma piuttosto che prendermi una macchina vergine con Windows su cui io manualmente installo una Java Virtual Machine...
+
+[02:29] Professore: Io potrei anche però fare qualcosina di diverso e andare a affittarmi delle piattaforme di sviluppo software, piuttosto che direttamente la macchina vuota su cui installo io la piattaforma.
+
+[02:41] Professore: E questo era il secondo paradigma computazionale presente in cloud, che si chiama platform as a service.
+
+[02:57] Professore: Ma una piattaforma di sviluppo software o un pezzo fondamentale per riuscire a ottenere questi servizi e queste funzionalità.
+
+[03:16] Professore: In tal caso non sono più io a gestire o controllare l'underlying cloud infrastructure,
+
+[03:24] Professore: Ma io sto andando a chiedere quello che si chiama un servizio managed, cioè qualche cosa di già gestito dal provider cloud.
+
+[03:38] Professore: In particolare con PaaS, l'abbiamo intravisto la volta scorsa, io posso chiedare ad Amazon quello che sia, scusa mi dai direttamente un'istanza di Postgres?
+
+[03:50] Professore: Anzi.
+
+[03:52] Professore: Mi dai un'istanza di Postgres che è alla versione più aggiornata con tutte le patch di sicurezza installate?
+
+[04:02] Professore: Quindi io, che vado a pagare, mi svincolo della necessità di dover andare a gestire il servizio.
+
+[04:13] Professore: Terzo tipo di soluzione invece è
+
+[04:17] Professore: Salgo ancora di livello e piuttosto che chiedere un framework, un qualche cosa di sviluppo, chiedo direttamente il servizio.
+
+[04:28] Professore: Ad esempio, voglio offrire mail alla mia azienda, io vado direttamenti a fittarmi un servizzo di mail.
+
+[04:39] Professore: Domanda tipica che ci potremmo porre, dove sono le nostre mail di Gmail?
+
+[04:45] Professore: Fisicamente dove risiedono?
+
+[04:49] Professore: Ovviamente non abbiamo la più pallida idea, sono somewhere in the cloud.
+
+[04:56] Professore: Che cosa stiamo chiedendo a Google quando chiediamo di avere delle caselle di posta?
+
+[05:03] Professore: Stiamo chiedergli un documento.
+
+[05:06] Professore: Stiamo chiedendo direttamente un sistema software in qualche modo, un'applicazione software self-containing che poi posso integrare all'interno del mio scenario.
+
+[05:18] Professore: E questo quindi ci porta ai tre tipi standard di service model che possiamo avere su cloud, IaaS, Infrastructure, PaaS, tutto ciò che è in qualche
+
+[05:35] Professore: Cartaforme per lo sviluppo e SaaS che sono invece applicazioni vere e proprie.
+
+[05:42] Professore: Due osservazioni molto importanti da notare qui in mezzo.
+
+[05:46] Professore: Uno, la divisione tra questi tre strati non è per niente netta fatta con l'accetta ma sono delle divisioni molto labili e molto sfumate con dei servizi che in realtà molto spesso si trovano abbastanza in mezzogiorno.
+
+[06:03] Professore: Il servizio di load balancing tra due PC è un servizzo di computing e un servizzio di sviluppo software, è una cosa che si pone a metà tra IaaS e PaaS, quindi diciamo è più che altro una suddivisione logica che stiamo facendo ma molti servizi cadono in realtà in mezzo a questi due.
+
+[06:28] Professore: È in mezzo a questi strati, quindi non c'è proprio una divisione nettissima di tutto questo.
+
+[06:33] Professore: Anche dove finisce una piattaforma e dove inizia invece un vero software, anche questo è abbastanza labile come distinzione.
+
+[06:43] Professore: Però ci è utile capire che per macro linee io posso chiedere tre modelli di servizio ai fornitori cloud, io posso richiedere risorse computazionali, infrastrutturali
+
+[06:57] Professore: Piattaforme di supporto allo sviluppo software o interi software, con un poco di sfumature nel mezzo.
+
+[07:06] Professore: L'altra cosa, data questa nomenclatura originare, abbiamo avuto un fiorire sterminato di XAAS.
+
+[07:16] Professore: Ad esempio, Backend as a Service, Middleware as a service e così via.
+
+[07:22] Professore: Quindi, a partire da questo poi sono state fatte delle verticalizzazioni e delle specializzazioni ulteriori.
+
+[07:30] Professore: È un fiorire di terminologia con as a services.
+
+[07:34] Professore: In questo momento IaaS, PaaS e SaaS sono le tre etichette storiche standard di modello di servizio cloud
+
+[07:46] Professore: Che mi fa piacere in qualche modo che voi conosciate.
+
+[07:50] Professore: Quindi queste tre terminologie voglio che vi siano chiare almeno a grandi linee.
+
+[07:56] Professore: E a questo punto, riagganciandoci a quanto detto pochi istanti fa, anche all'interno del progetto di Ingegneria del software, auspicando che andiate verso soluzioni cloud,
+
+[08:10] Professore: Ad esempio, se utilizzate Microsoft Azure e i 100 dollari che avete gratuiti all'interno del vostro account studenti Unina, siete liberissimi di scegliere
+
+[09:43] Professore: In qualche modo però stiamo condividendo con altri utenti cloud che ignoriamo.
+
+[09:48] Professore: Magari noi abbiamo una macchina virtuale con due processioni logici e un certo numero di giga di ramma, che fisicamente però è mappata su una macChina fisica che stiamo Condividendo Con Altri X Clienti
+
+[10:09] Professore: È il modo di procedere più diffuso, più economico, quello che si utilizza nella stragrande maggioranza dei casi.
+
+[10:20] Professore: Ma questa soluzione però può avere delle difficoltà.
+
+[10:26] Professore: Può avere delle difficultà per alcune aziende che vogliono delle infrastrutture un pochettino più controllate.
+
+[10:35] Professore: Io posso essere una...
+
+[10:38] Professore: Azienda grossa automotive, sto sviluppando il mio prossimo modello di autovettura.
+
+[10:45] Professore: È un progetto estremamente segreto.
+
+[10:48] Professore: Voglio stare tranquillo e non voglio che questo mio progettto venga elaborato su delle macchine condivise con altre persone, che magari sono degli hacker interessati a quello che sto facendo.
+
+[11:02] Professore: Posso a questo punto in qualche modo chiedere quello che si chiama un private cloud.
+
+[11:10] Professore: Detto anche internal cloud o on-premises cloud, qui abbiamo vari modi per implementare questo concetto.
+
+[11:19] Professore: Il primo modo è che io tutto quello che ho visto finora lo implemento su una server farm mia interna, quindi all'interno della mia azienda io dico ok, ho una server
+
+[11:40] Professore: Attori, risorse computazionali in una strategia che è simile a quella del cloud e magari io posso anche internamente andare a creare vari livelli di infrastrutture o così via salendo, ma alla fine però lo sto facendo totalmente sotto il mio controllo.
+
+[12:09] Professore: Però tutto questo gira su dei computer miei.
+
+[12:14] Professore: Questo però in qualche modo ci riporta al problema di partenza che per fare questo io avrei necessità di comprarmi dei miei computer e quindi annullo una serie di vantaggi.
+
+[12:25] Professore: Una soluzione che esiste da un po' di tempo è anche quella che si chiama un cloud on premises, che vuol dire che i fornitori di servizi cloud mi offrono delle macchine
+
+[12:38] Professore: E mi garantiscono che queste macchine siano totalmente isolate rispetto ad altri clienti e siano date esclusivamente a me.
+
+[12:46] Professore: Quindi io posso andare a contrattare direttamente con Microsoft, con Amazon, con Google, quello che sia, un certo numero di macchine che mi viene dedicato o perlomeno non mi viene condiviso con altri cliente.
+
+[13:02] Professore: E ad esempio se andiamo in scenari di pubblica amministrazione,
+
+[13:06] Professore: Ministeri un po' più critici, il ministero di giustizia, il mistero della difesa o cose del genere, sono delle soluzioni che hanno un discreto senso.
+
+[13:15] Professore: Quindi sto dicendo non voglio la macchina fisica in casa, demando comunque ad Amazon la gestione della macchena fisica, ma la parte però di sicurezza mi è un po più garantita dal fatto che
+
+[13:34] Professore: Il computer non viene condiviso con altre persone, con altri clienti, di qualunque altra parte del mondo.
+
+[13:43] Professore: E questo è un concetto che si chiama Private Cloud.
+
+[13:49] Professore: Quindi ovviamente ci sono un po' di distensioni e l'altra alternativa, per certi versi forse la più diffusa in assoluto in grosse aziende, è quella di avere un Hybrid Cloud.
+
+[14:03] Professore: Che faccio girare su public cloud perché è più economico e invece soluzioni, dati, applicazioni più critiche, cruciali che sono proprio il core business della mia azienda, invece in qualche modo le faccio tirare all'interno di un private cloud on premises in cui sono un po' più sicuro di quello che sta succedendo.
+
+[14:23] Professore: Quindi ricordatevi questa ulteriore distinzione private cloud, un cloud mio
+
+[14:29] Professore: O, nel senso che ho delle macchine in casa con uno stack tecnologico cloud-like, o che sto chiedendo ad Amazon, provider cloud generico, delle macchine on-premises solo per me.
+
+[14:43] Professore: Public cloud, quello che abbiamo visto finora, macchine che stanno da qualunque parte del mondo, non so assolutamente nulla, condivise con un numero non noto di persone.
+
+[14:53] Professore: Hybrid cloud, una via di mezzo in cui alcuni servizi li metto in private e alcuni li tengo in public.
+
+[15:01] Professore: Ok, qui poi c'era un po' un elenco di termini.
+
+[15:05] SPEAKER_01: Questo in qualche modo ci chiude una chiacchierata su cloud e vi faccio vedere anche un'altra cosettina.
+
+[15:23] Professore: Non so se avete mai sentito parlare per esempio di questi oggettivi qua, sinologi o...
+
+[15:31] Professore: Marche analoghe di hard disk di rete, questi sono spesso visti come un minimo accenno verso dei servizi di pseudo private cloud.
+
+[15:46] SPEAKER_01: Un oggettino... Vi sto facendo vedere una marca ma ovviamente è tutto uguale qualunque scenario...
+
+[16:04] SPEAKER_01: Non sono server.
+
+[16:07] SPEAKER_01: Eccoli qua.
+
+[16:09] Professore: Se vi pigliate dei scenari di...
+
+[16:13] Professore: Questi qua sono i sistemi di primary storage per data center, ma in realtà ne esistono versioni personali che ovviamente adesso non riesco ad acchiappare.
+
+[16:33] SPEAKER_01: Dove sono?
+
+[16:44] SPEAKER_01: Qualcosina tipo questo.
+
+[16:46] SPEAKER_01: Stiamo parlando...
+
+[16:50] SPEAKER_01: Niente, sempre mi sono piantato... Eccoli qua, li ho acchiappati.
+
+[16:59] Professore: Questi qui sono degli oggettini che possono costare anche discretamente poco, per esempio questo qui è un tipico oggetto da casa o piccolo ufficio, che monta all'interno un paio di dischi messi in RAID e mi simula uno scenario di cloud per la parte di storage dei dati.
+
+[17:17] Professore: Ma lo tengo totalmente in casa, quindi questo qui è un oggetto mio che tengo in casa.
+
+[17:23] Professore: Noi in laboratorio dell'università abbiamo un ogietto molto simile a questo, che ha un certo numero di dischi internamente, ma ha un meccanismo dietro direttamente ad un attacco di rete.
+
+[17:34] Professore: Vediamo se troviamo qualche foto ulteriore di questo oggeto.
+
+[17:41] Professore: Dietro ha varie porte di reta e permette di simulare... eccole qui.
+
+[17:47] Professore: E questo qui mi permette di agganciarlo direttamente in rete ed è raggiungibile da qualunque dispositivo in reta e quindi mi sono messo dei dati raggiugibili da qualunche cellulare portatile o cose del genere in giro per il mondo e ho la possibilità quindi di accedere come se fosse un cloud, ma questo in realtà può essere visto come un pseudo private cloud.
+
+[18:10] Professore: E la cosa poi molto carina è che questi oggetti hanno anche un minimo di potenza computazionale e quindi su questi ogietti posso anche mettere dall'antivirus a dei mini servizi di computazione, per esempio può gestire non solo i dati ma può gestare anche una piattaforma di login che mi gestisce le credenze all'utente e così via.
+
+[18:30] Professore: Quindi queste qui sono delle soluzioni molto a basso costo, stiamo parlando di 200-300 euro questo oggetto più i dischi.
+
+[18:38] Professore: Per avere un accenno di private cloud, quindi una soluzione raggiungibile da qualunque parte con uno stack molto simile a quello del cloud che però mi permette di avere un controllo dei dati.
+
+[18:56] Professore: Altra cosa poi invece adesso che vi voglio far capire.
+
+[19:00] Professore: Allora.
+
+[19:04] Professore: Vi ho parlato di IaaS, PaaS e SaaS.
+
+[19:07] Professore: Se riguardiamo un attimino le slide, vi ho parlado di pochissimi servizi, ad esempio come IaaS vi ho detto infrastruttura computazionale o la possibilità di avere spazio.
+
+[19:24] SPEAKER_01: Capiamo un
+
+[19:31] Professore: Lo spazio di storage si ottiene attraverso S3.
+
+[19:37] Professore: S3 è il Simple Storage Service, da cui il nome S3, di Amazon, che è un meccanismo di storicizzazione basato sul concetto di bucket.
+
+[19:48] Professore: Il bucket, secchio, è l'equivalente di una directory.
+
+[19:55] Professore: Allora...
+
+[19:57] Professore: Abbiamo visto l'altra volta i servizi di computazione, quindi scusate ripartiamo un attimo da zero.
+
+[20:04] Professore: Il primo servizio di base che possiamo avere è EC2.
+
+[20:08] Professore: EC2 è Elastic Cloud Computing, da cui E2C, Elastic cloud computing, è lo scenario dove quello che ottengo è una macchina virtuale, abbiamo visto la volta scorsa dove stavano i prezzi,
+
+[20:26] SPEAKER_01: Questi sono i prezzi, una macchina con due cpu e 512 mb di ram va a
+
+[20:53] Professore: Un centesimo all'ora di tre nano, per esempio andrebbe benissimo per qualunque operazione di managing di IoT o cose del genere, salendo sempre di più arrivo a prezzi interessanti fino ad arrivare, questo è interessante, vorrei vederlo, posso arrivare e affittarmi una macchina da 896 CPU e 12 TB di RAM.
+
+[21:22] Professore: A 180 dollari all'ora, che anche può essere molto interessante, mi faccio un addestramento di una rete neurale che richiede poche ore di computazione, pago meno di 1000 euro, una macchina del genere costa penso centinaia di migliaia di euro da comprare.
+
+[21:39] Professore: Quindi con anche rete a 100 gigabit, quindi insomma stiamo parlando di macchine alquanto interessanti e posso quindi spaziare da i
+
+[21:52] Professore: Pochi centesimi all'ora fino a centinaia di euro a seconda delle mie risorse.
+
+[21:57] Professore: Qui però, ripeto, sto comprando una macchina che ha praticamente solo il disco per il sistema operativo o poco poco più, ad esempio questi qui danno un disco SSD da 250
+
+[22:12] Professore: Considerato quanto occupo il sistema operativo mi lascia abbastanza poco, quindi tipicamente al mio menu che comincio a comprare per avere a disposizione una soluzione cloud vicino alla parte computazionale, vicino a EC2, ci devo andare a mettere una controparte di storage.
+
+[22:32] Professore: Immaginiamo per esempio di voler fare un sito web con un database ma una parte anche di immagini del mio sito.
+
+[22:41] Professore: Ho bisogno di andare a prendere la componente di storage e quindi torniamo a S3.
+
+[22:51] Professore: S3 è la parte di storage che vi dicevo si basa sulla metafora del bucket, che è la cartella, e nel bucket ci mettiamo gli oggetti e ha una serie di cose interessanti.
+
+[23:09] Professore: Con S3 puoi archivare praticamente qualunque qualità di dati fino a exabyte con prestazioni elevatissime, si paga per quanto si occupa.
+
+[23:20] Professore: La cosa interessante è che S3 garantisce una durabilità del dato pari al 99,19 appresso dei dati.
+
+[23:35] Professore: Quindi praticamente la possibilità di perdere dati su S3 è pressoché unica, in termini di probabilità veramente estremamente limitata.
+
+[23:49] Professore: E una disponibilità del 99%, che differenza c'è?
+
+[23:53] Professore: Vediamo se qualcuno è sveglio e mi sa dire la differenza tra durabilità e disponibilità.
+
+[24:02] SPEAKER_02: La disponibilità indica che semplicemente è accessibile in più momenti, cioè è più facilmente accessibile.
+
+[24:09] SPEAKER_02: Cioè se mi serve per mezzogiorno e mezzo, è disponibile per mezzo giorno e mezza, al 99% delle volte.
+
+[24:16] SPEAKER_02: Questo l'ho interpretato così.
+
+[24:19] SPEAKER_01: E durabilità?
+
+[24:23] SPEAKER_03: Che se il dato dovesse avere un problema, il servizio te lo può riproporre un backup rapido senza dovere...
+
+[24:32] Professore: Quindi durabilità significa qual è la probabilità che io perda dati, mentre invece la disponibilità è quale è la possibilità per me di accedere ai dati.
+
+[24:45] Professore: Ad esempio se vi ricordate la vecchia mail unina, sulla vecchiamailunina la disponbilità a volte lasciava un pochettino a desiderare, però io negli anni che sono stato unina non ho mai avuto problemi di durability, non ho
+
+[25:01] Professore: A volte non riuscivo ad accedere alla casella, ma che si siano persi dei documenti è totalmente differente.
+
+[25:08] Professore: Qui stiamo dicendo che abbiamo una durabilità garantita di questo livello e una disponibilità del 99,99%.
+
+[25:20] Professore: Come fanno ad avere una durability così elevata?
+
+[25:23] Professore: Tipicamente facendo un mirroring dei dati verso altri data center.
+
+[25:28] Professore: Quindi i miei dati vengono
+
+[25:32] Professore: Nel momento in cui li scrivo vengono copiati in altre parti del mondo e quindi per...
+
+[25:39] SPEAKER_03: Professore, non diciamo più.
+
+[25:51] SPEAKER_03: Sì, si sente bassissimo.
+
+[25:53] SPEAKER_03: Mi sentite adesso?
+
+[25:54] Professore: Sì sì sì sì, non si sa perché prima... No, forse mi si era un po' abbassata la stecchetta del microfono.
+
+[26:01] Professore: Ok, quindi ripeto, vi dicevo la durabilità... Mi sentite correttamente adesso?
+
+[26:07] Professore: Sì, sì.
+
+[26:09] Professore: Allora, la durabilità viene ottenuta tipicamente facendo un mirror dei dati in altre parti geografiche del mondo.
+
+[26:19] Professore: Ad esempio, nella pubblica amministrazione italiana esiste un obbligo di legge per cui i dati più critici devono essere
+
+[26:31] Professore: Copiati, in qualunque modo, anche su un CD, su un disco o qualcosa del genere, e conservati ad almeno 500 km di distanza l'uno dall'altro.
+
+[26:42] Professore: Quindi se io ho il dato e il backup, un backup deve stare ad al meno 500 km per dire che se ho un alluvione, un terremoto devastante, un meteorite, che ci siano danni a due sedie a 500 km è molto raro.
+
+[26:59] Professore: Non so se avete sentito, è uscito recentemente sui giornali che, recentemente stiamo parlando di qualche mese fa, con lo scenario bellico in Iran, l'Iran ha attaccato contemporaneamente un insieme di data center nella penisola arabica e più o meno per la prima volta si è avuta una perdita di dati reali perché i data center erano quelli che si misuravano e si backupavano tra di loro.
+
+[27:25] Professore: Però stiamo parlando di una situazione ovviamente in un teatro di guerra
+
+[27:29] Professore: Che è uscita sui giornali di mezzo mondo, per la prima volta si sono persi dei dati che erano salvati in cloud.
+
+[27:36] Professore: In realtà si può anche andare a scegliere dove andare a salvare Mirror per veramente mettere i dati in posti estremamente lontani del mondo.
+
+[27:47] Professore: Ci sono situazioni in cui posso dire voglio dei dathi che stanno in Europa ma una copia in America, una coplia in Asia e in qualche modo allargo ulteriormente.
+
+[27:59] Professore: Ok, e quanto costa avere dati su S3?
+
+[28:06] Professore: In questo caso i prezzi cominciano a diventare un po' più complicati da ragionare.
+
+[28:12] Professore: Perché, scegliendoci come al solito Unio Europa, allora, i dati mi costano per i primi 50 tera
+
+[28:28] Professore: Mi costano 23 centesimi a giga al mese.
+
+[28:36] Professore: Quindi comunque una, scusate non 23 centésimi, 2 centésime, 2,3 centésima, 23 millésimi di dollaro per giga Al mese andando oltre comincia a fare anche delle economie di scala tra virgolette oltri 500 tera il costo per gb scende
+
+[28:59] Professore: Leggerissimamente.
+
+[29:02] Professore: La cosa però che fa ulteriormente Amazon dice, guarda però possiamo anche ragionare su un'altra cosa.
+
+[29:10] Professore: Questa è la mia soluzione S3 standard, dove puoi, io ti metto i dati su degli SSD, ne fai quello che vuoi.
+
+[29:22] Professore: Ma se tu accetti che i tuoi dati non sono sempre accessibili,
+
+[29:29] Professore: Ma li accediamo con preavviso, allora io ti posso significativamente abbassare il costo per gigabyte.
+
+[29:59] Professore: Ragiono con degli accessi molto limitati e non online, posso andare in un scenario in cui tolgo praticamente un ulteriore ordine di grandezza al costo a gigabyte.
+
+[30:14] Professore: Ovviamente è una soluzione che non andrebbe mai bene per un sito web dove l'utente deve istantaneamente vedere l'immagine caricata dal file system, ma in scenari in cui io voglio semplicemente avere persistenza dei miei dati, una situazione del genere può essere molto interessante.
+
+[30:33] Professore: Posso ulteriormente ragionare, ad esempio la soluzione Glacier è per backup e archivi a lungo termine, dove io ti dico che ti recupero il dato in un range da 1 minuto a 12 ore.
+
+[30:48] Professore: Quindi se tu accetti che nel momento in cui mi chiedi il dato, io non te lo do subito, ma te lo devo in qualunque range entro 12 ore,
+
+[30:58] Professore: Io ti abbasso il costo a 0,0036.
+
+[31:02] Professore: Ho tolto un ordine di grandezza.
+
+[31:05] Professore: Se abbiamo dei dati che accedi una o due volte all'anno al massimo e che possono essere rivestinati in 12 ore, quindi adesso ti sto chiedendo ancora più tempo, in massimo due volte l'anno, io te li vendo a 0.00, ho aggiunto un ulteriore zero ancora al costo.
+
+[31:28] Professore: Quindi, per chi deve fare un po' di discorsi di storage, può essere interessante andare a capire cosa fare.
+
+[31:38] Professore: Quindi, voglio andare a utilizzare S3 per avere dei dati sul mio file system, li vado ad utilizzare attraverso, per esempio, il servizio standard di questo modo.
+
+[31:50] Professore: Se devo andare a salvare dei backup, utilizzo un altro standard.
+
+[31:54] Professore: Ok.
+
+[31:56] Professore: Ma come lo uso questo S3?
+
+[31:58] Professore: Cioè, questi file fisicamente poi come li leggo?
+
+[32:02] Professore: Non stanno sulla stessa macchina che ho fittato.
+
+[32:06] Professore: Questo vuol dire che io a un dato S3, che tra l'altro vi avevo anche detto non utilizza la metafora della cartella ma quella del bucket che è un epsilon diversa, non ci posso accedere attraverso tra virgolette system call una open di un file java perché non è
+
+[32:26] Professore: Sul file system locale, ma devo accederci in modo diverso.
+
+[32:30] Professore: Come ci accedo?
+
+[32:35] SPEAKER_01: Ci accedono attraverso le librerie che Amazon mi mette a disposizione.
+
+[32:47] SPEAKER_01: Quindi se io voglio aprire
+
+[32:59] Professore: Per esempio, devo andare a importare questo insieme di package, principalmente S3.asterisco, più le region e le credenziali di Amazon, oltre alle normalissime classi Java, Map, Scanner per leggere e così via, e a questo punto ho a disposizione una serie nuova di
+
+[33:26] Professore: Comandi che mi permette di andare a leggere o scrivere da file.
+
+[33:33] Professore: In realtà forse directory bucket ci può creare, eccolo qua, come creare una directory?
+
+[33:39] Professore: Per creare un directory mi importo un po' di roba e poi create bucket mi serve un nome della mia istanza, una...
+
+[33:53] Professore: Nome del bucket, string zone, cos'è la regione dove voglio che il bucket venga creato e mi lancia potenzialmente una S3 exception.
+
+[34:05] Professore: Sta utilizzando un logger per salvare informazioni di quello che fa, questo ovviamente è totalmente indipendente da quello che sto creando, e quindi utilizza un create bucket configuration
+
+[34:17] Professore: E tra parentesi, questo è una cosa che vedremo tra pochissime lezioni a brevissimo, è un design pattern builder dove crea un oggetto come una sequenza di chiamate e di operazioni.
+
+[34:31] Professore: Configura questo punto, configura questo, punto build, che crea una bucket configuration.
+
+[34:41] Professore: E fatto questo poi ho la possibilità di dire
+
+[34:46] Professore: Create bucket request, creiamo un nuovo bucket con il nome che non so che fine ha fatto, dove stava il nome, bla bla bla, name zone, bucket name che fine ho fatto.
+
+[35:01] SPEAKER_01: Eccolo qua, creamo il bucket col bucket name.
+
+[35:04] Professore: Quindi sta qui a riga 78, mi sta dicendo fammi una create bucket request con questo nome secondo questa configurazione di questa zone.
+
+[35:16] Professore: E questo mi permette quindi di avere un nuovo oggetto bucket che ho creato all'interno del mio spazio, quindi del file system che ho fittato.
+
+[35:27] Professore: E quindi per esempio qua ci sta come lo utilizzo, bucket name Amazon S3 demo, replace col nome che vuoi tu, nella regione per esempio US West noi lo potremmo fare nella regioni europea,
+
+[35:42] Professore: CREAMI UN NUOVO CLIENT PER QUESTA REGIONE, CREAT BUCKET IN QUESTA ZONA.
+
+[35:54] Professore: Questo è il codice che mi posso copiare e incollare pari pari all'interno del mio codice per avere la creazione di una cartella.
+
+[36:04] Professore: DELETE DIRECTORY, GET L'ELENCO DELLE DIRECTORY e così via.
+
+[36:13] Professore: E insomma, in generale il punto cruciale che vi volevo far capire è che ho la possibilità da questi file di esempio di attingere a piedi e mani, di fare copia e colla, operazioni asincrone per esempio per salvare un oggetto da uno stream.
+
+[36:37] Professore: Ho queste righe di codice per riuscire a
+
+[36:42] Professore: Salvare in un S3 client che mi sono creato prima, in un certo bucket, un oggetto che vado a salvare col tutto.
+
+[36:54] Professore: Quindi come faccio a operare con questi strumenti cloud?
+
+[37:00] Professore: Ho una quantità mostruosa di dati a disposizione, qui ci sono tutti i servizi che Amazon ci mette a disposizioni,
+
+[37:09] Professore: E su questi posso andare a fare, attraverso per esempio invocazioni di metodi, l'utilizzo di questi servizi.
+
+[37:17] Professore: È ovvio che in questo momento se vado ad utilizzare S3, già questo S3 è IaaS o è PaaS?
+
+[37:28] Professore: In teoria il dato puro è IAAS, però ci accedo attraversi delle librerie e quindi sto andando già un pochettino
+
+[37:35] Professore: Nel mondo del platform as a service, perché l'accesso non lo sto più facendo attraverso le librerie standard del JDK di lettura e scrittura di dati, ma la lettura scritturati dati da file la faccio con tre righe di codice, ma attraversa le librerie di Amazon.
+
+[37:52] Professore: Se voglio migrare questa soluzione per esempio a Azure di Microsoft dovrò cambiare tutto il mio codice per andare nella direzione di utilizzare le equivalenti librerie che mi mette a disposizione.
+
+[38:07] Professore: Microsoft.
+
+[38:09] Professore: Those objects exist, per esempio questo qui per controllare se un file esiste realmente.
+
+[38:15] Professore: Boolean exists, those objects exist.
+
+[38:20] Professore: Eccolo qui che controlla, dato una bucket e una chiave, se c'ho questo bucket e chi all'interno di...
+
+[38:30] Professore: Quindi bucket è il nome del secchio che contiene l'oggetto.
+
+[38:34] Professore: Chi è il nome dell'oggetto che voglio cercare e questo elemento ci restituisce un booleano per dire se esiste o meno questo file all'interno di questa directory salvato su questo S3 client.
+
+[38:56] Professore: I prodotti che AWS ci mette a disposizione sono una quantità sterminata.
+
+[39:05] Professore: Ad oggi stiamo parlando di 266 servizi che Amazon mette a disposizione.
+
+[39:13] Professore: Se andiamo a guardare l'elenco di servizi, che Azure mette in disposizione è esattamente dello stesso ordine di grandezza e c'è veramente di tutto.
+
+[39:28] SPEAKER_01: Per esempio una cosa autoscaling
+
+[39:33] Professore: Un meccanismo per gestire risorse dinamicamente, tutto quanto a livello di codici, backup, certificate manager per gestare i certificati.
+
+[39:44] Professore: Guardate la differenza di livello.
+
+[39:47] Professore: Qui ho per esempio un autoscaling per definire quante macchine devo avere e quindi definire una mia politica, dire aumentami il numero di pc che ho di infrastrutture a disposizione.
+
+[39:59] Professore: E qui per esempio posso invece avere un chatbot, quindi una cosa enormemente più complicata.
+
+[40:04] Professore: Quindi come passo da IaaS a PaaS a SaaS?
+
+[40:07] Professore: Qui sto chiedendo un chat bot che mi posso addestrare per rispondere e permettere all'interno di un sito il servizio di possibilità di parlare con un chat box.
+
+[40:23] Professore: Che cosa vi posso far vedere ancora?
+
+[40:28] Professore: Code build, code commit, archivi del codice in un repository, kit privati.
+
+[40:33] Professore: Non voglio utilizzare GitHub che è pubblico, voglio il mio kit privato, utilizzo AWS e code commit.
+
+[40:42] Professore: Cose un po' più avanzate di continuous integration che forse riusciamo a intravedere.
+
+[40:49] Professore: Co-pilot per lanciare e gestire applicazioni containerizzate, DataSync per gestire trasferimenti dati, una marea di cose di deep learning.
+
+[41:05] Professore: Vi volevo far vedere se esiste ancora un servizio di...
+
+[41:15] Professore: Elastic Disaster Recovery e Beanstalk è un'altra soluzione molto spesso utilizzata dagli studenti per Ingegneria del software al progetto, perché permette di gestire direttamente applicazioni web.
+
+[41:26] Professore: Che state vedendo con il professor Rastarace in termini di motori di web?
+
+[41:33] Professore: Come web server?
+
+[41:36] Professore: Nginx, che avete visto?
+
+[41:37] Professore: NGX?
+
+[41:41] SPEAKER_02: Anche un accenno giusto a PHP, CGI.
+
+[41:45] Professore: Ma come motori che cosa avete visto?
+
+[41:47] Professore: Tomcat Engine X, avete già visto qualcosa o ancora niente?
+
+[41:50] Professore: Qualcosina di Engine X ma proprio le basi per... Ok, di nuovo io che cosa faccio?
+
+[41:59] Professore: Vado da Amazon e dico senti mi dai una macchina EC2 vuota su cui installo Engine X o gli chiedo direttamente uno stack completo pronto web con cui fare quello che voglio?
+
+[42:12] Professore: Quindi qui ho direttamento delle soluzioni
+
+[42:15] Professore: Per fare applicazioni web, quindi ho un motore server web.
+
+[42:21] Professore: Gratuito.
+
+[42:22] Professore: Nel senso, l'installazione non me la devo gestire, io è managed direttamente da loro.
+
+[42:30] Professore: E così via.
+
+[42:31] SPEAKER_01: Vediamo se... No, è cambiato il nome.
+
+[42:40] SPEAKER_01: C'era una soluzione che era molto carina, perché era...
+
+[42:52] Professore: C'era un servizio Amazon che mi permetteva praticamente di salvare lo stato di una mia applicazione Android e ripristinarlo, quindi permettevo praticamente di salvere qualche cosa tipo su un tablet e ripristinarlo su un cellulare o qualcosa del genere, ma non mi ricordo più manco come si chiama.
+
+[43:13] Professore: Comunque questo elenco di applicazioni è assolutamente sterminato
+
+[43:26] Professore: Queste sono le tipiche immagini di... non so che siti sto acchiappando e quanto sono aggiornate queste cose, perfetto questo non funziona manco.
+
+[43:36] Professore: Comunque l'elenco di servizi che mettono a disposizione, ecco questo pure è carino con una quantità enorme di cambiamenti, quindi di nomi, da IAS dai C2 man mano che salgo con tutti i vari
+
+[43:52] Professore: Comunque, vi chiedo di dare un pochettino uno sguardo a questo elenco di servizi.
+
+[44:04] Professore: Nel progetto siete liberi di utilizzare assolutamente qualunque cosa vogliate relativamente a AWS o Azure con l'obiettivo che assolutamenti dovete restare nel piano gratuito
+
+[44:21] Professore: Però scegliete voi e mi dovete motivare perché avete scelto qualcosa da quel mezzo.
+
+[44:31] Professore: Valutateli, perdete un'oretta per guardarvi sta pagina dell'elenco dei prodotti AWS.
+
+[44:38] Professore: L'ultima cosa che vi racconto, in questo momento avere una visione e una conoscenza approfondita dei servizi cloud offerti da un provider è un valore aggiunto molto importante per un curriculum di un informatico,
+
+[44:55] Professore: Dire, ok, dato questo problema non me lo sviluppo in casa ma posso valutare di utilizzare direttamente questo servizio è qualcosa di molto interessante per un'azienda di informatica.
+
+[45:08] Professore: Ragionate che questi servizi sono, ripeto, ad oggi solo su Amazon 266 e sono in continua evoluzione.
+
+[45:17] Professore: Quando ho fatto il corso l'anno scorso, il numero di servizi era decisamente diverso da 266.
+
+[45:22] Professore: Cambiano ogni anno, alcuni vengono spenti, alcune modificate.
+
+[45:28] Professore: Quindi stare appresso a questa cosa è complicata, ma è un valore aggiunto molto interessante.
+
+[45:37] Professore: Per oggi ci fermiamo qui e ci rivediamo domani con architetture un po' più avanzate.
+
+[45:46] Professore: E se ce la facciamo iniziamo anche ad accendere un pochettino di microservizi.
+
+[45:52] Professore: Va bene.
+
+[45:53] SPEAKER_02: Domani anche faremo in DAB, che è in lezione a distanza?
+
+[45:56] SPEAKER_02: Allora ragazzi, io domani...
+

@@ -1,0 +1,1482 @@
+[00:00] Professore: Siamo un ideologo a piedi, in questo senso.
+
+[00:06] Professore: Normalmente il terzo anno la sala è divina.
+
+[00:10] Professore: C'è qualcosa nel passaggio della prima e del secondo anno che ha avvicinato la vostra rete di studenti come l'accumulatore web?
+
+[00:23] SPEAKER_03: Cosa si è successo?
+
+[00:30] SPEAKER_03: Abbiamo già avuto molti ragazzi ad esami retrati che mi frequentano e pensavo di recuperarli più velocemente se ne stavano a frequentare.
+
+[00:40] Professore: Ma così ci spiega?
+
+[00:42] Professore: Cioè, davvero, penso sia sul 19esimo anno dell'ingegneria del software non hai avuto una classe fisico-elegitica come quest'anno, tra l'altro con questi compagni invece è stato bellissimo.
+
+[01:00] SPEAKER_04: L'anno scorso ne abbiamo finito i vostri avversari.
+
+[01:03] Professore: Eh, ma questo era un successo che mi è stato bravo anche nel primo anno della pubblicità molto importante.
+
+[01:11] SPEAKER_03: Ma anche l'azione illuminare si svolge?
+
+[01:14] SPEAKER_03: No, qui va un po' meglio, però comunque non sono ben insoliti.
+
+[01:18] SPEAKER_03: Allora, scusami, ci devi specificare un pochino, un pochi luoghi, un paio di luoghe per capire...
+
+[01:28] SPEAKER_03: Allora, il corso Ingegneria del software quest'anno con un po' di qualità perchè quest' anno per me è molto piaciuto perché c'è un nuovo volume che ha in questione, un nuovo circuito.
+
+[01:59] Professore: Iniziamo subito a capire quanti sono 9 CFU.
+
+[02:07] Professore: Uno, cioè allora quest'anno dovreste vedere alcuni che avevano ancora vecchio 12 CFU con il quadro 8B e altri che hanno 9 CF1.
+
+[02:16] Professore: Ah ok.
+
+[02:17] Professore: Ah non ho capito.
+
+[02:20] Professore: Allora noi mi sembra che è stato...
+
+[02:24] Professore: Perché 9 CFU?
+
+[02:25] Professore: Cioè il cliente deve fare anche il corso di AI?
+
+[02:31] Professore: Ok, quindi facciamolo con la lunghezza di 10 CFU.
+
+[02:37] SPEAKER_03: 1, 2, 3, 4, ok.
+
+[02:39] Professore: Allora, per quest'anno in transizione tutti i vostri saranno assolutamente identici con modalità d'esame.
+
+[02:51] Professore: Quindi si deve fare un collegio
+
+[02:54] Professore: Il programma sarà molto simile a quello dell'anno scorso, in pratica rispetto allo scorso abbiamo tolto qualche piccolissima parte di interazione con la macchina.
+
+[03:13] Professore: Ma alla fine i miei programmi sono in grandissima parte conciliati, fermo restando comunque ogni altro posto che io adesso ho appena aggiornato di stare a passo con la tecnologia e con gli avanzamenti dell'informatica e anche ancora in questo periodo di rossissimi avanzamentini di intelligenza artificiale per me è un discorso di chiave numeriche tematiche di intellettualità.
+
+[03:37] Professore: Ok?
+
+[03:39] Professore: Ehm...
+
+[03:43] Professore: Chi non ha fatto programmazione oggetti o object orientation per me, ha fatto una benessere.
+
+[03:59] Professore: Quindi giusto perché invece voi l'avete fatto con una consulta montana?
+
+[04:03] Professore: La consulta non è prima del corso totalmente allineato, quindi non dovrebbero esserci
+
+[04:09] Professore: Ci facciamo inizialmente una bella ghiacchierata per capire qual'è il senso della vita e di questo corso.
+
+[04:22] Professore: Spero che tutti quanti voi siate
+
+[04:39] Professore: Questi sono i canali che la home page del sito del corso di Claudia, quindi dovreste essere tutti quanti sul canale Telegram.
+
+[04:42] Professore: Adesso abbiamo attualizzato, quindi non volete mettersi in Telegram ma seguite il canale perché vi piace molto la città.
+
+[04:47] Professore: Corso con nome strano, Ingegneria del software e il corso Claudia, che non è un'ingegneria,
+
+[05:11] Professore: Cerchiamo di capire quale è Ingenieria e cos'è questo corso, dove vogliamo andare.
+
+[05:18] Professore: Allora, avete superato i due anni che vi ho spiegato, avete
+
+[05:36] Professore: Fatto o almeno scritto i sistemi operativi, linguaggi di programmazione e tutto il resto di informazioni sui differenti parametri di programmazioni, perché esistono questi linguaggi dell'operazione.
+
+[05:41] Professore: In generale, in questo momento, suppongo che, anche se in qualche modo l'operazionismo non è fondamentale, siate veramente bravi nella programmazione.
+
+[05:53] Professore: Quindi, se io vedo un task, voi siate in grado di risolvere questo task di programmatione.
+
+[06:05] Professore: Però, in qualche modo, un tasco di programmazione è come se mi chiedessi di fare un conticello sulla luce.
+
+[06:12] Professore: Facendo un paragono con l'inverno e le città.
+
+[06:15] Professore: Io vi sto dicendo, ok?
+
+[06:20] Professore: Riesco a fare... Riescò a fare un ponticello che supera il coscello, e questo magari lo riescono a fare
+
+[06:35] Professore: Un gruppo di informatici, investimenti ed utili di 2-3 persone comprano il prodotto e lo inviano in testa maffata.
+
+[06:46] Professore: E magari posso anche ragionare così da oggi, vabbè, discutiamo con un metro quantità lungo, chiudiamo un pochettino le assi che ci servono e abbiamo fatto questo progetto.
+
+[07:01] Professore: Non è quello che dovete fare voi come lavoratori.
+
+[07:03] Professore: Voi potete fare questo.
+
+[07:05] Professore: Quello che vi sarebbe chiesto di fare è cose molto più grandi.
+
+[07:11] Professore: Il giocattolino.
+
+[07:13] Professore: Due persone, una parte per l'esame universitario, ovviamente, ma non è quello che si fa all'interno dell'azienda informatica.
+
+[07:23] Professore: All'internazionale dell'informatica si lavora in decine di persone, centinaia di persone su un progetto e questo aggiunge
+
+[07:32] Professore: Una complessità enorme.
+
+[07:35] Professore: Non è che 100 persone, ognuno di voi fa quello che vuole.
+
+[07:39] Professore: 100 persone io le devo coordinare.
+
+[07:42] Professore: Io le devo guidare affinché ci sia una visione comune.
+
+[07:47] Professore: Io ho una fase produttuale molto più chiara e esplicita di quello che avete visto finora.
+
+[07:53] Professore: Ho una divisione di ruoli e all'interno di queste divisioni di ruolo io riesco a far funzionare questa orchestra di persone
+
+[08:02] Professore: In particolare, questo è il ponte che ha sostituito il pote Morandi a Genova.
+
+[08:10] Professore: Per ricostruire questo ponte sono state necessarie mille persone e 330 aziende.
+
+[08:23] Professore: Alcune hanno fatto una cosa chiaramente difficilissima ma stiamo parlando di dover coordinare mille
+
+[08:33] Professore: Quando si va a gestire un livello di complessità tipo questo, serve assolutamente un approccio progettuale e per certi versi qui intergioco la parola Ingenieria nel senso di organizzare tutto.
+
+[08:52] Professore: Ingeniera del software è un corso che in qualche modo vuole darvi le conoscenze metodologiche per passare da questo modo di programmare a questo proprio modo di dire.
+
+[09:02] Professore: Più che programmare scusate di risolvere i problemi dell'informatica, perché è molto molto difficile.
+
+[09:14] Professore: Un po' di storia dell'informatica per capire se siamo veramente a questo livello dell' informatica o l'informattica tre persone in un garage che possono ancora risolver il problema.
+
+[09:26] Professore: Mi immagino che sia abbastanza chiaro e la risposta è assolutamente no, un progetto che tre persone
+
+[09:32] Professore: Adesso non ho risolto il problema.
+
+[09:34] Professore: Forse può succedere che scrisciano ora qualche gioco in distribuite, però la mia rimasta è una risposta assolutamente no e la stragrandissima maggioranza di voi andrà poi domani, prima o dopo non ci sarà, ma si capirà, ma comunque andrà a lavorare all'interno di un'azienda che non lo vorrà pubblicamente in questo modo.
+
+[09:54] Professore: Non dovrà lavorare in, non so, peruai, non dovrà
+
+[09:59] Professore: Quindi vanno a lavorare ad esempio qualunque Ingenieria, una qualunqe megaazienda di informatica.
+
+[10:05] Professore: Siamo a parco di centinaia, migliaia di persone che hanno avuto la proposta di andare a lavorar su un'agenda finanziaria come Google o Microsoft o chi vuole.
+
+[10:15] Professore: Loro mi chiedevano cosa stavano facendo.
+
+[10:18] SPEAKER_03: Leonardo?
+
+[10:19] Professore: Leonardo è assolutamente in questo momento molto interessante e poi abbiamo fatto un discorso ancora più interessante e complicato di software che
+
+[10:29] Professore: Va a servire un hardware che viene definito insieme al software, è un hardware di piccola lega.
+
+[10:34] Professore: Se si parla di scenari di aerei, auto, stiamo parlando praticamente di sistemi dove hardware e software non sono definiti a priori, finiscono insieme ad un'ulteriore dimensione di complessità allo scenario.
+
+[10:50] Professore: Allora...
+
+[10:57] Professore: Giusto ovviamente la prima lezione ce la teniamo abbastanza leggera, facciamoci una chiacchierata massima sull'evoluzione del software.
+
+[11:07] Professore: Un passaggio importante dal punto di vista, e anche per un'altra cosa molto interessante, farvi capire da dove viene la parola software engineering, perché software engineering.
+
+[11:24] Professore: Allora...
+
+[11:26] Professore: Storto morto il primo vero computer elettronico è l'ENIAC 1946, una stanza infinita.
+
+[11:37] Professore: Era programmabile.
+
+[11:41] Professore: Nella nascita dell'informatica non si riconosceva assolutamente un valore al software.
+
+[11:49] Professore: La difficoltà, la complessità era nulla.
+
+[11:52] Professore: La programmazione veniva normalmente considerata meno importante e la programmazione era praticamente fatta settando manualmente il PIT.
+
+[12:02] Professore: Cioè, fisicamente c'erano delle leghe che si scostavano e quindi avevano bisogno di andare a decidire la programmatione.
+
+[12:09] Professore: E ovviamente in quegli anni della programmazione, che però erano principalmente i calcoli che si potevano fare, perché non è neanche possibile fare l'un l'altro se non gli calcolano le margine, insomma...
+
+[12:19] Professore: Venivano utilizzate personalmente per scopi militari, per andare a calcolare le vetture e balustriche degli odori.
+
+[12:25] Professore: Venivamo programmati ultimamente per questo zio.
+
+[12:30] Professore: Ovviamente il software era qualcosa di totalmente invisibile, non ideale perché si spostava.
+
+[12:38] Professore: E quindi si andava ad utilizzare un approccio molto molto semplice.
+
+[12:41] Professore: Arrivavano dei visivi e dare i visivi tentamenti a farle in una fase di codifica o qualunque cosa che significasse spostare l'eleve.
+
+[12:49] Professore: Ma le schede elettorali a volte si arrivavano a dubbio.
+
+[12:54] Professore: I programmi di schede perforate, il computer, le esposizioni.
+
+[12:59] Professore: Questo è quello che è successo in informatica da un 1946 primo computer fino ad abbondanti anni sessanta.
+
+[13:05] Professore: Era autoelettronico nel 2008 e però
+
+[13:14] Professore: In questo approccio, che in qualche modo ci ragionate, è lo stesso che avete fatto voi finora all'interno dell'università.
+
+[13:20] Professore: Finora l'universita ha poi esplorato una qualche forma di traccia, di requisito, cosa dobbiamo fare.
+
+[13:26] Professore: Dovete cacciare tutto il programma.
+
+[13:29] Professore: Non c'è una fase reale di valutazione su... è fatto tutto bene?
+
+[13:37] Professore: Dati revisibili.
+
+[13:40] Professore: I revisibli con la prima domanda sono riusciti.
+
+[13:44] Professore: Poi, all'università, la traccia dove va il docente che direttamente ti dà la tracia giusta.
+
+[13:53] Professore: Non è che il docento ti dava la traca giusta, lui dava il software giusto.
+
+[13:55] Professore: Ah no, ma la tracción era sbagliata.
+
+[13:58] Professore: Però ragazzi questo succede praticamente nel mondo reale.
+
+[14:01] Professore: Il cliente dice io ho fatto questo, io voglio le qualità del pubblico.
+
+[14:04] Professore: Ma aspetta, io intendevo una cosa.
+
+[14:08] Professore: Cioè il fatto che i sito, la cosa che mi viene chiesto di implementare possa non essere stabile, possa non esser totalmente ben definita è un primo e un'olio problema che abbiamo all'interno dell'informatica, che si sposa molto male con quell'approccio in cui io dicevo prezzo di carte e questo studio programmale senza pensarci.
+
+[14:28] Professore: Però probabilmente questo approccio è quello in quanto il passaggio interventi in cui prima inizio a ragionare con il sito e poi dopo posso andare avanti.
+
+[14:38] Professore: Non c'è una base esplicita di progettazione.
+
+[14:42] Professore: Al corso di Object Orientation e programmazione oggettiva abbiamo iniziato il proprio progetto, perché da un requisito io prima o meno faccio un class diagram e poi vado avanti.
+
+[14:51] Professore: Ma in realtà un class di diagram è qualcosa di troppo limitato.
+
+[14:55] Professore: Va benissimo per il progetti molto piccolo ma già con un progeto di Ingenieria del software di quest'anno non ci basterà più.
+
+[15:01] Professore: Facciamo un piccolo discorso.
+
+[15:03] Professore: Tutti quanti noi abbiamo social network installati sul nostro cellulare
+
+[15:09] Professore: Dove incida?
+
+[15:11] Professore: Dove?
+
+[15:13] Professore: Dov'incide Instagram?
+
+[15:15] Professore: Sul nostro cellulare?
+
+[15:17] SPEAKER_00: No.
+
+[15:17] SPEAKER_00: Sul datacenter?
+
+[15:18] Professore: Solo sul datacentere?
+
+[15:23] SPEAKER_01: No, su diverse infrastrutture.
+
+[15:25] Professore: Su tanto il datacentre ma anche sul nostro cellullare.
+
+[15:30] Professore: Che cosa c'è nel nostro celluare?
+
+[15:33] SPEAKER_03: L'interfaccia?
+
+[15:41] SPEAKER_00: Anche la questione dei dati suoi.
+
+[15:46] SPEAKER_01: Uno con una grande testa.
+
+[15:48] Professore: Io ho un mega programma che lo devo dividere almeno su due dispositivi.
+
+[16:10] Professore: Uno è un client e l'altro un server, che sono due oggetti diversi.
+
+[16:13] Professore: E cosa metto sul client?
+
+[16:15] Professore: Cosa metto su un server?
+
+[16:20] Professore: È obbligato a sciogliere il client?
+
+[16:24] Professore: No!
+
+[16:25] Professore: Io posso mettere che questo coso in grano si scarica tutto il feed delle immagini di piaccia, no?
+
+[16:34] Professore: Questo sempre lo sai.
+
+[16:35] SPEAKER_01: E che succede?
+
+[16:40] Professore: Mi schiattano le mani e poi, tre volte mi schiaffo.
+
+[16:43] Professore: E allora?
+
+[16:44] Professore: Se metto più roba sul cellulare, quello che succede è che il cellulale si schiaccia come fratelli che devono.
+
+[16:52] Professore: E se mettessi questo cellulario a fare il trago in qualche modo di cosa per vedere o cosa non per vedere, sposterei qua sopra una parte dell'intelligenza.
+
+[17:07] SPEAKER_03: Se io sposto calcoli la selezione delle immagini da vedere di Instagram sul cellulare invece che sui server,
+
+[17:34] Professore: In talento nessuno lo so più, però c'è anche un bel vantaggio per me.
+
+[17:38] Professore: Io sono Mark Zuckerberg e c'ho Instagram.
+
+[17:42] Professore: Se il calcolo lo fa il cellulare, chi paga?
+
+[17:47] SPEAKER_01: L'utente del cellulale.
+
+[17:48] Professore: Se è il calcololo che fa il server, chi pagherà il calcolo?
+
+[17:53] Professore: Io.
+
+[17:54] Professore: Allora, lì design progettista, architetto di questa collezione informatica enorme
+
+[18:04] Professore: Mi metto in domanda, che è come organizzare il programma.
+
+[18:11] Professore: Cosa fa una macchina, cosa fa un'auto?
+
+[18:15] Professore: Con delle scelte totali, mi voglio abbassare la colletta di quanto costa la computazione, quanto costano i server, però schiatto la batteria del file e magari nessuno lo usa più, o il contrario, ho una via di mezzo, e allora...
+
+[18:33] Professore: C'è una bella dimensione nuova che è un approccio tale e visivo fatto subito dall'arresta bassa del programma web, che non posso considerare, ma tutto va considerato nel momento in cui il software comincia a diventare più grande.
+
+[18:44] Professore: E questo voglio far notare una cosa, è una certezza che tu non avresti mai visto, perché va messa a monte per classificare.
+
+[18:52] Professore: Qua stiamo dicendo, prima cosa io come organizzo i vari macro
+
+[18:57] Professore: Ah, che ci mancano moduli, mancano funzionalità nel sistema rispetto ai vari device da disposizione.
+
+[19:02] Professore: Non sono loro, però con i device non c'è ragionare niente.
+
+[19:06] Professore: Ma in cui linguaggio di programmazione lo faccio?
+
+[19:08] Professore: Ma come salvo i dati?
+
+[19:09] Professore: Ma che classe d'agra non ce la puoi fare?
+
+[19:12] Professore: Mi serve un ultimo effetto.
+
+[19:17] Professore: Ma per una nuova fondamentale, come vi siete organizzati il lavoro a object orientation, programmazione oggetti col progetto?
+
+[19:24] Professore: Io mi immagino a 8 o lavorare insieme tutti insieme, o direi proprio che oggi faccio questo e oggi facco quell'altro.
+
+[19:33] Professore: Va bene se siete due persone e volete fare un progetto in un mese, se stiamo parlando su un'azienda di software informatica la cosa manca un po', non va nemmeno.
+
+[19:41] Professore: Mi serve un modo per definire e organizzare in una maniera molto più chiara chi fa che cosa, chi è responsabile di che cosa.
+
+[19:55] Professore: Sopravvivo, faccio tutto, arrivo a rilasciare il programma, ma funziona.
+
+[20:04] Professore: Che vuol dire un programma funzionante?
+
+[20:23] Professore: Allora, il collega dice, fa tutto quello che deve fare e si rivisto su Google.
+
+[20:27] Professore: Ok, se io faccio un'app Android, ci faccio dei problemi.
+
+[20:30] Professore: Ci sono i vari Android del mondo che provano tutti.
+
+[20:36] SPEAKER_03: Per cui è importante pensare.
+
+[20:37] Professore: Eh ok, con la nuova versione di Demi Gratis ho la nuove versione grossale che faccio.
+
+[20:43] Professore: In teoria il problema è questo.
+
+[20:46] SPEAKER_03: Devo farvi cercare di limitare l'attrazione.
+
+[20:50] SPEAKER_03: Cioè, non so, la certa attrazione...
+
+[20:52] Professore: Perdo clienti, però comunque sei andato in un discorso abbastanza interessante.
+
+[21:01] Professore: Cominciamo a fare test, paroline interessanti, però iniziamo anche con una cosa, un algoritmo su due dati.
+
+[21:12] Professore: Penso adesso che il nostro algoritmi sarà il correct.
+
+[21:17] Professore: Hai visto il concetto un po' di programma corretto?
+
+[21:22] Professore: Uno dice sì, l'altro è proprio... ha un gramma piatto.
+
+[21:27] Professore: Che adesso, avendo il primo concetto di costruire, non c'è nessun tipo di correttezza.
+
+[21:33] Professore: Però voglio chiederti una cosa.
+
+[21:36] Professore: Pensate che risulta il farmacologo per pensare a Trump-Sauber?
+
+[21:40] Professore: È molto complicato.
+
+[21:41] Professore: E che significa quello che dico?
+
+[21:47] Professore: Corretto ha un... non ho una definizione.
+
+[21:52] Professore: Ma studieremo tante sfaccettature del tecnico del corretto.
+
+[21:58] Professore: Il corretro vuol anche significare consuma la parte della sua batteria, è utilizzabile per le sonde atomiche, lo riesco a avere un sito di sicurezza corretta e soddisfa degli aspetti di sicura corretti.
+
+[22:20] Professore: Quindi correttezza a un programma diretto significa tanto.
+
+[22:23] Professore: Poi in questo momento, quando avete fatto i dati del progetto dell'università, per voi cosa significava?
+
+[22:36] Professore: Ho finito.
+
+[22:37] Professore: Non esplode, ma noi ci mettiamo un vincolo temporale e poi in 30 secondi che lo prendo la risposta.
+
+[22:43] Professore: E si avvengono da te.
+
+[22:49] Professore: Che sia carino da vedere e che riesca a sopravvivere sicuramente ai 30 secondi minuto che il professore utilizza.
+
+[23:01] Professore: Spero si sia ben chiaro che tutto questo didatticamente su 8 volte potrebbe funzionare ormai, forse un secondo, ma non è quello che possiamo fare in un'azienda.
+
+[23:12] Professore: Quindi questo approccio di software non funziona.
+
+[23:18] Professore: Ultimore immagina dimensione di complessità del problema.
+
+[23:25] Professore: Io ho tutti i nuovi docenti che avevo fatto dei requisiti e però dico ok, fate questo o quel progetto.
+
+[23:32] Professore: In realtà nell'informatica i requisiti cambiano continuamente.
+
+[23:36] Professore: Immaginate uno scenario in cui io vedo dei requisitti, voi vi portate a vedere il progettio e io vi dico no però cambiate questa cosa, non la voleva questa cosa.
+
+[23:46] Professore: A un'università voi ammazzereste i docenti che non riescono a rappresentarvi e a chiedere giustizia.
+
+[23:52] Professore: Nel mondo del lavoro, quello che succede tutti i giorni, il cliente cambia continuamente l'idea.
+
+[23:59] Professore: E c'è un'altra storia.
+
+[24:03] Professore: Ma Instagram è finito?
+
+[24:06] SPEAKER_03: O è sviluppo?
+
+[24:08] SPEAKER_00: Effettivamente no.
+
+[24:09] SPEAKER_00: Continua la direzione di una nuova condizione.
+
+[24:11] Professore: È finito o è svillupo?
+
+[24:14] SPEAKER_00: No.
+
+[24:14] Professore: Sono dei sistemi che non finiscono mai, perché c'è sempre qualche cambiamento nei requisiti tipicamente lo dà la stessa azienda.
+
+[24:25] SPEAKER_00: Anche perchè Instagram lo aggiuste una volta e gli dici vado dietro.
+
+[24:30] Professore: Questo è un altro aspetto, io aggiusto una cosa e se ne prendo un'altra.
+
+[24:34] Professore: Ma in generale il punto importantissimo e immaginativamente nuovo per voi è il concetto che i requisiti cambiano di continuazione.
+
+[24:41] Professore: Io faccio, vado in quota e non voglio più dare tasto
+
+[24:45] Professore: Quindi quando progetto un software devo ragionare dal primo momento con l'idea che i cambiamenti non è che contribuano ma sicuramente
+
+[25:15] Professore: Io devo anticipare il cambiamento.
+
+[25:22] Professore: Che cosa posso fare per gestire i cambiamenti futuri?
+
+[25:28] Professore: Attenzione che però questo progetto io ve l'ho già trasmesso al corso di programmazione progettualmente, come vi ho fatto fare con Forza nel progeto.
+
+[25:40] Professore: Nel progetti mi ho forzato a fare
+
+[25:44] Professore: Tutto modulare è astratto, c'è un altro modo che vinta nel concetto di una modularità specifica, con il datamate, ma per un lato che ha una classe intermedia che spezza il software da tutto quello che ci sta sotto la fronta dati, è esattamente questo.
+
+[26:08] Professore: Se l'Italia è così dove domani mattina il cliente dice, sai, diciamo io posso permettere una licenza Oracle e domani passiamo a qualcosa che costa di meno, ho limitato il punto.
+
+[26:20] Professore: Quindi sto in anticipo compiendo i gesti.
+
+[26:25] Professore: Ok?
+
+[26:26] Professore: Ma questo adesso lo devo fare ogni volta un punto più alto.
+
+[26:29] SPEAKER_00: Allora...
+
+[26:39] Professore: Ma abbiamo un'altra cosa.
+
+[26:40] Professore: Vi sto raccontando di software grandi come Ponte, ma quante più grandi sono i software?
+
+[26:51] Professore: Dipende.
+
+[26:53] Professore: Domanda!
+
+[26:54] Professore: Quante più grande software avete fatto?
+
+[26:56] SPEAKER_03: 300 mila linee di ponte.
+
+[27:00] Professore: No, ci sono 300 o 900 sì però.
+
+[27:09] Professore: Togliamo qui da mezzo il test venuto, quante grandi software avete fatto?
+
+[27:15] SPEAKER_00: 2.000 righe.
+
+[27:17] Professore: Probabilmente qualche migliaia o più di righe di codice.
+
+[27:24] Professore: E le librerie?
+
+[27:26] Professore: Le librerie...
+
+[27:29] Professore: Quanto codice avete fatto in questo periodo?
+
+[27:34] Professore: Interessante, un'altra cosa.
+
+[27:35] SPEAKER_03: Io vi chiesto quanto è la più grande software e la risposta che arriva era un certo numero di clienti conosciuti
+
+[28:06] Professore: Ma le 2.000 righe di codice erano Java, Assembler, HTML e Java?
+
+[28:13] Professore: Cioè, 100.000 RIGHE DI CODICE ASSEMBLER!
+
+[28:16] Professore: 100.00 righe in codice Java, ma 100.
+
+[28:18] Professore: 000 righe si considerassero codice
+
+[28:33] Professore: Html magari sarebbe un po' più diverso.
+
+[28:34] Professore: C'è il contatto di codice java, ma di cui magari non ho capito sull'interfaccia grafica dove ho generato le pizze?
+
+[28:46] Professore: E allora ci troviamo che sicuramente i tipi di codici sono una buona modalità di misura per darci una stima molto grossolana, e non è un collega detto sempre lui, da tutti quanti se ne sono parli con gli occhi aperti, quindi a volte è tanto, ma...
+
+[29:03] Professore: E' ben diverso per dire questa scrivania in lunga cinque metri.
+
+[29:09] Professore: Cinque metrie è un'unità di cultura riconosciuta a livello internazionale, nel mio ricordo ci sono ovvi che potevano anche dire che il più grande software che ho fatto era l'Inte Classic.
+
+[29:27] Professore: Che potrebbe essere un'altra modalità di discussione, però questo è molto interessante a loro.
+
+[29:33] Professore: Ora abbiamo nell'informatica una unità intersultante riconosciuta così come ce la troviamo in altre discipline.
+
+[29:41] Professore: Questo anche perché in qualche modo l'informatico è più giovane di altre discipline, immagino che gli uomini di 20 anni fa avrebbero potuto usare un'area sul terreno
+
+[29:57] Professore: Poi il problema è stato risolto, l'immagine dell'informatica, cosa arriverà qua.
+
+[30:07] Professore: In generale, il tipico progetto di object elevation, di produzione di oggetti, è in America circa 3 mila righe di codice.
+
+[30:19] Professore: Quindi ci troviamo.
+
+[30:20] Professore: Ma
+
+[30:27] Professore: e circa diciamo 35 classi.
+
+[30:30] Professore: Tanto, poco, quanto è rispetto a quello che esiste in giro per lui?
+
+[30:38] Professore: Se consideriamo la legge 3.000 anni di Poggio, è interessante che il tipo... una logica appla sul Play Store
+
+[30:55] Professore: La dimensione del software che c'era su Space Shuttle era circa 500 miliardi di codici.
+
+[31:05] Professore: Stai sui milioni adesso?
+
+[31:09] Professore: Cosa?
+
+[31:10] Professore: Stai sul milione?
+
+[31:25] Professore: Il software che c'era sullo sciatolo, distribuito in ARA, con un cervezzo nella rimoglia dell'informatica, ci ha fatto 8 mila righe di codice.
+
+[31:37] Professore: Se quello, se su queste 500 mila di righe del codice c'erano due ruole, non c'è stato spaziato, quindi qui si va... ...con quante grandi possibilità?
+
+[31:56] Professore: Postgres è un gestore di dati che avete fatto, gestione di file.
+
+[32:02] Professore: Il file l'avete fatto?
+
+[32:05] Professore: Un milione e trecentomila per fare parsing su una stringa e prendersi quello corretto e adarciare il numero dei dati.
+
+[32:17] Professore: Un milone e tre centomila di codici.
+
+[32:20] Professore: Ragazzi, un'immagine di quanto potreste essere bravi e soprattutto di un milione per cento di dati che oggi probabilmente scrivete.
+
+[32:29] Professore: E anni, non voglio dire tutta la vita, perché collegati siamo in centro per scoprire anni e anni di lavoro, ma tanti da ogni anno di lavoro che vi stiamo lavorando sopra.
+
+[32:39] Professore: Cominciamo direttamente dal progetto che può essere costruito su un'unità di bellezza che la singola persona non può gestire.
+
+[32:44] Professore: Un immagino.
+
+[32:48] Professore: Sono i software che sono in base al funzionamento degli altri software.
+
+[32:53] Professore: Questo è qualcosa di molto ingestibile da una singola persona, ma software che si salva su una roba e lo mettono su un macchino curioso e poi lo rimettono nel codice, che per gola...
+
+[33:12] Professore: Un progetto che vi ripeteremo in un attimo, è un sito che ha stato creato negli Stati Uniti per gestire l'assicurazione medica che vuole per esempio il farmaco.
+
+[33:23] Professore: Era un sitore per mettere in qualche modo di gestire le prenotazioni mediche, le assicurazioni, le prestazioni della sicura persona.
+
+[33:33] Professore: Un gestionale tutto sommato concettualmente nella stessa tipologia di quello che avete fatto voi aiutando i vostri prossimi oggetti
+
+[33:42] Professore: 5 milioni di codici.
+
+[33:43] Professore: Non è chiaro quanto sia grande SEGPAS, tutti quanti lo utilizziamo come SEG che ho trovato nel principio, ma per tanti non è il prossimo, sul quale andate a distinguere giustamente tutto.
+
+[33:58] Professore: Ma noi stiamo sviluppando questo nuovo vincolo, che nel primo passiamo a circa 30 milioni in codice e quello è un po' più grande
+
+[34:12] Professore: Considerando anche i drivers, non ci sono alcuni tipi di codici.
+
+[34:15] Professore: Ragazzi, Linux ha un ulteriore problema molto interessante.
+
+[34:19] Professore: Linux non ha una reale grossa gerarchia.
+
+[34:26] Professore: Ha delle persone che possono autorizzare cosa fa o meno Merkel, ma Linux è tutto open, è fatto su persone che...
+
+[34:35] Professore: Lavorano come quando vogliono, se voglono.
+
+[34:38] Professore: E va utilizzato da nessuna cosa.
+
+[34:41] Professore: Windows sono 50 milioni di metri codici scritti da persone che prendono uno stipendio per fare quello che fanno rispettando una gerarchia.
+
+[34:48] Professore: Linux significa 30 milioni e migliaia di metriche di codice scritte nella mia montagna.
+
+[34:57] Professore: Ma tutto questo è ancora un po' dolce.
+
+[34:58] Professore: Per esempio, guardiamo la covese di Facebook.
+
+[35:03] Professore: Dai, lo cerchiamo al migliore.
+
+[35:05] Professore: L'anno scorso, l'Università di Sardegna ha fatto questa domanda esame se guardiamo la cultura dell'autodidatta.
+
+[35:14] Professore: C'erano circa 100 milioni di pubbliche di cose e qua non ci sta nulla di più da ora.
+
+[35:21] Professore: Questa è una cultura non di lavoro.
+
+[35:26] Professore: C'è una lettura settoriale al gestione del motore, alla gestione dei freghi, alla distruzione di un'acqua, la gestione di un sistema di riferimento di importo.
+
+[35:33] Professore: Se stiamo parlando di 100 milioni di litri di costi.
+
+[35:38] Professore: Ovviamente se qui ci sono 100 miliardi di liti di costo, c'è il problema che ci sarà bisogno di raggiungere persone più di basso livello.
+
+[35:44] Professore: E quindi ovviamente metti per fare la stessa cosa che dovevamo fare con i liti dei costi, allo 100% dell'utilizzo di costa sul confronto pubblico e del gruppo centrale.
+
+[35:56] Professore: L'ecosistema Google viene stimato su 2 miliardi di milioni di ricordi.
+
+[35:58] Professore: Il professor Farage, che fa lo studio della maturità universitaria e il pubblico progetto, si va a 20 miliari su Google per un miliardo di miliardi di ricorci.
+
+[36:06] Professore: Ok?
+
+[36:06] Professore: Che cosa abbiamo capito?
+
+[36:07] Professore: Che il concetto è grosso.
+
+[36:26] Professore: Questa cosa, i primi che se ne ricordano sono quelli della NASA.
+
+[36:33] Professore: Stiamo parlando degli anni 60, corsa allo spazio, stavamo andando sulla luna, la NASA ha un approccio molto interessante alla termini di
+
+[36:55] Professore: Avanzamento di metodologie di lavoro.
+
+[36:58] Professore: In particolare, gran parte di quello che si insegna in ingegneria gestionale, di project management, viene da quello che ha fatto la NASA nel 1960, in cui il senso è che io devo fare il raggio spaziale, io devo andare sulla luna, ma il ragio spazialo è fatto dal mondo umanale e dai razzi, quindi dividono il progetto, il ragzo a sua volta, questo, questo e questo componente, quindi definiscono una gerarchia del tutto.
+
+[37:24] Professore: In quegli anni però OutSoft non era ancora riuscito nell'abilità assistante, quindi nella NASA il software era visto come qualcosa che veniva fatto a lungo di fare funzionare questa cosa di elettronica scrivendoci un codice.
+
+[37:39] Professore: Margaret Hampton, questo è la quantità di codici che serviva per il sistema Apple del progetto Apollo 1969, scrisse in questo codice e
+
+[37:54] Professore: Fu la prima ad alzare la macchina e scrivere codice.
+
+[37:59] Professore: Ha diventato un problemino abbastanza grande e importante.
+
+[38:04] Professore: E la NASA nel 1969 crea, avvenuta riunione di esperti al mondo in primo convegno internazionale, introducendo il progetto software engineering, ingegnerizzazione del software, l'ingegneria del software.
+
+[38:23] Professore: Il software non è più un qualcosa che aiuta a far funzionare l'hardware, ma diventa una disciplina a se stante.
+
+[38:32] Professore: Noi vogliamo una serie di accoglienze di metodologie e modi di organizzare il lavoro perché l'attuazione virtuale mostra la volta per gestire questo lavoro.
+
+[38:43] Professore: Quella viene chiamata negli anni 60 la crisi del software.
+
+[38:48] Professore: Arriva con la potenza in calcolo che si comincia ad avere
+
+[38:52] Professore: Il software stava diventando l'anello del cuore, la parte che non andava bene e che non riusciva a dare la virtualità che si è portata insieme.
+
+[39:05] Professore: E quindi in quegli anni c'era lo stesso costo.
+
+[39:08] Professore: Non affidabile, costava molto di più del prezzo arrivando molto in ritardo.
+
+[39:14] Professore: Se il software dell'avvolto arrivava in ritrovo l'avolto non partiva.
+
+[39:21] Professore: E quindi si iniziano a buttare giù una serie di nuove scelte e quello che vedremo all'interno del semestre è che la prima cosa che si cercherà di fare è di applicare al mondo del software tutto quello che si faceva al mondo dell'altro.
+
+[39:39] Professore: Quindi applicare un processo di realizzazione di impegni che, come si facevano per l'elettronica, non funzionava tanto.
+
+[39:50] Professore: Per tutto.
+
+[39:52] Professore: Allora, cambiamo per un'altra cosina.
+
+[39:54] Professore: Cominciamo a buttare le prime nozioni che ci serviranno in questo corso.
+
+[40:01] Professore: Per capire sempre dove vogliamo andare a parlare nel corso Allora la prima distinzione importante è che il programma è il termine di registraggiatura.
+
+[40:13] Professore: Il programma e una mazzetta.
+
+[40:16] Professore: Qualcosa normalmente sviluppato da una persona singola
+
+[40:19] Professore: Che normalmente neanche l'utente è sviluppato più o meno senza documentazione.
+
+[40:30] Professore: Noi non facciamo programmi, ma noi lo che facciamo è prodotti software.
+
+[40:36] Professore: Un prodotto software è invece un qualcosa sviluptato da un team, ma usato da altre persone.
+
+[40:44] Professore: Voi finora cosa avete fatto?
+
+[40:46] Professore: Scrivete.
+
+[40:47] Professore: Soprattutto avete fatto programmi.
+
+[40:49] Professore: Già non c'è parte del software che abbiamo iscritto, anche se non l'avevo occhiato un pochino e cose che avete fatto all'università, ma 30 secondi da mister programmatore, ore lo avrete visto e usato e testato loro.
+
+[41:01] Professore: Quindi finora tutto quello che avete imparato è molto più nella prima categoria che nella seconda categoria.
+
+[41:07] Professore: Ma questo spero che sia chiaro, non è assolutamente quello che vi aspetta nel mondo reale.
+
+[41:12] Professore: Nel mondo reali il software cronaca lo scrivete voi e lo usano tante persone.
+
+[41:20] Professore: I costi di sviluppo di un programma sono molto più bassi di un prodotto software, perché il prodotto Software ha bisogno di un professore configurato, di persone che fanno i progetti, e un produtto software non è solamente eseguiti da un progetto software, ma anche da una persona.
+
+[41:40] Professore: Intanto, altra cosa che ho parlato nel mio tempo finale, test in generale
+
+[41:47] Professore: Il test è un angolo più protetto del nostro corso e in generale quello che usiamo viene sviluppato con un approccio di ingegneria.
+
+[42:02] SPEAKER_04: Un software normale di un'azienda non Google, quanto contesto riesce ad avere per il test?
+
+[42:10] SPEAKER_04: L'AI ci vuol dire quanti paghi ha in questo momento?
+
+[42:16] SPEAKER_03: Allora, adesso andiamo sull'ulteriore visione molto interessante.
+
+[42:18] SPEAKER_03: La tipologia di software.
+
+[42:42] Professore: In questo momento, nel mondo dell'informatica, abbiamo due grosse tipologie di software.
+
+[42:49] Professore: I software che vengono chiamati off the shelf.
+
+[42:52] Professore: Come lo possiamo tradurre in italiano?
+
+[42:57] Professore: Off the shelf?
+
+[42:58] Professore: Da scaffale.
+
+[43:00] Professore: Un software off the shelves è un software che io posso acquistare da qualche parte.
+
+[43:12] Professore: Quale può essere un esempio di software off the shelf?
+
+[43:16] Professore: Windows.
+
+[43:17] Professore: Vado sul mercato e mi compro la scatola di Windows.
+
+[43:23] Professore: GTA 6, semmai lo potrò acquistare.
+
+[43:27] Professore: È una cosa che acquisto.
+
+[43:30] Professore: È stata pensata per me Sergio Di Martino?
+
+[43:33] Professore: No.
+
+[43:34] Professore: Un software off-the-shelf è un software pensato per una ampia categoria di utenti.
+
+[43:43] Professore: Esiste però un altro tipo di software, il software custom developer, un software pensato per uno specifico cliente.
+
+[43:53] Professore: Ad esempio Segrepass è stato sviluppato per il cliente Federico II, per uno specifo clienti.
+
+[44:02] Professore: Non ne siamo sicuri?
+
+[44:03] SPEAKER_03: In qualche modo, non penso su quante altre università.
+
+[44:13] SPEAKER_04: Secondo voi, scenario geopolitico mondiale, in Europa noi che facciamo?
+
+[44:18] Professore: Software, e anche in Italia, software per clienti specifici o software generici official?
+
+[44:42] SPEAKER_00: Voi avete conoscenza di un software italiano utilizzato worldwide?
+
+[44:46] SPEAKER_04: Conoscenza d'un software europeo, mi pare.
+
+[44:49] Professore: Quali sai?
+
+[45:11] SPEAKER_03: ...che dovrebbero essere... non lo vediamo.
+
+[45:12] SPEAKER_03: Volemmo, perché non dire mai, che le voci sono diverse.
+
+[45:18] Professore: E io mi ricordo una cosa abbastanza interessante, è che l'ambiente tipo...
+
+[45:29] Professore: Ah no, scusate, ho un'altra cosa importante.
+
+[45:34] Professore: Ma girano solo gli informatori?
+
+[45:39] SPEAKER_03: In Italia ogni anno ci sono spesi circa una decina di miliardi
+
+[46:09] Professore: Questo vuol dire che in Italia, anche se non abbiamo nessun prodotto off-the-shelf detto di nota,
+
+[46:38] Professore: Ma in generale, all'eco di questo, la stragrandissima maggioranza del software che si sviluppa in Italia è per uno specifico cliente.
+
+[46:56] Professore: Cioè c'è un cliente che viene e parla con uno sportorazzo e gli dice, senti, io ho un problema, io devo informatizzare questa cosa.
+
+[47:03] Professore: E riuscite a formalizzarmi e a probabilizzarci il risultato.
+
+[47:07] Professore: Devo gestire la progettazione del ristorante, voglio il software che mi gestisce bene, vogliono il sito che mi permette di fare questo.
+
+[47:18] Professore: In generale l'ecosistema informatico italiano vive molto bene, c'è tanto e tanto soldi, intorno al concetto di software scritto in uno specifico modo.
+
+[47:34] Professore: Qual è la differenza fondamentale tra questi due sottotitoli?
+
+[47:37] Professore: La differenza fondamentale, se non c'è scritto la lavagna, viene da chi definisce cosa deve fare questo software.
+
+[47:47] Professore: Cosa deve fare il world?
+
+[47:48] Professore: Chi ha deciso che cosa deve farlo?
+
+[47:53] Professore: Microsoft ha decisso world quali caratteristiche deve avere e quale volume deve avere.
+
+[47:59] Professore: Quindi i requisiti, le cose che deve fare un sistema world, le ha decise Microsoft.
+
+[48:06] Professore: Se invece io ho a che fare con un prodotto per un cliente, è il mio cliente.
+
+[48:12] Professore: Nessuno di noi viene stato interpretato da Microsoft come cosa vuoi in Word.it.
+
+[48:18] Professore: Ma se noi andassimo con un pacco di software in un'azienda dell'informatica, l'aziende dell' informatica deve chiedere a noi cosa vuole.
+
+[48:25] Professore: E questo però, vedremo, crea tanti altri problemi.
+
+[48:31] Professore: Praticamente il cliente che ci viene e chiede cosa vuol
+
+[48:34] Professore: Non hanno alcuna idea di cosa vogliono fare.
+
+[48:37] Professore: Se ci viene a chiedere il software il gestore del ristorante, dubito che abbia un'altea conoscenza informatica su tutte le funzionalità che vengono dalle software.
+
+[48:48] Professore: Eppure ci darà un elenco di cose da fare, bago, territorio, con dei buchi, con delle parti domande.
+
+[49:00] Professore: Via!
+
+[49:07] Professore: È fondamentale che un informatico abbia conoscenza di questo aspetto, sappia raccogliere questi e sappia in qualche modo tradurberlo.
+
+[49:17] Professore: In generale, un informatico deve avere una visione dell'intera cartellina, dell' intero processo di sviluppo, che come Mishko va ben oltre la singola carta di scrittura di lui.
+
+[49:35] Professore: Dobbiamo conoscerla.
+
+[49:36] Professore: Un insieme di tecniche e soluzioni allo stato dell'arte, che ci permettono di aggiappare la testa del cliente, trasformare le sue idee nei suoi soldi e arrivare a fare qualcosa che funzioni, che lui ci dica grazie e ci dia soldi.
+
+[49:53] Professore: Potenzialmente gli dà anche una aspettativa, io voglio anche quest'altro, qua stanno altri soldi, o io vogliono anche quest altro, ci sono altri soldini e così via.
+
+[49:59] Professore: Quindi è fondamentale che il service sappia insieme al metodo della GDE
+
+[50:05] Professore: Per progettare, sviluppare e testare un sistema software.
+
+[50:12] Professore: Quindi cos'è l'ingegneria del software che vogliamo fare in questo semestre?
+
+[50:17] Professore: Voglio trasferirvi in qualche modo le principali metodologie di base che vanno a fornire gli aspetti della produzione software professionale cioè
+
+[50:32] Professore: Tradurre un'idea in qualcosa che funziona a livello da essere costruito rispettando aspetti organizzativi e finali.
+
+[50:48] Professore: Ci torniamo, ci vediamo un pochettino... Un punto un attimino da ragionare ma
+
+[51:01] Professore: Quanto è maturo nuovo il mercato e il software?
+
+[51:02] Professore: Allora, nell'ultima settimana quanti software vi si sono bloccati, non considerando quelli scritti da voi?
+
+[51:07] Professore: Sei ragazzi.
+
+[51:13] Professore: Giorni in cui non si blocca davanti.
+
+[51:16] Professore: Già va facile.
+
+[51:16] SPEAKER_03: Al di là di quello scritto da voi, sei ragazzi!
+
+[51:31] Professore: Avete alcune altre esperienze di software che si sono bloccate?
+
+[51:35] SPEAKER_03: Allora, bloccati no, ma sono cose che mi stavano passando.
+
+[51:40] SPEAKER_03: Perché?
+
+[51:40] SPEAKER_03: Perché non ci sono sempre delle altre possibilità.
+
+[51:46] SPEAKER_03: Per esempio, su iPhone invece, da un esempio, le foto, i video, non sono delle semplici schermi rispetto a Android.
+
+[51:56] SPEAKER_03: Grazie per aver guardato il video, se vi è piaciuto lasciate un mi piace e iscrivetevi al canale.
+
+[52:21] SPEAKER_03: Il professore Abba della Posta, non ce l'ho chiesto.
+
+[52:34] SPEAKER_04: L'Abba della posta si blocca sempre.
+
+[52:36] SPEAKER_04: Però il professore ha chiesti un software.
+
+[52:47] Professore: Allora, ma se non muovi, qual è il problema?
+
+[52:58] Professore: 3.
+
+[52:58] Professore: Voi vi impressionate che si sta andando verso un software più maturo, voi siete abbastanza giovani ma se guardate al software di 10 anni fa, forse 15 anni fa avevate una memoria e non lo avevate,
+
+[53:15] SPEAKER_03: Allora, io vi posso dare una mia versione, che mi ha dedicato l'esperienza, ma con un po' più diciamo visione temporale.
+
+[53:40] Professore: E per me il software attuale è immensamente più stabile e meglio di quello che era venti anni fa o venticinque anni fa.
+
+[53:50] Professore: Se penso alle mie esperienze iniziali, io avevo Windows esplorato, cioè il sistema operativo che si bloccava.
+
+[54:00] Professore: Immaginate una cosa che voi avete forse visto da loro, la schermata blu che si sblocca.
+
+[54:09] SPEAKER_04: Prima succedeva molto male.
+
+[54:10] Professore: Io un giorno si bloccava Windows, ma qua il sistema web è in grado di essere proprio così avvicinato a fatto una meraviglia che si viene in un blocco e si viene via da solo.
+
+[54:16] Professore: E' qualcosa che per me è molto strano.
+
+[54:19] Professore: Il sito web che...
+
+[54:21] Professore: Ma il sito Web che si impalla...
+
+[54:38] Professore: Ormai sono abbastanza rari.
+
+[54:40] Professore: Certo, siamo usciti da un'epoca in cui questi software non erano più maturi, ma c'erano certi dei software che loro avessero dovuto capire qualche cosa che si fosse apparente.
+
+[54:52] Professore: Alcuni aspetti dello sviluppo software stanno maturando.
+
+[54:58] Professore: Ripeto, su questo vi vedo un po' fidati, non solo io,
+
+[55:03] Professore: Nella mia esperienza di informatico, io ho visto tanto che è cambiato nel tempo.
+
+[55:09] Professore: Quando io stavo all'università e usavo Word per scrivere la tesi, ma io ogni 30 secondi salvavo, c'era uno carattere salvato quando si bloccava Word in un'opinione.
+
+[55:19] Professore: C'è solo 100 minuti, non esistono più i tratti del liberatore.
+
+[55:27] Professore: Nonostante ciò però, ad oggi abbiamo ancora una serie di
+
+[55:32] Professore: Giusto per capire un attimino però la necessità dell'ingegneria del software, io vi racconto prima il progetto Care.
+
+[55:43] Professore: Care era uno sito cui Obama in qualche modo ci aveva messo la fascia, lo disperdava, in una volta di un'assistenza sanitaria abbastanza fluente e
+
+[56:00] Professore: Pesi di forno non c'erano, ma magari dovevo usare il Facebook quando al 500...
+
+[56:06] Professore: Cioè stiamo parlando del presidente di San Domenico che mi ha richiamato a rispondere della figura di cliente fatta da un'azienda informatica.
+
+[56:17] Professore: In generale, quando ho lanciato il software, l'1% dei dettagli sono riusciti a registrarsi durante la prima settimana.
+
+[56:28] Professore: Il budget originario dello sviluppo software è di 3 milioni di euro.
+
+[56:33] Professore: Il budget finale è 1,5 miliardi di dollari.
+
+[56:42] Professore: Questo al di là del fatto che abbiano annato 15 volte il budget, ma si ha parlato di una quantità già molto, immensamente superiore al Ponte di Getro.
+
+[56:56] Professore: Cioè, il mio pensiero fondamentale è che un miliardo e mezzo di dollari quando imparo i soldi in informatica dovranno essere fissati.
+
+[57:08] Professore: Qual è la principale fonte di spesa per una software awesome?
+
+[57:12] SPEAKER_00: Il software... No, no, no.
+
+[57:14] SPEAKER_00: Non il software.
+
+[57:15] Professore: Penso nel trasporto, nel costruzione.
+
+[57:19] Professore: Per esempio, la scienza che si può pagare a mille euro
+
+[57:24] Professore: L'Orbo è 400 mila euro al mese, magari.
+
+[57:28] Professore: L'orbo va bene lo stesso.
+
+[57:31] Professore: Ma la principale fonte di spesa di qualunque software house sono i dipendenti.
+
+[57:38] Professore: Cioè qua ci stanno stipendi per un miliardo e mezzo di dollari.
+
+[57:45] Professore: Significa una quantità di gente che ci ha lavorato, che fa imbaldire le mille persone del ponte di gente.
+
+[57:53] Professore: Per farvi capire quanto è grande il progetto di informatica e come riferimento appunto il conte diceva, se così è costato in emergenza 200 milioni di euro.
+
+[58:07] Professore: Quel software è costo 7 volte
+
+[58:17] Professore: Cioè c'è venuto 7 volte più sforzo umano, anzi molto di più.
+
+[58:22] Professore: E questo qua in 200 millimetri d'aereo ci sta una marea di acciaio e cemento.
+
+[58:27] Professore: Ok?
+
+[58:27] Professore: Laso il fluo e mi dicono un miliardo di metri.
+
+[58:32] Professore: Iniziamo un scenario di informatica che ricorda.
+
+[58:36] Professore: Chrome Strike, lo ricordate?
+
+[58:40] Professore: Non vi ricordavate Chrome Strike 2024?
+
+[58:44] Professore: Questo è benissimo.
+
+[58:45] Professore: Ah sì.
+
+[58:49] Professore: Un'azienda con un software che si chiama Falcon, che è una città di sicurezza che è il Microsoft Windows, che in teoria potrebbe monitorare all'interno del sistema operativo ransomware, attacchi di malware di quello che ci sono.
+
+[59:14] Professore: Uccida all'inferno del Sistema Operativo, comprimendo i fichieri.
+
+[59:19] Professore: Ok?
+
+[59:19] Professore: Quindi siamo arrivati al massimo possibile.
+
+[59:23] Professore: Rilasciano un update in emergenza alle 4.09 di mattina, sbagliano perché il sistema si aspettava 20 parametri e nell'aggiornamento ieri passavano 21.
+
+[59:40] Professore: Nessuno ha fatto controllo sul numero di parametre e questo porta ad un altro parallel memory
+
+[59:46] Professore: E a questo punto Blue Screen Object, questo è l'aeroporto di New York con tutti i nastri che danno il bagaglio alle ore.
+
+[59:57] Professore: Tutti gli schemi con Blue Screen object.
+
+[01:00:00] Professore: Il problema viene risolto in 90 minuti ma non basta perché i computer in questo periodo hanno un aggiornamento che blocca completamente il software
+
+[01:00:13] Professore: Il sistema operativo è quello che non permette di condividere.
+
+[01:00:15] Professore: Circa 8 milioni di imparati hanno potuto compiere una grandezza di services, praticamente per una giornata se il formato era ottimista, perché qualcuno aveva messo un parametro giusto.
+
+[01:00:37] Professore: E questo...
+
+[01:00:38] SPEAKER_00: Non c'era proprio sicurezza nel bombardamento del punto reale.
+
+[01:00:43] Professore: Questo cosa fa in modo da capire che non si parla di necessari ruoli, ad esempio della fase di gabbi, sviluppo, ma tutto quello che è la gestione del mistero informatico, le patch di sicurezza e cose del genere, c'è bisogno di approcci fatti con estrema attenzione.
+
+[01:01:04] Professore: Altro caso ben noto.
+
+[01:01:05] SPEAKER_04: Sì, il pavimento.
+
+[01:01:07] Professore: Sarà interessante vedere se il prossimo anno ci piacerebbe un po', oppure abbastanza, perché, secondo me, si è fatto sempre di modellare le loro cose, ha cominciato ad essere incartato e quando fu rilasciato era totalmente ignorante.
+
+[01:01:28] Professore: Esistava l'obiezione che praticamente erano solo bug e tutti si trovavano in continua.
+
+[01:01:34] Professore: Che vedi fuori, doveva essere il programma in cui lavoravamo fa più mesi e soprattutto azioni trovate del 75%.
+
+[01:01:52] SPEAKER_04: Ultimamente la quantità di task che vengono assegnate per un programma sono aumentate esponenzialmente rispetto ad anni fa.
+
+[01:02:00] SPEAKER_04: Quindi questo succede con la maturità del software?
+
+[01:02:04] Professore: E perché in qualche modo sta sbagliando una fase di stima di te?
+
+[01:02:15] Professore: O stima cosa vuol fare il software
+
+[01:02:18] Professore: Nei tempi e nei costi brevissimi, è l'errore di Ingenieria del software.
+
+[01:02:21] SPEAKER_00: Infatti sai per quanto il problema fu quei programmatori?
+
+[01:02:24] SPEAKER_00: Io ti dico che ero molto stressato perché non riuscivo a entrare nel progetto.
+
+[01:02:30] Professore: E' esattamente il problema, tutto quello che succede in qualunque azienda dell'informatica, nel momento in cui uno sbaglia lo schede.
+
+[01:02:37] Professore: Io prometto, per grosso ritardo, a chi chiedeva, il professor Storati, io credo che sia una questione molto riguarda
+
+[01:02:47] Professore: Perché succede questo?
+
+[01:02:54] Professore: Perché siamo in situazione di errata stima dei tempi, di che cosa posso fare.
+
+[01:03:01] Professore: Ma questi sono casi super reglamenti e infratri sui giornali.
+
+[01:03:06] Professore: Prometto a un ristorante di un certo caso di dare il sito web con 20 funzionalità in una settimana prossima, ma sto sbagliando e sto prendendo esattamente il ristoratore.
+
+[01:03:16] Professore: Allora in qualche modo il software può essere una disciplina che prova a insegnare all'informatico come ragionare bene, capire in anticipo che cosa va fatto, con quanto sforzo e dove vuoi portarti.
+
+[01:03:37] Professore: Luigi, vuoi fare tu la situazione?
+
+[01:03:46] SPEAKER_03: C'è una lista subitiva di gente che sono andati da un'altra parte del campo, che hanno fallito.
+
+[01:03:54] SPEAKER_03: E effettivamente è stata subitivata una nuova notte a chiunque che era un po' spiacevole da registrare gli stragi o altre cose in questo momento può evitare sbaglio.
+
+[01:04:05] SPEAKER_03: Una volta c'era questo e niente, solo una volta c´era questo.
+
+[01:04:10] SPEAKER_03: Avevamo...
+
+[01:04:13] SPEAKER_03: Allora, che cosa vedremo a questo posto?
+
+[01:04:41] Professore: Vedremo un codice di programmazione, ma non tutto.
+
+[01:04:46] Professore: Perché questo può essere un corso che ti dà una visione di quello che c'è intorno a quella programmazione.
+
+[01:04:51] Professore: Di quello che è dritta e topo.
+
+[01:04:55] Professore: Vedremo codice o non vedremo codici nello scenario che vi ho raccontato prima.
+
+[01:04:59] Professore: Io ho un programma che deve essere condiviso tra cellulare e back-end. Cosa metto su cellulale e cosa metto sul back- end?
+
+[01:05:06] Professore: Vedremo qualcosina di Google Code per scrivere codice un po' migliore, ma questa è la parte più piccola del programma del corso perché il corso in realtà mira a andare a lavorare su quattro macro pilastri del lavoro informatico che è come capire cosa hanno fatto, come progettare e infatti valutare
+
+[01:05:36] Professore: Come essere sicuri con enormi corrette che quello che stiamo facendo è proprio quello che ci rispondete.
+
+[01:05:44] Professore: E come fare ad evovere il software, come i visivi cambiano, nel frattempo garantendo sempre qualità, sicurezza, automazione di alcuni processi e soprattutto operatività.
+
+[01:05:58] Professore: Perché questa è un'altra cosa fondamentale.
+
+[01:06:01] Professore: Io se devo fare un aggiornamento del mio software
+
+[01:06:04] Professore: Io non posso dire a un cliente, proprio però tu, cancella tutti i dati che mi metti da capo, oppure ti faccio l'aggiornamento per una settimana senza software.
+
+[01:06:14] Professore: Non è una cosa che posso dire, quindi non me ne scopri nell'attività di un software e poi lo fai con le garantie.
+
+[01:06:22] Professore: In realtà queste sono dei macro-attivitati, uno dei quali ha tanti soldi di attività
+
+[01:06:31] Professore: E l'Ingenieria del software è quindi tutto questo grosso pezzo.
+
+[01:06:36] Professore: Questo di cui abbiamo parlato, appunto io la storia fondamentale, ma con le IAI, con l'evoluzione che stiamo avendo, serve ancora il programmatore?
+
+[01:06:50] Professore: Sì.
+
+[01:06:51] Professore: Serve ancora l'Ingenieria dei software?
+
+[01:06:53] Professore: Speriamo sì.
+
+[01:06:57] SPEAKER_00: Stanno cambiando un po' le cose, ma in generale
+
+[01:07:23] Professore: Una parte di un altro programma che avremo è la distribuzione di sistemi su cloud.
+
+[01:07:30] Professore: Con spoiler il progetto vi chiederà se utilizzate cloud.
+
+[01:07:34] Professore: Per il proggetto di Ingenieria del software dovrete demoiare la vostra applicazione su una qualche soluzione che ha cloud tra quelle gratuiti a disposizione, ma dovremmo imparare con cloud, ormai è il modo di scrivere soldi.
+
+[01:07:46] Professore: Un'altra grande modifica
+
+[01:07:49] Professore: Ormai sempre più si sta lavorando per l'aggregazione di componenti.
+
+[01:07:53] Professore: Io lo scrivo con un indirizzo end-to-end, infatti da tanti lati, su cui ci sta la sicurezza e il contenuto delle problematiche, sul quale il ruolo del formaggio sta cambiando ma almeno ad oggi
+
+[01:08:16] Professore: Non sembra che sia una situazione in cui l'informatico non serva più, sta cambiando un poco quello che deve fare.
+
+[01:08:27] Professore: Quello che vedremo è che con l'AI, una figura che abbia una visione dell'intero universo, il programmatore che si chiama Lippis
+
+[01:08:45] Professore: Mi mette un po' in dubbio su quanto possa essere ancora molto iniziale nei prossimi anni, ma un laureato, soprattutto magari magistrale o informatico, che tra l'altro legge, vediamo, con contezza di loro c'è dentro, è una figura che serve se si ha ancora per tanti, tanti anni.
+
+[01:09:06] Professore: Può ovviamente fare qualunque perché sono oltre 6-7 anni in questo momento totalmente impossibile, però ad oggi
+
+[01:09:14] Professore: Non so se avete anche sentito i trend recenti di aziende che avevano significativamente ridotto il numero di assunzioni di programmatori, salvo immediatamente ritornando su Eurovaldo.
+
+[01:09:27] Professore: E' uno delle parti che aveva provato a sostituire i programmatori con gli altri, ma forse non è così.
+
+[01:09:33] Professore: No.
+
+[01:09:33] Professore: Siamo ancora, scusami, in questa... serve ancora... Era un test.
+
+[01:09:39] Professore: Quindi...
+
+[01:09:42] Professore: Il corso che qui spero di disegnare, in questo corso dovremo vedere Big Teacher dello sviluppo software, dove la programmazione è un pezzettino all'interno del processo.
+
+[01:09:58] Professore: Allora, il corso.
+
+[01:10:00] Professore: Nel primo anno lo facciamo nel CFU, quest'anno sarà un corso abbastanza di traduzione, quindi le modifiche rispetto al 10 CFU come accennato all'inizio saranno veramente minimali.
+
+[01:10:12] Professore: Quindi chiaro non dici che c'è più, però c'entrano tante cose.
+
+[01:10:18] Professore: Saranno 36 lezioni, di queste 36 lezione avremo almeno 1 o 2 aziende che verranno a raccontarci delle cose.
+
+[01:10:26] Professore: Ogni anno abbiamo sempre qualche azienda che viene a raccomandarci come fanno Ingenieria del software e reti, quindi come funziona una parte del loro processo, una giornata all'interno dell'azienda informatica
+
+[01:10:43] Professore: Avremo delle parti esercitative in cui vi chiederò di portarle mentre ci lavoreremo nei groups per fare un po' il tipo di esperimento.
+
+[01:10:54] Professore: In generale, questa guardia ve la mostrerò mille mila volte perché rappresenta il tipo del processo di sviluppo
+
+[01:11:11] Professore: Capisco cosa si deve fare.
+
+[01:11:14] Professore: Lo stesso in macro sistemi, questo va su cellulare e questo va sul cloud.
+
+[01:11:19] Professore: E per ognuno di questi vado a scrivere la slide progetto di software, implemento, testo e lo faccio che l'opera.
+
+[01:11:33] Professore: Questo è il programma del corso.
+
+[01:11:36] Professore: Faremo un'invenzione di rischio.
+
+[01:11:40] Professore: Attività, progettazione, un pochettino di tricolore e qualità al software.
+
+[01:11:50] Professore: Mi immagino che c'è del dramma in corso su come avere strumenti che ci fanno capire cosa succede con le voci.
+
+[01:12:00] Professore: Tanto un altro testing che può sembrare di operation, cioè di come fa sì che un software in esercizio
+
+[01:12:10] Professore: Dica da solo se sta funzionando bene o no.
+
+[01:12:16] Professore: Tra parentesi, questa parte è il cuore del corso della magistrale che teniamo io qui su Starace, sul software project management.
+
+[01:12:28] Professore: Qui è un concetto di... Io parto da zero, c'è un cliente che si sta presentando a me per la prima volta, quali sono i passi che faccio?
+
+[01:12:35] Professore: Alla magistrale io ho il software che già esercizio, come faccio a modificarlo?
+
+[01:12:41] Professore: Per gli usciti vuoi riuscire a vedere i tuoi programmatori?
+
+[01:12:50] Professore: Processo di comunicazione, il solito.
+
+[01:12:53] Professore: Io vi metto le notizie principali che vi mette sul film e sul sito.
+
+[01:13:05] Professore: Se volete registrare il vostro film sulla certifica, preparatevi perché dovrete attivare la main list e questo è il codice del team di quest'anno.
+
+[01:13:30] SPEAKER_03: Funziona?
+
+[01:13:33] SPEAKER_03: Una volta.
+
+[01:13:35] SPEAKER_03: Comunicazioni da voi restituibili a maggior ragione, molto in più che al corso di programmazione agenti
+
+[01:14:05] Professore: Io qua vado alla vostra artificialità e professionalità internazionale.
+
+[01:14:12] Professore: Quindi, attenzione alle mail, non rispondo alle chatte sottili, la coordinatore ha preso questa regola perché sono subessato, quindi rispondono alle mail ben formate.
+
+[01:14:26] Professore: Metteteci o in SV o S3 sotto l'engineering all'inizio del subject,
+
+[01:14:34] Professore: Non accetto e non rispondo a bene o male le domande che vi siete.
+
+[01:14:39] Professore: Non gradisco particolarmente i medi che mi dicano cose già trattate nelle slide, nel testo del quesito.
+
+[01:14:50] Professore: Sono sempre a disposizione durante il procedimento e non ho cominciato messa in fisica.
+
+[01:14:58] Professore: Ok?
+
+[01:15:02] Professore: Allora, modalità d'esame.
+
+[01:15:06] Professore: La modalità di esame è in qualche modo molto simile a quella presione oggetto.
+
+[01:15:12] Professore: Quindi è richiesto uno scritto e un progetto orale favoritativo, se si vuole migliorare, obbligatorio, se c'è una significativa rispettanza per un proietto scritto a favore del progettio.
+
+[01:15:27] Professore: Se avete preso trenno al progetti
+
+[01:15:29] Professore: 18 hanno scritto, che alla fine mi stanno chiedendo le stesse cose del progetto, ma sono un po' rettino.
+
+[01:15:34] Professore: Quindi, esami scritto con le domande e poi devi fare il tuo lavoro.
+
+[01:15:39] Professore: L'esame scritto è molto simile al progettuale.
+
+[01:15:53] Professore: Ci sarà una prova intercorso, già fatta l'anno scorso e avremo una prova di percorso alla fine che migliorò in cui ci sarà la prima parte del programma.
+
+[01:16:28] Professore: Progetto di brutto novità.
+
+[01:16:31] Professore: Il progetto ha la traccia che è la stessa dell'esame in tecnologie web, quindi qualora vogliamo fare entrambi gli esami
+
+[01:16:50] Professore: Io vi correggo la parte... Scusate, un attimo passo lì.
+
+[01:16:59] Professore: Cosa è il progetto di Ingegneria del software?
+
+[01:17:08] Professore: E questo vi dovete consegnare l'intera capitale.
+
+[01:17:14] Professore: Il progetti di Ingenieria del Software è principalmente
+
+[01:17:19] Professore: Quindi è principalmente un documento in cui raccontate come avete capito bene io che cosa vi stavo chiedendo male, perché la traccia di Ingenieria del software sarà scritta molto male, come il tipico cliente che non sa cosa vuole a origo di quella cosa e al primo sottotitolo esattamente il contrario di quella.
+
+[01:17:44] Professore: E sarà un problema vostro venire fuori da questo
+
+[01:17:50] SPEAKER_01: Questo è il nostro compito, nel senso che con i componenti del gruppo dobbiamo capire la richiesta e fare delle scelte o capire che ci sono delle incongruenze e poi rivolgersi a lei come se fosse un potenziale cliente.
+
+[01:18:17] Professore: Nonostante questa differenza dipende, devo capire se nel corso del semestre riuscirò ad avere un tutor che supporto.
+
+[01:18:23] Professore: Se riesco ad avere il tutor andremo nell'alternativa con base di dati, con un incontro che viene con certezza di quello che ho imparato altrimenti come si è sempre fatto in altri anni sta a voi prendere una via e convincervi in fase di presentazione del progetto che avete scelto la via giusta.
+
+[01:18:43] SPEAKER_01: Il testo scritto male porta delle incongruenze.
+
+[01:18:50] SPEAKER_01: Era per capire le sue modalità.
+
+[01:18:54] SPEAKER_04: Questo è un progetto più grosso di programmazione, più o meno quando ci era presentato l'intorno.
+
+[01:19:06] SPEAKER_03: Inizio anche...
+
+[01:19:11] SPEAKER_00: Il progetto seguirà più o meno la stessa logica che avevamo fatto per base di dati e object l'anno scorso, quindi delle tappe, dei periodi di consegna.
+
+[01:19:33] Professore: Cerchiamo di capire come ad oggi non può risultare qualcosa,
+
+[01:19:41] Professore: Capiremo che ci saranno delle tante problematiche.
+
+[01:19:43] Professore: In questo momento però mi preme farvi capire una cosa, il progetto è la parte progettuale e la parte di verifica che quello che avete pensato e implementato funzionerà bene.
+
+[01:20:02] Professore: Arriveremo a capire che una bella parte del programma è che
+
+[01:20:11] Professore: Il testing, voi lo avete fatto finora lanciando il programma e mettendo in diretta i vostri lavori di business.
+
+[01:20:19] Professore: Questo immagino che vi faccio con il test di questo.
+
+[01:20:22] Professore: Non è realistico, non è il testing che si pertene.
+
+[01:20:28] Professore: In azienda, testing vuol dire che questa parte è automatizzata.
+
+[01:20:35] Professore: Io scrivo del codice che dà dei numeretti al mio programma
+
+[01:20:40] Professore: Il codice non lo troverete solo in questo.
+
+[01:20:43] Professore: Lo sto molto barattusando, ma è quello che vi chiederò.
+
+[01:20:48] Professore: Il testo sarà il codice automatico.
+
+[01:20:52] Professore: Io voglio codice e testa al tuo codice.
+
+[01:20:59] Professore: E qui avremo una bella parte di un soggetto che io sto pensando come organizzare il mio programma
+
+[01:21:07] Professore: Lo implemento per dimostrare che quello che ho pensato funziona realmente e vi faccio vedere come ho scritto codice che controlla se il codice funziona.
+
+[01:21:20] Professore: Questo è il progetto di Ingegneria del software.
+
+[01:21:23] Professore: Il progett, ragazzi questo è un punto focale di Ingenieria del Software, non è questo.
+
+[01:21:34] Professore: La parte di implementazione per me
+
+[01:21:37] Professore: E stava già a votare la chiesa.
+
+[01:21:41] Professore: Per me il cuore del progetto è questo e questo.
+
+[01:21:48] Professore: A maggior ragione, dato che l'implementazione a cui serve solo per valutare che insegnare e fare un merito di insegneria piacere era qualcosa di veramente realizzabile, da quest'anno, dopo l'organizzazione del corso di laurea, noi stiamo proponendo che
+
+[01:22:06] Professore: Se volete, la parte di implementazione la fate secondo le tecnologie web che scrive il professor Starace tra mezz'ora e il professor starace valuta la parte tecnologica implementativa io valuto la parte progettuale dell'app.
+
+[01:22:32] Professore: Due secondi legati, debiti esattamente come era facilitato oggi.
+
+[01:22:37] Professore: Sono slegati, fate quello che volete, come volete e potete avere valutazioni con aumenti divergenti ma c'è una traccia comune e se vi fate insieme la parte di implementazione
+
+[01:22:58] Professore: Se per qualche motivo volete fare solo Ingenieria del software, perché siete vecchio ordinamento, perché tecnologie web non lo volete, o perché avete pensato sull'industrialità di frame, sconsiglierei qualcosa, la parte di implementazione la potete fare con più o meno qualunque tecnologia vogliate se non volete farlo.
+
+[01:23:22] Professore: Però vi trovate che state facendo del lavoro
+
+[01:23:26] Professore: In più rispetto a studi dell'università.
+
+[01:23:32] SPEAKER_00: No, faccio solo questo per non parlare di fatto, perché tecnologie web, a quello che ho visto quest'anno, ogni tanto è una materia obbligatoria.
+
+[01:23:39] Professore: È obbliga-toria o poco ci vuole?
+
+[01:23:40] SPEAKER_00: Perché la tecnologia web ha subito... Io questo è un vecchio ordinamento, cioè un vecco ordinamento.
+
+[01:23:47] SPEAKER_00: La materia, io tengo la materia su, la materia del professore sulla me.
+
+[01:23:51] SPEAKER_00: Sì, su se c'è più.
+
+[01:23:52] SPEAKER_00: Posso?
+
+[01:23:52] SPEAKER_00: Tu hai tutto.
+
+[01:23:53] SPEAKER_00: Qualunque cosa.
+
+[01:23:56] SPEAKER_03: Allora, partiremo ovviamente... Lei presenta il documento al programma di un'ultima edizione nel corso da 22 e quello 25 del settembre.
+
+[01:24:10] SPEAKER_00: Quindi quello del secondo anno?
+
+[01:24:13] SPEAKER_03: Quello dell'anno scorso.
+
+[01:24:16] SPEAKER_03: Stelle World, libero e benvenuto, ho l'obbligo di rispettarlo, di seguire il corso la 9 settembra.
+
+[01:24:23] Professore: Il corso dà un effettivo di più per gli argomenti e gli appartamenti in più che non sa ritrovare nel suo mercato.
+
+[01:24:29] SPEAKER_00: Quindi, lei ha diritto e tiene la capacità di sostenere l'esame su tutto quello che è citato nell'anno scorso.
+
+[01:24:37] SPEAKER_00: Ci saranno gli appelli, tutti i tempi ci saranno io, vi faccio io, e comunque in generale sarà per sempre chiaramente la possibilità di fare gli appeli da 6 a 5 ore di tecnologie web.
+
+[01:24:48] SPEAKER_03: Quello è il risultato, partendo dal corso, dei tanti argomentati da dare per fare l'examen.
+
+[01:24:54] Professore: Comunque, il progetto così funziona questa organizzazione sia perchè ha 9-9, invece di 10-12, sia perché ha 16.
+
+[01:25:08] Professore: Quindi ci saranno altre parti che andranno poi a differenziare e, se sarà possibile dire ok, ridurre alcuni argomenti rispetto ai 6-7 anni.
+
+[01:25:20] Professore: Se volete
+
+[01:25:23] Professore: Avete questa opportunità che noi vediamo come un bel acceleratore, che tutti gli studenti prima di voi si facevano le implementazioni più generiche del software per Ingenieria del software e una traccia totalmente differente di implementazione per tecnologie web.
+
+[01:25:39] Professore: Da quest'anno vi diamo la possibilità che la stessa tracce io vi faccio guardare la complementazione del testing e il professor Staraci ti guarda l'implementazione.
+
+[01:25:49] Professore: Ok?
+
+[01:25:50] SPEAKER_03: Solo un altro argomento, sto facendo una risposta.
+
+[01:25:53] SPEAKER_03: Un altro argometto a supporto del fatto che si diventano i corsi paralleli.
+
+[01:25:59] SPEAKER_03: Al di là del fatto di aver introdotto il documentato dal nome, il taglio pubblicologico in cui vediamo tanti tempi, tante puntiglie, eccetera, quelle che ormai sono troppo, i due corsi che sono paralleli non sono del stesso semestre, oltre che per dare la possibilità al progetto.
+
+[01:26:20] SPEAKER_03: Anche qui ci sono un sacco di strutture per questi corsi.
+
+[01:26:26] Professore: Molti aspetti che voi vedete anche in questo corso riguardanti l'oggetto design, riguardante il design pattern, trovano poi immediata applicazione nella parte che facciamo ovviamente tecnologicamente dopo alla versione del futuro web.
+
+[01:26:42] SPEAKER_03: La parte del testing, se andate qui e vedete il concetto dell'automation view browser, la forza del futuro è quella del testing
+
+[01:26:50] SPEAKER_03: Testi a livello di sistema e di quando, quindi andando oltre i testi di età, con un testing di accessibilità.
+
+[01:26:57] Professore: Quindi faremo... continueremo anche a evitare che ci siano dei problemi.
+
+[01:27:04] Professore: A questo mi invito a seguire tra l'altro che si rimanendo anche in pari, sotto la mano, questo è il modo migliore per finire questi problemi, secondo me.
+
+[01:27:19] SPEAKER_04: Ok?
+
+[01:27:21] SPEAKER_04: Non so se ne parleremo dopo come materiale in riferimento, perché forse solo l'elezione ci consiglia un luogo.
+
+[01:27:32] Professore: Sì, ha scritto che sul team appariranno i dettagli, ma comunque sono dei migliori elementi, in particolare il testo di Amazon è stato scritto sulla scheda ufficiale del Consiglio
+
+[01:27:52] Professore: Progetti, altra cosa importante.
+
+[01:28:20] Professore: L'abbiamo già fatto in generale per una razione oggettiva.
+
+[01:28:24] Professore: Due o tre persone, molto meglio due e tre.
+
+[01:28:32] Professore: Gruppi singoli permessi solo esclusivamente per studenti di laboratorio, gli altri sono motivatissimi, motivazioni che stanno al suolo.
+
+[01:28:48] Professore: L'obiettivo del soggetto è di fornire una palestra di vita azionale, una sorta di gioco di ruolo per riuscire ad allenarsi dove voi dovete
+
+[01:29:17] Professore: Per fare il meglio, posso dire che faccio molti tempi sui registri che stanno andando a chiedere.
+
+[01:29:30] SPEAKER_04: Quindi...
+
+[01:29:30] SPEAKER_04: Senti, io ho più di tutto già provato a riuscire a lavorare in una città web, ma non è così facile.
+
+[01:29:34] SPEAKER_04: Non un evento particolare, ma una data fissata al capo di capacità per studiare in maniera ancora più intensa.
+
+[01:29:44] SPEAKER_03: Io credo che sia così.
+
+[01:29:51] Professore: Quindi dovete sviluppare un prodotto di altra qualità dove, ripeto per me, il codice non è manco di striscio da parte fondamentale.
+
+[01:30:06] Professore: Ripeto, non è un esame di programmazione.
+
+[01:30:10] Professore: La programmazione che si deve fare e che è già stata portata in altri progetti
+
+[01:30:15] Professore: Io voglio vedere quello che intorno alla programmazione.
+
+[01:30:18] Professore: In questo momento non avete neanche idea di cosa sia, ma vedrete che c'è tanta roba da discutere prima e dopo della programmazione ed è quello che io andrò a valutare.
+
+[01:30:29] Professore: Quindi un codice spettacolare, ma con documentazione infima, non vi può passare l'esame.
+
+[01:30:38] Professore: Ok?
+
+[01:30:41] Professore: Modalità del progetto.
+
+[01:30:45] Professore: La modalità di presentazione del progetto, anche questa vuole essere una palestra, in particolare vuole esser una palestra pre-seduta di laurea.
+
+[01:30:56] Professore: Quindi la presentazione di un progett, a differenza della programmazione oggetti, si farà imparare un po'.
+
+[01:31:06] Professore: Non lo so.
+
+[01:31:08] Professore: Può essere che mi chiederò di lanciare il progeto, ma anche no.
+
+[01:31:14] Professore: Voglio!
+
+[01:31:15] Professore: Una presentazione del caos, sicuramente si può fare insieme al professor Stadace di Manale Pucci a tecnologie web sulla esecuzione di un progetto.
+
+[01:31:27] Professore: Ma per me la parte di RAN non lo guardo proprio.
+
+[01:31:33] Professore: Io voglio una presentazione PowerPoint in cui mi dimostriate che avete capito bene cosa volevo, pensato bene
+
+[01:31:44] Professore: Pensato bene le classi, testato bene i tuoi sogni.
+
+[01:31:49] Professore: Quindi volete una presentazione tecnica nel palo d'artonico in cui avete 10 minuti, che è esattamente lo stesso tempo del tesoro dei laureati, per convincervi della bontà del vostro operato sull'intero processo di evoluzione delle somme.
+
+[01:32:06] Professore: C'è esattamente la stessa cosa che vi è chiesto all'iniziativa di laurea.
+
+[01:32:11] Professore: Quando andate a fare la presentazione dell'iniziazione di lauree, dovete fare una presentazione di 10 minuti in cui fate capire alla commissione, cioè agli esperti di informatica, cosa avete fatto.
+
+[01:32:23] Professore: Non potete lanciare l'esecuzione del programma, ma dovete far capire che siete maturi assolutamente da aver capito qual era il problema, da averlo implementato e da aver controllato che la vostra implementazione facesse quello che era necessario.
+
+[01:32:40] Professore: Durante la posizione possono soffrire ovviamente domande di ogni tipo, perché hai fatto questa scelta piuttosto che quest'altra.
+
+[01:32:50] Professore: Regola che valeva a oggi e che vale assolutamente anche in questo momento, collective ownership.
+
+[01:32:57] Professore: Il software, il progetto è del gruppo, non esiste io ho fatto questo e ora mi dovrei scoprire questa altra cosa.
+
+[01:33:06] Professore: Ognuno deve sapere rispondere su tutto il progetto.
+
+[01:33:14] Professore: In generale, la valutazione sarà sulla qualità dei derivative e sulla qualitā della presentazione.
+
+[01:33:21] Professore: Quando una presentazione che possiamo guardare questo rosso su slide di scopo blu
+
+[01:33:35] Professore: E IAI, la posso usare?
+
+[01:33:39] Professore: Sì, potete usare IAI.
+
+[01:33:43] Professore: Potete usate IAI a due condizioni.
+
+[01:33:48] Professore: Uno, che indiciate come, dove e quando l'avete usata.
+
+[01:33:54] Professore: Due, che voi rimanete in ogni caso i fully responsible per quello che vi state consumando.
+
+[01:34:04] Professore: Quindi ovviamente è inutile dirlo che non potete dire, ah questo non funziona perché c'è altri cittadini che lo hanno generato così.
+
+[01:34:11] Professore: Calcio nel sedere.
+
+[01:34:15] Professore: Dovete sapere giustificare e spiegare il perché di ogni simbolo del negozio.
+
+[01:34:25] Professore: La cosa che non accetto neanche io stesso è quando vedo codici generali automaticamente idealiati
+
+[01:34:34] Professore: Che magari stanno utilizzando dei costrutti particolari di linguaggi di programmazione e dico che è questa cosa, e gli studenti dicono che lo so.
+
+[01:34:44] Professore: Allora, io voglio indicare quello che sarà un reale contesto aziendale.
+
+[01:34:49] Professore: In un valuto contesto anzianale voi potrete usare strumenti ideali in supporto alla gestione di voi.
+
+[01:34:55] Professore: Siete liberi di usarlo e sarete anche molto difficili per me capire se l'avete usato o no.
+
+[01:35:02] Professore: Ma voi siete
+
+[01:35:03] Professore: In ultima istanza, responsabili di tutto quello che vi insegnate e mi dovete saper spiegare il perché o gli occhi si trovano al carattere necessario all'interno del codice d'oggetto.
+
+[01:35:19] Professore: Sotto questi vincoli fate quello che volete.
+
+[01:35:24] Professore: Ok?
+
+[01:35:26] Professore: Chi non mi sa spiegale qualcosa nel codice
+
+[01:35:31] Professore: Viene bocciato e deve fare una nuova possibilità all'interno del progetto, dove poi ovviamente sarà completamente maturato di domande in seconda presentazione per capire se avessero diventato padroni o meno.
+
+[01:35:46] Professore: E ragazzi, dunque è esattamente quello che succederà con un paziente informatico, volendo usare Grondo, volend'usare ciò che è costitutivo, volenda papaya, fate quelle che volete ma alla fine volete un'azienda pagata per
+
+[01:36:01] Professore: Il risultato che vi riferite dovrebbe essere proprietario di quello che state consegnando.
+
+[01:36:14] Professore: Potete fare esattamente come viene detto in un'occasione oggettiva l'anno scorso, progetto scritto come volete, materiale, eccolo qua, insomma
+
+[01:36:29] Professore: Un testo che si chiama Ingenieria del software, penso sia il testo di base adottato in qualunque università del mondo mondiale.
+
+[01:36:40] Professore: Il testo Solomon Hill è molto più alto nel nostro programma e copre anche una buona parte del corso della magistrale dell'Università dell'Occidente.
+
+[01:36:53] Professore: Quindi è un testo grosso.
+
+[01:36:55] Professore: C'è anche il Pressman, un po' di stellare, perché adesso si chiara...
+
+[01:36:59] Professore: Ecco qua, perfetto, a posto.
+
+[01:37:30] Professore: Allora, io non posso sapere se voi avete sostenuto altro problema.
+
+[01:37:41] Professore: Io vi racconto un scenario in cui potrete ricevere e che voi fate tutto l'esame e quando lo vado a verbalizzare la segreteria, perché dopo la verbalizzazione io non lo so.
+
+[01:37:57] Professore: Qui, sicuramente...
+
+[01:37:59] Professore: Potete fare il procedimento nelle due parti, non potete verbalizzare l'esame.
+
+[01:38:09] Professore: Il resto è un po' la consegna del progetto, quindi non ho più modo di sapere che siamo in grado di farlo.
+
+[01:38:17] SPEAKER_03: Ok, se non si accontentano, non andiamo a lavorare.
+
+[01:38:23] SPEAKER_03: Sì, sì, sì.
+
+[01:38:23] SPEAKER_03: Siamo brutto?
+
+[01:38:24] SPEAKER_03: Sì.
+
+[01:38:28] Professore: Grazie a tutti.
+
+[01:38:52] SPEAKER_00: Grazie per aver guardato il video, iscriviti al canale e attiva la campanella.
+

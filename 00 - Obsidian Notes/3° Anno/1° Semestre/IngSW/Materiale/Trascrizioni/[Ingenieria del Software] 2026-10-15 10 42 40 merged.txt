@@ -1,0 +1,1370 @@
+[00:01] Professore: Martedì avete fatto una lezione su Snapchat, quindi adesso siete padroni di un ulteriore diagramma UML che avete visto vi permette di andare a rappresentare i cambiamenti all'interno della vita di un oggetto, di un'identità, di qualche cosa che voglio andare a presentare.
+
+[00:22] Professore: Immagino il professor Sarace molto...
+
+[00:26] Professore: Appassionato e addentro agli step chart mi abbia fatto una bella panoramica su quanto gli step chart, non so quanto vi ha raccontato anche del fatto che gli step charts sono uno degli strumenti più utilizzati in alcuni contesti particolari, per esempio in ambito aeronautico, in ambiti automotive.
+
+[00:44] Professore: Sono estremamente, cioè in questo momento per esempio le case automobilistiche devono progettare come funziona un sistema
+
+[00:56] Professore: Un cruise control o un sistema non basato su AI lo fanno con state chart perché esistono degli strumenti che dagli state chart generano automaticamente codice che vanno sulle centrali.
+
+[01:08] Professore: Quindi sono uno strumento largamente utilizzato, probabilmente dopo il class diagram è il secondo più largamente usato.
+
+[01:19] SPEAKER_02: Con Simulink e Matlab.
+
+[01:23] Professore: Questo è accennato?
+
+[01:24] SPEAKER_02: Sì, c'è il codice.
+
+[01:29] Professore: Se ci raggiungo, lei da uno step chart ha il tubo di funzionamento, quindi se al contrario io ho uno scheletro, con lo step chart posso riempirlo con l'implementazione.
+
+[01:42] Professore: Quindi lo State Chart veramente permette di avere un'implementazione e la cosa poi bellissima è che io posso fare testi sullo State Chart.
+
+[01:49] Professore: Se il traduttore funge da compilatore e ho più o meno zero garanzia per introdurre il tag, io testo lo State chart e ho una bella garanzìa del codice di uscita.
+
+[02:02] Professore: Allora, le cene di oggi sono queste.
+
+[02:07] Professore: Allora, vi ho caricato le slide anche queste, quindi comunque adesso avete tutte le slide del corso, tutto anche le slide della prossima lezione già caricate.
+
+[02:40] Professore: Abbiamo detto che chiusa la parte in cui le tecnologie di figura erano costruite, da questo punto per tutto il resto del ciclo di vita del software adotteremo un linguaggio tecnico formale da un informaturo per un informante.
+
+[02:57] Professore: Per tutto il corso andremo a guardare cose più concrete rispetto agli aspetti
+
+[03:08] Professore: Abbiamo detto che l'obiettivo del Sistema Design è quello di definire una macro-strutturazione, quindi sistema in moduli e di prendere delle scelte decimali in base.
+
+[03:25] Professore: In particolare abbiamo visto 8 scelta in base da prendere, capire prima cosa quali sono gli obiettivi per lo specifico software che abbiamo creato
+
+[03:34] Professore: Ricordandoci sempre che nel mondo dell'informatica la coperta è sempre corta e quindi diventa impossibile utilizzare tutto contemporaneamente, è fondamentale come punto semplice andare a definire quali sono gli obiettivi qualitativi da massimizzare all'interno del software che vogliamo sviluppare, poi spezzare il sistema di tutti i sistemi, definire come se il sistema deve gestire concorrenza o meno, questo chiederà una lezione apposta.
+
+[04:01] Professore: Hardware software mapping, Persistenza delle informazioni, Identity and Impact Management.
+
+[04:08] Professore: In generale il controllo dell'interazione e come deve avvenire, basato su eventi, concili, thread, database e così via, e situazioni utili.
+
+[04:19] Professore: Questi sono gli 8 step fondamentali per trovare e prepararci un unico risultato che vi consiglierà qual è l'obiettivo massimo.
+
+[04:29] Professore: Nella lezione scorsa su design avevamo ragionato molto su Design Goal, nella lezione di oggi ragioniamo molto su System Decomposition, riprendendo e approfondendo significativamente una serie di concetti di base che avevano intravisto al corso in programmazione oggetti.
+
+[04:49] Professore: Allora, abbiamo raccontato che
+
+[04:57] Professore: Non posso avere usabilità e performance, non posso avere tante funzionalità e una consegna rapida, e così via.
+
+[05:22] Professore: Compatibilità mi chiede di essere aperto e quindi aumento lo specifico attacco per la sicurezza.
+
+[05:25] Professore: Allora, tutto va ogni volta deciso a zero?
+
+[05:27] Professore: In realtà no, perché vediamo che esistono alcune regole di base di buon design che in qualche modo le possiamo vedere come uno scaling up dei concetti di clean code.
+
+[05:47] Professore: Quindi su Clean Code abbiamo detto, vabbè, indipendentemente da come stiamo scrivendo codice, però scrivere un codice pulito, storto morto è pressoché sempre un fantasma.
+
+[05:58] Professore: E adesso vediamo uno scenario molto simile a livello di design.
+
+[06:02] Professore: E quindi ci rendiamo conto che, independentementi da quale siano i credori, indpendentimenti da quali siano gli obiettivi di design, una serie di aspetti è sempre il buon accordamento.
+
+[06:13] Professore: Alcuni sono assolutamente banali, altri...
+
+[06:16] Professore: In maggio non mi approfondiremo per la prima volta.
+
+[06:18] Professore: Allora, in generale esistono dei diversi design generici, delle best practices di design che valgono tutto.
+
+[06:28] Professore: E il primo criterio fondamentale è questo qui.
+
+[06:32] Professore: Progettare per anticipare il cambiamento.
+
+[06:36] Professore: Vi sto raccontando da ormai un mese che all'interno dell'informatica, all'internet software, il cambiavento non è un
+
+[06:43] Professore: Se avverrà, ma non quando avverà.
+
+[06:46] Professore: E' assolutamente scontato che all'interno della vita di un software ci saranno delle modifiche e spero di avere ormai argomentato a sufficienza il concetto che quanto più queste modifichi le riusciamo a fare facilmente, tanti più volgarmente esordi una software house si potrà dare a casa.
+
+[07:05] Professore: Io chiedo X al cliente per fare una modifica
+
+[07:08] Professore: Ma se questa modifica la riesco a fare molto facilmente, io sto guadagnando un bel po' rispetto ai soldi che potevo andare a fare delle modifiche importanti.
+
+[07:20] Professore: Quindi in generale il punto di partenza dovrebbe essere nel momento in cui io parto dal forno bianco
+
+[07:26] Professore: Non implemento una soluzione, non progetto e implemento la soluzioni che risolva il minimo indispensabile in questo momento ma in realtà io voglio progettare e implementare anticipando il cambiamento.
+
+[07:42] Professore: Che vuol dire anticipare il cambiament?
+
+[07:44] Professore: Vuol dire che io per quanto possibile senza strafare ma devo
+
+[07:51] Professore: Fare delle scelte iniziali che possano favorire e semplificare l'evoluzione futura del sistema.
+
+[07:59] Professore: Al corso di Object Orientation, al concetto di Object orientation avete fatto due scelta inconsapevoli esattamente in questa direzione.
+
+[08:12] Professore: Il pattern DAO è la prima scelga.
+
+[08:16] Professore: Perché abbiamo introdotto i pattern DAOs?
+
+[08:19] Professore: Perché abbiamo detto
+
+[08:21] Professore: Nella vita di un software può succedere abbastanza frequentemente che cambia il modo con cui salviamo le informazioni, la persistenza del dato.
+
+[08:32] Professore: Allora se nel momento in cui ho specializzato il software per la prima volta io divido nettamente un'entità dal modo con il quale salvo questa entità, io sto lavorando per anticipare il cambiamento e quindi quello che abbiamo fatto era stato di deduire
+
+[08:52] Professore: Uno, il controller.
+
+[08:54] Professore: Questi controller avevano sotto una serie di PTO entities, modelli che si chiamavano in italiano, potrei fare qualche lungo di precisazione su questo, e che cosa avevamo detto?
+
+[09:11] Professore: Qual era l'idea del DAO?
+
+[09:15] Professore: Separare i concerni in modo che il modello... Separare le concerni, ma separare tutti i concernini, con cosa ci avremmo fatto?
+
+[09:22] SPEAKER_00: Non ho capito?
+
+[09:23] Professore: Come si pronuncia in italiano?
+
+[09:24] Professore: È un'ottima versione inglese, ma in italiano...
+
+[09:27] SPEAKER_00: Le responsabilità.
+
+[09:28] Professore: Le responsabilità, separare le responsabilità, tra un DTO, per esempio una classe che modella uno studente e questo per esempio è il DTO L
+
+[09:50] Professore: E abbiamo a fianco DAO Enemy, che è la classe che offrirà tutto un insieme di metodi per salvare e recuperare questi oggetti dal modo con cui stiamo offrendo resistenza nel sistema.
+
+[10:09] Professore: In realtà questo poi l'abbiamo anche evoluto.
+
+[10:12] Professore: Ne abbiamo viste due versioni.
+
+[10:15] Professore: La prima era quella di avere Kintyom e DAO
+
+[10:19] Professore: Però in realtà poi verso la fine del corso, molto rapidamente e molto specialmente dato alla collocazione del corse vi avevo dato anche una seconda versione del DAO dove questa non era una classe ma era una interfaccia.
+
+[10:42] Professore: E la classe reale com'era?
+
+[10:44] Professore: Nel database.
+
+[10:48] Professore: C'è da sotto una DAO-N MySQL che è l'implementazione di questa interfaccia per lo specifico Dbms.
+
+[11:05] SPEAKER_00: Cioè nel modulo che è connessione a questo.
+
+[11:10] Professore: Uno mi ricorda cos'è l'interface, che non si ha sempre la prima fila?
+
+[11:14] Professore: Ma va a dire che qualcuno si ricorda cos'è l'Interface, ma c'è una pianeta che sa anche altri concorsi.
+
+[11:31] Professore: Cos'è un classico interface ragazzi?
+
+[11:34] Professore: E' una classe, vuoi farlo qua, in modo in cui ci sono solo le prime metodologie.
+
+[11:41] Professore: Perfetto.
+
+[11:43] Professore: E che senso ha?
+
+[11:44] Professore: Più classi possono implementare stesse firme, ma con un'implementazione diversa.
+
+[11:48] Professore: E che vantaggio?
+
+[11:49] Professore: Che senso?
+
+[12:12] Professore: No, io per avere codici web in maniera molto divergente posso avere da uno studente la versione MySQL passata su tutti gli inserimenti, la version che salva un server e MindOS che è fatta dal suo meccanismo, con qualità diverse dovrei non avere molto codice in comune.
+
+[12:31] Professore: C'è un altro grosso vantaggio nel utilizzo dell'interfaccia.
+
+[12:40] Professore: Sono belle parole, ma sono ancora un mannaggio molto più pratico di un programmatore recente usato.
+
+[12:43] Professore: Io le mie codiche mi intercaccio appunto direttamente con... Prima fila, prima fila!
+
+[12:49] Professore: Vabbè, vai!
+
+[13:05] Professore: Non mi state capiricendo, state dicendo tutti concetti giustissimi, ma sono tutti concerti molto astatti.
+
+[13:13] Professore: Mi garantisce esattività, mi garantisce sicuramente che se avrò domani DAO N-AOS, che magari a parte l'esempio è un numero come questo, entrambi però vengono gli stessi signori e cammina morta.
+
+[13:30] SPEAKER_02: Il mio codice continua a funzionare a prescindere dall'implementazione e io l'interfaccio con l'imperfaccia e non con il download, con l implementazione.
+
+[13:39] Professore: Nel momento in cui ho un'altra implementazione
+
+[13:59] SPEAKER_00: Le interfacce continuano a fornire gli stessi metodi, però l'implementazione per ognuno di quei metodini varia.
+
+[14:29] Professore: Ok, perché io posso... dallo stesso metodo posso gestire a seconda dell'oggetto che me lo stende come vuole?
+
+[14:38] Professore: Quale lista di stringhe... Che... ...dente... ...vai... ...ds... ...che prende uno stringa... ...cds.
+
+[14:49] Professore: Ok?
+
+[15:00] Professore: Il DAO contiene al suo interno tante signe e documenti.
+
+[15:04] Professore: Per esempio, per un DAO studente ci sarebbe molto bene un medico che è più studente dai corsi di studi, che prende come parametro una stringa informatica e mi restituisce in una revista tutti gli studenti online.
+
+[15:17] Professore: Non c'ho l'informazione.
+
+[15:19] Professore: E poi da qua a qua io do, parli, passi.
+
+[15:26] Professore: Non mi fanno esprimere esattamente la stessa sigla,
+
+[15:54] Professore: Però adesso il codice gdp sia veramente un'area internazionale per la pesca.
+
+[16:00] Professore: Ok, quindi come stavo parlando?
+
+[16:02] Professore: Poi ho definito il contratto, guardo un po', scusate, qua che avete tanta inclemenza dell'interfaccia, come sono bravo sto rispeccando il contratta.
+
+[16:14] Professore: E che c'è?
+
+[16:16] Professore: No, il vantaggio è un vero e un altro.
+
+[16:20] Professore: Ma io come uso da...
+
+[16:31] SPEAKER_00: Io chiamo il metodo l'interfaccia e non il metod... Io creerò un oggetto
+
+[16:55] SPEAKER_00: Questo è il vero vantaggio dell'interfaccia, che io posso castare qualunque oggetto, fare il casting all'interface.
+
+[17:00] Professore: Quindi io dico, dato studente uguale
+
+[17:24] Professore: Io, DAO studente MySQL, sto facendo a destra e a sinistra di una interazione, di una variabile, ci metto cose diverse.
+
+[17:46] Professore: E perché questa cosa è diversa?
+
+[17:49] Professore: È bella perché, a parte questo punto di istanziazione, in tutto il resto del codice io non ho la più valida idea di quale specifica istanza di implementazione del interfaccio sposare.
+
+[18:09] Professore: E se io riuscissi a togliere da mezzo anche questa, che lo vedremo tra un paio di lezioni come parla, io ho un mio conto per te.
+
+[18:19] Professore: Che non ha più paura di vedere che cosa sta usando.
+
+[18:24] Professore: Usa una variabile di lungo interfaccia, anche se una variabili di lunga interfacce non è possibile, ma perché sarebbe una classe passata a interfaccio.
+
+[18:35] Professore: Questa è la vera pratica concreta, cosa positiva dell'interfaccia che io le posso utilizzare come tipo di variabile
+
+[18:48] Professore: E ci mettono all'altro lato della compilazione e dell'estanziazione una qualunque implementazione.
+
+[18:55] Professore: E perché funziona?
+
+[19:01] Professore: Avete fatto anche linguaggi di programmazione, perché questa roba sta funzionando?
+
+[19:06] Professore: Perché so che il compilatore verifica che questo offre tutti i metodi di questione e quindi sono scambiati.
+
+[19:18] Professore: E' il compilatore che mi garantisce.
+
+[19:20] Professore: Se la classe che dichiara Implements Interfaccia non implementa veramente i metodi, chi dice?
+
+[19:28] Professore: Chi?
+
+[19:30] Professore: Ciò è un errore di compilazione.
+
+[19:32] Professore: Quindi nel momento in cui voi dichiarate che una classe complementa un'interfacca state promettendo che quella classe implementa quei metodi perché non solo
+
+[19:47] Professore: Bellizze astratte di dire, così sono coerenti.
+
+[19:49] Professore: Ma perché a questo punto lo posso direttamente sostituire all'interno del codice.
+
+[19:57] Professore: E questo è un realistico abbaccio.
+
+[19:59] Professore: Significa che io posso sganciare il parabese e mettercelo in acqua modificando una di più abitudini.
+
+[20:06] SPEAKER_00: Una.
+
+[20:06] SPEAKER_00: O anche zero, poi.
+
+[20:07] SPEAKER_00: E vengo... Sì.
+
+[20:09] Professore: Una, zero, va bene.
+
+[20:10] Professore: Quindi...
+
+[20:16] Professore: Questo è un modo di anticipare il cambiamento.
+
+[20:25] Professore: È gratis?
+
+[20:26] Professore: No, perché ho dovuto creare.
+
+[20:29] Professore: Che faccio?
+
+[20:35] SPEAKER_03: Ho dovuto realizzare un pass.
+
+[20:37] SPEAKER_03: Dov'è il posto in più?
+
+[20:38] SPEAKER_03: Nello studio...
+
+[20:39] SPEAKER_00: E anche l'overhead, c'è anche un sacco di overhead poi nel passaggio tra...
+
+[20:49] Professore: Mi aspetto che questo non contenga neanche una riga oltre necessario.
+
+[21:04] Professore: L'efforto in cui vi ho fatto, ho creato l'interfaccia.
+
+[21:09] Professore: Ci può essere qualche infinitesimo impatto di performance nel gestire questo,
+
+[21:18] SPEAKER_00: Su un livello così basso sì, man mano che saliamo sull'astrazione con le interfacce l'overhead diventa significativo.
+
+[21:24] SPEAKER_02: Professore tra l'altro noi abbiamo avuto un esempio all'esame di UPSD perché dato la grande quantità di interfaccia
+
+[21:35] SPEAKER_02: Qual era il metodo che chiamava?
+
+[21:36] SPEAKER_02: Che usava il metodolo sbagliato per fare...
+
+[21:42] SPEAKER_00: Il set, il professore si era confuso, non aveva fatto l'override del confronto di SQL e quindi diceva il confrondo sul set però era ordinato il conflotto, per esempio.
+
+[21:54] Professore: Ovviamente più è dato il manovrio di fatto delle...
+
+[22:01] Professore: Gli approfondimenti forse che nel quotidiano da sviluppatore difficilmente utilizzerete a quel livello, ovviamente ci sta benissimo, vi si è aperta la mente, ormai il cervello è andato, però a questo punto sapete come gestire queste cose in maniera interamente.
+
+[22:19] SPEAKER_02: Intendiamo proprio che dato il grande numero di interfacce, la complessità come diceva il collega poteva essere anche proprio di
+
+[22:28] Professore: In generale, senza arrivare a situazioni giustamente estreme di didattica, questo è l'utilizzo dei servizi, quello dei DAO che si dà praticamente per scontato.
+
+[22:49] Professore: Perché lo sto facendo?
+
+[22:51] Professore: Perché se lo implemento bene con questo meccanismo dell'interfaccia, io riesco ad anticipare il cambiamento e con una riga di codice io sgancio un modulo di salvataggio e recupero dei dati e ne aggancio altri.
+
+[23:04] Professore: Una sola riga del codice.
+
+[23:06] Professore: Ok?
+
+[23:09] Professore: Allora, devo capire, mi conviene fare l'investimento in creare la vostra classe d'interface?
+
+[23:14] Professore: Molto probabilmente, se io devo consegnare domani mattina solo un modulino più importante,
+
+[23:20] Professore: Ma sul ragiono di uno scenario di tempo ammortizzato, soprattutto in la vita di un software, la cosa mi conviene tantissimo.
+
+[23:29] Professore: E infatti è il pattern suggerito in qualunque applicazione informatica che vada a gestire l'assistenza delle promozioni.
+
+[23:38] Professore: Sto progettando per anticipare il cambiamento.
+
+[23:44] Professore: Qual è un'altra cosa che vi ho fatto fare un po' complicitamente per anticiparvi al cambiamento?
+
+[23:50] Professore: Com'è la seconda cosa che tanto cambia all'interno delle organizzazioni, su un wide span di 10 dettagli?
+
+[24:03] Professore: Allora, ci ritorniamo, qui c'è un punto interessante.
+
+[24:12] Professore: Però io sto ragionando da un punto di vista, ho messo a posto male la domanda, quale è l'altra componente tecnologica che può cambiare con alta probabilità in 15-20 anni.
+
+[24:26] SPEAKER_02: La versione del linguaggio pure.
+
+[24:28] SPEAKER_01: L'altro?
+
+[24:30] SPEAKER_01: Il lavoro.
+
+[24:33] SPEAKER_01: Tecnologico.
+
+[24:38] Professore: E il tipo di database glielo diamo già per l'auto nel nostro mondo.
+
+[24:42] SPEAKER_00: La distribuzione su più piattaforme?
+
+[24:46] SPEAKER_00: Ah, l'interfaccia utente.
+
+[24:51] Professore: La parte dell'interface grafica.
+
+[24:54] Professore: Ragazzi, se guardiamo le interfacce grafiche, allora Java e Swing rappresentano in certi versi un po' che l'eccezione perché le Swing di oggi sono storto morto nei stessi classi che esistevano
+
+[25:09] Professore: 25 anni fa, ma rappresentano una significativa eccezione della storia dell'informatica.
+
+[25:16] Professore: E comunque le swing non è che proprio contribuiano per quanto è principosa l'interfaccia che viene fuori, ma come so sta ragione magari state cominciando a vedere che se io devo fare una presentazione di dati in web
+
+[25:30] Professore: Ogni 3 giorni cambia la tecnologia di presentazione dell'editore faccio, non so se vi ricomincerò già a vedere le proposte del framework.
+
+[25:36] SPEAKER_02: No, però direi che il professore ha detto che quel framework che vi presenterò quest'anno probabilmente sarà una o due versioni in meno di quelle che ci saranno.
+
+[25:46] Professore: E farà un anno per buttare a metà delle slide e ricominciare da zero perché la parte dell'ecologia web è buona e quindi abbiamo una parte di ricerca grafica che vuole.
+
+[25:55] Professore: Quanto più la parte di presentazione delle informazioni è sganciata rispetto al resto, tanto meno vi costerà lacrime e sangue andare a cambiarla per aggiornarvi agli standard delle interfacce grafiche che evolvono.
+
+[26:20] Professore: Perché evolvano le interfaccie grafice?
+
+[26:23] Professore: Perché siamo in un scenario di usabilità ma user experience, di cui parliamo sempre da user experience più aggiornata e se guardi l'interfaccia grafica di dieci anni fa mi sembra una cosa con la storia dell'informatica.
+
+[26:40] Professore: E io non vorrei mai utilizzare il sistema, a meno che non sia costretto, che sia vecchio di look and feel di interfacce pubbliciana.
+
+[26:48] Professore: L'interface è una cosa che evolve.
+
+[26:52] Professore: E qui è fondamentale, per cercare il cambiamento, spezzare il modo in cui presentiamo l'informazione dal modo in che creiamo le informazioni.
+
+[27:05] Professore: Dal modo in quale le rendiamo persistenti.
+
+[27:08] Professore: Quindi questo, l'organizzare un sistema software su tre macro strati quanto più isolati possibile tra i due ordini
+
+[27:19] Professore: viene considerato il minimo indispensabile che si fa in una qualunque applicazione.
+
+[27:26] Professore: Ovviamente ci sono una marea di domini dove questo non va bene, nessun videogioco è organizzato così, nessuna autopilota in aereo è organizata così, ma mi viene da dire che il 95% del software scritto in Italia è organizato così in Europa.
+
+[27:45] Professore: Quindi immagino che nella stragrandissima maggioranza dei casi, una volta lavorati, si riferiranno a questo modo.
+
+[27:53] Professore: Ok?
+
+[27:54] Professore: Quindi, in generale, per qualunque applicazione che prende dati persistenti, mostra e prende i dati all'utente e li rende persistenti questo è considerato proprio il minimo indispensabile di anticipazione del cambiamento.
+
+[28:11] Professore: Perché nella vita del software mi permette di introdurre movimenti a costo abbastanza limitato.
+
+[28:21] Professore: Ok?
+
+[28:22] Professore: E quindi abbiamo anche già un pochettino spoilerato, perché quello che significa animale, vedete come si tratta, è decomporre il nostro software.
+
+[28:35] Professore: Questo ragazzi ha un ulteriore vantaggio.
+
+[28:38] Professore: Ha un ulteriore grosso vantaggio che permette anche di parallelizzare lo sviluppo.
+
+[28:43] Professore: Io posso dire questo se lo fa il bravissimo consumer experience, questo se l'ho fatto in esami algoritmi e questo se ne sono passati in basi di dati.
+
+[28:55] Professore: E quindi sto decidendo tre profili diversi.
+
+[28:59] Professore: Non mi serve un utologo, non mi serve uno che sappia
+
+[29:03] Professore: Questo è l'ultimo modo per salvare in maniera avanzata qualcosa in Oracle e contemporaneamente User Experience.
+
+[29:10] Professore: E soprattutto posso definire almeno tre team di sviluppo che operano in parallelo e quindi ho uno sfilato quasi di tre volte, avendo risorse di efficienza all'interno dello sviluppo della mia applicazione.
+
+[29:23] Professore: Devo correre ad un ulteriore vantaggio nella profilazione rispetto ai
+
+[29:32] SPEAKER_02: Tra l'altro non tutto evolve alla stessa velocità, ma le tabelle in database più o meno saranno simili.
+
+[29:49] Professore: Questo modo di organizzare i valori permette di avere tre traiettorie evolutive divergenti.
+
+[29:57] Professore: Io posso cambiare la parte di presentazione delle informazioni
+
+[30:00] Professore: Io posso cambiare la macchina di esistenza e l'informazione, e posso cambiarla anche con il trattamento dell'informazioni.
+
+[30:08] Professore: Se cambia la legge oppure se cambia l'interno segue passando.
+
+[30:12] Professore: Nel corso di laurea cambiamo il modo con cui si calcola il volo di partenza di lauree.
+
+[30:20] Professore: Può essere.
+
+[30:20] Professore: E' un algoritmo che non impatta sulla presentazione delle informazioni, non impatto su come le salvo, ma è un algoritmo che cambia questo.
+
+[30:29] Professore: Mi permette di operare in maniera molto più diratta, capito?
+
+[30:33] Professore: Dove andare a fare le modifiche.
+
+[30:37] Professore: Può far soccere il naso a dei listi delle performance di zio o qualcosa del genere, ma l'improvviso che ci sta, il tempo che si guadagna di scrittura del codice, i soldi, la partita degli stipendi è enormemente superiore rispetto a quelli
+
+[30:56] Professore: Pochi cicli di clock che si perdono.
+
+[31:01] SPEAKER_03: Allora, questo parla anche del futuro prossimo in cui la parte di programmazione è delegata.
+
+[31:09] Professore: Secondo me, ma qui andiamo proprio ovviamente mai giù senza la mia personissima opinione, ha maggior ragione, perché lo scenario di agent AI, il diritto supportato da AI, io quanto più riesco a fare questo bene,
+
+[31:25] Professore: Tanto più riesco a mirare il singolo aspetto di programmazione che faccio fare un agente o in generale all'assistente IAI, e quindi tanto più riescono a dire guarda mi serve questo BAU che fa questa cosa così e così.
+
+[31:38] Professore: Rispetto a dire distribui un sistema che vi presenta questa informazione.
+
+[31:42] Professore: Secondo me parecchio in più questo scenario verrà presente nel futuro.
+
+[31:49] Professore: Ma questo però porta a un altro punto molto interessante da capire che
+
+[31:55] Professore: Cambia il ruolo dell'informatica in cui io non scrivo più tanto codice, ma io penso questa organizzazione.
+
+[32:02] SPEAKER_03: Alla fine la parte più importante è sempre prima pensare al codice scritto che fallo, perché il codice cambia, il codico...
+
+[32:08] SPEAKER_00: E poi cambia il peso della revisione del codice.
+
+[32:12] Professore: Questo rispetto enorme su cui vuoi allora registrare ci impariamo tantissimo, magari proprio se tale iniziamo a cercare anche di quest'anno.
+
+[32:19] Professore: In ogni caso, in uno scenario di agenti e di aiuti sul corso di un papo,
+
+[32:25] Professore: Mi immagino che questa decomposizione abbia sempre più senso.
+
+[32:33] Professore: Ma chi la fa questa decompossizione?
+
+[32:35] Professore: La fa l'informatico con belle competenze di Ingegneria del software.
+
+[32:44] Professore: Tutto sommato, anche oggi, da oggi funziona così.
+
+[32:50] Professore: Io questo lo faccio fare
+
+[32:53] Professore: Al diplomato dell'ITIS, domani lo faccio fare all'agente AI, ma il concetto è questo.
+
+[33:00] Professore: L'analista software è quello che pensa a questa struttura.
+
+[33:04] Professore: E ovviamente, ragazzi, c'è un punto importante da capire.
+
+[33:08] Professore: Questa, in ogni caso, è una grossissima astrazione e banalizzazione del problema.
+
+[33:16] Professore: Alla fine, qualcosina riuscirò a farvela vedere
+
+[33:19] Professore: Questa è molto astratta preliminare, ma in realtà ci sono tanti aspetti che vi chiedono molto ragionamento e molti pedofili.
+
+[33:28] Professore: Come gestisco tutti gli eventi che mi arrivano?
+
+[33:34] Professore: Cioè non è che questa è di automatica applicazione, questa è un'automatica applicazioni del progettino standardizzato semplice di object orientation da programmazione oggetti, ma già in Ingenieria del software dovrete questa macroscrittura
+
+[33:49] Professore: Quindi, mi immagino che per parecchi anni ancora la parte di progettazione comunque sarà un ruolo di domanda.
+
+[34:06] SPEAKER_02: Anche perché poi ci sono tante cose, tra l'altro in un sviluppo vecchiano, che devono ancora essere suddivise, tipo i middleware, i service...
+
+[34:14] SPEAKER_02: In generale
+
+[34:20] Professore: Se si tolgono un palazzo di questo tipo, noi siamo qua.
+
+[34:28] Professore: Ma tutti questi devono essere ancora fissati.
+
+[34:31] Professore: Cioè in questo momento noi ci siamo mossi dai design pre-doc al sistema di composizione.
+
+[34:36] Professore: Stiamo facendo il sistema di compositura.
+
+[34:38] Professore: La concorrenza è quella più fissa.
+
+[34:39] Professore: Posso avere cose in parallelo?
+
+[34:41] Professore: Devo avere delle code di messaggi, posso avere messaggi o azioni che siano modulate ma non sono fitte nel tempo?
+
+[34:48] Professore: Il punto che voglio dare è che sulla seconda scelta ci sono dei modi di lavorare abbastanza stabili.
+
+[35:04] Professore: E in particolare un punto anche molto importante, che vale assolutamente secondo me ancora di più adesso nel mondo dell'intelligenza artificiale, è un punto di ragionamento che quanto più io decompongo il sistema
+
+[35:17] Professore: Tanto più questo è facile da fare.
+
+[35:20] Professore: Vi spiego.
+
+[35:20] Professore: Dato un problema che ha una complessità, non complessita' l'operazionale ma complessitā com'č?
+
+[35:26] Professore: Sforzo di sviluppo, difficoltà con il problema e quindi lo sforzo per risolvere il problema, dargli due problemi, se ha la complessitat' di uno e maggiore di due ovviamente per implementare il primo ci dovrō mettere strettamente il tempo del secondo, ma č stato anche dimostrato che la complesitā della somma di due problemini
+
+[35:46] Professore: E' strettamente maggiore la somma dei tuoi problemi.
+
+[35:51] Professore: In qualsiasi modo, e qui ovviamente lei è sottolineata, è dividera e libera.
+
+[35:57] Professore: Perché dividerà e liberare?
+
+[36:00] Professore: Perché quanto più sviluppo, tanto più le fasi, quanto più le regole, aumentano in difficoltà, ma in maniera super lineare.
+
+[36:09] Professore: E' più della somma delle fasi.
+
+[36:11] Professore: Ok?
+
+[36:12] Professore: E ripeto, a maggior ragione, questo secondo me, ma questa è mia personalissima opinione, varrà nel momento in cui questa roba è fatta da AI.
+
+[36:21] Professore: Quindi ancora di più per un bel periodo di tempo, questa robba andrà fatta dai umani che prendono delle scelte ponderate e sono in grado poi di riunire i pezzetti sviluppati.
+
+[36:35] Professore: ...
+
+[36:42] SPEAKER_01: Un altro punto di vista per raccontare questa storia che mi fa introdurre i
+
+[37:07] Professore: I due termini che probabilmente sono sicuramente nella forma 5 dei termini più importanti di questo corso, cohesion e coupling.
+
+[37:16] Professore: Quando vado a suddividere un problema, un sistema e i sottosistemi in classe, le classi metodi, devo considerare sempre due affetti fondamentali, coesione e accogliamento, cohesio e coupling,
+
+[37:37] Professore: Cerchiamo di capire che vuol dire.
+
+[37:40] Professore: Coesione.
+
+[37:42] Professore: La coesione è un indicatore di quanto le responsabilità, i consegni di un modulo software siano collegati tra di loro.
+
+[37:57] Professore: Un modulo fa solo una cosa o ne fa il nemico
+
+[38:06] Professore: Quanto più un modulo fa cose differenti, tanto più è fatto male.
+
+[38:12] Professore: Tanto più è progettato male.
+
+[38:17] Professore: Quanto piu un modolo software si occupa di fare cose diverse, tanto piu sarà difficile evolverlo, identificare il bug e riuscire a metterci mano in generale all'interno.
+
+[38:33] Professore: E molto meglio
+
+[38:34] Professore: N pezzettini, ognuno dei quali fa una cosa piuttosto che avere un macro blocco che fa tutto.
+
+[38:36] Professore: Una alta coesione è l'obiettivo fondale per uno di un
+
+[39:02] Professore: Buon designer del software.
+
+[39:03] Professore: Se io c'ho una classe che fa sbagliare cose, io vado in difficoltà banalmente per trovare l'altra cosa.
+
+[39:16] Professore: Se questo software lo avessi messo tutto in una classe, come hai chiamato questa classe?
+
+[39:23] Professore: Sbagliata.
+
+[39:25] Professore: Fai tutto?
+
+[39:26] Professore: Errore.
+
+[39:28] Professore: Il modo più facile...
+
+[39:30] Professore: Scusa, scusa.
+
+[39:33] Professore: Vedremo quando faremo un accento di design pattern e dei problemi, che una classe troppo grande viene spesso detta una classe God, una classe Dio, onnipotente, che fa tutto.
+
+[39:45] Professore: È un tipico modo di indicare una classe che ha il trono.
+
+[39:49] SPEAKER_00: Responsabilità.
+
+[39:50] Professore: E quindi non ha questo.
+
+[39:55] Professore: Allora, un attaccio fondamentale.
+
+[39:57] Professore: Questo qua è il video di uno studente, per esempio.
+
+[40:01] Professore: Se io domani mattina...
+
+[40:02] Professore: Ricevo una richiesta da un altro cliente di fare un software completamente diverso, ma che tratta di noi gli studenti.
+
+[40:08] Professore: Io questo software, questa classe me la prendo e la riusso in un altro progetto.
+
+[40:14] Professore: Ragazzi il riuso è il sogno proibito di qualunque ingegnere del software.
+
+[40:19] Professore: Riuso significa mi faccio pagare due volte un bocco di codice per un lavoro o per mangiare n volte per n clienti.
+
+[40:26] Professore: Quanto più riesco a riusare i codici
+
+[40:30] Professore: Cioè è un fattore di guadagno immenso.
+
+[40:33] SPEAKER_02: E il cliente è anche contento perché faccio prima.
+
+[40:35] Professore: Il cliente crede che gli altri moduli sarebbero accorti, ma ci si accorta di tutte le caratteristiche che tu occupavi.
+
+[40:43] SPEAKER_00: Invece di chiamare.
+
+[40:44] SPEAKER_00: Vabbè io faccio come vuole.
+
+[40:48] SPEAKER_03: Così, guardate come si può pensare.
+
+[40:51] SPEAKER_03: Speriamo che questa ricorda sia più costante e più diventa diretta.
+
+[40:58] Professore: Quanto più io riesco a rendere login indipendente, come tre classi indipendenze, io me ne posso riciclare magari con un altro progetto.
+
+[41:07] Professore: Ok?
+
+[41:07] Professore: Il carrello.
+
+[41:08] Professore: Quindi quanto più io mi esco ad avere
+
+[41:25] Professore: Con questi piccoli pezzetti di codice coesi, tanto più riesco a comprendere meglio i ruoli, riusarlo, mantenere, focalizzare i cambiamenti, utilizzare nomi appropriati, efficaci e comunicativi.
+
+[41:39] Professore: Su questo ci torneremo quando riprenderemo l'invoga.
+
+[41:49] Professore: Questo concetto ragazzi...
+
+[41:52] Professore: Andiamo ad applicare a qualunque modello di astrazione, dal package alla classe al metodo.
+
+[42:04] Professore: Non mi ricordo se questa cosa... seguitemi un attimo, faccio questo esempio e poi siete andati a prendere un caffè, io non ne ho bisogno.
+
+[42:10] Professore: Secondo il libro Green Code, se io ho un metodo che prende un parametro booleano è sbagliato.
+
+[42:23] Professore: Un metodo che prende un parametro booleano e fa if true fai questo else fai quest'altro è concettualmente errato, non è coeso, sta facendo le due cose.
+
+[42:36] Professore: Sarebbe molto meglio avere a monte due metodi più piccoli, quello che fa solo il caso true e quello che
+
+[42:48] SPEAKER_00: Lo stesso libro suggerisce di usare branchless programming.
+
+[42:51] Professore: Branchless programming, questa è un'utopia che ci facilita molto la vita del testing con domani, però comunque il concetto è che questo scenario di fare piccole cose coese lo posso applicare da un package fino a un metodo con un ifdetter.
+
+[43:12] Professore: Ok?
+
+[43:12] Professore: E deve essere un po' con la linea guida generale, perché io voglio scrivere codice che faccia cose molto, molto limitate.
+
+[43:19] Professore: Un metodo, mi ritorno un valore e basta.
+
+[43:22] Professore: Tra parentesi, scusate, posso aggiungere un'ultima cosina brevissima?
+
+[43:26] Professore: Un metode che ha un side effect, un metodo che mi restituisce una cosa e contemporaneamente sta cambiando il valore di un attributo di una classe è una porcheria completa rispetto a questo concetto.
+
+[43:39] Professore: Ok?
+
+[43:42] Professore: ...caffè, ci rivediamo dopo qualche minuto e compriamo un esempio di codice di questa roba.
+
+[43:52] Professore: Che vuol dire questo progetto pubblico?
+
+[43:56] Professore: Allora, una possibile...
+
+[44:05] SPEAKER_01: Allora la roba poi si orde...
+
+[44:12] Professore: Abbiamo già detto responsabilità.
+
+[44:19] Professore: Una classe dovrebbe avere una responsabilità, una classe dovrebbero avere one reason to change e un modo diverso di chiamare responsabilità se io dico responsabilità è molto difficile, cos'è una responsabilita?
+
+[44:37] Professore: Ma se una responsabilità la vedo come una reason for change
+
+[44:42] Professore: Il motivo per cui questa classe dovrebbe cambiare nel tempo, magari riesco a concentrarmi un po' meglio.
+
+[44:48] Professore: A questo punto, per esempio, se avessi bisogno di dire che sto creando una classe login che mostra i dati, che aiuta con il peso assoluto e che gestisce la data base, che gestisce l'autenticazione, questa classe potrebbe evolvere nel tempo in tre modi diversi, come salvo il dato, come presento il dato e come tratto il dato.
+
+[45:12] Professore: E quindi a questo punto posso vedere diverse reasons for change e quindi riesco a capire che questa classe lo sbagliano di disegnare, ma la devo sostituire con almeno tre classi.
+
+[45:27] Professore: Le responsabilità le possono considerare come degli assi di cambiamento e se ci sono più responsabilità devono cambiare insieme e questo può creare problemi.
+
+[45:37] Professore: Esempio, questo esempio è un altro libro di
+
+[45:42] Professore: Robert Martin, dove introduce una serie di principi, tra cui il principio di single responsibility.
+
+[45:55] Professore: Allora, questo è Cisciato.
+
+[45:57] SPEAKER_02: Quanto è vecchio questa foto?
+
+[45:58] Professore: Quanto vecchia questa foto dalla mancanza di pixel, penso che si capisce.
+
+[46:02] Professore: È abbastanza vecchio, è meglio che si riesca a vedere, però didatticamente...
+
+[46:07] SPEAKER_00: E' un libro che usate, scusate è un articolo, che per forse introdurre questo concetto...
+
+[46:12] Professore: Va bene.
+
+[46:12] Professore: Allora... Che funziona molto bene.
+
+[46:14] Professore: Esattamente, esattamente.
+
+[46:38] Professore: Questo è il che si sciacqua, perché poi l'inizio originale del governo non ha mai sempre fatto quegli studi in cui seguono tutte le mode.
+
+[46:46] Professore: Infatti per esempio Clean Code c'è scritto... ricordate qual è il sottotitolo di Clean Code?
+
+[46:54] SPEAKER_02: Eh, no troppo.
+
+[46:55] Professore: Una società che deve diventare bravi artigiani nello sviluppo agile del software.
+
+[47:00] SPEAKER_00: Agile, sì.
+
+[47:01] Professore: E sulle luci a secco non si è mai capito se porta, anzi si portava quando uscì.
+
+[47:05] Professore: Questo libro si portava tanto cicciato quando è uscito, tra parentesi mi è appena uscita da pochi mesi una nuova edizione di Clean Code, adesso non è più agile ma è AI.
+
+[47:16] Professore: Va bene, allora guardiamo questo codice.
+
+[47:21] Professore: È una classe report che vuole gestire la stampa di un report.
+
+[47:29] Professore: Quindi è una bella stampata di qualche cosa che devo mettere a video
+
+[47:36] Professore: Quello che fa, si regola dei dati di programmata per l'esame.
+
+[47:41] Professore: Io ho fatto questo video che ha un regolo GetData che mi eseguisce una e-list e la versione C Sharp e-List.
+
+[47:55] Professore: In C Sharp c'è una regola autobarbara di convention, ovvero di streaming, che le interfacce cominciano a lavorare in training.
+
+[48:05] Professore: L'interfaccia università di report data element, get data, sto prendendo qualcosa, format e print.
+
+[48:15] Professore: Dove print?
+
+[48:16] Professore: Print ed out, informato, esami.
+
+[48:21] Professore: E questo?
+
+[48:22] Professore: Non è coeso?
+
+[48:26] SPEAKER_01: Cosa fa questa classe?
+
+[48:30] SPEAKER_01: Ovviamente che la...
+
+[48:34] Professore: Quali sono i motivi per cambiare nel tempo che vuole questa classe?
+
+[49:04] Professore: Se io c'ho un report da presentare, è completamente statica questa classe.
+
+[49:11] Professore: Eh?
+
+[49:11] SPEAKER_00: Professore, questa classe è completamente Statica.
+
+[49:15] Professore: Non lo scegliamo nella sua classe.
+
+[49:19] Professore: Ok?
+
+[49:20] Professore: Potrebbe anche essere scritta in italiano.
+
+[49:23] Professore: Non guardiamo questo punto.
+
+[49:25] SPEAKER_00: No, non cambia in nessun modo niente.
+
+[49:29] SPEAKER_00: E' immobile.
+
+[49:31] SPEAKER_00: I dati...
+
+[49:34] Professore: Allora, ovviamente i metodi sono, questi sono dei risolveri del blocco di codice.
+
+[49:41] Professore: Ah, ok, ok.
+
+[49:42] Professore: Quindi qua ci sta tutto il codice per recuperare i dati che devo formattare, viene organizzato e installato.
+
+[50:00] SPEAKER_03: Innanzitutto può cambiare il dato di base, quindi la formattazione che devo applicare.
+
+[50:05] SPEAKER_03: Può cambiare da dove prendo questi dati, quindi anche l'accesso, sì.
+
+[50:12] SPEAKER_03: Il printing magari...
+
+[50:14] SPEAKER_00: La visualizzazione del dato.
+
+[50:17] SPEAKER_03: Comunque ci sono tre diverse classi.
+
+[50:19] Professore: Quindi ho tre dimensioni su cui esiste questo TOEIC e BOR, come si chiama?
+
+[50:26] Professore: Per esempio il giocattolo TOEIQ, ma...
+
+[50:30] Professore: Può cambiare il modo con cui ho i dati, quindi devo recuperarli.
+
+[50:34] Professore: Può cambiare il modo in cui mi devo organizzare i documenti e può cambiare in modo con chi mi devo stampare.
+
+[50:40] Professore: Non è più una stampante ad aghi, è una stampate a base, è uno stampante 3D.
+
+[50:44] Professore: Ok?
+
+[50:47] Professore: E quindi a questo punto potrebbe diventare abbastanza naturale spezzare questo su varie classi.
+
+[50:55] Professore: Però attenzione perché come spezzato su varia classi diventa ominabile.
+
+[51:00] Professore: E per esempio, a me non piace la proposta che dà il test.
+
+[51:05] Professore: La proposta viene del test perchè da una classe io ho una classe remote, ovviamente un documento pubblico ma questo documento publico richiama tutta una serie di altre classi in particolare c'ha un data access quindi mi sono creato il mio DAO e l'altra cosa mi valora
+
+[51:31] Professore: Mi sono creato il mio formatter.
+
+[51:41] Professore: Devo capire se qua c'è un po' di ridondanza o meno, però fa del molto senso questo perché io posso avere dei format report a 4, format report 3, format reports landscape e così via.
+
+[51:57] SPEAKER_00: Lì abbiamo il controllo sulla view, lì abbiamo l'accesso al dato e la view effettiva.
+
+[52:00] Professore: Abbiamo un po' avvicinato la filmata, però teniamo attenzione sempre nello stesso scenario che, insomma, condivide l'arometri, recupero dati, processing del dato e visualizzazione del dato.
+
+[52:23] Professore: In generale,
+
+[52:24] Professore: Cosa che abbiamo già detto.
+
+[52:25] Professore: Ah, scusate, c'è un'altra cosa importante.
+
+[52:29] SPEAKER_00: Più che altro non capisco quel report che...
+
+[52:33] Professore: Questo si chiama...
+
+[52:34] Professore: Ho una classe...
+
+[52:36] Professore: Se io vi dissi una classe regola
+
+[52:52] Professore: Senza farvi vedere i metodi, voi cosa vi aspettate che faccia una classe report?
+
+[52:58] Professore: Una classe che ha il nome e il uso strutturale.
+
+[53:01] SPEAKER_00: Contenga dei dati.
+
+[53:03] Professore: Io mi aspetterei che una classe che ho tutti gli occhi, che usa la cluster object, che mi rappresenta il mio oggetto report che devo separare.
+
+[53:11] Professore: Nel momento in cui invece io nella classe report ritrovo questi metodi per quanto alcuni privati, mi lascio un po' perplesso perché proprio sul naming sono sorpreso
+
+[53:22] Professore: E' una sorta di violazione del pin code.
+
+[53:24] Professore: E perchè sapere tutto questo?
+
+[53:26] Professore: Perchè nel momento in cui stai facendo tante cose, quale è l'alternativa?
+
+[53:30] Professore: Come la chiamano?
+
+[53:31] Professore: Report manager, report handler, report staff?
+
+[53:36] Professore: Un problema grosso che ho nel momento quando non ho persone e non ho una simbola che sta a sapere
+
+[53:43] Professore: E che sono costretto a trovare come nome qualcosa che sia un minimo comune multiplo per tutte le cose che fa il sistema e questo mi rende ancora più complicato di trovare nomi.
+
+[53:53] Professore: Invece Rekordformatter, qua ci avrei messo un record da Datasys e un record printer immediatamente mi guideranno molto meglio a capire cosa mi devo aspettare.
+
+[54:05] Professore: E quindi un altro beneficio intorno alla coesione è la chiarezza dei limiti.
+
+[54:13] Professore: E l'altra cosa ancora, nei momenti in cui con Better Names cose più corte vanno a migliorare e generare la readability, la read ability è uno degli attributi di qualità verso la maintainability del codice, un codice più leggibile e un codico più facilmente mantenibile.
+
+[54:34] Professore: Quindi, quale è un indicatore di un'alta coesione del nostro software?
+
+[54:40] Professore: Quello di avere classi che hanno responsabilità moderate, limitate a una singola area funzionale e per riuscire a fare qualcosa questa classe deve collaborare con altre.
+
+[54:51] Professore: Ognuna fa qualcosina e insieme fanno il servizio di risoluzione.
+
+[54:57] Professore: Numero editabile di metodi?
+
+[54:59] Professore: Tutti i metodi sembrano appartenere allo stesso insieme con un obiettivo globale.
+
+[55:03] Professore: La classe è facile da comprire.
+
+[55:06] Professore: Per me questo sarà uno dei principali parametri con cui guarderò il codice del vostro progetto per capire se avete ragione in questo momento.
+
+[55:17] Professore: Vi do anche un'altra visione della cohesion, un altro indicatore molto concreto di
+
+[55:35] Professore: Coesione all'interno di codice.
+
+[55:42] Professore: Immaginiamo di avere una classe che ha ogni attributi, ok?
+
+[56:00] Professore: Anzi,
+
+[56:10] Professore: Ok?
+
+[56:10] Professore: Ho una classe che ha un certo numero di attributi.
+
+[56:13] Professore: Adesso supponiamo che questa classe abbia una serie di metodi.
+
+[56:28] Professore: E supponimo che ci accorgiamo che in F1 e F2 lavorano questo set di attributti,
+
+[56:37] Professore: Ed F3 lavora su quest'altro set di attributi.
+
+[56:48] SPEAKER_03: Che vuol dire?
+
+[56:52] SPEAKER_00: Che la classe non è questa.
+
+[56:56] Professore: Se io ho dei metodi che non operano su tutti gli attributi,
+
+[57:04] Professore: Ma alcuni metodi operano su alcuni, alcuni operano sugli altri.
+
+[57:08] Professore: Si sta proprio chiaramente chiamando di essere spezzato in lui.
+
+[57:13] Professore: Idealmente io dovrei avere che tutti i metodi opera su tutti gli altri, ovviamente scudendo che deve essere per tutti.
+
+[57:22] Professore: Se mi trovo che tutti metodi, opera e che apre non può essere così,
+
+[57:28] Professore: Finiti gli altri punti, ho un'indicazione che queste cose veramente includono questi dati e non posso fare diversamente da una legge.
+
+[57:38] Professore: Ok?
+
+[57:39] Professore: E questa è un'altra regola molto epitica, molto spittola, però per provare a capire quanto ragazzi...
+
+[57:45] SPEAKER_00: Ecco, esatto.
+
+[57:50] Professore: Adesso, altro aspetto interessante, che può sembrare il contrario della questione,
+
+[57:57] Professore: Però in realtà vedevo da un attimo che invece è un complemento.
+
+[58:02] Professore: Il coupling, l'accoppiamento.
+
+[58:06] Professore: L'accoppiamento è una misura di quanto una classe è connessa ad altre classi.
+
+[58:16] Professore: Obiettivo è di avere un low coupling, un basso accoppiament.
+
+[58:22] Professore: Una classe dovrebbe operare
+
+[58:27] Professore: Con un minimo indispensabile di altre classi per fare qualcosa.
+
+[58:33] Professore: Minimo indispensabile.
+
+[58:36] Professore: Quindi, per avere un codice di qualità dovremo puntare ad avere un basso accoppiamento.
+
+[58:44] Professore: Se una classe è accoppiada a mille altre class, quali sono gli svantaggi?
+
+[58:51] Professore: Un problema su quella classe può andare ovunque, un problema è che soffrono tutte le mie belle idee di riuso.
+
+[59:04] Professore: Se una classe per funzionare ha bisogno di altri eventi
+
+[59:07] Professore: Posso usare, poi magari in una di quelle vendite mi trovo in una situazione che non riesco a riusare cose.
+
+[59:16] SPEAKER_00: Il testing diventa particolarmente complicato.
+
+[59:19] Professore: Il test non l'abbiamo visto, ma spoiler per chi ce l'ha fatto cura.
+
+[59:23] Professore: E' vero, è un classico.
+
+[59:24] Professore: Devo cercare di essere legato quanto meno possibile.
+
+[59:29] Professore: E...
+
+[59:34] Professore: Quando è che le due classi sono accoppiate?
+
+[59:37] Professore: È molto semplice la definizione che avevamo già visto tra associazioni e dipendenze.
+
+[59:42] Professore: Quando una ha un attributo di un altro tipo, quindi due classiche X e Y sono in legame con loro su un computer se X ha l'attributo di Y o X ha un metodo che possiede un elemento di Y imparabile nel termine locale, X è una sottoclasse di Y, o X implementa un'interfaccia numerosa.
+
+[01:00:04] Professore: Questo è il concetto di associazione, questo è il concepto di dipendenza, ereditarietà e implementazione.
+
+[01:00:12] Professore: Ovviamente l'ereditalità è per definizione il massimo legame costituito tra due classi, quindi ci devo ragionare bene se effettivamente una classe è eredita da qualcun altro e l'ultima mezz'ora c'è la facciata scrivendo codice alla lavagna
+
+[01:00:30] Professore: Allora, direi che c'è un giocattolo, ci saranno pochi limiti concreti e non implementati o forse personalmente implementati, però voglio arrivare a capire se esistono delle strategie specifiche
+
+[01:01:00] Professore: che mi permettono di ridurre i problemi del ragazzo.
+
+[01:01:06] SPEAKER_03: Facciamo passare Federico tra le glassi, così se ne prende tutti l'unico e facciamo una stessa cosa.
+
+[01:01:14] SPEAKER_03: Volevo dire che se tu mi fai perdere il pubblico, facciamo passale Federico fra le glassie così se le prendiamo tutte le stesse e restano stesse.
+
+[01:01:24] Professore: Pensiamo che un ragazza come te, in questi casi, viene da un ragazzino
+
+[01:01:30] Professore: Vogliamo rappresentare il dominio di un viaggiatore, un traveler, che può viaggiare con differenti metodi di trasporto.
+
+[01:01:43] Professore: È un esempio didattico, giocattolo, quindi ovviamente prendetelo per quello che è, ragionando poi sul generale di quello che sto provando ad affrontare.
+
+[01:01:57] Professore: Allora, io ho un parametro
+
+[01:02:01] Professore: Cross-travel.
+
+[01:02:03] Professore: Il pavimento su cross-traveller, al suo interno, ha un cartice virtuale.
+
+[01:02:12] Professore: E poi è un public.
+
+[01:02:14] Professore: Poid.
+
+[01:02:14] Professore: Start journey.
+
+[01:02:18] Professore: Start Journey.
+
+[01:02:42] Professore: Grazie per aver guardato il video, se vi è piaciuto lasciate un mi piace e iscrivetevi al canale.
+
+[01:03:28] SPEAKER_02: Il professore mi ha visto dopo il Java che levano tutta la verbosità dei system out.
+
+[01:03:36] Professore: No, vabbè no, era per dire.
+
+[01:03:44] Professore: Esistono varie questioni, però si deve capire se chiaramente poi ci andiamo a guadagnare tanto o meno.
+
+[01:03:49] Professore: Però comunque già scordo di ringraziare un po' qualcuno per la sua attenzione.
+
+[01:03:53] Professore: Allora, io sono una classe traveler.
+
+[01:03:58] Professore: E ho una classe Car.
+
+[01:04:00] Professore: Vi valutate queste due classi, detto a coesione?
+
+[01:04:06] SPEAKER_02: Già che la classe Traveller ha proprio un'istanza di car...
+
+[01:04:11] SPEAKER_02: Coesione.
+
+[01:04:12] Professore: ...coesione e non coupling.
+
+[01:04:15] Professore: Cosa fa la classe Car?
+
+[01:04:18] SPEAKER_00: Una sola cosa.
+
+[01:04:20] Professore: Una sola, cosa che è uno solo metodo.
+
+[01:04:21] Professore: Più coeso di questo è possibile.
+
+[01:04:24] Professore: Ha un metodo che è collegato in qualche modo con certi car.
+
+[01:04:27] Professore: Quali possono essere evoluzioni di questo software?
+
+[01:04:30] Professore: La macchina, oltre a fare brummo...
+
+[01:05:07] SPEAKER_00: Potremmo innanzitutto aggiungere una gerarchia, al posto della macchina potrebbe esserci un veicolo.
+
+[01:05:17] SPEAKER_00: Eh beh, perché per esempio potrebbe viaggiare in modo diverso rispetto a una macchia.
+
+[01:05:22] SPEAKER_00: ...
+
+[01:05:27] Professore: Se io ho un gettore ecologico, vuol dire che se posso viaggio in bicicletta, potrei viaggiare in macchina.
+
+[01:05:37] SPEAKER_00: Quindi... Una bella interfaccia veicolo.
+
+[01:05:43] Professore: Potrei fare... Pipe B uguale 1 byte.
+
+[01:05:47] SPEAKER_01: Potremmo dire...
+
+[01:05:59] SPEAKER_00: Noi potremmo fare una bella factory dove facciamo i veicoli.
+
+[01:06:03] Professore: Brain, variabile globale.
+
+[01:06:06] Professore: C. Move and save.
+
+[01:06:07] Professore: E tutto comodo.
+
+[01:06:09] Professore: Qua vedete c'è la sedaria che sta vedendo lui.
+
+[01:06:34] Professore: Poi abbiamo Car.
+
+[01:06:42] SPEAKER_00: Due attributi, Bike e Car.
+
+[01:06:45] SPEAKER_00: Associazioni.
+
+[01:06:49] SPEAKER_00: Non mi ricordavo.
+
+[01:06:58] Professore: Ok, se domani mi metto la elettricità, il porto, l'autoparto o quello che sia, mi trovo che questa classe comincia a essere... Overloaded.
+
+[01:07:10] Professore: Però, al suo interno, mi provvede un'operaia di mezzi di trasporto.
+
+[01:07:17] Professore: A questo punto, già abbiamo avuto lo spoiler, però magari non tutti hanno sentito quindi potrei anche con un altro ragionare,
+
+[01:07:27] Professore: Come posso raffornare e evitare questa maschera?
+
+[01:07:36] Professore: Con una classe che pombo sopra tutte queste, che per esempio è il veicolo.
+
+[01:07:46] Professore: Però dobbiamo capire un po' meglio.
+
+[01:08:08] Professore: Cos'è un veicolo?
+
+[01:08:13] Professore: Voi avete mai preso un veículo?
+
+[01:08:23] SPEAKER_01: Sì.
+
+[01:08:25] SPEAKER_02: Veicolo inteso come tale?
+
+[01:08:27] Professore: Veiculo inteso con tale?
+
+[01:08:29] SPEAKER_00: L'hai mai visto un veico?
+
+[01:08:32] SPEAKER_00: Lai hai mai toccato?
+
+[01:08:35] SPEAKER_00: Il concetto esiste.
+
+[01:08:39] Professore: Grazie a tutti.
+
+[01:09:07] Professore: E a questo punto che facciamo?
+
+[01:09:17] Professore: Se quella è un'astrazione, quali sono i modi per rappresentare le astrazioni nel linguaggio di programmazione?
+
+[01:09:23] Professore: Sono due.
+
+[01:09:25] Professore: In faccia o in estrastratta.
+
+[01:09:29] Professore: In concreto c'è differenza, in concreto o nell'uso.
+
+[01:09:40] Professore: Allora, perché scegliere un'interfaccia o una classe astratta?
+
+[01:09:46] Professore: Sono esattamente la stessa cosa, concettualmente fanno esattamento la stesa cosa.
+
+[01:09:56] SPEAKER_00: Possiamo mettere più interfacce, una sola classe astrata per volta.
+
+[01:10:00] Professore: Ma concettuolmente faccio esattamenti la stese cosa.
+
+[01:10:08] Professore: E dai, ti scelgo una classe straordinaria, ma sto scelto di fare l'interfaccia.
+
+[01:10:12] Professore: Qua è il fattore che devi decidere sempre.
+
+[01:10:18] Professore: È già venuta la tua differenza.
+
+[01:10:20] Professore: Cosa ci posso mettere in un'interface?
+
+[01:10:25] Professore: Metodi.
+
+[01:10:25] Professore: Metodi?
+
+[01:10:27] Professore: No!
+
+[01:10:29] Professore: Non è un metodo di sciogliere, significa più o meno una interfaccia, interface che può solamente contenere
+
+[01:10:37] Professore: Filmi di me.
+
+[01:10:39] Professore: Abro parentesi e dopo la sigla, dopo ci metto la parentesi A.
+
+[01:10:43] Professore: Non ripeto, solo sigla.
+
+[01:10:45] SPEAKER_00: Il tasto può avere anche dei forzi.
+
+[01:10:53] Professore: Classi astratte?
+
+[01:10:56] Professore: Che cosa ci posso mettere?
+
+[01:10:58] SPEAKER_02: Anche mezzo.
+
+[01:10:59] Professore: Se io mi rifaccio a tutti questi punti non consideriamo classi internazionali?
+
+[01:11:05] Professore: No.
+
+[01:11:06] Professore: Il punto, non lo suggerisco, è strano, ma a questo tipo di faccia nasce il genere proposto dagli altri posti particolari per avere simili appuntamenti.
+
+[01:11:19] Professore: Perchè lo sto facendo?
+
+[01:11:20] Professore: Per una cosa che abbiamo visto in questa lezione, perchè posso castare qualunque cosa in un elemento come scritto in faccia a questo punto.
+
+[01:11:28] Professore: Quindi io posso scrivere VECO-C uguale NU-CARGO, VECOR-D ugualE NUBAI,
+
+[01:11:36] Professore: Quindi qualunque cosa può essere castata da lui.
+
+[01:11:41] Professore: La classe astratta, come diceva il papà, adesso lo sentivo perché esiste anche la classe astrata che fa esattamente la stessa cosa, non può essere distanziata e che ha una linea di consulia e che io posso castare qualunqu cosa, perché quella è estenda al suo nome e che
+
+[01:12:05] Professore: Che ci posso mettere in una classe di fatti?
+
+[01:12:10] Professore: Attributi del metodo concreto.
+
+[01:12:13] Professore: Quindi, se esistesse qualcosa di codice che realmente è incolune tra tutti quanti, lo posso mettete qua dentro.
+
+[01:12:26] Professore: Se mi affrontare un software ad avere l'attributo colore, per esempio, lo possono mettere qua dentro
+
+[01:12:34] Professore: Se invece devo andare a rappresentare solo e esclusivamente l'azione che fa qualche cosa, l'interfaccia è naturalmente il mondo più indicato per farlo.
+
+[01:12:45] Professore: Quindi, interfaccia e classe astratta concettualmente sono esattamente la stessa cosa, una strazione che mi serve a farne una classe di tutto quello che c'è sotto.
+
+[01:12:57] Professore: L'intercaccia se fanno solo operazioni
+
+[01:13:01] Professore: La classe è stratta se ci sono anche altri punti dove io credo che posso funzionare per te.
+
+[01:13:08] Professore: Ok, qui sottolineiamo che questa sia una interface.
+
+[01:13:13] Professore: Che vantaggio ho?
+
+[01:13:21] Professore: Il vantaggio che ho è che io potrei dire
+
+[01:13:38] Professore: Prego P, disco brain.
+
+[01:13:50] SPEAKER_00: Questo era qua.
+
+[01:13:51] Professore: P uguale, se è una valenza, più cal e P.8.
+
+[01:13:59] Professore: P è uguali a più cal, else P è
+
+[01:14:11] Professore: E' venuta in mente un'altra differenza tra interfaccia e, importantissima, costrutture.
+
+[01:14:27] Professore: Cosa ho fatto?
+
+[01:14:28] Professore: Ho creato...
+
+[01:14:39] Professore: Classe Traveller adesso ha un attributo di tipo veicolo e, nello standard German, definiscono in base a dei criteri di dominio se utilizzare una carica o un'ambraia.
+
+[01:15:01] Professore: Ho migliorato qualcosa il servizio del veicol?
+
+[01:15:06] Professore: Quale è la classità che ha corrispondente a questo codice?
+
+[01:15:10] SPEAKER_02: Penso sia... No!
+
+[01:15:12] SPEAKER_02: No, non è identico perché non ho l'associazione.
+
+[01:15:15] Professore: Allora, che associazione ho?
+
+[01:15:18] SPEAKER_02: Ho Travel e Vehicle e Vehicles...
+
+[01:15:21] Professore: Ho Travel ed Vehicle come un'associazione della classe Travel a cura di Google.
+
+[01:15:28] Professore: Però abbiamo visto nella slide dell'ultimo progettato che le associazioni pubbliche con il suo contributo può essere anche...
+
+[01:15:37] Professore: Un metodo che ha al suo interno un codice attribuito.
+
+[01:15:42] Professore: Per esempio, casa.
+
+[01:15:45] Professore: E a questo punto come lo matto questo superassaltante?
+
+[01:15:52] SPEAKER_00: Le dipendenze.
+
+[01:15:53] Professore: Allora, presento le dipendenza
+
+[01:16:17] Professore: Adesso ho una classe che è appoggiata a tre, più anche delle implementazioni.
+
+[01:16:23] Professore: Devo dire che ho peggiorato il codice.
+
+[01:16:26] Professore: Però in realtà questo codice lo potrei molto facilmente migliorare con una piccola politica.
+
+[01:16:38] Professore: Qual è il problema?
+
+[01:16:39] Professore: Perché Traveller è atteggiato a Car e a Bike
+
+[01:16:45] Professore: Dove hai portato?
+
+[01:16:49] Professore: Che livello?
+
+[01:16:50] Professore: L'elif.
+
+[01:16:51] Professore: L' elif?
+
+[01:16:52] Professore: E cosa sta facendo?
+
+[01:16:54] Professore: Cos'è l'intervento?
+
+[01:16:55] SPEAKER_00: Disamigua i due costruttori.
+
+[01:16:58] Professore: Disamiga l'Interfaccia, la sta istanziando.
+
+[01:17:02] Professore: Il problema cruciale che ho ancora è che l'instanziazione dell'interfacca la sto facendo attenzione in base a delle polisi che stanno accadendo più o meno
+
+[01:17:16] Professore: E nel momento in cui devo fare distanziazione, però, sono ancora attaccato.
+
+[01:17:21] Professore: Però questa cosa la potrei facilmente migliorare se io togliesse da qua dentro distanziazione.
+
+[01:17:29] Professore: Se io ragionassi sullo scenario che per magia qualcuno mi passasse un veicolo di...
+
+[01:17:42] Professore: Se qualcuno vi passasse due parametri astratto giovane
+
+[01:17:46] Professore: Il veicolo giusto...
+
+[01:17:50] Professore: Iniziamo così, poi facciamo dopo un'altra versione.
+
+[01:17:53] Professore: Io potrei lasciare qua dentro solamente i miei tumori.
+
+[01:18:00] Professore: E sono finalmente riuscito a fare il mio disaccoppiamento.
+
+[01:18:03] Professore: Adesso io ho un travel che dipende, è associato a una interfaccia
+
+[01:18:12] Professore: Ignoro quando è intimo che sia l'implementazione di un'interfaccia, ma immagina far fare il report o il rapporto stanziale o UFO.
+
+[01:18:20] Professore: Questo continua a funzionare senza richiedere una lingua di riga dei codici animali.
+
+[01:18:26] Professore: Quindi finalmente sono riuscito, grazie all'utilizzo di un interfaccia a spezzare, disaccoppiando questo codice, e adesso Traveller dipende spessicamente da un' Interfacca.
+
+[01:18:40] Professore: Non da un'implementazione dell'interfaccia che può variare nel tempo.
+
+[01:18:52] Professore: In realtà sto toccando le gambe sul telefono, perché?
+
+[01:18:57] Professore: Perché come mandi uno studio per magia... No, non è la definizione della classe.
+
+[01:19:05] SPEAKER_00: Con i generics glielo possiamo passare, per esempio.
+
+[01:19:10] Professore: La soluzione basic, più facile, è istituire all'interno del mio sistema una nuova classe il cui compito è generare veicoli in base al mio sistema.
+
+[01:19:32] Professore: Creare una fabbrica di veicolo.
+
+[01:19:37] Professore: In inglese?
+
+[01:19:38] SPEAKER_01: Factory.
+
+[01:19:38] SPEAKER_01: Factory.
+
+[01:19:40] Professore: Stiamo succedendo a design factory con il concetto di Dependency Injection.
+
+[01:19:48] Professore: Piuttosto che avere io il ruolo di stanziarmi le classi, cosa che mi costringe magari gli istituti o medici e essere collegato a tutto, io ricevo per logica la giusta istanza di un'interfaccia dall'esterno, da chi
+
+[01:20:10] Professore: Da una classe che è defiutata esclusivamente a fare questo e che quindi pienamente rispetta il concetto di alta coesione.
+
+[01:20:18] Professore: Io, così come in passato, giusto per fare un paragone, ho creato il DAO come accentratore di responsabilità di salvataggio, ora creo un'ulteriore classe da qualche parte.
+
+[01:20:31] Professore: Una classe che accentra la responsabilità distanziale oggettuale.
+
+[01:20:37] Professore: Per esempio posso dire
+
+[01:20:48] Professore: E in realtà la cosa più semplice da fare a questo punto, quello che fa questo è mettere lo siterno qui.
+
+[01:21:12] Professore: E qua ci sta IF, RAIDS, IF non c'ho i soldi, IF c'è un abbonamento, tutto quello che sia.
+
+[01:21:18] Professore: Tutte le politiche che mi permettono di disegnare tra inedite versioni.
+
+[01:21:25] Professore: Questo potrebbe essere un DAO factory che dice se stai usando MySQL restituisci in quello, se stavi usando Oracle restituisce in quell'altro.
+
+[01:21:35] Professore: Questo restituische che cosa?
+
+[01:21:40] SPEAKER_00: E che cos'è l'interfaccia?
+
+[01:21:42] Professore: Una interfaccia, o meglio, restituisce un'istanza di un implementatore in questa interfacca, ma nascosta, castata all'interface.
+
+[01:21:57] Professore: Adesso, come funziona questo?
+
+[01:22:01] Professore: Potrebbe essere che il main richiama questo e quando il main invoca start journey
+
+[01:22:10] Professore: Inietta il veicolo che ha creato la factory, o potremo analizzare lo stesso, che qui dentro, static journey, dica, magari con un metodo statico, B uguale vehicle factory.
+
+[01:22:32] Professore: Appunto, che è quello che ho visto?
+
+[01:22:35] Professore: Che è veicol.
+
+[01:22:40] Professore: Ok?
+
+[01:22:40] Professore: Adesso ovviamente, nel momento in cui leggo la parte, sto mettendo un'altra classe in mezzo e questa classe necessariamente deve essere accoppiata da tutte, ma c'è da stare a tutta parte qualcuno che conosce tutto il sistema.
+
+[01:22:59] Professore: Però cosa sto ottenendo?
+
+[01:23:00] Professore: Sto otteniendo un totale disaccoppiamento.
+
+[01:23:04] Professore: Un domani nel sistema io posso aggiungere mille mila mezzi di trasporto
+
+[01:23:09] Professore: Devo andare a modificare i fattori, ma il fatto di nascere come bandiera sulle guarda, io sono l'unico che deve sapere tutti quanti, io solo l' unico che ha la responsabilità e quindi maschero il resto del sistema da una reale scelta.
+
+[01:23:31] Professore: Cosa state vedendo?
+
+[01:23:34] Professore: La storia.
+
+[01:23:36] Professore: È un creatore di oggetti, una fabbrica di oggi.
+
+[01:23:40] Professore: Quindi, così facendo, è il risultato.
+
+[01:23:44] Professore: Attenzione, io non posso fare magie.
+
+[01:23:46] Professore: A me serve, vedo, qualcuno che si è accoppiato con tutto.
+
+[01:23:51] Professore: Perché se io ho n classi, ho detto troppo, ma facciamo utilizzare, quindi non ha senso che avremo la stima così stretta.
+
+[01:23:58] Professore: Ma ho spostato le responsabilità.
+
+[01:24:02] Professore: Il trailer non deve...
+
+[01:24:04] Professore: Il senso del dominio è essere lui a scegliere, ma lui sceglie iniettata da qualcun altro la dipendenza verso la reale presenza.
+
+[01:24:18] Professore: E come viene iniettitata questa dipendencia?
+
+[01:24:21] Professore: Non come reale passe, ma come casca o un'astrazione.
+
+[01:24:32] Professore: Prendete tutto questo ragionamento che ho fatto e vedete che funziona completamente, perfettamente con le interfacce DAO che avevamo fatto già in passato.
+
+[01:24:42] Professore: Potete fare esattamente la stessa cosa.
+
+[01:24:44] Professore: Ho una DAO Fatcon che mi restituisce insieme a tutte le classi al mio interfaccio.
+
+[01:24:51] Professore: In generale questo è il modo più classico e noto di disaccoppiare cose.
+
+[01:25:03] Professore: Il mio coro scientificitale, la mia logica è accogliata a una interfaccia e ad un distanziatore di versioni concrete di quell'interfaccia.
+
+[01:25:19] Professore: La classe è legata a due, le reali implementazioni non le so, non lo voglio sapere, possono cambiare il tempo, se variano nel tempo
+
+[01:25:30] Professore: Devo cambiare il codice di stanziazione, ma tutto il resto del programma è totalmente schermato rispetto a quest'epoca.
+
+[01:25:38] Professore: Sto enormemente semplificando la possibilità di modificare qualsiasi informe.
+
+[01:25:47] Professore: Quindi interfaccia e classificata stendono vicino me a questo.
+
+[01:25:53] Professore: Questo è il principale motivo per cui lo sto facendo.
+
+[01:25:56] Professore: Certo, c'è la incoerenza che dicono tante belle cose piacere, ma questo è in un concreto e reale interlocutibile all'altro, oltretutto faccio la stessa capitana quando devo accoglierla.
+
+[01:26:13] Professore: Ok?
+
+[01:26:18] Professore: Osservazioni?
+
+[01:26:19] Professore: Un bel blocco.
+
+[01:26:21] Professore: È un...
+
+[01:26:22] Professore: È un bel passaggio di ragionamento, però alla fine guardate che vi sto semplicemente unendo i puntini di tutte le conoscenze che avevate già acquisito nei corsi precedenti, però spero che vi sia chiaro che con questo modo di organizzare i codici ho dei vantaggi più o meno quasi a costo zero e so da un bel senso in cui faccio il classico.
+
+[01:26:47] Professore: Ok?
+
+[01:26:48] Professore: Ci vediamo domani con un altro paio di ragioni a fare.
+

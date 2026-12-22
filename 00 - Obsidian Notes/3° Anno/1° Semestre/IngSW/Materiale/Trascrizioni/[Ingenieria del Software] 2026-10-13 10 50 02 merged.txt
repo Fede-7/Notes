@@ -1,0 +1,1244 @@
+[00:00] Professore: Ok, vediamo come sono fatti in pratica questi steps.
+
+[00:05] Professore: Quindi vi introduco sintassi e semantica di questo formalismo.
+
+[00:29] Professore: Una session è fatta da regioni, metodi e testi.
+
+[00:31] Professore: Ogni diagramma in particolare contiene una regione scritta dopo l'editore.
+
+[00:37] Professore: Ogne regione può contenere detti elettrici e trasmissioni.
+
+[00:40] Professore: I retici essenzialmente sono i stati del nostro sistema
+
+[00:56] Professore: Le transizioni sono rappresentate come altri elementi che da uno stato vanno all'altro e rappresentano la possibilità che il sistema transisca dallo stato di origine allo stato target.
+
+[01:16] Professore: Ora, esistono tanti tipi di tecnologie e ciascuno di questi tipi tecnici è quello che voglio rappresentare.
+
+[01:27] Professore: Il tipo di retice semplice è lo stato semplices, simple state.
+
+[01:35] Professore: Questi rappresentano uno stato non ulteriormente strutturato per il nostro sistema.
+
+[01:42] Professore: Dico non ulterioremente strutturato perché troppo più lungo e quello che succede all'interno dello stato può essere a sua volta descritto con una propria grafica.
+
+[01:52] Professore: Come si rappresenta?
+
+[01:57] Professore: Si rappresenta come un rettangolo all'interno di una linea.
+
+[02:03] Professore: Questa è la sintassi del diagramma, e come la sintasi leggera.
+
+[02:07] Professore: Se non vi potete vedere le licenze particolari, dico di raccontare questo con un cerchio, con un ovale, con quadraturi spigolosi, tecnicamente non state producendo un diagramma ovale se non rispettate la sintastica.
+
+[02:25] Professore: C'è un compartimento in alto, che è il compartimento del nome, che va per strada.
+
+[02:31] Professore: Quindi volendo potreste avere anche gli stati anonimi all'interno dell'universitaria.
+
+[02:43] Professore: In aggiunta agli stati semplici, quindi questi, esistono poi i pseudo-stati iniziali.
+
+[02:54] Professore: Gli Y stati iniziali si rappresentano come un cerchietto pieno e sono utilizzati per annotare, per indicare quale delle possibilità di stato del modello è quella da iniziare, quello in cui si trova il sistema nel momento in cui nasce la sua tuta a meno la parte che stiamo modellando.
+
+[03:19] Professore: E un vintolo sintattico, da dirvi realmente, è che ogni regione può contenere alcun punto stavoliziale.
+
+[03:31] Professore: Allo stesso modo avete gli stati finali.
+
+[03:36] Professore: Gli stati finali rappresentano una situazione in cui il sistema ha cessato di operare e non cesserà più nessun altro evento.
+
+[03:47] Professore: Eventualmente verificherai il tuo lavoro.
+
+[03:50] Professore: Gli stati finali si rappresentano con un panico pieno, con un bordo esterno.
+
+[03:57] Professore: Notate una cosa.
+
+[04:00] Professore: Il primo è uno stavo.
+
+[04:05] Professore: Il secondo è uno stato.
+
+[04:07] Professore: Perché c'è questa differenza?
+
+[04:10] Professore: Lo stato iniziale non ha la sua corrispondente invariante.
+
+[04:18] Professore: Serve soltanto a dire quale degli stati di un sistema è il primo stato.
+
+[04:24] Professore: Ovvero, in altre parole, il sistema non deve mai trovarsi, non si troverà mai, stabilmente in uno pseudo-stato iniziale, perché subito all'avviso inizierà a trovarsi qua dentro.
+
+[04:38] Professore: Lo stato finale è diverso.
+
+[04:40] Professore: Un sistema può trovarsi stabilmente questo finale se avviene una stampata di un soggetto che quando la sperimenta non si riceve più
+
+[04:49] Professore: Dopo lo spedimento potremmo andare in un stato ottimale come questo, perché qualsiasi altro evento non lo cosserà e rimarrà lì dentro per sempre.
+
+[05:02] Professore: Ok, quindi questi sono gli stati in base, abbiamo spostato i segni.
+
+[05:10] Professore: Questo è un stato iniziale, questo è un dato.
+
+[05:14] Professore: Questa è la loro sintassi, panino-viero, panina-viera-contorno
+
+[05:16] Professore: E quando voglio perdere la contatto, iniziano a diventare uno spazio territoriale dello Stato.
+
+[05:23] Professore: Vediamo le transizioni.
+
+[05:26] Professore: Le transizione si rappresentano come archi diretti trabiettici e semanticamente implica l'ossibilità di passare da questa statua a questa.
+
+[05:38] Professore: Le Transizioni, lo stesso, possono essere decorate con una perna nella forma che vedete li.
+
+[05:47] Professore: Trigger, guardia, trattamento sociale, slash, actions.
+
+[05:53] Professore: Quindi su un'annuncio di strumento posso trovare qualcosa come questo.
+
+[05:58] Professore: Che significa che ho queste etichette che posso mettere sulla traduzione?
+
+[06:03] Professore: I trigger rappresentano un elenco di eventi che devono verificarsi affinché dallo stato A si possa passare allo stato B.
+
+[06:17] Professore: La guardia, che deve essere espressa da parentesi guardie, rappresenta una condizione duale che affinché si possa effettuare con la statua deve essere valutata attualmente.
+
+[06:29] Professore: E le actions sono una lista di operazioni che vengono eseguite quando viene effettuata questa realizzazione dei dati e possono avere diversi effetti.
+
+[06:42] Professore: Tutte le parti in prima leggo
+
+[06:45] Professore: Tutte le informazioni che avete scritto sono funzionali, quindi potreste avere una transizione che non ha nessuna di tutte queste.
+
+[06:51] Professore: Potreste vedere la transizione verso un evento, la transzione verso tanto variazioni nelle operazioni presenti.
+
+[07:01] Professore: E se ve lo state vedendo, sono possibili anche le cosiddette self-transitions.
+
+[07:07] Professore: Quindi potete avere una trasizione che ha origine e fine nello stesso stato.
+
+[07:11] Professore: Qualcosa tipo questo.
+
+[07:18] Professore: Vediamo meglio la semantica che abbiamo un pochino accennato.
+
+[07:22] Professore: Affinché alcun sistema possa prendere una percezione dallo stato di origine allo stato di estensione, si dice anche affinché il sistema possa transire dallo Stato A allo Stato B oppure affinche la percezione dello Stato D sia eseguibile o faiable, devono verificarsi le condizioni.
+
+[07:47] Professore: Tutti gli eventi menzionati nei trigger devono essere significativi e la condizione all'interno della guardia deve valutare il problema.
+
+[08:01] Professore: Se queste due condizioni sono entrambe soddisfatte, allora la transizione può essere presa dal sistema.
+
+[08:10] Professore: Una transizione che non ha né trigger né guardia si dice spontanea
+
+[08:17] Professore: Una transizione spontanea, anche all'inizio dell'eccedente, è una transizione che può sempre essere eseguita.
+
+[08:22] Professore: Perché non ha tribù e non ha quadro, quindi non ci sono condizioni che devono essere verificate perché la transizione sia esegutiva o male.
+
+[08:32] Professore: Quando una transzione viene eseguita, tutte le azioni associate vengono eseguite.
+
+[08:39] Professore: Può capitare che più di una transazione si riesce a eseguire allo stesso momento.
+
+[08:46] Professore: No, di nuovo nello stato A.
+
+[08:47] Professore: Nello stato A ci sono due transizioni uscita e quelle transizione uscite dovrebbero essere entrambe eseguibili allo stesso tempo.
+
+[08:56] Professore: La seconda, la restriction, prevede che in questi casi soltanto una delle transizione sarà esecuita e quale delle transizione viene eseguita è qualcosa che è determinato, che è scelto per l'intervistiva, quindi una qualsiasi cosa sarà scelta e sarà eseguito.
+
+[09:16] Professore: Facciamo un esempio insieme.
+
+[09:18] Professore: Abbiamo una faccata e questa faccada ha un singolo costante.
+
+[09:29] Professore: Come immaginereste descrivere l'oggetto così semplice?
+
+[09:37] Professore: Utilizzando uno state chart.
+
+[09:52] Professore: Questo sistema può essere acceso, in variante stai mettendo luce e sta arrivando per entrare a pagina o spingendo.
+
+[09:59] Professore: In variante, tanto che è una data destroica, uno stato spinto, non sta entrando luce, non arriva per entra la pagina.
+
+[10:07] Professore: Quindi potrei dire che esiste uno stato, questo è il caso del combattere,
+
+[10:16] Professore: E una statua l'altra.
+
+[10:20] Professore: Questa è la tabella del potere programmato.
+
+[10:25] Professore: La fabbrica, quando esce dalla fabbric, vogliamo dire che l'interruttore spende.
+
+[10:31] Professore: Ragioniamo.
+
+[10:33] Professore: Ok.
+
+[10:35] Professore: Allora, usiamo prima solo la strada iniziale.
+
+[10:38] Professore: Per chi viene ospito è lì la strade iniziali.
+
+[10:43] Professore: Ok, poi a quali eventi risponde?
+
+[10:48] Professore: Un evento che posizionano un canale, clic, ho preso il pulsante.
+
+[10:55] Professore: E se sto suono e qualcuno verifica questo evento, allora avrò una transizione da 1 a 1 quando si verifica il rischio di...
+
+[11:13] Professore: Non ci stanno condizioni particolari riguardo a specificare o avanzare l'effetto, potrebbero anche migliorare.
+
+[11:24] Professore: Quando si verifica lo stesso evento e io provo che è stato on, allora creazione dello stato off.
+
+[11:32] Professore: Per questa stampante non prevediamo uno stato in cui smette di processare
+
+[11:41] Professore: Quindi non c'è uno stato finale in questo legame.
+
+[11:43] Professore: Non è che non ci deve essere per forza uno stato finale.
+
+[11:50] SPEAKER_03: Ok.
+
+[11:52] SPEAKER_03: Ci troviamo?
+
+[11:57] SPEAKER_03: Ok, adesso andiamo a fare qualcosa di un pochino più complicato.
+
+[12:01] Professore: Vi presento una classe Cater.
+
+[12:05] Professore: In questa classe Catter abbiamo il suo stato interno
+
+[12:11] Professore: Che è rappresentata dalla frontalura, nero, capo che inizia intanto da zero.
+
+[12:18] Professore: E abbiamo anche un'altra variabile di scato che la stringa molto.
+
+[12:25] Professore: Questo è notabile perché ogni volta che ricevi un segnale da rispetto, di base è in modalità di incremento, quindi vado a 0 e 10.
+
+[12:37] Professore: Quando arriva al punto 10 fai modalità del incremento che ti ricorda la radice 0.
+
+[12:42] Professore: Il comportatore che fa 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40.
+
+[13:10] Professore: Se voi doveste descrivere questo contatore a qualcuno, al vostro collega che magari non ha ancora inventato la telecomunità dell'azienda, come gli direste che funziona il suo contatore?
+
+[13:40] Professore: Questo oggetto cambia il modo in cui regisci un elemento, in base a che si trova in modalità incremento e in modalita' incremento.
+
+[13:54] Professore: Quindi ci possiamo immaginare che questo oggettto si possa trovare in quest'auto, o sta nella parte incremento o sta dalla parte di incremento, e in questo caso se io sto facendo una cassa iniziale, puntatore uguale zero, sono andato in incremento
+
+[14:10] Professore: Quindi, di default questo vale il premetto.
+
+[14:14] Professore: E si verifica che qualcuno invoca il metodo trick.
+
+[14:19] Professore: Che cosa succede?
+
+[14:20] Professore: Succede che aumento il contatore, che passerà un no, e rimango sempre digno.
+
+[14:30] SPEAKER_03: Se però qualcuno, io sono arrivato a nove.
+
+[14:38] SPEAKER_03: Qualcuno invoka il metodotrick.
+
+[14:43] Professore: Quando io incremento tanto, dopo devo cambiare stato.
+
+[14:47] Professore: Devo trattare un decrement.
+
+[14:50] Professore: Quando c'ha il decrement con il blocco affitto, allora avrò il decremente.
+
+[14:56] Professore: A meno che non abbia una carta negativa, quindi avrè una negativa negativa.
+
+[15:01] Professore: Vediamo come è fatto il modello per questo.
+
+[15:04] Professore: Potremmo dire, gli stati sono 1, quelli che abbiamo individuato, poi incremento, ho decremento.
+
+[15:14] Professore: E esplicitamente, quindi nella transizione che va dall'observo stato iniziale allo strapezionismo, ho voluto inizializzare esplicittamente una variabile k uguale a zero, come anche l'ho fatto, slash k uguaio a zero.
+
+[15:35] Professore: Questa è importante, forse ve la vedete così che ne ha già una.
+
+[15:40] Professore: Vi ammetto che questo è un osservo Stato
+
+[15:43] Professore: Il sistema non può trovarsi stabilmente qua dentro.
+
+[15:49] Professore: Serve solo identificare quale è questo stato iniziale.
+
+[15:55] Professore: Conseguenza di questo è il fatto che, da sua parte probabilmente, questa transizione qua, la transizione che esce dallo stato iniziato, dal museo di stato ininiziato, non può avere titolo, non puo' avere guardia.
+
+[16:10] Professore: Per cui si deve sempre impiegare una guardia
+
+[16:13] Professore: Il sistema potrebbe trovarsi bloccato con un termine definito, intanto che quel termine non si verifica o la guardia della persona fa.
+
+[16:21] Professore: Quindi, fate sempre attenzione al fatto che sulle transizioni tra il servo standardiziale non sono a viste le guardie né le transizionali.
+
+[16:32] Professore: Non mi ricordo se qui davanti nella slide c'è esplicitamente, però vi dico adesso.
+
+[16:38] Professore: Questa cosa non si può fare e è razionale proprio perché
+
+[16:41] Professore: Il sistema non deve mai ritenere stabilmente quello che è l'observistato.
+
+[16:46] SPEAKER_06: E questo concetto parlerà un po' anche quando parliamo di corpettura.
+
+[16:50] SPEAKER_06: Cosa?
+
+[16:51] SPEAKER_06: Che vuol dire?
+
+[16:53] SPEAKER_06: Allora, se lei ha delle cose bloccate, cioè il suo sistema deve essere fermo e non si verifica qualcosa, deve avere bene lo stato.
+
+[17:10] SPEAKER_08: Ok, vediamo se questa cosa funziona.
+
+[17:38] Professore: Mi trovo in internet con K uguale a 0.
+
+[17:43] Professore: Se premo qui e il contenuto è del minore 10, allora come accio, andiamo a fare un confuso perché devo rimettere lo slash qua, qua, quà e qua, per sentarsi.
+
+[18:00] Professore: Quindi se essi verifica il net
+
+[18:06] Professore: Se il contatore vede i numeri, che cosa faccio?
+
+[18:09] Professore: Ritorno all'università e metto il contadori.
+
+[18:13] Professore: Se si verifica che sono un universitario e il contatori ha valore di 5, non so se questo vuol rappresentare l'altezza della contrata, posso rinviare il valore del contatore.
+
+[18:30] Professore: Se sta passando bene, è passato, vado al contatore e lo aggiungo al servizio.
+
+[18:40] SPEAKER_03: Davanti.
+
+[18:42] SPEAKER_08: Sì.
+
+[18:43] SPEAKER_08: Ma nel caso del passaggio, diciamo da qui, dallo stato interno all'interno dell'Egremento.
+
+[18:51] SPEAKER_08: Nel caso di questa città, dall'Ekremento, si treccia.
+
+[18:55] SPEAKER_08: Dichiamo sia calmo, sia impassato.
+
+[18:57] SPEAKER_08: Però non siamo qui a vivere nello stato dell' Egrementa.
+
+[19:01] SPEAKER_08: Noi non stiamo qui dando due volte la risposta.
+
+[19:04] SPEAKER_08: Calmo, meno mento.
+
+[19:07] Professore: Tutto tra le cose.
+
+[19:09] Professore: Si.
+
+[19:10] Professore: Se guardassimo soltanto all'evento, sarebbero pari a produrre questa e quest'altro.
+
+[19:17] Professore: Però la funzionalizzazione del serbato deve essere tritata da quella parte.
+
+[19:20] Professore: Queste due parti sono esclusive.
+
+[19:22] Professore: Quindi noi dobbiamo fare quello che ci serve.
+
+[19:27] Professore: Questa è l'unica partita che non rilascia nessuna parte del decremento.
+
+[19:33] SPEAKER_07: Ci troviamo nel stato decrementa.
+
+[19:36] SPEAKER_07: Sì.
+
+[19:37] SPEAKER_07: Poi anche questa qui, il decrement di se stessa,
+
+[19:43] Professore: I reti sono istantanei, lo si è verificato.
+
+[19:49] Professore: Ormai il segnale si è propagato.
+
+[19:51] Professore: Ora è stato gestito.
+
+[19:58] Professore: Se avete dei segnali che restano fatti per un certo periodo di tempo probabilmente dovrebbero essere stati realizzati.
+
+[20:06] Professore: Cioè fin tanto che qualcosa non è principale
+
+[20:10] Professore: Ok, allora vediamo un pochino più complicato i nostri dettagli.
+
+[20:20] Professore: Gli stati, oltre allo scomparimento per il nome in alto, possono opzionalmente ottenere anche l'elemento di interna attività strutturale interna.
+
+[20:33] Professore: Ogni attivita è caratterizzata da una label
+
+[20:39] Professore: Una regola che specifica quando nella corrispondente attività deve essere invocata la servita.
+
+[20:47] Professore: Esistono alcune regole che sono riservate, che non potete utilizzare come volete, ma hanno una loro semantica specifica.
+
+[20:57] Professore: In particolare quelle che vi faccio vedere sono Entry, Move e Exit, in generale possibili anche delle regole personalizzate.
+
+[21:06] Professore: Quali sono i cambiamenti?
+
+[21:08] Professore: Tutte le attività interpretate con Entry sono eseguite ogni volta che voi entrate in questo stato.
+
+[21:15] Professore: Tutte l'attività arrivate con lui sono esecuite fin tanto che il sistema si trova in questo Stato e vengono eseguita dopo di tutte le attivi che sono state completate.
+
+[21:29] Professore: Le attività del centro sono esewite
+
+[21:33] Professore: Quando voi uscite da quella strada.
+
+[21:47] Professore: Una differenza che c'è tra le attività in tempo e le action sulle transizioni è che le action sulla transizione garantiscono l'universo di tempo
+
+[22:03] Professore: Mentre invece le attività interne possono essere interrotte dalle relazioni.
+
+[22:09] SPEAKER_03: Vediamo un esempio.
+
+[22:11] SPEAKER_03: Immaginate questa qua.
+
+[22:32] Professore: Se volete fare il momento, ogni volta che entro nella statua faccio una cosa.
+
+[22:38] Professore: Potreste dire Entri fu oppure potete dire su tutte le funzioni che vedo qua.
+
+[22:53] Professore: Ok, cominciamo.
+
+[23:02] Professore: Se io metto questa su tutte le transazioni che entrano, ho lo stesso effetto ogni volta che entro qua per eseguire la cosa.
+
+[23:09] Professore: C'è una rica differenza tra fare questo o fare questo ed è legata alla possibilità che queste azioni vengano interrotte.
+
+[23:18] Professore: Se io sono entrato qua, inizio a eseguire fuori, faccio una nuova transazione di stato, potrebbe essere che fuori mi interrottando l'altro.
+
+[23:33] Professore: Altra cosa interessante, una cosa più importante secondo me, è che sono formati in un gerarchico.
+
+[23:45] SPEAKER_06: Posso dire una guardia nitidica senza avere niente nel vento?
+
+[23:50] Professore: Oh no, c'è!
+
+[23:51] Professore: Sono tutte e valutamente le parti che devono essere analizzate, non devo dire soltanto guardie nitide.
+
+[24:05] Professore: Vi dicevo che una caratteristica la più interessante, probabilmente, di questo organismo è che è gerale.
+
+[24:18] Professore: Quindi potete usare una striscia per definire in maniera più specifica che cosa succede all'interno di uno strato che si trova nella strisciata.
+
+[24:28] Professore: Infatti, uno stato può contenere lo scomparimento per il non
+
+[24:33] Professore: Lo scopertimento dell'interno di Dividis e viene fuori che può condividere una o anche più regioni interne sul mondo.
+
+[24:43] Professore: Le regioni interni sono quegli spazi logici dove esistono alcune tradizioni che abbiamo definito da prima settimana.
+
+[24:50] Professore: Quindi uno star, che ha una regione interna o più regione intere, è detto stato composito,
+
+[25:02] Professore: E gli stati che si trovano all'interno di una regione che è interna a un tempo apposito sono dei piatti sottostati.
+
+[25:11] Professore: In questa immagine che vedete qua, abbiamo uno stato che si chiama Trisicillopina, con due giuridiche da raccontare e
+
+[25:27] Professore: Quando in questa regione interna allo Stato abbiamo specificato cosa succede durante la gestione di un ordine.
+
+[25:35] Professore: Abbiamo giustificato che una cosa, dobbiamo guardarci l'artigliaia, quando si verifica che le artigliali sono pronte, allora posso preparare la spedizione, quando ho anche preparato la spesizione, allora possono vedere che queste tecniche qua sono terminate,
+
+[25:58] Professore: In una regione interna si applicano tutti i soliti impunti che abbiamo visto per la regione europea, quindi può esserci al più uno se lo Stato inizia a venire qui.
+
+[26:17] Professore: Allora, l'exit di questa è legata all'uscita da questo Stato.
+
+[26:23] Professore: L'uscite da questo stato avviene dopo quegli attratti della fine dello Stato interno.
+
+[26:28] Professore: Quindi, quando avverrà questa transizione, l'obiettivo di esecuzione non crede sia dato dalla specifica, però viene eseguita sull'exit per l'eventuale action che si presenti sulla transizione uscita.
+
+[26:47] Professore: Ok.
+
+[26:57] Professore: Questa capacità di definire una macchina stati gerarchica dà al normalismo un'espressività molto elevata.
+
+[27:14] Professore: Questo vuol dire che è possibile esprimere comportamenti molto complessi con un numero di stati piuttosto piccolo.
+
+[27:27] Professore: Dopo tutta la pista a cambio, visto che le azioni interne possono essere collassate e nascoste, se io mi trovo in un contesto in cui non mi interessa far vedere che cosa succede all'interno della stalla dove ci sono gli uomini, ma mi interesa guardare il modello sul campo in maniera proprio all'alto livello, posso per esempio nascondere la regione interna e infatti l'azione interna nascosta si mostra di solito questo simbolo che sta significando che il comportamento interno di questo stato
+
+[27:56] Professore: Vi dicevo prima che una Scala Compositor può contenere una o più regioni.
+
+[28:21] Professore: Quale sarà l'umanità in grado di avere più regione interna?
+
+[28:25] Professore: La semantica di avere più regioni in terra è che molti amici delle regioni terra, loro e lui, sono regioni parallele che bisogna seguire in parallelo.
+
+[28:41] Professore: Le regioni seguite in parallel rappresentano comportamenti che vengono effettuati in parallel.
+
+[28:55] Professore: Vediamo, abbiamo uno stato composito esterno che si chiama provare a superare l'esame di Ingenieria del software.
+
+[29:06] Professore: E ad esempio abbiamo specificato che in parte attuale la lezione deve impugnirsi infatti in un eseguimento dell'università della realtà.
+
+[29:14] Professore: Lo stato iniziale all'interno di questo stato composita è lo stato pubblico.
+
+[29:24] Professore: All'interno dell'estate di studio, lo studente avviene con i quali due comportamenti come vedete.
+
+[29:31] Professore: Dalla parte deve studiare nella prova scritta e provare a superare la prova scritto.
+
+[29:38] Professore: Dall'altra, evidentemente lo studiente deve lavorare il progetto.
+
+[29:42] Professore: Soltanto quando si ha superato la prova scritta e completato il proggetto, si può considerare anche compensata l'attività di superare
+
+[29:54] Professore: Una transizione che esce da un stato proposito implica la reclinazione di tutte le zone intende in uno stato.
+
+[30:21] Professore: Quindi sei davanti a un momento in cui dovrai incontrare una transizione.
+
+[30:25] Professore: Tutto quello che sta succedendo qua dentro è ripulso per l'intervenzione e aiutato.
+
+[30:29] Professore: In questo caso la transizione può essere presa soltanto quando c'è il ruolo dell'estate finale di entrambi, perché l'ho messo nella barca qua.
+
+[30:37] Professore: Però in generale noi abbiamo detto che siamo sì.
+
+[30:39] Professore: Potremmo avere delle relazioni.
+
+[30:42] Professore: E tu di riuscita dalla Stata puoi dire che non c'era più tutto ciò che stavamo tenendo a suo interno.
+
+[30:46] Professore: Va bene?
+
+[30:50] Professore: Gli stati non basati ci portano a definire un altro elemento di station.
+
+[31:04] Professore: E questi elementi, questo elemento è gli stati miste.
+
+[31:14] Professore: Come si rappresentano in questa sintattica?
+
+[31:16] Professore: Si rappresentavano con un cerchietto come H
+
+[31:21] Professore: E qual è il significato di questo cerchietto con vento e un H?
+
+[31:25] Professore: È uno stereo stato, quindi non è nello scopo, ed esser sempre tutta pura ha lo stato attivo più recente all'interno della regione, quindi insieme dallo stato istante.
+
+[31:43] Professore: Gli stack history si possono usare soltanto all'interno degli stati propositi, quindi soltando in una zona che sia una regione si trova l'intero stato proposito.
+
+[31:55] Professore: Guardate che se abbiamo la nostra lampada, ma questa lampada oltre ad avere la possibilità di fare un'opera ha anche la possibilita di passare tra tre livelli di curiosità.
+
+[32:12] Professore: Passo medio.
+
+[32:12] Professore: Quindi ho un pulsante, un 8, ho un plussante più e un plusssante meno.
+
+[32:23] Professore: All'inizio starò nella velocità media, se premo il pulsante più sarò a velocità alta, se continuo a prendere il pulsate più mentre sarò alla velocità altissima, se prendo il pulsanti meno ritorno a mezzo, ma se prego il primo mese vado in velocità bassa.
+
+[32:37] Professore: Se continuo a prendere l'elenco perché sono all'università bassa, rimando all'Università bassi.
+
+[32:42] Professore: Questo è il portacetto di questo oggetto, ok?
+
+[32:45] Professore: Vediamo come si può cambiare di età questa cosa.
+
+[32:48] Professore: Il punto qual è, scusate, sul passo del libro, il punto, questa lampada, è che si ricorda in quale stagione di università si trovava prima.
+
+[32:58] Professore: Se io facciamo così
+
+[33:37] SPEAKER_02: Immaginate di voler copiare la rete pubblica, ok?
+
+[33:39] SPEAKER_02: Qui vediamo l'ambula.
+
+[33:42] SPEAKER_02: E qui anche.
+
+[33:44] SPEAKER_02: Interruttore, colla.
+
+[33:46] SPEAKER_02: Porto.
+
+[34:07] SPEAKER_02: Pulsate dentro, pulsate qui.
+
+[34:10] SPEAKER_02: Ho capito?
+
+[34:14] SPEAKER_03: Modelliamo solo per te.
+
+[34:16] SPEAKER_03: Può essere dritta, può essere accesa.
+
+[34:30] Professore: Quando è accesa, la stampante controlla se è lunghissima o alta, lunghissimo o meno, lungo o basso.
+
+[34:35] Professore: Ok?
+
+[34:39] SPEAKER_02: Qual è lo stato iniziale di questa, vogliamo dire meglio, di fabbrica nazionale?
+
+[34:42] SPEAKER_02: Qual è il stato iniziato da tutti questi anni, tra stessi?
+
+[35:12] SPEAKER_02: Fatemi il tasto da all'alto, quando premo on.
+
+[35:19] SPEAKER_02: Fatemi un tasto dall'all'alte, quando premiamo on.
+
+[35:28] SPEAKER_02: Ora ricordiamocene anche per comportarvi bene.
+
+[35:31] SPEAKER_02: All'inizio sarà sempre meglio.
+
+[35:34] SPEAKER_02: Fateli il tasti dal medico al gordo.
+
+[35:40] SPEAKER_02: Quando premiamo con sangue lì.
+
+[35:43] SPEAKER_02: Qual'è il valore di un metodo?
+
+[35:49] SPEAKER_02: Qual' è il valo del metodo AI?
+
+[35:52] SPEAKER_02: Qual è il valorario del metoda?
+
+[35:57] SPEAKER_03: Quando prendi, ok?
+
+[35:59] SPEAKER_03: Questa è l'altra, la vostra.
+
+[36:12] Professore: Premo interruttore 8, vado nello stato 1.
+
+[36:15] Professore: Nello stato 1 l'articolare si prevede qua, perchè questa è la parte iniziale.
+
+[36:21] Professore: Ok?
+
+[36:21] Professore: Metto la velocità al massimo e poi mi imprecido di premere 8.
+
+[36:28] SPEAKER_06: Quando premo 8... No, manca il diciatore!
+
+[36:36] Professore: Quando prego 8
+
+[36:39] Professore: Tutta la rete interna viene riallocata, perché c'è una pelle.
+
+[36:41] Professore: Però non so, e la volta successiva che accendo questa lampada, è tradita su me.
+
+[36:50] Professore: Questa è un po' per me, ma mi sentirei usato.
+
+[36:54] Professore: Se volessi che la lampada si ricorda, fare di questi è stato l'ultimo salto.
+
+[37:02] SPEAKER_06: Quale dovrei fare?
+
+[37:04] Professore: Potrei salvare H, se ci fosse.
+
+[37:06] Professore: Ma se non ci fosse H?
+
+[37:09] Professore: Potrei, probabilmente, avere tanti stagioni.
+
+[37:15] Professore: Molto quando si parla di salvo, molto quando si tratta di media, molte quando si parlano di grafica, anche delle situazioni che si incrociano.
+
+[37:26] Professore: Grazie a questa produzione, questa cosa non sarà necessaria.
+
+[37:29] Professore: Perché?
+
+[37:30] Professore: Perché questa transizione, la nostra attraversione entra in questa bomba e quindi entra nell'idratatore.
+
+[37:38] Professore: In una stagione iniziale di OSMA, possiamo sostituirla con una stazione che entra non nello stallo OMA ma in uno stallo specifico qua.
+
+[37:54] Professore: In generale sono mezze delle stazioni diventate in uno stallo specifico di una regione di città.
+
+[38:00] Professore: La FONO si è sostituita sicuramente
+
+[38:07] Professore: Questa è la sessione del genitore, che potete entrare su talvenura.
+
+[38:13] Professore: La centrale è lo stato di rischio.
+
+[38:18] SPEAKER_02: E questo, come per l'altro, è un puntatore a quale rischio si è stato attuato.
+
+[38:24] Professore: Qui c'è l'esempio di Rima, preso la norma da nulla, con le armi, anzi vedono, qua non c'era lo stato del rischio, qui c' era lo stato dei dettagli.
+
+[38:37] Professore: Supponiamo che alza la Università di Lugano, quindi prendo il Stato di Lugo, mi trovo lì, spengo, vado in luogo.
+
+[38:46] Professore: Guarda cosa è accenduto dentro le messe, ma io ho visto che questa volta non funziona più allo stato iniziale del terapia e quindi il sistema si troverà a finale.
+
+[39:04] SPEAKER_01: Sì.
+
+[39:05] SPEAKER_01: Come decidiamo quando...
+
+[39:07] SPEAKER_01: Allora, non c'è una regola generale, perché diciamo la struttura di chi fa scegliere è quella che dovete comunicare.
+
+[39:24] Professore: Immagina questa lampada, a tutti i livelli di confezionamento.
+
+[39:30] Professore: Andiamo a vedere come è usata questa incertezza prima per descrivere il concorrente.
+
+[39:36] Professore: Però questo progetto, questa lampada deve essere accesa e spenta.
+
+[39:39] Professore: Io ti sto nascondendo, ma ti sto raccontando tutta una parte del suo movimento.
+
+[39:45] Professore: Quindi se il tuo obiettivo è dare a qualcuno una descrizione proprio in massimo di come funziona sta lampada, quindi vuoi dire va, la lampada dov'è accesa è spenta, se il tu obbiettico è dare delle specifiche a qualcuna che deve implementare quella lampada allora devi essere preciso perché voi con la lampadata devono stare contenti.
+
+[40:05] Professore: Non è sbagliato, in per sé, la creazione di un sistema gamma che ha soltanto quest'anno sempre stati composti, ma è sicuramente essere indipendentiati.
+
+[40:18] SPEAKER_06: Allora sì esistono un po' di logistiche, fa 7 anni ci sono anche delle statistiche
+
+[40:34] Professore: Io potrei modellare questo comportamento anche senza stati compositi.
+
+[40:42] SPEAKER_03: Come lo farete con stati compositi?
+
+[40:46] Professore: E pubblicando parte della sezione e anche pubblicandoli offre, giusto?
+
+[40:58] Professore: Perché ovviamente in alcuni libri è una variazione, non è un stato.
+
+[41:06] Professore: Ritimicamente, fantasiati insieme agli Stati, come ad esempio questi, hanno tutte le transazioni personali del Stato.
+
+[41:17] Professore: Soprattutto se quelle transazioni hanno la stessa etica riguarda i soldi.
+
+[41:24] Professore: Quello è un passo indice nel fatto che passando allo Stato composto dovremmo utilizzare anche delle transazioni.
+
+[41:31] Professore: Però in generale, al di là di questo, non ci sono teoristiche
+
+[41:35] Professore: Facile che capiscono a priori se questo diagramma viene più semplice e più legittimo, quindi con uno stato gerarchico o con un stato di mente.
+
+[41:44] Professore: Sicuramente è bello tutto lavorare, se vi forzate ad utilizzare stati gerarchici in un scenario dove magari è appropriato, potreste risultare un diagramma molto più complicato, siccome chiedete pure una forza cartografica.
+
+[41:59] SPEAKER_08: Signor Presidente, se il mondo dovesse modellare i vari ambiti industriali
+
+[42:05] SPEAKER_08: Oltre all'intensità, anche il colore dell'altro aspetto.
+
+[42:09] SPEAKER_08: Non so, non c'è l'età naturale o poi altre variabili che si riferiscono.
+
+[42:14] SPEAKER_08: C'è una stretta oppure magari una cosa più tabulare con le varie condizioni.
+
+[42:19] SPEAKER_08: Cioè che tipo di approccio...
+
+[42:21] SPEAKER_08: Allora...
+
+[42:37] Professore: State Chart Out è un linguaggio storico, diciamo semiformale ma veramente naturalizzato per il fatto formale.
+
+[42:49] Professore: Quindi se vuoi disegnare state chart, chiunque nel mondo lo riceve e conosce il formalismo interpreta esattamente questo allo stesso modo.
+
+[42:58] Professore: E' possibile studiare e spesso si fa definire le transizioni normalmente con tabelle o altre forze
+
+[43:07] Professore: Va valutato, ma se per caso non è qualcosa di... vabbè, penso che esistano degli standard che io sapevo in questo momento.
+
+[43:15] Professore: Quindi, se io trovo che il documentario ha tante condivisioni col colore e con la letteratura, o devo fare lo stesso documentario, e le regioni parallele impartengono libero a non dover fare un prodotto in tre ordini azioni,
+
+[43:36] Professore: Ma dall'altra parte avrei più varianti di professori, visto che inoltre fate delle lezioni parallele e la etica diventa un pochino più piegata perché devi entrare impostato prima e poi andare da una volta verso l'altra.
+
+[43:51] Professore: Allora, quando parlo delle leggi parallele queste sono pericolose, però mi sembra che avrete un po' di accorgimenti tra il settembre e il mese turistico.
+
+[44:02] Professore: Sì, non lo vediamo molto...
+
+[44:06] Professore: Perchè ci sono tanti casi da considerare.
+
+[44:07] Professore: C'è una pavessa magistrale, su una variante di questo, di Station, la macchina gerarchica, che però aveva la possibilità di essere rinforzata.
+
+[44:14] Professore: Quindi lo Stato non poteva mai restare steso.
+
+[44:19] Professore: Fermi l'inizio.
+
+[44:33] Professore: Ultima cosa, facciamo un po' di pausa, ci saranno altri esercizi alla fine.
+
+[44:39] Professore: Altro è lo stato di history.
+
+[44:45] Professore: Di history si rappresenta sempre come history cerchiendo H e un asterisco lì.
+
+[44:53] Professore: E qual è la sua semantica?
+
+[44:54] Professore: La sua sematica è che oltre a conservare lo stato più antico di una regione
+
+[45:03] Professore: Consente dei firmamenti anche realizzati da un'utilizzazione di uno stato utente.
+
+[45:09] Professore: Quindi, guardate il sostegno.
+
+[45:13] Professore: Questo esempio è una specie di miraglio elettroelettricitario, ok?
+
+[45:21] Professore: Leggiamo insieme l'esistenza.
+
+[45:24] Professore: C'è un problema in parte del sostegna.
+
+[45:27] Professore: Qual è il problema?
+
+[45:30] Professore: Non c'è uno stato iniziale.
+
+[45:32] Professore: Non ricordo di essere sincero se è proprio il problema simpatico, ma sicuramente è un problema almeno concettuale e anche se fosse possibile non averlo stato iniziato, ci pensiamo certo che questo sistema potrebbe trovarsi in maniera non determinata.
+
+[45:49] Professore: Quindi facciamo finta che ci sia una strada iniziale qua su OVNI, ok?
+
+[45:56] Professore: Che cosa può succedere?
+
+[45:57] Professore: Ci saranno tante volte, no?
+
+[45:59] Professore: che mi fa transire in questo stato di composito ormai.
+
+[46:04] Professore: E nello stato di composto orma posso iniziare a ricondurre della musica, ricondurdere la musica utile, trovare la prossima canzone, quando l'ho trovata la riconunco, quando ho la possibilità di ricondruirla, cerco la prossimamente.
+
+[46:20] Professore: Quindi sto in questo ciclo.
+
+[46:23] Professore: Quando però sto rinunciando alla musica e qualcuno aveva il pulsante per fare lo switch alla radio
+
+[46:28] Professore: Allora, passerò ad una strada in cui vedo la radio.
+
+[46:31] Professore: Quando qualcuno avrebbe pensato di fare una sempliciata musica, arriverà dall'occhio all'altra.
+
+[46:37] Professore: Posso prendere un pensante stupido, che mi fa tornare sguardo.
+
+[46:43] Professore: Però, oltre a pensanti ormai, voglio anche un pensate riprendi, che si ricorda che cosa stava facendo la radio dove la musica rosa apparsa, ma dell'altro nel momento in cui l'abbiamo scritta.
+
+[46:57] Professore: E...
+
+[46:58] Professore: Se questo fosse l'istore, soltanto se, questo si incontrirebbe se stavo qua o se stava qua.
+
+[47:07] Professore: Però, se io nello specifico, mentre prego lo sfondo, stavo quà dentro, in questo occhio, oppure stavo cercando la nostra, questo rispetto alla mia è il suo risultato.
+
+[47:20] Professore: Se voglio questo comportamento, sicuramente traccia l'attivazione interna, ma se si perde della sua attività,
+
+[47:28] Professore: Vedo stati, ovviamente attivo, in questa zona dove c'è H per usare H-State.
+
+[47:37] Professore: Tra l'altro è questa cosa, se vedete che in questa regione, la riprendiamo a piccola dove ci sta H-state, non ci sono stati cortosi, H-state mi sembra niente, è la stessa cosa dell'italiana, giusto?
+
+[47:54] Professore: Perché loro non potrebbero, ecco qua,
+
+[47:57] Professore: Ok, facciamo una cosa ragazzi, facciamolo.
+
+[48:00] Professore: 5 minuti di pausa e 45 minuti del gas con un battaglio di stato che non mi sembra.
+
+[48:25] Professore: Grazie per l'attenzione.
+
+[48:30] Professore: Grazie a tutti.
+
+[48:53] Professore: E in un tempo, quando è arrivata l'informazione finale, poi uno sceglie di mostrare se la parola che ha sentito sulla base delle proprie sensibilità è una cosa dove descrivere meglio il proprio aspetto.
+
+[49:06] Professore: Ok?
+
+[49:08] SPEAKER_01: Volevo chiederti un pochino di più sull'inizio.
+
+[49:14] SPEAKER_01: La cosa è questa, grazie a tutti i miei amici,
+
+[49:24] Professore: Alcuni scrivono il comportamento di qualcosa, però uno stagio sta descrivendo un comportamento del sistema.
+
+[49:35] Professore: Un cyber-styler sta descrivenlo dal punto di vista temporale delle interazioni.
+
+[49:40] Professore: Cioè, questo sta descrivento tutto ciò che può succedere con questa data, una cyber-stylera può ripetere uno scenario in uso dove
+
+[49:53] Professore: Che ne sono?
+
+[49:54] SPEAKER_03: Utente.
+
+[50:02] SPEAKER_03: E la data.
+
+[50:02] SPEAKER_03: Utente prima breve o.
+
+[50:07] Professore: Poi l'utente decide di prendere le tasse.
+
+[50:22] Professore: E poi l'utente preme off.
+
+[50:26] Professore: Se voi volete descrivere questa sequenza di interazione, perché magari è un test che volete realizzare alla fine, diciamo che potete assicurare che il sistema funziona in questo scenario, potete descriverlo così da stare.
+
+[50:38] Professore: Ma questo sta dicendo una particolare sequenza d'interazione che può avvenire e come se fosse, da un certo punto di vista, un particolare cattivo no che è reso possibile da questo station.
+
+[50:49] Professore: Ok, allora andiamo avanti e vediamo qualche altro.
+
+[51:18] Professore: Zero stati, due zero stati particolari, che sono i zero statis di fork e di join.
+
+[51:27] Professore: Si rappresentano come dei rettangolini colorati in libra.
+
+[51:33] Professore: Questa è la fork, questa è join.
+
+[51:37] Professore: E avete già visto il concetto di fork and join?
+
+[51:39] Professore: No, no, no...
+
+[51:49] Professore: Ok, qui si rappresenta lo senso ad oggetto.
+
+[51:54] Professore: In particolare, un fork può fare lo split di una transizione d'ingresso, questa, in più vertici che si provano le regioni ortogonali quelli dopo.
+
+[52:10] Professore: Regioni ortogonomiche vuol dire che sono regioni all'interno dello stesso stato proposito.
+
+[52:16] Professore: E, allo stesso modo, una pseudostata entronica serve a unire i corsi che escono dalle giornate stati in un'unica distinzione al di fuori e con la stava composita.
+
+[52:33] Professore: Notate una cosa, due cose anzi importanti.
+
+[52:37] Professore: Questo e questo sono pseudrostati.
+
+[52:41] Professore: Il fatto che siano pseudostat
+
+[52:44] Professore: Si ritrova dietro al fatto che è anche il primo lo stato, la pseudo-stato iniziale e solo chiamandoli pseudo-stati perché il sistema non deve trovarsi stabilmente da dietro.
+
+[53:01] Professore: Quindi a questo si applicano esattamente gli stessi concetti che abbiamo visto per le pseudo-state iniziali.
+
+[53:13] Professore: In particolare
+
+[53:15] Professore: Le transizioni in uscita da una fork, non possono avere guardie, non possano avere trigger.
+
+[53:21] Professore: Perché se le avessero, possono capitare cose strane, come soltanto una di queste due può essere eseguita e l'altra no.
+
+[53:28] Professore: Oppure che nessuna delle due dovrebbe essere esecuita.
+
+[53:31] Professore: E il sistema rimane un po' troppo fatto, ma bisogna passarlo.
+
+[53:34] Professore: Anche lato di login, per la transizione di ingresso, stesso problema.
+
+[53:38] Professore: Non possono avere trigger, non posso avere guardia, perché devono essere sempre eseguibili.
+
+[53:43] Professore: E anche quelle in usciita.
+
+[53:46] Professore: Non puoi avere trigger e non puoi uscire.
+
+[53:52] Professore: Deve essere sempre possibile partire da qua e uscirea, non è possibile che arrivo qua e vado dopo là.
+
+[54:03] Professore: Questo è sematicamente uguale a questo, che vedete sotto, quindi posso fare un ingresso direttamente nel starboard del prossimo
+
+[54:13] Professore: Per avere l'unicidamento e l'immesso di tutte le letture del programma in un istante molto corto, se voglio entrare negli stati che non sono quelli di default, tengo la regolazione realizzata a forza.
+
+[54:24] Professore: Ok?
+
+[54:25] Professore: Avrei quindi da entrare nell'istante realizzabile, cioè scoprire queste letture nel programma.
+
+[54:30] Professore: Che cosa c'è qui?
+
+[54:32] Professore: Induchilla dal join non valore.
+
+[54:34] Professore: Induchila dal join e non valora.
+
+[54:39] Professore: Le transizioni in uscita dal forum... No, no.
+
+[54:42] SPEAKER_08: In uscite dalla join è possibile che ci siano le condizioni di guardia e di... No.
+
+[54:49] Professore: No.
+
+[54:50] Professore: E bisogna fare lo stesso male per tutti.
+
+[54:52] Professore: Possono esserci queste, ma non possono esserce queste.
+
+[54:57] Professore: Ok?
+
+[54:57] Professore: Quello che voglio evitare è che mi hanno collocato qua.
+
+[55:01] Professore: E sul forum invece è l'inverso.
+
+[55:03] Professore: Sul forum è inverso.
+
+[55:10] Professore: E questo è rivalente a questo.
+
+[55:13] Professore: Se però quel bambino stava e volesse stare in qualche contesto maturale, il primo colpo di questi bambini tutti a volte doveva stare per cozzare fuori.
+
+[55:23] Professore: Un'altra cosa che mi è venuta in mente quando l'ho progettato io stesso è che in ogni state e in ogni regione esisteva nel trovarsi un avviu uno Stato.
+
+[55:36] Professore: Sentando il diagramma e i risultati che in certe state, in una certa regione ci siamo stati investiti diversi contemporaneamente, avete sicuramente un problema sintattico.
+
+[55:47] Professore: Parliamo di karma questo, quando gli studenti fanno una forca a cacchio e quella forca una entra all'interno di uno stato opposto e l'altra entra nell'altro stato della stessa regione.
+
+[55:58] Professore: Io seguendo quella foraca ho due punti di controllo nella stessa Regione perché una sarà
+
+[56:04] Professore: Grazie per aver guardato il video.
+
+[56:37] Professore: Se avremmo messo in questa transizione, avrei nello stesso momento, sarei nello stato D e nello Stato A.
+
+[56:43] Professore: Stato in particolare, lo stesso Stato qua.
+
+[56:46] Professore: Altra cosa che non posso fare è questo.
+
+[56:56] Professore: Non posso entrare in stati che stanno nella stessa regione come questi due.
+
+[57:02] Professore: Perché quale sarebbe il significato?
+
+[57:03] Professore: Il significato è che ad un certo punto prendo questa porta
+
+[57:07] Professore: E in questa zona interna che sta qua dentro, mi troverei inquestato di qualche variamento.
+
+[57:12] SPEAKER_01: Questo non può succedere.
+
+[57:18] SPEAKER_01: Questo è una cosa che non può successo nella progettista tutt'altro.
+
+[57:25] Professore: Ma infatti l'efficacia delle forze è che stanno in vertici di ragioni totali per loro.
+
+[57:35] Professore: Quindi affinché qualcosa di particolare, nel senso, tutti questi devono essere dei giorni ortogonali dello stesso stato di contatto.
+
+[57:44] Professore: Vediamo un po' gli tips e tricks per fare l'investigio.
+
+[57:51] Professore: Allora, questi sono tutti i check sintattici che potete fare per controllare se il vostro programma è decente oppure no.
+
+[58:01] Professore: Se vi trovate che il vostri programmi
+
+[58:04] Professore: Ci sono degli stati che sono irraggiungibili, cioè che non hanno nemmeno una transizione che c'entra lì.
+
+[58:10] Professore: Questo è un chiaro problema.
+
+[58:12] Professore: Vuol dire che c´è qualche problema nel vostro legame, perché avete degli statini che sono inutili, non vengono mai raggiunti e li volete tranquillamente cancellare.
+
+[58:23] Professore: Se un vostro stato non ha transizioni uscenti, anche potrebbe essere un problema, quindi dovrete lavorare bene.
+
+[58:33] Professore: Perché è uno stato polso, dal quale una volta entrato non si esce, è quasi un stato di terminazione e molto spesso non è quello che gli studenti realmente vogliono rappresentare.
+
+[58:48] Professore: In genere non ci sono piccoli streghi su come posizionare gli elementi all'interno di un programma, siete liberi di fare in modo che lo stato iniziale sta in basso a destra e lo stato finale sta in alto a sinistra.
+
+[59:02] Professore: Però, per la legibilità, aiuta a sentire il flusso intorno alla scuola di tecnologie web, in maniera più abituale, da sinistra verso destra o dall'altra verso il basso.
+
+[59:15] Professore: Se qui troviamo una situazione dove tanti stadi hanno transizioni d'ingresso uguali con gli stessi computer, le stesse condizioni di entrata e le stessa guardia,
+
+[59:27] Professore: Allora, questo è un candidato per valutare l'impulsione di uno stato mapposo, tipo questo.
+
+[59:36] Professore: State attenti quando fate cose all'autodeterministica, perché quasi sempre non è quello che gli studenti vogliono fare, e non l'avete ancora.
+
+[59:47] Professore: Quindi fate attenzione al fatto che quando vi parli di uno Stato, delle transizioni scelte siano puntualmente esclusive, in ogni istante solo una di quelle sia file o...
+
+[59:57] Professore: Basta fare il nuovo 2004 e non può essere vero tutto quanto, ma siano veri tutt'altro mal lavoro.
+
+[01:00:06] Professore: E quella cosa che dicevo prima, al più uno Stato può essere attivo in un certo Stato in una certa regione.
+
+[01:00:13] Professore: Quindi se vi trovate a fare cose strane come il Stato del giornale decimattino, perché vi troverete che due Stati sono attivi contemporaneamente nella stessa regione, questo non può succedere.
+
+[01:00:24] Professore: In generale,
+
+[01:00:25] Professore: Questa è l'esercizio che vi faccio vedere in questo video.
+
+[01:00:27] Professore: Questa esercizia è molto utile per tutti i studenti che vogliono fare una transizione spontanea, una transzione che non ha nulla a che fare con la guardia.
+
+[01:00:33] Professore: Perché state attenti?
+
+[01:00:34] Professore: Perché qua sanno quello che gli chiesto, modellare gli esercesi e quasi sempre quando gli studenti fanno delle transizioni spontanee è un errore.
+
+[01:00:45] Professore: Se io ho qui questi sette esercisci e mi sento meglio, li toglie da queste righe, ok?
+
+[01:00:52] Professore: E soltanto per la notazione questo
+
+[01:00:55] Professore: Ma sto modellando esattamente quella lampada.
+
+[01:00:58] Professore: Sto modellato il sistema dove lo accendo e a piacere suo intanto passa da questa lampada, per esempio, che è la mia.
+
+[01:01:07] Professore: Quindi c'è questo diagramma creato, porta i trigger, sto accendendo e inizia lo strumento.
+
+[01:01:12] Professore: Poi andando nell'insettamento, il sistema sceglie se vuole andare in A o se vuol andare in B, perché sarà fai da quello questo e sarà fhai da quello di questo.
+
+[01:01:21] Professore: Scegli l'unico.
+
+[01:01:22] Professore: Fai sbrai a bordo.
+
+[01:01:23] Professore: Scegliere di tornare qua, sceglierà di nuovo dopo se dovrebbe arrivare in atto e se dovrebbero venire qua prima o meno.
+
+[01:01:29] Professore: Stai bene?
+
+[01:01:31] Professore: Ma non è nessun concordamento che vogliamo questa rapida data.
+
+[01:01:37] Professore: Vi do qualche cenno molto veloce dell'applicazione pratica di Stitcher con la qualità del fatto che mi servirà per modellare alcune parti del progetto di Ingenieria del software oppure
+
+[01:01:49] Professore: Mi servirà anche una prova scritta a volte di un esercizio utile in un altro sistema, come dall'alto da uno speciale.
+
+[01:01:59] Professore: Questi diagrammi si usano largamente in quello che si chiama l'avventura del livello sviluppo guidato da progetti.
+
+[01:02:08] Professore: Potete vedere che, da un certo punto di vista, come un terrore si tratta di tre amministrazioni avendo dovuto occuparci di informazioni sempre distratte
+
+[01:02:18] Professore: Bene per forare a C, a Java, a Python.
+
+[01:02:25] Professore: In modo di descrivere il comportamento del sistema, sapendo come fare una generazione.
+
+[01:02:31] Professore: E non diamo i punti empiristici.
+
+[01:02:34] Professore: Soprattutto all'onim, ma non solo, con molti sistemi in mente.
+
+[01:02:40] Professore: Di fatto, il Conscious Web è più generato scrivendo e intende che qualsiasi gente abbia trovato l'idea dell'utipo Stature.
+
+[01:02:49] Professore: Sia la situazione di un modello, per vedere se il cliente funziona come mi aspetto a fronte di certi strumenti che vengono all'esterno.
+
+[01:03:00] Professore: Sia l'accelerazione del codice, che poi è necessario cercare dei metodi, sia l'utilizzo del testo, che è una cosa che noi abbiamo fatto in generale.
+
+[01:03:10] Professore: Fargli delle libertà in grado di impararci.
+
+[01:03:14] Professore: Per questo vi ho usato solo più dati familiari e un po' esperti.
+
+[01:03:19] Professore: Quindi costa meno, porta a dei prodotti che sono in grado di andare e più progetti.
+
+[01:03:28] Professore: I modelli sono qualcosa che possono capire gli esperti o no, che magari non sono esperti di programmazione CIE.
+
+[01:03:35] Professore: I Modelli sono una documentazione di fatto in questi sistemi, quindi riducono la necessità di scrivere e rende anche
+
+[01:03:48] Professore: Un sistema che non prende dentro la tecnologia, perché se le centraline di domani funzionano non più con CIMA, ma con un altro programma di programmazione, non so, dobbiamo girare sul processore ARM invece di su Power Functioning.
+
+[01:04:08] Professore: Allora, non devo cambiare il programmiato dei software web, devo cambiarlo soltanto con i datori che provocavano tutto quello che c'è in CIMa e local purpose.
+
+[01:04:19] Professore: Riusci anche a diventare un ad personale, per il fatto che i modelli sono di azione, quindi non c'è una singola persona che è l'unica a sapere come funziona dentro una certa centralità.
+
+[01:04:33] Professore: Nientant'altro insomma che gli strumenti hanno delle licenze che sono estremamente costose.
+
+[01:04:40] Professore: Per alcune applicazioni questo può avere abbastanza persicuità
+
+[01:04:44] Professore: La generazione di voce è fondata nella tecnologia.
+
+[01:04:46] Professore: Per questo, magari, come abbiamo prima tantissimo detto, vi segnalo soltanto che, se volete approfondire, esistono dei framework che permettono di verificare il comportamento dell'interfaccio utente definendo quante azioni potrebbero esserci.
+
+[01:05:12] Professore: E quindi questo vi permette di spezzare
+
+[01:05:15] Professore: La logica di quando faccio una schermata o un'altra, e gestire con la stessa, da che cosa devo fare all'interno di ciascuna schermate a gestire una stessa programmazione web.
+
+[01:05:26] Professore: Ok, questo è sempre... era un esempio raro, ma ora lo sappiamo.
+
+[01:05:36] Professore: Ora vorrei dedicare questi ultimi 20 minuti di lezione di oggi a fare qualche esercizio insieme.
+
+[01:05:43] Professore: Il primo, il primo ruolo è questo.
+
+[01:05:47] Professore: Estudiamo insieme con Stitcher il comportamento di una geometrica finestra in un ambiente che adesso viene occupato da queste finestre.
+
+[01:06:05] Professore: Quindi una finestra che quando nasce si troverà in modalità intermedia per essere minimizzata, massimizzata
+
+[01:06:12] Professore: Grazie per aver guardato il video.
+
+[01:06:41] SPEAKER_03: Io?
+
+[01:06:41] SPEAKER_00: Eh, a me mi ha obbligato a scegliere di là.
+
+[01:06:47] SPEAKER_00: Ragazzi, l'ultima volta ho fatto quattro lavagne di disegni, per favore, basta.
+
+[01:06:55] SPEAKER_00: Siete delle merde che non siete venuti.
+
+[01:06:57] Professore: Eh, stai merda.
+
+[01:07:17] Professore: La prima cosa che potete fare è confondere lo scopo di quanto dobbiamo modellare.
+
+[01:07:30] Professore: L'esercizio richiede di modellarne una finestra, quindi assumete che la vostra relazione, la vita di questo oggetto nasce nel momento in cui la finestra viene creata.
+
+[01:07:43] Professore: Non dovete modellarla a stato in cui quella finestra non esiste ancora.
+
+[01:07:47] Professore: Un po' mi aspetti a pensare che è sulla finestra.
+
+[01:07:51] Professore: Ma nessuna finestra, non è nemmeno un stato organico per la finestra perché se siete messi su una finestra esiste proprio la finestr e quindi non può stare perché lo stato in cui l'oggetto non esiste ancora.
+
+[01:08:03] SPEAKER_05: Ok.
+
+[01:08:05] SPEAKER_05: Sì, ovviamente è uno stato, c'è questo elemento sociale che si crea sugli elementi che ci sono
+
+[01:08:16] SPEAKER_05: Allora, vi chiedo un attimo d'accordo prima di cominciare.
+
+[01:08:22] Professore: Quando fate clic su di buona reattività, per la mia volta, vuoi che iniziate l'artista, magari l'architettura, non sarà una società, ma è una parte dell'artistica.
+
+[01:11:56] SPEAKER_05: La coppia è un documento che può
+
+[01:12:21] Professore: La mia organizzazione è diversa, sono organizzazioni che vengono da spazi di regione più grande e ancora di regioni più grandi.
+
+[01:12:26] Professore: No, la joint è un'altra cosa.
+
+[01:12:28] SPEAKER_05: La joint forse non è l'unica cosa che si chiude proprio.
+
+[01:12:34] Professore: E qua non ha nessun parallelo.
+
+[01:12:38] Professore: Non rappresenta una fase quando succede due fasi in parallelo, ma quante cose hanno un parallelo?
+
+[01:12:51] SPEAKER_05: Certo, andiamo a fare un'esercizio.
+
+[01:12:53] SPEAKER_05: Posso lasciare la mia libertà di imparare?
+
+[01:12:57] SPEAKER_05: Ah, potrebbero servire il termine, no?
+
+[01:13:02] Professore: Non è un posto, sono due sali in converso, non c'è niente da dire.
+
+[01:13:08] Professore: Prima di tutto, prima di fare le sue esercizi.
+
+[01:13:11] Professore: Vai con me, continui.
+
+[01:13:22] SPEAKER_05: Grazie per aver guardato il video, se vi è piaciuto lasciate un mi piace e iscrivetevi al canale.
+
+[01:13:52] SPEAKER_06: Ok, andiamo subito.
+
+[01:13:52] SPEAKER_06: Sì, lo faccio qui da là.
+
+[01:13:53] SPEAKER_06: Lo faccio più da là?
+
+[01:13:54] SPEAKER_06: Sì.
+
+[01:13:54] SPEAKER_06: E da qua?
+
+[01:14:23] SPEAKER_05: Devo fare anche lo scalo che il modus che è in media mi dimensiona.
+
+[01:14:28] SPEAKER_05: Posso dimettermi una domanda?
+
+[01:14:30] SPEAKER_05: Ma non è un'unità arbitraria?
+
+[01:14:33] SPEAKER_05: No, no, no.
+
+[01:14:34] SPEAKER_05: È vero.
+
+[01:14:35] SPEAKER_05: Ma i tempi tanti sono importanti.
+
+[01:14:36] SPEAKER_05: Sì, ma ora lo dovete considerare.
+
+[01:14:39] Professore: Se volete considerarvi un nastro per l'autoporto, allora potete farlo.
+
+[01:14:57] Professore: Se vogliamo rappresentare il fatto che la possiamo chiudere dall'estero, dopo che l'hai chiusa di nuovo.
+
+[01:15:01] Professore: Quindi passiamo le linee...
+
+[01:15:19] Professore: Questa è la prossima citata, quando inizia a parlare, non si può spiegare.
+
+[01:15:23] Professore: Non si può scoprire napa, perché se si trova l'ultimo, se si parla di un'altra cosa, non lo sapevano.
+
+[01:15:29] Professore: Quindi abbiamo cercato la citata.
+
+[01:15:33] Professore: Abbiamo detto napa.
+
+[01:15:38] Professore: Poi abbiamo fatto il risponamento e invece ha detto che questo.
+
+[01:15:48] Professore: E qui si verifica le vecchie size, la più se la considero sempre con una dimensione migliore.
+
+[01:15:52] Professore: Non bastava la massima.
+
+[01:15:55] Professore: Se la faccio grande quando tutto lo schermo non è a scherzo intero e poi infatti la dobbiamo ricavare perchè è un'età così tardi che per l'amico non è storia così buona.
+
+[01:16:06] Professore: No, vista il quadro passato e una volta che è massimizzata rimane massimissata per sempre.
+
+[01:16:12] Professore: Quindi questa è la logica, no?
+
+[01:16:15] Professore: Cioè la massimità è così che avviene la meraviglia.
+
+[01:16:18] Professore: Sempre vanno bene utilizzate le loro elementi.
+
+[01:16:23] Professore: Vabbè, anche lei non ha voluto chiamare la presidenza, secondo me in realtà questo è critico e questo è un sbaglio.
+
+[01:16:37] Professore: Non lo dobbiamo più discutere.
+
+[01:16:50] Professore: Se volessimo fare un centro universitario, con l'inizio dell'arma c'è uno Stato
+
+[01:17:20] Professore: E non è caso di portare su una freccia.
+
+[01:17:23] Professore: Qual'era lo stato dove avrei potuto portare la sua freccio?
+
+[01:17:26] Professore: Ops è uno stato?
+
+[01:17:35] Professore: Questo era il numero della vostra frecce?
+
+[01:17:38] Professore: Questo?
+
+[01:17:39] Professore: Questo, questo, questo?
+
+[01:17:41] Professore: Oh no, questo... non lo so!
+
+[01:17:49] Professore: Ma anche questo...
+
+[01:17:50] Professore: Questo era stato in Sardegna.
+
+[01:17:52] Professore: Era una vera e propria cultura della cattività artistica.
+
+[01:17:59] Professore: Questo adesso è una cittadina potenziale, ma questo è ancora una cattiva struttura.
+
+[01:18:04] Professore: Quindi quell'istorietà è inutile.
+
+[01:18:06] Professore: L'ho messo per disegnino, ma sembra che lo siano usati.
+
+[01:18:18] Professore: Grazie per aver guardato il video.
+
+[01:18:48] SPEAKER_06: Allora, si impara?
+
+[01:18:51] SPEAKER_06: Grazie.
+
+[01:18:54] SPEAKER_06: Funzionano i documenti?
+
+[01:18:56] SPEAKER_06: Avreste fatto qualcosa di diverso?
+
+[01:19:17] SPEAKER_08: Non dobbiamo modellare i pre-sizing, perciò è una valutazione straordinaria.
+
+[01:19:28] SPEAKER_05: Pre-Sizing considerato un'emedia più forte non ne avresti parlato.
+
+[01:19:35] SPEAKER_08: Io l'avrei messo magari in check su quella...
+
+[01:19:44] SPEAKER_08: Cioè nel passaggio delle size, nel caso in cui i size diventi massima deve esserci la una preguardia.
+
+[01:19:54] Professore: E' in grado a massimizzare e diventare più scritta?
+
+[01:19:57] Professore: Si può fare questa cosa.
+
+[01:20:14] SPEAKER_08: Una domanda, in questo stato non c'è nessun artificio?
+
+[01:20:43] SPEAKER_00: Per ricordare, non ci vorrebbe una tipistola di history per ricordarvi?
+
+[01:20:48] Professore: No, adesso andate in history si ricorderete anche il quale stava interno a uno di questi.
+
+[01:21:00] Professore: Era quello attivo al momento della uscita da un history.
+
+[01:21:05] Professore: Però nel palco abbiamo stati liquidamente buoni, sai?
+
+[01:21:09] Professore: Sono tutti stati senti e stati a gioia.
+
+[01:21:13] Professore: Ok?
+
+[01:21:13] Professore: Quindi, in questo caso, avendo visto che l'estero è esattamente la stessa cosa.
+
+[01:21:18] Professore: Ad esempio, quella là, qua, aveva senso avere visto che uno di questi era, stavolta, qualcosa.
+
+[01:21:28] SPEAKER_05: Ah, perché dovevano giustificare una soltana cosa.
+
+[01:21:34] SPEAKER_05: Doveva restare un ragazzo.
+
+[01:21:37] SPEAKER_05: E poi si sta da qua.
+
+[01:21:38] SPEAKER_05: Quindi sempre abbiamo fatto questo.
+
+[01:21:40] SPEAKER_05: Eh, sì, sì.
+
+[01:21:43] SPEAKER_05: Che cosa possiamo controllare con certe finali?
+
+[01:21:47] SPEAKER_05: Tutti gli stati sono raggiungibili?
+
+[01:21:49] SPEAKER_05: Sì.
+
+[01:22:11] Professore: Esistono percezioni che sono eseguiti nello stesso stato contemporaneamente, e io sto in questo Stato Paolo.
+
+[01:22:26] Professore: Se io sto a Lumentia, queste due sono esclusive da tutte le parti, ma se tutte le altre mi interessano di essi, quindi posso confrontarli insieme.
+
+[01:22:37] Professore: Non può capitare che ti trovo contemporaneamente nella stessa regione di questa partita, se non ti pensavo qualche giorno, però... Ok.
+
+[01:22:47] SPEAKER_08: Facciamo una battaglia di sensazioni, facciamo una cosa diversa.
+
+[01:23:09] Professore: Questa è la versione che arriva dall'università.
+
+[01:23:13] Professore: C'è qualcosa di abbastanza solido, almeno nel fatto che noi siamo stati esami.
+
+[01:23:22] Professore: Lascio anche altri esercizi.
+
+[01:23:29] Professore: Questi esercizi hanno anche la soluzione già.
+
+[01:23:33] Professore: Questo è stato caricato sul profilo del studio.
+
+[01:23:37] Professore: Vi invito a provare a svolgermi prima di guardare la soluzione.
+
+[01:23:41] Professore: Ok?
+
+[01:23:41] Professore: Speriamo che vi permetta di fare stagio.
+
+[01:23:45] SPEAKER_01: Quindi vedete qua,
+
+[01:24:07] Professore: Grazie mille.
+
+[01:24:48] Professore: E all'intenso di usare tutti i computer che sono software ingegneri, se dovessimo arrivare in lega avremmo usato il nostro software per fare i prezzi.
+
+[01:25:07] Professore: C'era un altro bel effetto per intervistare alcune comunità, per contrarie cose, per disegnare e basta con creare video oggetti
+
+[01:25:17] Professore: In generale, questo è il mio supporto che mi permette di fare tutti gli eventi.
+
+[01:26:32] Professore: Questi che mi chiedono, dato il comportamento di questo sistema riscritto in testo e linguaggio naturale come vedete qui alla fine.
+
+[01:26:43] Professore: Dato questo crea uno station per me da scrivere oppure naturalmente può capitare che mi venga dato lo station e mi viene chiesto scrivi il codice java che implementa questa classe tipo ad esempio il contatore
+
+[01:26:59] Professore: In entrambi i casi l'obiettivo è valutare se vuoi conoscere la sinistra semantica e questo linguaggio.
+
+[01:27:07] Professore: Quindi vi lascio un po' gli esercizi, che rivedete più a calma.
+
+[01:27:12] Professore: Sono assolutamente rappresentativi di cose che possono uscire da dove si sa.
+
+[01:27:18] Professore: Nel non svolgere vi suggerisco di non guardare la soluzione proposta, perché in generale la solzione proposta è una delle possibili soluzioni.
+
+[01:27:27] Professore: Ce ne sono tante corrette
+
+[01:27:29] Professore: Grazie per avermi seguito, ci vediamo alla prossima.
+

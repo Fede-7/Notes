@@ -1,0 +1,1522 @@
+[00:00] Professore: C'è una piccolissima differenza sul programma rispetto alla nostra.
+
+[00:07] Professore: Allora, questa è la prima cosa che devo fare, o anche se vi ripeto c'è un punto che voi non avete mai visto.
+
+[00:15] Professore: Il primo è un solido esercizio molto simile a quello che vi ho fatto già fare, la programmazione dell'oggetto.
+
+[00:23] Professore: Quindi c'é una traccia
+
+[00:27] Professore: Problema generico di un dominio generico dell'informatica.
+
+[00:31] Professore: Mi chiedo di fare la logistica Instagram, la Kappa e in questo caso c'è la data per i consumi di 3 servizie spese.
+
+[00:41] Professore: Potrebbe essere che quest'anno vicino a questo ci possa essere qualcosa di complesso così, qualcosa del genere.
+
+[00:46] Professore: Poi...
+
+[00:48] Professore: L'esercizio 2 è una cosa leggerissimamente differente rispetto a refactoring e clipboard.
+
+[00:56] Professore: I principi soliti sono una leggerisima declinazione di clipboard, noi li abbiamo visti quest'anno, quindi questa domanda non sapreste rispondere quest' anno perché questo specifico non lo abbiamo fatto.
+
+[01:08] Professore: Comunque giusto per
+
+[01:14] Professore: Però è molto simile concettualmente al concetto di refactoring, bed smell e clean food.
+
+[01:23] Professore: Esercizio 3.
+
+[01:24] Professore: C'è un class diagram con alcuni dettagli.
+
+[01:29] Professore: Scrive il codice che è descritto.
+
+[01:32] Professore: Il design scritto fa uso all'intermediate injection e vuol dire la risposta.
+
+[01:38] Professore: In caso negativo, far loro proporre un modificato esame che permette di introdurre quali sono i vantaggi e svantaggi di .
+
+[01:47] Professore: Identificare eventualmente dei design pattern.
+
+[01:52] Professore: L'anno scorso abbiamo fatto un elenco leggermente diverso da quelli di quest'anno, presenti all'interno del codice.
+
+[02:01] Professore: E l'esercizio 4 era una storia di qualche cosa che avanzava in un certo modo
+
+[02:07] Professore: Faremo un step chart che vi descrivo adesso.
+
+[02:10] Professore: Ok?
+
+[02:12] Professore: Questo qua, adesso, ve lo fa?
+
+[02:14] Professore: Step chart.
+
+[02:17] Professore: Quindi...
+
+[02:17] Professore: Trovi carico...
+
+[02:18] Professore: Questo sul... Sì.
+
+[02:36] SPEAKER_05: Ok, allora, anzi faccio a forza, mi ripeto, c'è scritto 2025, quindi è chiaro che è dell'anno scorso, è un facsimile.
+
+[03:04] Professore: Quindi c'erano leggeri differenze di programma tra i due anni.
+
+[03:13] Professore: Ok, poi iniziamo prima a fare una chiacchierata generica su Git e vi voglio raccontare il punto importante degli strumenti diversi.
+
+[03:29] Professore: Allora,
+
+[03:36] Professore: Git, come concetto di fondo ve l'ho già espresso e vi ho anche già obbligato ad utilizzarlo.
+
+[03:48] Professore: Quindi storto morto tutti quanti avete un'esperienza più o meno estesa rispetto a questi strumenti.
+
+[03:54] Professore: In realtà però c'è da dire che nella formulazione che vi ho dato di git
+
+[04:05] Professore: Al primo anno, alla fine, per che finalità lo stavate utilizzando?
+
+[04:11] Professore: Lo stavo utilizzando, immagino, per due macro motivi.
+
+[04:16] Professore: Uno, per semplificarvi la vita nella comunicazione con il o i colleghi del team e due, in qualche modo, per fare una sorta di backup di quello che stava succedendo.
+
+[04:31] Professore: In realtà però, Git permette di fare cose molto più avanzate del rischio e permette d'integrarsi in maniera molto più dettagliata e pervasiva all'interno del ciclo di vita del software.
+
+[04:50] Professore: Quindi quello che vorrei provare ad raccontarvi oggi è un po' più quest'altra parte di come Git possa essere utilizzata
+
+[04:57] Professore: Scusate, parlo di Git ma in realtà è sbagliato.
+
+[05:00] Professore: Strumenti diversi.
+
+[05:01] Professore: Perché io, come al solito, vi do una chiacchierata generica, metodologica, poi la virgola di come Git lo implementa, S2M lo implemente, GitHub, GitLab e così via, sono eccoci con variazioni che in qualche modo sta a voi uscire a studiarvi, voi dovete avere ben chiaro l'iter metodogico.
+
+[05:23] Professore: Allora...
+
+[05:28] Professore: Il punto cruciale da capire è che voi avete utilizzato Git in uno scenario di Greenfield Engineering, io sto partendo da zero e sto realizzando un prodotto nuovo.
+
+[05:43] Professore: L'utilizzo tipico di qualunque azienda informatica, di Git, ma perché l'azienda informatico opera così, è di rispondere a modifiche che vengono richieste e quindi la modifica al software che io vado a fare non è perché sto realizzando ex novo una funzionalità che ancora non ho fatto dal mio elenco dei requisiti, ma tipicamente perché sto rispondendo a una richiesta di cambiamento che mi è arrivato da voi.
+
+[06:08] Professore: E questo richiede un pochettino di cambi di ragionamento.
+
+[06:13] Professore: Allora, dunque.
+
+[06:18] Professore: Primo punto fondamentale, che cosa pressioniamo?
+
+[06:23] Professore: Cosa mettiamo su VIT?
+
+[06:30] Professore: E' progetto ma è troppo ampio perché progetti possono significare un miliardo di cose diverse.
+
+[06:36] Professore: Il primo punto cruciale è che dobbiamo mettere su Git tutto ciò che in qualche modo ha un valore dal punto di vista di quello che c'è scritto dentro.
+
+[06:52] Professore: Se io posso ottenere un artefatto come trasformazione a partire da un oggetto già esistente, non mi serve metterlo su Git.
+
+[07:02] Professore: Mi appesantisce, mi rallenta e mi rende più complicato gestire tutto.
+
+[07:07] Professore: Quindi io su GIT vado a mettere principalmente cose che sto scrivendo io.
+
+[07:15] Professore: Codice.
+
+[07:18] Professore: C'è solo codice?
+
+[07:20] Professore: No.
+
+[07:21] Professore: Che altro c'è all'interno di un progetto?
+
+[07:25] Professore: Documentazione.
+
+[07:27] SPEAKER_03: La configurazione condivisa.
+
+[07:29] SPEAKER_03: Le varie dipendenze del progetto.
+
+[07:33] SPEAKER_03: Test.
+
+[07:58] Professore: Il test non ha più tempo che la source code, ci metterò un mese a cercare di farvi capire troppo che il test è source code e ha esattamente la stessa dignità di qualunque altro.
+
+[08:13] SPEAKER_08: Non è un codice di serie B.
+
+[08:16] SPEAKER_00: Però per esempio la parte di test automatici sia ICD?
+
+[08:21] SPEAKER_01: La parte di continuous...
+
+[08:27] SPEAKER_01: Continuous Integration e Continuous Development, pure va, potrebbe essere.
+
+[08:31] SPEAKER_01: Con i testi...
+
+[08:32] Professore: C'è tutta la parte di test automatici sui test di regressione, comunque conta come source code.
+
+[08:39] Professore: E c'è.
+
+[08:39] SPEAKER_01: Lei scrive già quella cartolina?
+
+[08:51] SPEAKER_01: Sì, però c'è quella parte di configurazione dei workspace.
+
+[08:56] SPEAKER_00: Non so se rientra in source code.
+
+[08:59] SPEAKER_05: Configurazione.
+
+[09:13] Professore: Ad esempio, un oggetto che vi spiego tra dieci minuti, quando parlo di Maven, compie tutto il XML
+
+[09:21] SPEAKER_03: I container, i docker... Su cosa parla?
+
+[09:23] SPEAKER_03: Allora...
+
+[09:51] Professore: Quando devo capire avanzamenti o versionamenti, Git su che tipologie di file funziona bene?
+
+[10:01] Professore: Sul file testuale.
+
+[10:03] Professore: Git funziona sul file binario?
+
+[10:06] Professore: Git sul file binary funzionicchia, nel senso che riesci a dire ovviamente che è cambiato, ma non mi riesce a dire nebbene dove è cambiata, né ovviamente su un file binari un documento.
+
+[10:20] Professore: Questo vuol dire che la documentazione, io però già ci devo fare un po' di domande perché una documentazione in docx non me la riesce a versionare.
+
+[10:30] Professore: Non mi riesce ad versionare un pdf.
+
+[10:32] Professore: Quindi, documentazione sni, ad oggi per esempio one drive di microsoft è molto più efficace a versione un file world di quanto può fare b.
+
+[10:49] Professore: Devo versionare la documentazione assolutamente perché è un artefatto molto complesso da realizzare, ma in generale il concetto è che io vado a versionare tutto ciò che è principalmente plaintext.
+
+[11:18] Professore: Vi butto un altro termine.
+
+[11:27] Professore: Spero di riuscire ad arrivare a qualche cosina, che in parte c'è un po' di sovrapposizione su questo.
+
+[11:33] Professore: Si sta andando sempre più uno scenario di codice che, semplifico in maniera eccessiva, auto-installa capendo l'infrastruttura dove sta, gli ammortitivi, gli ampliferi di configurazione
+
+[11:49] Professore: Questa è anche una cosa che va fatta attraverso scripta e si può in qualche modo, e va versionata.
+
+[11:55] Professore: Però questo non so se ne ha più programma sicuramente.
+
+[11:59] SPEAKER_02: Solitamente i progetti hanno vicino il file, il readme in markdown, che viene considerato credo file di super.
+
+[12:11] Professore: In generale, non c'è più testo.
+
+[12:15] SPEAKER_02: Cosa rientra in file di configurazione?
+
+[12:19] SPEAKER_02: Come lo considera lei?
+
+[12:23] SPEAKER_02: Cosa?
+
+[12:25] SPEAKER_02: No, perché la documentazione... Eh, perché io l'avrei messo tra la documentazioni, però ci avrà messo un punto intervallativo.
+
+[12:38] Professore: Ma cosa?
+
+[12:41] Professore: No!
+
+[12:41] Professore: No!
+
+[12:43] Professore: Grazie per aver guardato il video, se vi è piaciuto lasciate un mi piace e iscrivetevi al canale.
+
+[13:15] Professore: E principalmente questo è cruciale.
+
+[13:21] Professore: Tra parentesi potete dire dal professor Taracea, perché il professor Taraccia quando fece il progetto di Ingenieria del software mise su GIT la sua chiave di AWS e si trovò un
+
+[13:42] Professore: che qualcuno aveva beccato e si trovò un addendito sulla carta di credito del 500 euro di utilizzo.
+
+[13:50] Professore: Non è vero!
+
+[13:52] Professore: E' una cosa che succede solitamente quando uno ha un gruppo all'anno, quindi indipendentemente se questo è lo scenario in cui andiamo, e si trova una situazione del genere,
+
+[14:02] Professore: Ad oggi, da almeno dieci anni a questa parte con un gruppo all'anno in una situazione di questo tipo, mandando una mail ad Amazon dicendo io povero piccolo bambino studente sciocco professionato questo, ricancellate il debito che ce l'avete.
+
+[14:16] Professore: Però sappiate che, se vi dite, ci sono, non solo me, cioè ci sono sempre, crore perché si smazzano tutto
+
+[14:25] Professore: Di TAB alla ricerca di chiari AWS, chiari Azure, chiare cloud e nel momento in cui la trovano abitano una uscita per cominciare.
+
+[14:33] Professore: No no no, questo non è una vulnerabilità, qua è un sito pubblico che mi permette di accedere a un servizio altro.
+
+[14:39] Professore: Cioè, non è la vulnerabilita' di divisi, però la vulnerabili...
+
+[14:54] Professore: Della persona che stai sicuramente scrivendo, la password del nostro dbms, se lei vede il suo codice della connessione a gdpc che faceva sul mio progetto, il connect al database come username e password ce l'ha messa.
+
+[15:23] Professore: E se quello l'ha messo su github, lei ha reso pubblico come accedere a datamin o a un database che ha creato.
+
+[15:31] Professore: Ok?
+
+[15:32] Professore: Allora, è fondamentale che tutto ciò che sia una informazione critica, chiuso il nome e password, piani, accesso alle sito, etc., non venga messo e questa è una vostra responsabilità.
+
+[15:53] Professore: E poi questo però crea costantemente un problema che subito avete la versione in qualche modo senza l'informazione e poi dovete deployare la versioni con l' informazione.
+
+[16:03] Professore: Si possono utilizzare degli strumenti tipo file di configurazione che non versionate
+
+[16:09] Professore: Quindi vi tenete a parte, non versionato, solo sul vostro computer un file di configurazione dove ci sono queste informazioni e poi lo rilasciate.
+
+[16:21] Professore: Ma è cruciale che non versioniate, quindi non pubblichiate sui strumenti di versioning, tutte le informazioni segrete.
+
+[16:29] Professore: Tenete presente che quello che mettete su Git diventa pubblico.
+
+[16:37] Professore: Un file di build pure?
+
+[16:39] SPEAKER_02: Tipo se si usa node, il file di build.
+
+[16:44] Professore: I file, che intendi?
+
+[16:46] Professore: Temporanei di costruzione che crea.
+
+[16:48] SPEAKER_02: Eh, anche.
+
+[16:50] Professore: Cioè se lo script di build che serve a compilare...
+
+[16:55] SPEAKER_02: I file temporanei.
+
+[16:57] SPEAKER_02: I token per esempio non si...
+
+[17:00] SPEAKER_02: I token, va bene...
+
+[17:06] SPEAKER_00: Anche i file compilati di solito non si mettono.
+
+[17:13] Professore: Tutto ciò che posso ottenere automaticamente da questa roba, non la versiono.
+
+[17:22] Professore: Ci sono differenti filosofie ma in generale io credo di non versionare cosa fare con immagini, icone o cose del genere.
+
+[17:30] Professore: Tenete per esempio gli strumenti di versioning fanno un diff
+
+[17:34] Professore: Tra caratteri equidistrali e binari, c'è meglio uno zip di unificazione.
+
+[17:40] Professore: Ok, quindi prima cosa è magari che cosa mettiamo e che cosa non mettiamo all'interno.
+
+[17:48] Professore: Seconda cosa fondamentale, ogni quanto faccio il commit.
+
+[17:54] SPEAKER_01: Beh, è lì ogni...
+
+[17:56] SPEAKER_03: Allora... Ogni modifica?
+
+[17:57] SPEAKER_03: No eh...
+
+[18:00] SPEAKER_03: Molte cazziate furono fatte...
+
+[18:04] Professore: Il commit, la frequenza di commit in qualche modo diventa una cosa visibile che ha tutto il tempo.
+
+[18:14] Professore: Adesso stanno riuscire a trovare giusto trade-off da evitare un commit ogni carattere che cambio e estremo opposto fare un commit una volta al mese perché a quel punto non servirebbe più niente.
+
+[18:29] Professore: Allora, il primo punto fondamentale regola assoluta
+
+[18:33] Professore: Io committo solo ed esclusivamente quando il codice compila.
+
+[18:40] Professore: Mai committare cose rotte.
+
+[18:47] Professore: Una best practice storica dell'informatica.
+
+[18:51] Professore: Io a fine giornata...
+
+[18:54] Professore: Allora, qual è una delle rogne tipiche dell' informatica?
+
+[18:59] Professore: Io lavoro tutto il giorno, visto la notte
+
+[19:01] Professore: Chiudo, vado a dormire, mi sveglio la mattina dopo e accendo il computer.
+
+[19:06] Professore: Cosa stavo facendo ieri?
+
+[19:09] Professore: Ho fatto 5.000 cose, ho modificato 47 file, dove stavo lavorando?
+
+[19:13] Professore: Non me li ricordo.
+
+[19:15] Professore: Regola, o meglio, una best practice.
+
+[19:19] Professore: Io committo l'ultima versione funzionante e mi lascio localmente, appositamente,
+
+[19:29] Professore: Un errore di compilazione sull'ultimo metodo sul cui sto lavorando.
+
+[19:35] Professore: Così la macchina successiva rilancia in compilazioni, ho un errore a un certo punto che ho io volutamente introdotto sulla mia ultima riga a cui stavo lavorando alle 16 e 59 del giorno precedente, se chiudo ad esempio.
+
+[19:50] Professore: Cosi mi sto creando il mio pag landmark, chiamiamolo come vogliamo, che mi dice guarda sono arrivato qui.
+
+[19:59] Professore: Questa situazione però, non compilata e non compila, assolutamente non deve essere committata.
+
+[20:08] Professore: Quindi la regola di fondo numero uno è che un mito sono cose che sono combinabili.
+
+[20:18] Professore: Poi, un commit dovrebbe essere piccolo e atopico
+
+[20:28] Professore: Ma dovrebbe risolvere un problema.
+
+[20:31] Professore: Io non faccio il refactoring di una variabile e commit, io faccio un fix di un bug e commit.
+
+[20:43] Professore: Io faccio una piccola modifica, una feature ma in qualche modo abbastanza visibile verso l'esterno e commit ma non faccia il commit
+
+[20:56] Professore: Ogni epsidon cosettina potrebbe incontrare un commento committo.
+
+[21:02] SPEAKER_03: Cambiare il commento e committare?
+
+[21:03] SPEAKER_03: Cioè, sei un genio!
+
+[21:06] SPEAKER_03: Lo so!
+
+[21:07] SPEAKER_03: Quindi... Vabbè non posso parlare questa mattina però...
+
+[21:12] Professore: Il comment deve avere un messaggio esplicativo.
+
+[21:16] Professore: Se avete mai fatto caso all'elenco delle informazioni di tutti i comment, a fianco avrete il comment che avete scritto voi o il vostro collega.
+
+[21:24] Professore: Entrate ovviamente nell'ottica che qualunque cosa vi ho chiesto più di 2-3 mesi fa, non vi ricordate neanche l'inscription.
+
+[21:32] Professore: Quindi tutto ciò che è codice sviluppato più di 3 mesi fà è assolutamente uguale se lo avete fatto voi o un collega o un'estranea perché tra l'altro non si ricordano mai.
+
+[21:41] Professore: Quindi il commento deve essere autoesplicativo nel commento.
+
+[21:44] Professore: Non metto fix refactory ma dico ho fixato il bug top e top.
+
+[21:51] Professore: In realtà poi con il brain
+
+[21:53] Professore: Se andiamo un po' più avanti e vedremo il contesto di issue di segnalazione di bug che mi arriva dal cliente, ogni segnalazioni di bug ha un codice esplicito che va scritto all'interno del commento dell'affitto.
+
+[22:11] Professore: Ho fissato il bug 1234 per creare un chiaro link sul perché sto facendo quella modifica e cosa ho sistemato.
+
+[22:23] SPEAKER_03: Eh...
+
+[22:25] SPEAKER_03: Scusi, però quando si inizia un progetto, il primo commit quanto dovrebbe essere grande?
+
+[22:34] SPEAKER_03: Ora stiamo iniziando un proggetto e ho avuto una ramanzina veramente pesante stamattina.
+
+[22:40] SPEAKER_03: Sì, esatto.
+
+[22:53] Professore: Nel momento in cui sono riuscito a fare un Ego World con infrastruttura complicata, quello già potrebbe essere il primo punto di partenza.
+
+[23:04] Professore: Ma c'è stato un sacco di cliente che mi chiedevano tanto codice per uscire a mettere in moto e partire.
+
+[23:11] SPEAKER_01: Però il sistema di login, già tutto quanto insieme nel primo commit forse è un po' troppo.
+
+[23:17] Professore: Eh però posso dire... Mentre dal livello di complessità se sto facendo un progetto Java dove ci sono tre righe per fare il reward non avrebbe senso, perché allora posso andare verso una prima execution ma se ho un proggetto un po complicato do che fare le configurazioni e l'altro, già avere un error word up and running con
+
+[23:41] Professore: 15 classi sono un po' troppo per l'inizio.
+
+[23:42] Professore: Se domani non vengo a lezione, sa chi mi ha fatto sparire.
+
+[23:44] SPEAKER_03: Comunque il sistema di login è un esempio.
+
+[24:07] Professore: Un'altra esperienza personale.
+
+[24:13] Professore: Speriamo di riuscire a farvi vedere un ascenso di continuous integration o continuous deployment denominato a prima collega.
+
+[24:24] Professore: Cosa vuol dire?
+
+[24:25] Professore: Vuol dire che nel momento in cui io faccio il commit sul repository, parte un evento.
+
+[24:34] Professore: Esattamente uguale al trucco di un mouse o qualcosa del genere, che lancia una serie di azioni.
+
+[24:40] Professore: Tipicamente queste azioni possono essere far partire tutti i test o cose del genere.
+
+[24:45] Professore: Gli ambienti che fanno queste operazioni sono anche tipicamente configurati per mandare degli alert a tutto il team qualora la compilazione o l'esecuzione dei test non sia andata a buon fine.
+
+[25:02] Professore: Mia esperienza personale, se uno committa magari anche a fine giornata un commit che non compila, tutto il team tipicamente per ogni ora della nottata riceve una mail dal servizio di compilazione che dice «non compila», «non
+
+[25:24] Professore: Cose simpatiche successe anche se non lo fai venerdì pomeriggio, si passa tutto il weekend che dicevi una mail all'ora, un warning all' ora, su mail, su telegram, su whatsapp ci sono vari modi di configurare e dicevo io vedi che quello che è contato non funziona.
+
+[25:37] Professore: Quindi fate attenzione a non farvi rinunciare dal resto del tempo ad autorizzare sempre cose che siano compilabili quindi non commessibili.
+
+[25:50] Professore: Adesso arriviamo al
+
+[25:52] Professore: Un punto interessante e di tanto valore anche in questo momento che vi potrei raccontare è il concetto del branding.
+
+[26:10] Professore: La brand strategy le ha definite voi e ve la documentate all'interno
+
+[26:17] Professore: Documenti per progetti.
+
+[26:18] Professore: Non più un'idea di massima, quindi ti racconto qualche strategia e anche un punto legato a qualche regola di massimo.
+
+[26:28] Professore: Sai qual è stato l'infrastruttura?
+
+[26:30] Professore: L'organizzazione del risparmio.
+
+[26:40] Professore: La facciabilità nel corso di Ingegneria 1 noi non riusciamo a tenerla perché io non ho delle indicazioni che arrivano.
+
+[26:46] Professore: Quindi io non riesco a farvi attestare un concetto che io disegnavo qualche cosa e voglio vedere nel kit dove sta la tracciabilità.
+
+[26:56] Professore: L'unica cosa che la potremmo fare è a livello di requisito difficile, ma avendo un requisito molto grande, perché stiamo facendo storie, stiamo cercando use case diagram, mi trovo una tracciabiltà che è molto vaga, perché non posso trovare veramente 15 classi che sicuramente non dovrebbero essere in questo senso.
+
+[27:13] Professore: Mi troverei
+
+[27:15] Professore: Svariati, svariati compiti e tanta tanta roba che è legata all'università.
+
+[27:19] Professore: Non fa parte del programma di ingegneria web.
+
+[27:22] Professore: Alla magistrale software project manager è esattamente quello che facciamo noi.
+
+[27:26] SPEAKER_03: Lo farà sempre lei?
+
+[27:28] Professore: Lo fará sempre lei l'esame?
+
+[27:32] Professore: Nel prossimo anno o quattro anni ce lo stiamo spezzando io questa fascia.
+
+[27:37] Professore: Quindi...
+
+[27:38] Professore: Ah ragazzi!
+
+[27:42] Professore: Settimana prossima quindi abbiamo lavoro intercorso.
+
+[27:46] Professore: O la settimana successiva, o immediatamente dopo, dedicheremo quattro ore di orientamento in uscita.
+
+[27:52] Professore: Quindi ci mettiamo le 4 ore mie e di staracea e ci mettiamone qualche poco un'ultra aggregata di 4 ore in cui ci facciamo una lunga chiacchierata su
+
+[28:04] Professore: Tirocini interno, tirocini esterno, regole bibliografiche su tirocino, come funziona il tirocine e come funzionava la tesi.
+
+[28:10] Professore: Una volta che forse siamo riusciti a ragionare sulla tesi finita, cosa faccio magari?
+
+[28:15] Professore: Magistrale sì, magistrale no, magistrali un tale, magistrale ancora una.
+
+[28:21] Professore: Prospettive dinamiche, direzioni e derivate di carriera che possono venire fuori con magistrale sì e magistrale
+
+[28:28] Professore: A 360 gradi, poi ovviamente anche una presentazione molto rapida della vostra magistrale per il gruppo.
+
+[28:35] Professore: Quindi è un momento di orientamento in uscita.
+
+[28:38] Professore: Normalmente diciamo quattro ore.
+
+[28:41] Professore: Almeno quattr'ore non bastano per parlare delle nostre domande.
+
+[28:44] Professore: Mi aspetto di farci conoscere ogni domanda possibile immaginabile su questo argomento.
+
+[28:52] Professore: Però sappiate quindi che con quantissimo avviseremo ci sarà la stagionata
+
+[28:57] Professore: di orientamento che faremo in una seconda metà del momento.
+
+[29:10] Professore: Allora, branching.
+
+[29:15] Professore: Il branching è un argomento che assolutamente non vi ho spiegato al primo anno e mi immagino che la stragrande maggioranza di voi non abbia utilizzato il branching
+
+[29:28] Professore: In tutti gli strumenti diversi, io ho la possibilità di avere una timeline del mio progetto dove ogni commit è un punto saliente in questa timeline.
+
+[29:46] Professore: Normalmente io lavoro su una timeline che prende il nome di main.
+
+[29:53] Professore: Qualunque modifica vado a fare, tipicamente la vado
+
+[29:57] Professore: Sono in questo mio blocco.
+
+[30:00] Professore: La cosa molto interessante però è che gli strumenti di versioning ci permettono di fare dei branch, dei rami.
+
+[30:08] Professore: Un ramo è una copia che da un certo momento in poi faccio del mio stato attuale del deposito.
+
+[30:17] Professore: Sono arrivato a questo istante temporale con la COVID-123 e mi rimedi a dire ah ma io ho utilizzato la rivista per fare questa cosa.
+
+[30:27] Professore: Ma se invece la rivista che si è usato lascia, ma che cosa succedeva?
+
+[30:31] Professore: Allora immaginiamo per esempio che devo fare una prova, che magari però non è tanta semplice, magari è una prova che mi può richiedere una settimana di lavoro, tre giorni di lavoro con notifiche varie, quindi dei commit interni vari.
+
+[30:49] Professore: Se sto lavorando su me, io potrei avere un bel problema che faccio, se voglio fare una sperimentazione per esempio di una nuova struttura d'arco,
+
+[30:57] Professore: Che faccio?
+
+[30:58] Professore: Comincio a fare tanti commenti, che nel frattempo poi altri colleghi vanno a leggere.
+
+[31:05] Professore: E come rende conto che questa cosa non funzionava e quindi devo fare un breve ritorno al mio indietro a questa versione da cui ero partito e i colleghi nel fratempo dicono che hanno fatto, si sono scaricati nuovamente le versioni con la nuova struttura latera e non funziona più.
+
+[31:19] Professore: Faccio impazzire tutti.
+
+[31:21] Professore: Allora, questa è la strategia a me piace proprio.
+
+[31:25] Professore: Se io mi trovo in una situazione in cui devo fare una potenziale politica, che non so se fa buon fine o meno, iniziamo con questo scenario, quello che posso chiedere è un branch, cioè una copia del mio repository.
+
+[31:43] Professore: Il branch gestito come?
+
+[31:47] Professore: Io ho un percorso principale, questa qui, e io mi sono creato un clone
+
+[31:54] Professore: Del mio repository.
+
+[31:56] Professore: Su questo flore, visibile a tutti direttamente, può essere ammettiti nelle polisi, però è di default e visibile ad tutti, io comincio a fare tutte le mie copie, tutte le modifiche, tutti i commit che vengono.
+
+[32:09] Professore: E poi allo certo punto in cui devo prendere una decisione.
+
+[32:13] Professore: Sta cosa funziona o non funziona?
+
+[32:16] Professore: Se funziona posso fare un merge to traffic.
+
+[32:22] Professore: Un merge.
+
+[32:24] Professore: di queste mie modifiche con quello che stava succedendo sul ramo main, riportandolo in progetto.
+
+[32:31] Professore: Se questa cosa non funziona, lo abbandono e nessuno lo saprà.
+
+[32:39] Professore: Questa è l'idea di fondo del branching, che in realtà però possiamo definire in maniera anche parecchio pronunciata.
+
+[32:47] Professore: Branching per ragazzi è, su git, git destra un branch, quindi effort zero per creare il browser.
+
+[32:55] Professore: L'unica cosa a cui dovete fare attenzione è che vi dovete ricordare se state lavorando su branch o sul ramo principale.
+
+[33:05] Professore: Questa strategia la possiamo evolvere e qui poi entra in gioco lo scenario di branching strategy, che ha vicinato la collega, dove ogni azienda può proporre qualcosa di diverso.
+
+[33:19] Professore: Ad esempio io potrei dire a tutti gli sviluppatori, io ho costantemente
+
+[33:25] Professore: Due branch, un branch main e un branch development.
+
+[33:35] Professore: Questa è per esempio una strategia sottilita da GitHub dove tutti gli sviluppatori operano costantemente sul branch development
+
+[33:48] Professore: Perché il branch main deve rappresentare una versione stabile e coerente del mio software.
+
+[33:57] Professore: Quindi a rifondo cruciale, se io nello sviluppo sto facendo qualunque inguacchio, io e i miei colleghi stiamo facendo qualche problema, io voglio comunque in qualunca momento dover avere sempre a disposizione una version di code base funzionante e rilasciante al cliente.
+
+[34:16] Professore: Se domani mattina mette un nuovo cliente, io devo fargli una versione.
+
+[34:20] Professore: Io lo faccio da qua sopra con la certezza che main è sempre codice nell'ultima versione pulita, funzionante e pronto a essere deployata, chipato al cliente.
+
+[34:32] Professore: E gli sviluppatori vanno a svilupare su demo.
+
+[34:44] Professore: A questo punto, quindi, queste non devono prenderci.
+
+[34:51] Professore: Periodicamente...
+
+[34:53] Professore: Allora, se siete in due nel film è un po' overagibile.
+
+[34:58] Professore: Però se cominciate a farci qualche prova e almeno fate prezzo, sarebbe carina l'esperienza e ne raccontate anche cosa avete fatto.
+
+[35:09] Professore: Adesso però c'è il punto!
+
+[35:12] Professore: Io devo portare delle cose di DevOps su Mail, perché io ho il progetto che volevo fare ma mail resta vecchio.
+
+[35:19] Professore: Quindi ogni tanto io devo fare che la versione di DevOps o l'insieme delle modifiche che faccio su DevOps le devo riportare sul branch mail.
+
+[35:31] Professore: Come funziona?
+
+[35:33] Professore: Funziona attraverso un concetto di pull request
+
+[35:41] Professore: Un programmatore del team alza la manina e dice, e il resto del team?
+
+[35:47] Professore: Io ho fatto una funzionalità che per me è buona e scinta in volo al cliente.
+
+[35:53] Professore: Faccio una richiesta di fare un tool di girarmi questa politica da un branch layout a un branch meeting.
+
+[36:03] Professore: A questo punto tipicamente all'interno dell'azienda si organizza un incontro formale, un code review
+
+[36:11] Professore: La vedremo anche in quest'ultra quarta lezione quando parliamo di testing, in cui un sottinsieme del team valuta quello che ha fatto il programmatore.
+
+[36:23] Professore: Valuta se è tutto a posto e se è punto a posta questa funzionalità viene riportata su main.
+
+[36:36] Professore: Quindi una strategia potenziale è main
+
+[36:40] Professore: che sta sempre con la versione Scindable e un ramo parallelo level su cui lavorano tutti i programmatori.
+
+[36:47] Professore: E periodicamente vado a fare un pull request, perché oggi ho fatto il pull request numero 3 in cui ho preso questa versione del table of approach e l'ho portata a main.
+
+[37:00] Professore: Questa è una possibile strategia.
+
+[37:05] Professore: C'è una manovra?
+
+[37:06] SPEAKER_03: Si, ci può parlare di problemi che potremmo avere con il merging?
+
+[37:11] Professore: Allora, i problemi di Merge mi sono finiti.
+
+[37:12] Professore: Perché ovviamente il problema principale che...
+
+[37:16] Professore: Questo problema in generale, questo qui dovrebbe essere abbastanza senso nella strategia.
+
+[37:22] Professore: Nel senso che se io ho qualcosa che compila qua dentro, vado a portarmi questa versione e non dovrei avere particolari problemi.
+
+[37:31] Professore: Il problema principali che posso avere è se i due programmatori stanno operando in maniera
+
+[37:36] Professore: E a questo punto io potrei trovare una situazione che io compilo e va bene, lui compila e convinta ma le sue modifiche non sono compilate.
+
+[37:42] Professore: E' un problema di integrazione.
+
+[37:43] Professore: Il problema del merge
+
+[37:58] Professore: In generale dovremmo cercare di essere evitati quanto più possibile a volte.
+
+[38:01] Professore: Cioè avere un merge error, un conflitto di merger che due persone hanno lavorato nello stesso time è un po' l'indice del cattivo autentico dell'azienda.
+
+[38:10] Professore: Non ci siamo spiegati la mattina che io avrei lavorato su questo e pure lui avrebbe lavorato in questo.
+
+[38:16] Professore: Anche questo lo vedremo verso la fine della lezione quando parleremo delle organizzazioni tecnologiche come si organizza la giornata.
+
+[38:24] Professore: Il problema principale invece che viene fuori è che io ho fatto una modifica perché operavo su un file, ma le vostre modifiche insieme non combinano.
+
+[38:34] Professore: E questo è il momento in cui diventa cruciale l'accento che ogni volta che faccio un commit Git lancia un compilatore che è l'intera codebase che sta qua sopra.
+
+[38:44] Professore: In modo da avere immediatamente un warming a dire guarda, questo commit tuo o non compilava perché tu hai fatto l'errore o non lo compila perché non va d'accordo con
+
+[38:54] Professore: Altre modifiche che hanno fatto ottimo lavoro.
+
+[38:56] Professore: Ok?
+
+[38:56] SPEAKER_03: Grazie.
+
+[38:57] Professore: Però anche qui alla magistratura ci facciamo due lezioni su questo concetto.
+
+[39:01] Professore: No, no, si era giusto per capire... Con un certo fondo a dire se io ogni volta che commento ho una compilata generale di tutta la tua competenza e magari lascio anche in esecuzione tutto il codice automatico che mi testa almeno piccole parti del codice, io vedo che il compiler che fa l'esecuzione
+
+[39:22] Professore: Sono un po' più confidente in questo sistema?
+
+[39:25] SPEAKER_03: Non so se è una domanda pertinente, però io sto lavorando sul mio branch su una feature.
+
+[39:32] SPEAKER_03: Apro il github e vedo che ci sono state delle modifiche nel main che nel mio branch potrebbero influenzare il mio branch.
+
+[39:43] SPEAKER_03: Dal branch faccio una pull request.
+
+[39:45] Professore: Qualcuno ha fatto un pull request portando un codice su main senza avvisarla e lei non era d'accordo su questa pull request, quindi c'è stato un problema a monte io non devo trovare una situazione che su main ritrovo il codice inaspettato.
+
+[40:00] SPEAKER_03: Quindi è tutta una questione di organizzazione.
+
+[40:02] Professore: E' una questioni di organizzione in cui a monte non doveva arrivare qualcosa su main se lei sta operando su qualcosa di compatibile.
+
+[40:09] Professore: Da impattato da quello.
+
+[40:11] SPEAKER_03: Chiarissimo, grazie.
+
+[40:13] Professore: C'è un'altra manovra?
+
+[40:16] SPEAKER_03: Una strategia.
+
+[40:20] Professore: Io ho main e semplicemente ogni sviluppatore si apre in continuazione branch che poi riporta localmente su main
+
+[40:41] Professore: Quindi un branch qui non è il ramo interno di sviluppo, ma il branch è un fix che sto facendo.
+
+[40:50] Professore: Quindi un Branch è un rametto che però devo mergiare quanto prima possibile.
+
+[41:00] Professore: Sì assolutamente ci stavo arrivando perché la strategia in realtà che suggerisce Git è quella di combinare gli stessi approcci e dire che su Develo io
+
+[41:12] Professore: In continuazione N branch di N programmatori, dove ognuno di questi è branch di una feature, la condivido normalmente, vedo se va tutto a posto e poi periodicamente faccio un request e le passo su me.
+
+[41:28] Professore: Questo mi sembra assolutamente esagerato per un team di due persone, però comunque è un'enorme valenza quindi se lo volete fare sarebbe molto carino.
+
+[41:40] Professore: Mi immagino che il concetto di avere un main e un branch per ogni nuova caratteristica che si sono realizzato potrebbe essere più o meno il mio.
+
+[41:48] SPEAKER_03: Anche perché se non facessimo così, tutti i problemi che abbiamo descritto prima del main si sposterebbero sul branch di develop sarebbe la stessa cosa.
+
+[41:56] Professore: Sì, però in qualche modo lo faccio in ambiente controllato tenendomi sempre salvaguardato la mia contobesa che compila.
+
+[42:03] Professore: Quindi questa è la mia
+
+[42:07] Professore: Questa sono due strategie di base, però il punto sociale è che il branching diventa uno strumento molto efficace per salvaguardarvi la pulizia nella linea principale.
+
+[42:26] Professore: Quale è la situazione da dietro?
+
+[42:29] Professore: Cosa fa lei?
+
+[42:37] Professore: Ma in un'azienda lei che fa?
+
+[42:40] SPEAKER_07: No, che strategia va fatta?
+
+[42:42] Professore: Allora abbiamo un vero appello.
+
+[42:45] Professore: Ok?
+
+[42:45] Professore: Quindi questo è la strategia qua?
+
+[43:06] SPEAKER_07: Come si chiama la terapia?
+
+[43:09] SPEAKER_07: Mantix, slash il nome del software, eccetera.
+
+[43:15] SPEAKER_07: Parliamo un attimo di quello che è stato scritto dal nostro branch a Terra.
+
+[43:21] SPEAKER_07: Arrivato al fine sprint, tutto quello che c'è nel TerraOp, oltre a tutte le singole issue che sono state testate, vengono testate tutte le multitudini di TerraOP
+
+[43:34] Professore: Allora, tenete anche presente un'inferiore cosa.
+
+[43:54] Professore: Ci possono essere motivi diversi per cui un developer sta staccando un nuovo ramo.
+
+[43:58] Professore: Perché sto facendo un nuovo official, perché sto facend un kickstart o qualcosa del genere.
+
+[44:02] Professore: In realtà posso etichettarmi, specificare bene e creare ulteriori sottoponenti.
+
+[44:08] Professore: Questo branch del tipo fix slash fix 1.1.2.3, questo è un feature della funzionalità mobile.
+
+[44:21] Professore: La potete complicare a piacere, in questo momento per il corso di Ingenieria 1 stiamo andando troppo avanti.
+
+[44:27] Professore: Vorrei almeno una prova che avete fatto con un pochino di branching
+
+[44:33] Professore: E internet se ne cade di storie, di accoglimenti, di strategie di branching e tutto questo, però ripeto vorrei almeno che avete fatto qualche piccolo branch lasciandovi mail intonso e su mail ci vanno solo le modifiche in tutte le teame singole che trovate.
+
+[44:55] Professore: Quindi come vedete
+
+[44:56] Professore: È un modo di lavorare abbastanza diverso da quello che mi avrebbero fatto fare al posto di Ingegneria per reti, di programmazione con agenti.
+
+[45:03] Professore: A programmazione ad agenti mi avevano utilizzato main come il modo principale di comunicare.
+
+[45:08] Professore: Invece qualunque azienda di informatica, main rappresenta la mia code base che sta lì ed è quella che potenzialmente sempre è condivisibile col team e deve oltre a qualunqu'altro premio scegliere continuamente.
+
+[45:26] Professore: Esattamente, tra parei questa è l'altra cosa interessante che abbiamo fatto la volta scorsa per poter portare una modifica davvero qua a Main o qualunque altra cosa.
+
+[45:44] Professore: La modifica prima cosa io la passo con gli strumenti automatici, non voglio i prezzi, potrebbe smettere la vulnerabilità e parliamo di fare
+
+[45:54] Professore: Questo è la parte in cui l'AI è un po' più difficile che sostituisca, no?
+
+[45:55] Professore: Imerge.
+
+[45:56] Professore: Sulla qualità...
+
+[46:20] Professore: Ci sono tanti step prima di andare in produzione, questi step ad oggi sono forti e normali ancora, rinviedo con la dimensione di informazioni del team, quando il team sarà infarto tutto da agenti non ho bene idea di cosa possa succedere.
+
+[46:42] Professore: Però ad oggi è abbastanza manuale, sicuramente la parte di quality sta diventando un pochettino più automatizzabile, le evoluzioni sono aggiunte verso scenari AI based.
+
+[46:55] SPEAKER_03: Professore arriveremo a un punto dove bisognerà anche capire se conviene di più pagare l'AI o pagare una persona.
+
+[47:00] Professore: Sicuramente e questo ci fa molto comodo, però uno scenario in cui sempre più noi saremo quelli che danno le specifiche e in qualche modo
+
+[47:11] Professore: Criteri di qualità e la parte implementativa che ne è andata lei ai, penso che questo sia abbastanza più nella prospettiva che gli sta pigliando in questo momento.
+
+[47:21] Professore: Però, in qualche modo, lascia Software Engineer sempre nella sua... insomma, ancora in blu per parecchi anni.
+
+[47:30] Professore: Quello che in questo caso è sempre più emigrazzato è il programmatore invece che riceve la specifica implementazione.
+
+[47:53] Professore: Questo mi farebbe tanto piacere.
+
+[47:56] Professore: Adesso, secondo Svektor, per una serie di motivi concettualmente parecchio vicino
+
+[48:09] SPEAKER_09: Immersioning è il concetto dell'innovazione universitaria.
+
+[48:35] SPEAKER_04: Allora, se io sto facendo il mio bel programmiere già utilizzando JDK, premo compila e la cosa va tutto bene.
+
+[48:39] Professore: Ma se sto realizzando un progetto che inizia a utilizzare librerie esterne
+
+[49:05] Professore: Librerie di terze parti, pezzi di codici sviluppati da colleghi o cose del genere.
+
+[49:11] Professore: La parte di build, di compilazione può cominciare a diventare corrompiosa e non essere proprio premo clic e lo ottengo.
+
+[49:21] Professore: Non solo, ma un altro problema cruciale è che io magari sul mio pc clicco compila e compila perché in una cartella sperduta tengo un file di librerie
+
+[49:34] Professore: Vado a dare il codice al cliente e quella cartella sperduta non ci sta e il software non gira.
+
+[49:40] Professore: Quindi, è cruciale avere all'interno dei sistemi di sviluppo software degli strumenti che mi supportino nella compilazione del mio codice.
+
+[49:54] Professore: E per questo motivo gli anni sono stati svilupati svariati strumento di vita umana
+
+[50:04] Professore: Primo storicamente Makefile, non so se l'avete visto in qualche corso.
+
+[50:09] SPEAKER_03: Ah, Makefiles no, però vabbè.
+
+[50:14] Professore: Poi Ant e ad oggi il standard musicale utilizzato è Mavel.
+
+[50:22] Professore: Mavel è un strumento di configurazione del progetto che ci permette di specificare, già tutto facendo,
+
+[50:33] Professore: Quali sono le vie che ci dobbiamo portare, ma anche tutta una serie di cose accessorie.
+
+[50:42] Professore: Ad esempio, quando io compilo, non so se ci avete mai fatto caso, ma io posso avere varie modalità di compilazione che mi vanno a cambiare cosa posso fare con il codice.
+
+[50:58] Professore: Ad
+
+[51:04] Professore: Io ho bisogno che il mio codice compilato...
+
+[51:06] Professore: Questo punto è abbastanza interessante da capire.
+
+[51:10] Professore: Vi siete mai posti la domanda come funziona un debugger?
+
+[51:15] SPEAKER_03: Sì, ma non ho avuto risposta.
+
+[51:16] SPEAKER_03: Un debugger...
+
+[51:22] Professore: Stiamo facendo una magia ragazzi!
+
+[51:24] Professore: Io da un lato c'è il mio Codice Progente, da un altro c'é il mio Compilato
+
+[51:31] Professore: che è lucida all'essere rapporto uno a uno con le istruzioni rispetto al codice sorgente.
+
+[51:36] Professore: Questo è Assemi e questo è JavaC, quello che sia, o Bytecode, ma comunque sono due rappresentazioni molto diverse del codice.
+
+[51:47] Professore: Io lancio un'eselezione questo e in qualunque momento posso fermare questo e sapere a che questioni del mio codice Sorgente sono e quale lo stato di tutte le variabili.
+
+[52:00] Professore: Di un codice che è molto diverso da quello sorgente.
+
+[52:06] Professore: Non è banale sta cosa.
+
+[52:07] SPEAKER_01: No, però ci sono i simboli di... cioè...
+
+[52:12] Professore: Non è BANALE!
+
+[52:15] Professore: Allora, quando compilo normalmente, all'interno della BibliDistinfo, il compilatore mi crea un codici esibibile che supporta e facilita questa sorta di
+
+[52:30] Professore: Linka l'indietro per sapere che cosa sta succedendo.
+
+[52:35] Professore: Ma posso anche, nel momento in cui vado a rilasciare il codice al cliente, questa cosa non mi importa, tra l'altro in alcuni linguaggi questo linka lì indietro mi visce una serie di ottimizzazioni che può fare il compilatore sull'assemblea finale e quindi io potrei scegliere o andare a compilare, ma io sto compilando per fare dei bug o sto compinando per far una remise che vi lascio al client?
+
+[53:02] Professore: E dovrei stare in boda a scegliere nel compilatore, all'interno dei parametri che risultavano negli eclipsi verso il compilatore qual è il target, qual è la situazione, che cosa sto facendo e così via.
+
+[53:15] Professore: Quindi lo parlo di build, io sto parlando di tanti argomenti contemporaneamente.
+
+[53:20] SPEAKER_05: Sto parlando della difficoltà che mi devo portare presso nel periodo giusto.
+
+[53:25] Professore: Stò parlando del fatto che devo sceglie quale sono i parametro che devo dare al compilato, ottimizzazione massima, debunking
+
+[53:31] Professore: Per quale piattaforma la sono andata a compilare?
+
+[53:34] Professore: Qui ci sono tanti.
+
+[53:37] Professore: Queste informazioni o me le gestisco a mail, o ne rimando all'istrumento.
+
+[53:44] Professore: Questi strumenti, dico ad esempio Maven, fanno una cosa molto carina.
+
+[53:49] Professore: Generano all'interno del progetto un file human readable che mi va a definire la mia configurazione di build.
+
+[54:00] Professore: Mavel c'è un general file che si chiama rom.xml, che è il file di definizione di come devo pubblicare il programma.
+
+[54:15] Professore: E' un file di xml, l'avete già visto in qualche corso sapete cos'è?
+
+[54:20] SPEAKER_05: In un corso no, no l'abbiamo visto.
+
+[54:24] SPEAKER_03: L'abbiammo accennato.
+
+[54:25] Professore: Allora, è il nonno del json.
+
+[54:29] Professore: È un meccanismo per fare file di testo human readable, ma molto facilmente anche readable in maniera automatica dalla computer.
+
+[54:38] Professore: Dove io individisco tag di apertura e chiusura a mio piacimento e dentro gli scrivo
+
+[54:58] Professore: L'informazione che voglio, ad esempio se devo definire una persona io dico nome, import, sullecci il nome e dico questo è il nome, poi sotto ci faccio l'ottag con il nome.
+
+[55:18] Professore: Import, sull'ecco il cognome.
+
+[55:21] Professore: Quindi XAML è uno strumento che ti permette di definire
+
+[55:27] Professore: Dei miei tag personalizzati, con il simbolo di apertura tag, o meglio, col nome del tag specifico dell'informazione, slash no e succede che qua finisce HTML assolutamente identico, un markup language.
+
+[55:44] Professore: HTML in qualche modo è un dialetto di XML.
+
+[55:49] Professore: Qual è il problema?
+
+[55:50] SPEAKER_04: È molto verboso.
+
+[55:55] Professore: Io ogni volta che specifico un tag, la parentesi angolare rimuove il tag e chiuso la parentese l'informazione è la mia parentesi singolare slash tag più.
+
+[56:05] Professore: E questo lo devo mandare su rete per una marea di cosa sto mandando il triplo dell'informazioni che veramente mi serve.
+
+[56:12] Professore: Json è una ricompattazione di questo cedendo un pochettino di controllo sul contenuto ma alla fine è esattamente la stessa cosa ma
+
+[56:25] Professore: Qui lo vado a fare in maniera un po' più strutturata e controllata.
+
+[56:29] Professore: La cosa che ha dimmiato è che io in XML posso anche creare delle gerarchie di tag, per esempio qui è Persona Dependent Slash Persona Sotto c'è Persona Lavo qua e sotto c'ho slash Persona E quindi sto creando una gerarchia di informazione
+
+[56:55] Professore: A livello di allenamento di volume.
+
+[57:00] SPEAKER_07: Ok?
+
+[57:00] SPEAKER_07: Non ho capito.
+
+[57:01] SPEAKER_07: Negli XML io definisco l'alberatura e posso definire a piacere le profondità e tutti i tag che voglio.
+
+[57:26] Professore: Questo è solo il nome del campo.
+
+[57:36] Professore: Nome campo, informazioni slash nome campo.
+
+[57:39] Professore: Questa è la sintassi.
+
+[57:42] Professore: L'altra cosa carina di XML, e questo è giusto per informazione a parte, io posso creare un file che specifica qual è una definizione corretta per esempio di persona.
+
+[57:53] Professore: Posso dire, guarda, la persona deve avere al suo interno nome, cognome e indirizzo.
+
+[57:58] Professore: E a questo punto ho un, passatemi il termine, compilatore, un controllore certo di file XML che mi riguarda scritturale sbagliato perché non mi indirizzano.
+
+[58:11] SPEAKER_08: Ok?
+
+[58:11] SPEAKER_08: Per questo viene ancora usato nonostante XML.
+
+[58:13] Professore: XML ha questo meccanismo che permette di definire in maniera dichiarativa, molto simile concettualmente ai SQL,
+
+[58:23] Professore: Come strutturare l'informazione in maniera geratica e di controllare se un file soddisfiue questo meccanismo.
+
+[58:34] Professore: Quindi un parser HTML può ricevere funzionalmente un file di controllo e dire questo qua è corretto e questo qua no.
+
+[58:41] SPEAKER_08: Per esempio per le sitemap che usano XML, si usa XML perché Google ad esempio parsa prima di...
+
+[58:48] SPEAKER_08: Non lo so.
+
+[58:51] Professore: Non sono a conoscenza di strumenti duali di Jason, ma aiutatemi voi da questo punto di vista.
+
+[58:55] Professore: Equivalenti di Jason mi permettono di controllare la...
+
+[59:14] SPEAKER_01: Il contratto è context free quindi non vedo come...
+
+[59:18] Professore: Esattamente, quindi non ho un meccanismo di costruzione.
+
+[59:21] Professore: Invece qui io posso funzionalmente specificare una grammatica che mi permette assolutamente di definire qual'è la mia struttura.
+
+[59:35] Professore: Dato questo scenario il file com.xml genera
+
+[59:44] Professore: Ma venga, automaticamente all'interno di Eclipse, nella mia misura, contiene al suo interno tutta una serie di tag che, questo lo faccio vedere a volo, mi mandano a specificare la... eccolo qua, ecco qui.
+
+[01:00:21] SPEAKER_09: Posso specificare all'interno del mio progetto
+
+[01:00:44] Professore: Come si chiama il progetto, come si chiame in qualche modo il macro raggruppamento, un livello un po' più alto del package, qual è la versione attuale che sto facendo e quali sono le dipendenze del mio software.
+
+[01:01:01] Professore: Ad esempio in questo momento, dicendovi, il proggetto del movie rental che ho scaricato, l'ho preso da un repository in Vita
+
+[01:01:10] Professore: Ha un suo intento di londezza verso la libreria G-Unit 412.
+
+[01:01:14] Professore: Qua una cosa carinissima è che nel momento in cui io scrivo al file XFL questa cosa, se nella mia cartella locale non c'ho G-unit 4.1.2, Marvel lo va a scaricare per me.
+
+[01:01:32] Professore: E da dove lo scarica?
+
+[01:01:34] Professore: Da una sorta di app store delle librerie
+
+[01:01:39] Professore: che si chiama MPN Repository.
+
+[01:01:53] Professore: Ecco, questo è un elenco di librerie.
+
+[01:01:59] Professore: Voglio importare all'interno del mio progetto uno strumento di logging ad esempio voglio utilizzare Log4j, una libreria molto
+
+[01:02:08] Professore: Ampiamente utilizzata per fare locking, invece che fare sistema autogridline con la parolaccia, almeno lo vado a logare in un file trasposto che non lo vede direttamente il cliente.
+
+[01:02:18] Professore: Come faccio?
+
+[01:02:19] Professore: Importarmi log4j aggiungendo all'interno del mio POM XML questo blocco qui.
+
+[01:02:35] Professore: Nel momento in cui io prendo questo codice
+
+[01:02:39] Professore: Lo copio e lo vado a incollare all'interno del POM XML, quindi nel sottoramo Dependencies.
+
+[01:02:46] Professore: Vado ad aggiungere una nuova dipendenza.
+
+[01:02:48] Professore: Adesso il copy Madden integrato all' interno di Eclipse
+
+[01:03:08] Professore: Per compilare, vediamo se funziona, se sono fine, ecco, select the way, qui abbiamo il build.
+
+[01:03:19] Professore: Si dovrebbe andare a scaricare, non ci è piaciuto il build, non è configurato correttamente, vabbè, non l'ho configurato direttamente, ma comunque si dovrebbe...
+
+[01:03:31] SPEAKER_03: Questi sono warning, questo non è un problema.
+
+[01:03:34] Professore: Non c'è problema.
+
+[01:03:37] Professore: Il concetto comunque da questo momento è che si va a scaricare la versione 1.2.17 di Log4j da quel repository, lo mette nella cartella
+
+[01:03:58] Professore: Quando ci sarà neve indipendente, ci sarà una metropola, lo ha scaricato o meno.
+
+[01:04:01] SPEAKER_01: Sì, perché ha fallito per il goal, professore.
+
+[01:04:04] Professore: Non c'era il goal specificato per la build, ok?
+
+[01:04:06] Professore: Allora comunque se tu vedi che mi hai istantaneamente scaricata l'altro simbolo in quale media che chiedevo e se la build che sono andata a confine me l'avete messo in una cartella specifica correttamente configurata nel file di esecuzione.
+
+[01:04:22] SPEAKER_03: Quindi fa anche dependency injection sostanzialmente.
+
+[01:04:25] Professore: Dependence injection non di classe, ma di libreria portandone appresso.
+
+[01:04:34] Professore: Quindi nel momento in cui in generale io voglio aggiungere le librerie ad un codice sorgente, per esempio utilizzare delle librerie di AWS perché sto spingendo in cloud,
+
+[01:04:52] Professore: Azure, perché sto sviluppando un software per cloud per un progetto a caso, utilizzo questo.
+
+[01:04:58] Professore: Non mi vado a scaricare a manina una droga impazzire per capire dove scaricarmi il file di AWS che contiene le libri lì, ma lo faccio fare a mano.
+
+[01:05:08] Professore: E la cosa bellissima è che a questo punto se io ho questo file di XML, lo condivido nel team, questo è un file builder, una delle buonissime cose che fa configurato, tutti quanti lo teniamo configurato in git,
+
+[01:05:21] Professore: Abbiamo una garanzia che abbiamo tutte le stesse dipendenze alla stessa versione.
+
+[01:05:27] Professore: Immagino che vi sia capitato, ma io ci caricavo la 1389143 e non funziona niente.
+
+[01:05:32] Professore: Questo è l'ambiente di BIM che ci garantisce che tutto il tempo di sviluppo è allineato come strumenti di libreria.
+
+[01:05:44] Professore: Quindi per fare questo
+
+[01:05:50] Professore: Lo posso far fare direttamente all'ambiente di sviluppo, se faccio file new c'ho già la seconda voce che non vende niente che è Maven Project.
+
+[01:05:58] Professore: Quindi lo faccio fare diretto all'Ambiente di Sviluppo a pre-contribuzione in tutto questo e mi trovo un ambiente che all'interno del mio team è completamente allegato.
+
+[01:06:11] Professore: Questo vi è richiesto all'utente del progetto di Ingegneria del software.
+
+[01:06:17] Professore: Anche per due dipendenti, se io intendo una cosa che ci interessate, ma voglio vedere chiaramente il caso di un'azienda medica, quindi...
+
+[01:06:24] Professore: Uno è una ricerca di lavoro attuale e mi significa anche la vita da un punto di vista di competenza.
+
+[01:06:32] Professore: La parte specifica del target di compilazione per me può essere un po' complessata, dato che alla fine abbiamo...
+
+[01:06:40] SPEAKER_03: Noi non useremo Java però per il progetto perché siamo... È come Makefile.
+
+[01:06:46] Professore: È un makefile?
+
+[01:06:47] Professore: Basta che utilizzate una cosa che va in qualche modo compilata e si mette presso le linee?
+
+[01:06:54] SPEAKER_03: Eh, NPM va bene.
+
+[01:06:55] SPEAKER_03: Ok.
+
+[01:06:56] Professore: Chi mi racconta qual è l'istruzione del G-DRAW?
+
+[01:07:23] SPEAKER_03: Io l'ho inviato, però io ho fatto un... Sì, ho dimenticato di fare le varie versioni, c'è solo una finale.
+
+[01:07:42] SPEAKER_00: Quattro versioni però professore lo devo passare, non ce lo so il portatile.
+
+[01:07:45] SPEAKER_00: Un secondo professore.
+
+[01:07:51] SPEAKER_03: Tra l'altro ora sì.
+
+[01:07:53] SPEAKER_03: Io ho uno spoiler del nulla di Ezio.
+
+[01:07:55] SPEAKER_03: No, no, per ora si diverte a leggere.
+
+[01:08:01] SPEAKER_03: Ha levato GIF, l'ha fatto Branchless.
+
+[01:08:08] SPEAKER_08: Di Ezio vive per esempio qua.
+
+[01:08:10] SPEAKER_08: Di ezio vive qui?
+
+[01:08:22] SPEAKER_03: Professore, lei aveva detto di non usare l'editarietà, no?
+
+[01:08:23] SPEAKER_03: No, non è che io l'avevo detto.
+
+[01:08:29] Professore: Nella traccia specificavo che ero giovane.
+
+[01:08:35] SPEAKER_03: Sì, però quindi non posso fare la sottoplassi...
+
+[01:08:40] SPEAKER_08: Non so come abbiamo fatto per l'altro problema, quello del movie.
+
+[01:08:44] SPEAKER_03: Eh, no, ok, mi ricordavo.
+
+[01:08:52] SPEAKER_08: Però nulla ti impediva di crearti invece un altro oggetto tipo Item Upgrader, che invece aveva solo il compito di upgradare.
+
+[01:09:10] SPEAKER_03: Tra l'altro io ho visto che questa cosa pure non si poteva fare.
+
+[01:09:17] SPEAKER_03: Nel contratto di Gilded Rose non si può usare l'ArrayList.
+
+[01:09:23] SPEAKER_03: Da quello che ho visto, ho cercato le regole.
+
+[01:09:26] Professore: Vediamo un attimino qual è stata una possibile proposta.
+
+[01:09:29] Professore: Vi ripeto, questa non è la soluzione, ma è una soluzionemagari dopo si fa un altro giro per costruire.
+
+[01:09:36] Professore: Ma questa è la prossima?
+
+[01:09:38] SPEAKER_01: Sì, però il metodo importante che ho soltanto scorparato nell'aversi messo in conto
+
+[01:09:49] SPEAKER_01: Diciamo aiuta a ricercare le sue esigenze.
+
+[01:09:51] SPEAKER_01: Allora, letteralmente innanzitutto nella prima versione backstage passes nel contatto diceva che qualunque backstage passes però nella prima
+
+[01:10:14] SPEAKER_01: Ho separato quei check sulle stringhe nel codice...
+
+[01:10:19] SPEAKER_01: In update quality la prima cosa che ho fatto appunto è togliere tutti quei checks sulle stringhe per rendere...
+
+[01:10:31] Professore: Quindi abbiamo il metodo update quality... Su item... Generic, cioè tuo void...
+
+[01:10:38] SPEAKER_01: Questo è quello da contatto.
+
+[01:10:42] SPEAKER_01: Non mi piace, ho un metodo update quality sovraccaricato che voi lavora su tutti e sovraccaricato lavora
+
+[01:11:10] SPEAKER_01: Non è che questa sia la versione più nuova, perché non sapevo come spezzettare in più.
+
+[01:11:15] Professore: Eh però io, onestamente, se avessi messo la verità semplice nel nome del metodo, tu avrei fatto un update quality così e update quality for item, per esempio, dove c'è una versione pubblicata da un nome o fanno due cose completamente diverse.
+
+[01:11:38] Professore: E a questo punto siamo in 50.000 refactoring avanti.
+
+[01:11:40] Professore: Per ora qui ho solo sostituito letteralmente tutte le testrine.
+
+[01:11:42] Professore: Ah ok, quindi abbiamo fatto l'extract middle di tutti
+
+[01:11:57] Professore: I main item appunto, che è uguale a qualche cosa con un metodo legibile.
+
+[01:12:04] Professore: Ok, quindi è chiaro questo primo reparto di cosa ho fatto?
+
+[01:12:10] Professore: Sì, sì, sì.
+
+[01:12:10] Professore: Il...
+
+[01:12:24] SPEAKER_01: Nel secondo repertory invece ho iniziato a mettere stricche per non avere i valori abitudinali dell'elettropodice, perché erano un po' legibili.
+
+[01:12:39] SPEAKER_01: E qua diciamo che ho fatto un po di conscio, nel senso che ho diviso in modo in cui si attenga ai suoi fondi
+
+[01:12:50] SPEAKER_01: Ho introdotto un po' più di complessità e ho introdotta anche una richiesta di riscontro, perché chiedeva di aggiungere questo.
+
+[01:12:59] SPEAKER_01: Allora, il metodo principale è ancora Data Quality, quindi è chiamato Data Quality per ogni single item.
+
+[01:13:06] Professore: Ci sono due, non si chiama la linea delle divergenti.
+
+[01:13:10] Professore: Una è quella linea per la parte di selenio e la quality.
+
+[01:13:14] SPEAKER_01: La quality effettiva, infatti questo è il motivo per cui vado alla stessa politica.
+
+[01:13:19] SPEAKER_01: Per quanto riguarda la data, semplicemente è un controllo molto semplice che tradisce di uno tranne che esse all'interno del giornale.
+
+[01:13:50] SPEAKER_01: Invece per quanto riguarda la qualità effettiva, diciamo che ho cercato di scorporare la manga del libro che faceva molti branch e quindi ho ricercato una struttura branchless in modo da poterlo intervallare.
+
+[01:14:08] SPEAKER_01: Nel senso che il quality change deve essere positivo o negativo a seconda dell'item se è un aging item e gli aging item hanno i progetti che controllano
+
+[01:14:21] SPEAKER_01: Questa era per aumentare la leggibilità comunque.
+
+[01:14:26] SPEAKER_03: Io faccio da contorno, io sono...
+
+[01:14:28] SPEAKER_01: In questo caso diciamo se è originale per il qualificio interpositivo altrimenti il qualifica leggermente.
+
+[01:14:35] SPEAKER_01: Poi c'è un moltiplicatore a seconda di quanto vicini siamo alla data o senza.
+
+[01:14:53] SPEAKER_01: In questo caso c'è una funzione che lo calcola, poi viene utilizzato come moltiplicatore per il cenico e viene sfumato allergicamente alla qualità.
+
+[01:15:06] SPEAKER_01: Viene tappato all'interno di due massimi minimi.
+
+[01:15:13] SPEAKER_01: Per il sulfuras che non deve cambiare la quantità
+
+[01:15:19] SPEAKER_01: Se sei su Nucleus dovrai portarla altrimenti...
+
+[01:15:23] SPEAKER_07: Allora, ok.
+
+[01:15:27] Professore: Ora ordiniamo tutto quello che c'è scritto.
+
+[01:15:29] Professore: Adesso vi do una spiegazione in qualche modo puntuale, più sintattica che di visione globale.
+
+[01:15:40] Professore: Il Refactoring Replace 1025.
+
+[01:15:47] Professore: Se io sto creando una variabile temporale che utilizzo una sola volta, posso direttamente sostituire la variabile contemporanea con la chiamata del metodo.
+
+[01:16:02] Professore: Per esempio tempo, quindi quello.
+
+[01:16:05] Professore: Sostituendo la variabilte temporale, la creo qua, la uso qua ed è finita.
+
+[01:16:11] SPEAKER_05: Con un array direttamenti.
+
+[01:16:16] Professore: Il calcolo del moltiplicatore è molto semplice, il fatto che dal moltiplico per l'inno poi c'è l'establitore, io lo ho moltiplicato in due attività, se un backstage bus ha una
+
+[01:16:46] SPEAKER_01: Per quanto riguarda
+
+[01:17:15] SPEAKER_01: Il backstage pull della data di scadenza non aveva senso agire sul moltiplicatore perchè doveva stare direttamente a zero, visto che è fatto con un incremento antitipo, cioè diventa una riducenza in modo che il prodotto sempre si rilasse.
+
+[01:17:31] SPEAKER_01: E' molto difficile esplintare la logica del refactoring
+
+[01:17:45] SPEAKER_01: Non c'era il calcolo della... No, no, è vero, c'erano...
+
+[01:18:14] SPEAKER_01: Io però vorrei mangiare una cosa, io non so se è un modo giusto o un modo sbagliato.
+
+[01:18:44] Professore: Io devo dire la verità, ma è il mio modo per suonare il personale.
+
+[01:18:51] Professore: Trovo alquanto complicato garantire a occhio se questo funziona e se questo non funziona bene.
+
+[01:18:57] Professore: E' un... eccellente astrazione del problema se è più clean dello studio.
+
+[01:19:09] Professore: Mettiamo in pronuncia il cliente allora.
+
+[01:19:11] Professore: Cioè...
+
+[01:19:15] SPEAKER_01: Sta commuogliando informazioni in maniera più facile da risolvere?
+
+[01:19:27] Professore: Però il refactoring è per rendere il codice comprensibile e facile da condurre.
+
+[01:19:36] Professore: Sta semplificando alcuni aspetti di testing?
+
+[01:19:44] Professore: Ho migliorato la vita del resto del team.
+
+[01:19:49] SPEAKER_01: Per modifiche future, sicuramente.
+
+[01:19:58] SPEAKER_01: Poi se la logica dietro a fare questa si è una verità.
+
+[01:20:02] SPEAKER_01: Se dobbiamo agire direttamente ai termini nuovi, voi pensate che vuol dire che l'idea di logica per il penso in questo mondo non c'è bisogno di ricordare la stessa geografia?
+
+[01:20:13] SPEAKER_01: E' il metodo che incalcola le problematiche.
+
+[01:20:15] SPEAKER_01: Quindi io ho voluto dare più vitalla, diciamo allo sviluppo futuro e ci ho potuto togliere tutti i branch in modo da poter capire che tutto un branch avesse mangiato solo un po' lì.
+
+[01:20:26] SPEAKER_01: Anche la I.
+
+[01:20:30] SPEAKER_05: No, la I l'avevo sentita.
+
+[01:20:31] SPEAKER_05: Ma se non possiamo ancora tornare...
+
+[01:20:41] Professore: Io non c'entro niente, parli... Adottorato!
+
+[01:21:21] SPEAKER_04: Come direbbe la Salis a un certo punto.
+
+[01:21:23] SPEAKER_01: Non sono comunque diretti se diciamo, qua c'era la maggior parte del cambiamento, qua ho finalizzato la manutenzione.
+
+[01:21:33] SPEAKER_03: E tra l'altro questa qua per esempio l'ho dimenticata.
+
+[01:21:37] SPEAKER_03: Quale?
+
+[01:21:38] SPEAKER_03: Ho fatto il refactoring solo di Gilded Rose, non ho aggiunto Conjured.
+
+[01:21:42] Professore: Però che era la principale rivista che gli era fatta all'interno del sito.
+
+[01:21:46] SPEAKER_05: Diciamo che il cliente paga solo se gli serve così.
+
+[01:21:50] SPEAKER_05: Eeeh, non verrò pagato.
+
+[01:21:53] SPEAKER_07: Eh, ma quello l'ho giusto.
+
+[01:21:56] SPEAKER_03: E' uguale!
+
+[01:21:57] SPEAKER_03: Questo è il mio.
+
+[01:22:00] SPEAKER_04: È semplice.
+
+[01:22:03] SPEAKER_04: Ho fatto similissimo!
+
+[01:22:08] SPEAKER_03: Ho fatto le variabili.
+
+[01:22:09] SPEAKER_03: Poi c'è il minimo con... Sì, ma è semplicissimo, l'ha fatto uguali.
+
+[01:22:15] SPEAKER_03: L'ho fatto ugale.
+
+[01:22:16] SPEAKER_03: Selezioni.
+
+[01:22:17] SPEAKER_02: Ma lì fai con i valori per più tanto solo, eh?
+
+[01:22:22] SPEAKER_01: Sì, ma... No, in realtà...
+
+[01:22:26] SPEAKER_03: Non ho fatto questo, l'ho hardcodato.
+
+[01:22:32] SPEAKER_03: Quindi avrei detto di farci riscrivere questo, non ho fatto questi.
+
+[01:22:37] SPEAKER_03: Vabbè, guarda, posso difederire.
+
+[01:22:41] SPEAKER_03: Mi sembra una cosa più naturale, però...
+
+[01:22:44] SPEAKER_03: Però no, non verrò pagato neanche io.
+
+[01:22:59] SPEAKER_02: Sì, sì, reagiamo allo stesso modo quando vediamo le sue cose.
+
+[01:23:04] SPEAKER_03: E noi siamo anche abituati, eh?
+
+[01:23:08] SPEAKER_04: Non c'era ancora il cloud, ma...
+
+[01:23:18] Professore: Mi piace tantissimo.
+
+[01:23:19] Professore: Non so se da project manager in azienda sarei contento di questo.
+
+[01:23:25] Professore: Però, c'è un'azienda in cui ho un team di sviluppatori.
+
+[01:23:34] SPEAKER_03: Average.
+
+[01:23:37] SPEAKER_03: Il titolo?
+
+[01:23:38] SPEAKER_03: No.
+
+[01:23:38] SPEAKER_03: Tra l'altro il codice quando lo esce.
+
+[01:23:41] SPEAKER_01: Questo è per me.
+
+[01:23:47] SPEAKER_01: Io metto sempre lui al primo posto.
+
+[01:23:51] SPEAKER_03: Meglio che perdono un po' di vita, ma è la cosa che va dietro, però dopo non ce l'hanno neanche.
+
+[01:23:59] SPEAKER_03: Beh, però oltre a perdere tempo a capire possono perdere anche la voglia, possono perdene anche le speranze, anche la dignità.
+
+[01:24:05] SPEAKER_00: Ma il lavoro si ne parla, eh?
+
+[01:24:11] SPEAKER_04: Ma c'è l'ora sei tu il progetto, poveretto!
+
+[01:24:15] SPEAKER_04: L'LLM è lui.
+
+[01:24:17] SPEAKER_05: Io non so come reagirebbe davanti a questo scopo.
+
+[01:24:47] SPEAKER_05: La verità è che ci sono solo me, quindi abbassa davvero di...
+
+[01:24:51] Professore: Posso farvi vedere come ho fatto io?
+
+[01:24:53] SPEAKER_05: Sembra che io ce l'ho gestionato.
+
+[01:24:54] SPEAKER_05: Sì.
+
+[01:24:54] SPEAKER_05: Non ne faccio niente.
+
+[01:24:55] SPEAKER_04: Cioè, tra le persone in canale, dove... Che potevo fare ancora...
+
+[01:25:16] SPEAKER_02: Sì, posso dire.
+
+[01:25:19] SPEAKER_02: Questo era il mio...
+
+[01:25:22] SPEAKER_02: Questo è quello credo che si aspettava.
+
+[01:25:28] SPEAKER_02: E questo è una pagina.
+
+[01:25:29] SPEAKER_02: È bello.
+
+[01:25:30] SPEAKER_02: È una pagna.
+
+[01:25:30] SPEAKER_02: Bello?
+
+[01:25:31] SPEAKER_05: Ma non avrei messo il blocco di fumo a bello?
+
+[01:25:34] SPEAKER_05: Perché?
+
+[01:25:34] SPEAKER_05: Attenzione!
+
+[01:25:43] SPEAKER_05: Un foro non è uno sufficiente.
+
+[01:25:47] SPEAKER_07: Questa era l'idea che, una cosa naturalissima, l'area sarebbe rete.
+
+[01:25:53] SPEAKER_07: L'AIDER va strappa.
+
+[01:25:55] SPEAKER_04: Allora, la mia questione è se qui la soluzione ovvia è l'AidER perché si ha un progetto da tutto il mondo.
+
+[01:26:10] Professore: Questo sarebbe la produzione proprio per, diciamo, simulare qualcosa che tra l'altro è un caso, uno switch, come su Somer.
+
+[01:26:23] SPEAKER_03: Quindi qui c'è il problema chiaramente di, nel momento in cui io lo sviluppo, non posso cambiare lo switch.
+
+[01:26:31] Professore: Però qui ci sono semplicemente casi in cui ho...
+
+[01:26:38] SPEAKER_01: Qui semplicemente c'ho.
+
+[01:27:07] SPEAKER_03: Sicuramente la parte di trasformarle, questo è il costante da mettere all'inizio, pulisce parecchio il codice.
+
+[01:27:36] Professore: Lasciare il numerello sparsi per dentro è una pessima pratica di programmazione, perché magari io lo modifico in 3D, ma nel 24 al 4 mi scordo.
+
+[01:27:48] SPEAKER_02: Allora, una domanda su questo.
+
+[01:27:51] SPEAKER_02: Se io ho il numerella, ce l'ho solo in un controllo, ha senso poi spostarlo?
+
+[01:27:58] SPEAKER_03: Sì, perché potrebbe essere...
+
+[01:28:00] SPEAKER_03: La sicurezza sì.
+
+[01:28:05] Professore: Sono mai belli i numeri hardcoded.
+
+[01:28:09] SPEAKER_02: Perché per esempio io quando ho fatto il refactoring all'inizio prima ho convertito i numerini che si ripetevano come costanti, però quelle là fisse tipo il 6 e l'11 che stavano solo in un controllo, quelle non le ho trasformate in costanti perché erano...
+
+[01:28:34] Professore: Per evitare duplicazione.
+
+[01:28:38] Professore: Cioè, costante è un meccanismo per specificarci a più.
+
+[01:28:41] SPEAKER_05: Perché indici che è così?
+
+[01:28:45] Professore: Se dopo il nome... Sì, ma di nuovo non è uno scenario, capite, di risparmiare codice.
+
+[01:28:56] Professore: È uno scenario in cui io sto specificando i significati della vostra...
+
+[01:29:01] SPEAKER_02: Anche se...
+
+[01:29:03] SPEAKER_02: Ho più condizioni con lo stesso valore, vado a creare variabili diverse.
+
+[01:29:07] SPEAKER_02: Per esempio, se lin fa minore di zero, però anche quality faceva minore 0, vada a creaere 2 per specificare, ok?
+
+[01:29:17] SPEAKER_02: Va bene.
+
+[01:29:22] Professore: Allora, al momento che c'è comunque ragazzi di nuovo, questo non è prefactor in questo momento, ma qua sarebbe da vedere tutte le versioni intermedie, perché il refactor è sempre
+
+[01:29:32] Professore: Io ho 6 versioni.
+
+[01:29:33] Professore: ...
+
+[01:30:02] SPEAKER_03: L'ho fatta a mano, quindi tutti chiedono del caso.
+
+[01:30:07] SPEAKER_03: Si vede che è fatta in mano, no professore?
+
+[01:30:09] SPEAKER_03: Professore ora lei mi dica se io le avessi presentato quella di Ezio, lei avrebbe pensato l'ha fatta mano o l' ha fatta con gli A?
+
+[01:30:26] SPEAKER_03: Questa qua si vede anche che è stata fatta male.
+
+[01:30:32] SPEAKER_03: E dico se l'avessi presentata io, il professore avrebbe detto non l'hai fatta tu.
+
+[01:31:04] SPEAKER_05: Aprile una alla volta e dovrebbe andare a fianco semplicemente.
+
+[01:31:07] SPEAKER_05: Questo è anche un'altra cosa, sul mio pc funzionava, questo è anche
+
+[01:31:37] SPEAKER_09: Grazie per aver guardato il video.
+
+[01:31:58] SPEAKER_05: Linux permette dei formati che Windows non permette.
+
+[01:32:00] SPEAKER_05: Guarda che hai combinato, Peter!
+
+[01:32:02] SPEAKER_05: Agli errori!
+
+[01:32:02] SPEAKER_03: Qualcosa gli ha scompattato...
+
+[01:32:27] SPEAKER_03: Nella prima versione ho sicuramente creato i costanti, quindi ho convertito
+
+[01:32:54] SPEAKER_09: Poi come seconda versione ho cambiato il cibo con un forista, essendo un big item.
+
+[01:33:23] SPEAKER_07: Poi ho un prodotto che è...
+
+[01:33:26] Professore: Non un produtto, no.
+
+[01:33:28] Professore: Implementato?
+
+[01:33:28] Professore: No.
+
+[01:33:30] SPEAKER_09: Esatto, esatto.
+
+[01:33:33] SPEAKER_09: Ehm, funzioni in case quality e case... Ok.
+
+[01:33:36] SPEAKER_09: ...che si ripetevano in case... Sì.
+
+[01:33:38] SPEAKER_09: Sì, sì, ok.
+
+[01:33:52] SPEAKER_09: Ho cambiato tutti i lift con uno switch, con Light and Green, che andava a chiamare poi i vari update per ogni tipo.
+
+[01:34:20] SPEAKER_09: E il sesto ho fatto la condivisione del petrissello in un cerchio.
+
+[01:34:33] SPEAKER_02: Ok, e andava a controllare se era vero e lo decrementale andava controllare se non era minore di un terzo.
+
+[01:34:44] SPEAKER_07: Ok?
+
+[01:34:48] SPEAKER_09: E quindi questa è la versione finale dove...
+
+[01:34:52] SPEAKER_07: Non ci siamo confrontati.
+
+[01:34:53] SPEAKER_03: Almeno sul progetto sappiamo che forse ci troviamo.
+
+[01:34:56] SPEAKER_03: C'è la scaletta qua.
+
+[01:34:56] SPEAKER_03: Uno, uno, uno...
+
+[01:35:19] SPEAKER_04: Infatti si vede, i due che lavorano.
+
+[01:35:23] SPEAKER_04: Io voglio lavorare in un altro progetto, non sono pure a aiutare Ezio.
+
+[01:35:26] SPEAKER_04: No, no, no.
+
+[01:35:27] SPEAKER_04: L'abbiamo costretto, lui sarà quello che ci farà le visioni.
+
+[01:35:30] SPEAKER_04: Grazie per aver guardato il video, se vi è piaciuto lasciate un mi piace e iscrivetevi al canale.
+
+[01:35:54] Professore: Come l'ho fatto, ho fatto cinque strategie in cui una è a tenere bene l'altro.
+
+[01:36:20] Professore: Ho utilizzato il coriccio con una resista, che credo sembrava un punto adeguato che farebbe un impugnito di esperta.
+
+[01:36:26] Professore: Ho utilizzando le funzioni esperte come best quality, best quality e up-to-date, cioè le ho realizzate tonte.
+
+[01:36:32] Professore: Ho modificato il codice interno, ho utilizzato l'arrangamento, quindi ho usato il metodo Raystated Conditional Graph Closet, che è fatto in Google, e poi ho utilizzata un pattern strategy con un pattern method per cercare di non fare ogni valore.
+
+[01:36:50] Professore: Allora, il primo esatto è molto semplice.
+
+[01:36:53] SPEAKER_07: Ho semplicemente preso però quello che ho fatto è stato creare dei metodi come upgradeItemQuality, decreaseItemQuality e decreaseItemsAlign così la logica sembrava un po' più cristallina perché già vedevo
+
+[01:37:20] Professore: Il metodo che mi ha chiamato e fin da lì conversavo con lui di un effetto.
+
+[01:37:26] Professore: Il secondo effetto invece, quello che ho fatto è stato sempre avere dei passi, però non c'è da fare degli attributi, cioè dei metodi in base all'item passato, quindi ad update, re-update, basic pass, eccetera.
+
+[01:37:41] Professore: Già a volte sembrava che uno di noi abbia fatto il top conditional di tutto, cioè se dietro agli ISP negati avevo fatto gli ISP soliti, così diciamo,
+
+[01:37:49] Professore: Io ho fatto due elementi che non arrivavano al percorso, però dunque è rimasto quella l'ho usata.
+
+[01:37:56] Professore: Poi dal test refactoring ho due altre questioni anche in archivio.
+
+[01:37:59] Professore: Una ha utilizzato un interface intorno all'app quarta classe.
+
+[01:38:02] Professore: Il test refactorino, quello con interface, che è questo qua, non mi sembrava molto ok perché ho visto che non era compatibile per forza perché gli interface si utilizzano degli helper.
+
+[01:38:14] Professore: Cioè, cosa succede?
+
+[01:38:15] Professore: In genere rossa il port di metodologia
+
+[01:38:19] Professore: Diventa uno strategy e in base all'item passato crea un update.
+
+[01:38:24] Professore: E quindi quello che ho fatto è stato semplicemente creare un item factory, che è uno factory che fa il rischio in cui in base ad item passato torna ad un item, un updater che è un item.
+
+[01:38:40] Professore: E ogni updater non è altro che una... Un potevano.
+
+[01:38:44] Professore: Sì, però da quello che avevo capito dovevamo farlo rimanere in due classi.
+
+[01:38:46] Professore: Però posso rivedere un attimo l'update strategy per favore?
+
+[01:38:49] Professore: Vorrei rivederla un attino.
+
+[01:39:15] Professore: Quarto, effettivamente utilizzo i costi per aiutare gli altri metodi di implementazione con aritmiche già fatte in corso.
+
+[01:39:22] SPEAKER_00: Ma perché decrease e l'altro invece upgrade?
+
+[01:39:25] Professore: Perché una riduce la qualità e un'altra non.
+
+[01:39:27] SPEAKER_00: Eh ma decrease increase.
+
+[01:39:31] Professore: Ah ok, grazie.
+
+[01:39:34] Professore: Poi mi spieghi la proposta che ho fatto io, in quanto le ho provate una volta, però comunque ho fatto così.
+
+[01:39:41] Professore: E l'alternativa del software factoring utilizza invece un interface e un'altra, perché ho visto che poi l'Inte ha già 8, come ne venivano anche le core componenti, ovviamente, e dovreste essere, o almeno a 2 distanti.
+
+[01:39:55] Professore: Qua l'ho fatto con abstract class, però per me la logica è quella, cioè è uguale ma con un altro, anche sull'interface.
+
+[01:40:00] Professore: E tutte le altre sono delle estenze di questo abstract class che fanno il vostro passavaglio.
+
+[01:40:07] SPEAKER_03: Io così l'avevo pensato.
+
+[01:40:08] SPEAKER_01: E poi di questa abstract, da dove stanno le classiche e le sottoclassi?
+
+[01:40:16] SPEAKER_01: Cioè tu per ogni nuovo oggetto devi definire una nuova classe dell'updater.
+
+[01:40:20] Professore: Lo ho fatto io, pure io ho fatto così, grazie.
+
+[01:40:24] Professore: L'ho fatto anche se come ti dico, non è anche che... No, no, no.
+
+[01:40:27] Professore: Poi l'ho fatta come... Fabricata qui da prima.
+
+[01:40:31] Professore: Ah!
+
+[01:40:31] Professore: No, proprio.
+
+[01:40:37] Professore: Quindi in grado di crisi non sono quali, ma quanti la potete invece impasso mai per altri... Sì, io lo avevo pensato.
+
+[01:40:48] Professore: È una lezione molto più oggett-oriented, però secondo me praticamente estremamente interessante della divergenza di strategie e di effetti che ci sono e sono tutte assolutamente
+
+[01:41:04] SPEAKER_05: Interessante iscrizione, secondo me gli spettano molto alla fine della mattina.
+
+[01:41:08] Professore: Proprio perché noi lo fanno sulle 4 minuti.
+
+[01:41:11] Professore: Io ho cercato, questo lo deve essere l'unico che doveva stare, quindi ho fatto così.
+
+[01:41:16] Professore: Va bene, abbiamo anche scolato...
+
+[01:41:19] SPEAKER_03: E poi tra l'altro tutte queste cose stanno portando a non risolvere la cosa in modo naturale.
+
+[01:41:28] SPEAKER_05: Come l'ingegnere mi ha discusso.
+

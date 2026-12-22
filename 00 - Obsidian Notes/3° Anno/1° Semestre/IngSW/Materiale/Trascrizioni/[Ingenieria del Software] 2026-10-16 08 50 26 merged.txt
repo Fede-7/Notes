@@ -1,0 +1,1394 @@
+[00:01] Professore: Sì.
+
+[00:03] Professore: Ieri abbiamo fatto un seguito literato di concetti di accoppiamento, vi ho detto questione, ogni artefatto di occhio livello internautualità deve fare una e una sola cosa, questo ci semplifica tanto legibilità, comprensibilità manutenibilità e testa.
+
+[00:18] Professore: La seconda cosa che però rispondo è l'accoppiamenti distretti dalla classe.
+
+[00:22] Professore: L'accoppiamento è una cosa che intende necessariamente il sistema object oriented, io per definizione di object orientation ho
+
+[00:30] Professore: Oggetti che collaborano tra di loro, il punto importante è che devo cercare di minimizzare queste collaborazioni attraverso limitando quanto più possibile la conoscenza di una classe verso altre classi.
+
+[00:44] Professore: Questo perché?
+
+[00:45] Professore: Perché altrimenti ogni volta che devo fare una modifica da un lato e dall'altro non posso usare un luogo di conoscenze senza portarmi attraversi tutte le altre classiche.
+
+[00:54] Professore: E quindi abbiamo visto come
+
+[00:59] Professore: Uno dei modi di lui, che è un esempio del Travel, era quello lì di introdurre il concetto di interfaccia e quindi nell'esempio in funzione dell'interfaccia Paypal ha scherzato completamente l'accontamento con le camere e quindi Travel aveva copiato con l'interface tutte le informazioni funzionando con Travel senza avere delle modifiche
+
+[01:23] Professore: Posso usare implementazioni non attualmente realizzate e poi utilizzare il gestione di tendenze per slegare anche la fase di distanziazione.
+
+[01:35] Professore: Tropecca, ci sono sempre dei trade-offs con l'Ingegneria del software, ho incastinato il software.
+
+[01:41] Professore: Quindi oggi ho un po' incastinao il software nella speranza che in manutenzione tra 15 anni
+
+[01:49] Professore: Questa cosa mi ricordi con gli interessi che ti diventano più importante.
+
+[01:56] Professore: Ok, qui in generale classe astratta e interfacce sono il principale strumento che abbiamo nell'informatica per riuscire a funzionare.
+
+[02:10] Professore: La classe astrata ed interfaccia sono il più famoso esempio di
+
+[02:18] Professore: separazione del disaccettamento.
+
+[02:27] Professore: Allora, immagino che abbiamo videogiocatori qui dentro, videogiogatori Windows.
+
+[02:37] SPEAKER_02: Sì, visto.
+
+[02:40] Professore: X.
+
+[02:40] Professore: X, l'hai messo?
+
+[02:41] SPEAKER_02: No, abbiamo cambiato da Linux.
+
+[02:44] SPEAKER_02: Guarda qua.
+
+[02:47] SPEAKER_02: Da un bel po' di anni.
+
+[02:49] SPEAKER_02: Giocare.
+
+[02:50] SPEAKER_02: Sì, sì.
+
+[02:50] SPEAKER_04: Ma c'è tutto.
+
+[02:55] SPEAKER_02: Ora stanno cambiando pure le piattaforme, le stanno facendo tutte accessibili.
+
+[03:00] SPEAKER_01: Hanno fatto i pernativi Nvidia direttamente per Linux.
+
+[03:05] SPEAKER_04: Buona favola.
+
+[03:12] SPEAKER_02: Non solo, no.
+
+[03:15] SPEAKER_01: Ma perché non sanno programmare?
+
+[03:16] SPEAKER_01: Ma poi soprattutto sembra che non ci si debba installare Copilot per...
+
+[03:21] Professore: Per riuscire a giocare, davvero?
+
+[03:24] Professore: Allora, mi raccomando, come è che sei arrivato?
+
+[03:32] Professore: Ma tutto su un gioco single player in locale?
+
+[04:03] Professore: Allora, no, io ho lo stack.
+
+[04:06] Professore: Allora... Un server?
+
+[04:08] Professore: A meno che non sia...
+
+[04:10] Professore: Ah!
+
+[04:10] Professore: Sì.
+
+[04:10] Professore: API.
+
+[04:11] Professore: Sistema operativo.
+
+[04:38] Professore: Ok, il sistema operativo offre la possibilità di salvare un file, caricare un filo, aggiungere memoria, bla bla bla...
+
+[04:47] Professore: Offre la possibiltà di fare o prendere un'immagine.
+
+[04:50] Professore: Disegna una linea da questo punto a questo punto.
+
+[04:54] Professore: Magari faccio la dialisi.
+
+[04:57] Professore: E lo fa il sistema operatorio?
+
+[04:59] SPEAKER_01: No, lo fa la GPU.
+
+[05:00] Professore: Lo fa la gpu?
+
+[05:02] Professore: Ok.
+
+[05:10] SPEAKER_01: Di solito ci sono varie tecniche, con un trap, DMA, varie...
+
+[05:24] Professore: Allora, mettiamo un altro, sicuramente vi posso mettere un'altra cosa che ho messo.
+
+[05:29] Professore: La scheda video, io la vedo direttamente, ma la scheda di video in assoluto sta andando.
+
+[05:33] SPEAKER_01: L'hardware interface.
+
+[05:35] Professore: E che cosa fa questo hardware?
+
+[05:41] Professore: Mi trasforma.
+
+[05:42] Professore: Che sto dicendo lei?
+
+[05:43] SPEAKER_01: Ha detto hardware interface.
+
+[05:46] SPEAKER_04: Eh...
+
+[05:51] Professore: Allora, in ambito Windows, che quali sono?
+
+[05:59] Professore: Che si usa per fare grafica?
+
+[06:03] Professore: Cos'è che volete installare e dove stanno i diagrammi di Windows?
+
+[06:09] SPEAKER_01: Fisicamente all'interno del sistema operativo.
+
+[06:14] Professore: Direx 3D, ce ne sono varie.
+
+[06:14] Professore: Direx, direx, Direx 12, 5D.
+
+[06:15] Professore: Quindi nel sistema operativo, un pezzo del sistema operatico sono per esempio le direx 2D.
+
+[06:29] Professore: Cosa sono direx?
+
+[06:32] SPEAKER_01: Non lo soppiato, ma sono delle librerie che comunicano con i driver della scheda grafica, sono API.
+
+[06:41] SPEAKER_01: Sono delle API, dei wrapper per...
+
+[06:44] SPEAKER_01: ...virtualizzare la comunicazione più complicata di quello che c'è sotto.
+
+[06:49] Professore: Piccolo.
+
+[06:52] Professore: 300 miglia, sì.
+
+[06:54] Professore: E vanno a fare tante computazioni.
+
+[06:57] Professore: Di matrici?
+
+[07:15] Professore: Ma no, poi c'è tutta la parte...
+
+[07:34] SPEAKER_01: C'è tutto il mapping su tutti i vari dispositivi possibili e sistemi operativi possibli che possono... ...
+
+[08:03] SPEAKER_05: Interfacce?
+
+[08:05] SPEAKER_05: Sono delle interfacce per i driver che poi stanno sotto?
+
+[08:09] SPEAKER_05: O delle AI?
+
+[08:10] SPEAKER_01: Application Programming Interface.
+
+[08:13] SPEAKER_04: Allora, ho una domanda.
+
+[08:14] Professore: Cosa sono le interface?
+
+[08:37] SPEAKER_05: L'insieme dei metodi che il sistema operativo supporta e che deve essere poi implementato dallo specifico drive.
+
+[08:44] Professore: Non che il Sistema Operativo supporti, ma quella Libreria supporta.
+
+[08:47] SPEAKER_05: Che serve al Sistemo Operativo.
+
+[09:02] SPEAKER_01: No, il sistema operativo non ha idea di cosa ci sia in DirectX.
+
+[09:05] Professore: E' Unreal che fa uso di DirectX Adesso la DirectX ha chiamato a suo interno un drawline ma l'implementazione di drawline su una RTX 50...
+
+[09:21] Professore: Cioè, il driver
+
+[09:32] Professore: Come questa draw line sia fatta veramente su un chip, è una cosa che si può.
+
+[09:40] Professore: E l'unità di sviluppo è così, no?
+
+[09:42] Professore: Cioè, va bene, bravo!
+
+[09:44] Professore: Se io domani inserirò questa scheda da schifo e voglio passare a Radeon, quindi torno, metto questa, e me ne metto un'altra con pendolo proprio in partita.
+
+[09:57] Professore: Che succede?
+
+[09:59] Professore: Non so dove installare...
+
+[10:02] Professore: Devo semplicemente saldare i driver, perchè cambiano questa cosa?
+
+[10:08] Professore: Perchè tutti i driver implementano la stessa interfaccia.
+
+[10:15] Professore: Quindi il sistema operativo ha interfacce ma per la gestione delle verità esterne si appoggia a delle interfacce
+
+[10:33] Professore: Che i driver implementano.
+
+[10:36] Professore: Abbiamo un design che sappiamo, con l'utilizzo di computing, tra eccessi e larghi.
+
+[10:42] Professore: E come lo faccio?
+
+[10:45] Professore: Attraverso una interface e le realizzazioni.
+
+[10:48] Professore: L'interface è la promessa che le classi sottostanti implementano questo metodo.
+
+[10:57] Professore: E quindi non ormai troverò sulla internet
+
+[11:02] Professore: Ma la stessa cosa ovviamente la posso fare per qualunque fornitore di mouse, di scheda audio o cose del genere.
+
+[11:12] Professore: Cioè il sistema operativo può farlo in corso suo, ma poi smuota completamente il funzionamento del software da un angolo di distanza attraverso l'impresa che si apporterà con dei piatti di interfaccia.
+
+[11:29] Professore: Le interface sono un concetto chiave dell'informatica che troviamo in tantissimi contesti, dove da una parte io prometto di fare qualche cosa e quindi chi lo sa, sa che troverà dei metodi a disposizione.
+
+[11:46] Professore: Chi li premetta?
+
+[11:47] Professore: Non lo so.
+
+[11:48] Professore: E questo mi segna c'è una cosa bellissima, che oggi io ho installato un sistema operativo sulla mia macchina, domani
+
+[11:58] Professore: Quando esce una nuova scheda video, io la metto sul mio computer e ci la migliora.
+
+[12:03] Professore: Il sistema operativo compilato oggi funziona con l'arco emozionale.
+
+[12:10] Professore: Ok?
+
+[12:11] Professore: Quindi, la storia che abbiamo raccontato ieri, tra l'altro noi abbiamo ora la presentazione finale concreta in un qualunque sistema web.
+
+[12:21] Professore: Le interfacce ci slegano, ci accoppiano e ci vengono pronti a costo zero da gestire tutti.
+
+[12:28] Professore: Siete troppo giovani per ricordarvi questa cosa, no?
+
+[12:39] Professore: Ma, fine anni 90 e inizio anni 2000 erano appena più o meno così.
+
+[12:47] Professore: Non si vestivano dai titoli del hotel.
+
+[12:50] Professore: Ogni gioco gioca con un set di schede che vi portate direttamente.
+
+[12:56] Professore: Il gioco portava un set di schede vide.
+
+[13:00] Professore: Cioè, era il gioco direttamente che parlava, non c'era l'unico meccanismo di attrazione.
+
+[13:06] SPEAKER_04: E quindi, c'erano una serie di interazioni.
+
+[13:10] SPEAKER_04: Allora, Thinking about Interfaces.
+
+[13:12] Professore: Il discorso dell'Università Europea di Volker, che abbiamo visto due anni fa,
+
+[13:25] Professore: Siamo un approcciato della Rom Team, buona su Interfaces, esami del big part dell'approcciata SDK.
+
+[13:33] Professore: Nell'SDK di Java troviamo interfacce, ci sono centinaia di esempi nel JDK di un modo corretto di utilizzare la interfaccia.
+
+[13:45] Professore: E quindi stiamo dicendo che l'interfaccia è un modo per disegnare standard e l'Interfacca con alcuni livelli di attrazione.
+
+[13:51] Professore: Velocemente un po', studiatevi, guardate JDK in maniera critica.
+
+[13:58] Professore: Io l'avevo fatta così, le strutture dati del collection framework, voi la avete fatte così con quei metodi, con queI parametri?
+
+[14:07] Professore: Certo, il JDK è software pensato da software iscritti.
+
+[14:14] Professore: Ragionate se voi dovessi fare un test di questo tipo.
+
+[14:17] Professore: Le interfacce sono tanto presenti all'interno del JDK
+
+[14:21] Professore: Java è stato enormemente influenzato dall'intro che era uscito poco prima su Design Pattern e quindi Java, secondo me uno dei principali vantaggi dell'uso di Java portato all'informatica è stato quello di una fase didattica verso i programmatori.
+
+[14:41] Professore: Quei programmatori che programmano in Java volenti o non volenti stiano utilizzando dei Design Patterns facili da sfruttare
+
+[14:50] Professore: Ok, altro esempio didattico molto nobile che faccio per farvi vedere questo punto di giro.
+
+[14:59] Professore: Per esempio, perché per voi?
+
+[15:02] Professore: E' un altro esempio per imponere su corretta assinuazione di, scusate, corretto coupling e cohesion tra glassi.
+
+[15:14] Professore: Allora, è un esempio didatico ma anche questo non la mostro.
+
+[15:19] Professore: Ho una classe Customer.
+
+[15:22] Professore: La classe Customer ha Private First Name, Private Last Name, e Private Wallet che è un'altra classe.
+
+[15:33] Professore: Poi ho Getter e Setter.
+
+[15:36] Professore: In realtà i setter non ci sono, per quello che ci servono sono getter, get first name, get last name e get wallet.
+
+[15:44] Professore: A fianco ho la classe Wallet.
+
+[15:49] Professore: Private non-front value, quanto ho?
+
+[15:51] Professore: Poi ho un get total money che è un get di value, set total money, add money per aggiungere soldi nel mio wallet e subtract money.
+
+[16:06] Professore: Tutti i metodi tra l'altro non mi sono aiutati su questo, non stanno facendo nessun controllo, non è questa la parte didatticamente interessante.
+
+[16:13] Professore: Ci dovrebbero anche dei posti di controllo ovviamente se sto mettendo due limiti in quanto
+
+[16:18] Professore: Possibile, ma non è questa la categoria attiva.
+
+[16:21] Professore: Concentratevi principalmente sulla parte di design oggettivo.
+
+[16:26] Professore: Ok?
+
+[16:27] Professore: Quindi classi e customer associate attraverso un attributo privato.
+
+[16:31] Professore: Tutti gli attributi di customer sono privati, tutti gli attributti di wallet sono privi.
+
+[16:36] Professore: Sto seguendo l'inseguimento dell'educazione dell'information hacking e dell'informatica perché ho definito la classe come totalmente privata.
+
+[16:47] Professore: E poi c'è l'utilizzo di queste due classi.
+
+[16:54] Professore: Arriva il paperboy, il paper boy in inglese è il ragazzino che nei giornali porta a porta vede il branch o quel genere davanti a lui e dice, adesso lo sta usando qua, payment sono 2 dollari, mi devi dare 2 dollare.
+
+[17:10] Professore: Wallet to wallet quale?
+
+[17:12] Professore: My customer ha detto get wallet, se il wallet ha
+
+[17:16] Professore: Un quantitativo di soldi ma ci vuole un implementatore a togliere i soldi.
+
+[17:20] Professore: Ma dipende, non dico il giornale della prima.
+
+[17:33] Professore: Ravvicchiamo da un punto di vista di design.
+
+[17:42] Professore: Allora,
+
+[17:46] Professore: Abbiamo dei classic, abbiamo custom, abbiamo wallet e abbiamo pay-per-buy che a un certo punto ha questo codice da lavorare.
+
+[17:57] SPEAKER_01: Intanto il blocco if...
+
+[18:02] Professore: Non è un'analisi statica, è un problema di design.
+
+[18:06] SPEAKER_01: Eh no, intendo, servono davvero?
+
+[18:09] SPEAKER_01: ...
+
+[18:17] SPEAKER_01: Se quel comeback vuole essere un busy waiting oppure una wait passiva?
+
+[18:27] SPEAKER_02: C'è questo paperboy che blocca tutto quanto insieme, no?
+
+[18:45] SPEAKER_01: Allora, abbiamo tre classi.
+
+[19:17] SPEAKER_01: Ah, perché giustamente MyCustomer sarà un suo attributo, TheWallet invece è una dipendenza locale.
+
+[19:35] SPEAKER_01: Eh, ma Paperboy ha il wallet del customer?
+
+[19:40] SPEAKER_01: No, come dipendencia locale e il customer come attributo interno.
+
+[19:47] SPEAKER_00: Non abbiamo il resto del codice, magari c'è l'opzione RUN.
+
+[20:17] SPEAKER_02: Non è vero, tu devi fare un hashback dove hai chiave valore.
+
+[20:21] SPEAKER_02: Un hashback di chiave-valore dove associavi il wallet al... Eh ma chi accede?
+
+[20:27] SPEAKER_00: Eh?
+
+[20:27] SPEAKER_00: Chi accede al wallet?
+
+[20:30] SPEAKER_00: Il paperboy che accede a tuo wallet?
+
+[20:33] SPEAKER_00: Ma sei tu che esami l'accesso al tuo wallet al paperboy.
+
+[20:36] Professore: Non importa neanche me, mi interessano le associazioni e i clienti che ci sono attraverso.
+
+[20:41] SPEAKER_01: Hai capito qual è il punto?
+
+[20:44] SPEAKER_01: E l'ordine, cioè chi ha cosa?
+
+[20:47] SPEAKER_01: Chi ha cosa è l'ownership.
+
+[20:51] Professore: Quindi sicuramente esiste un'associazione direzionata tra customer, continua sopra, ok, customer ad un punto di volo.
+
+[21:09] Professore: Vuole supporto del customer?
+
+[21:11] SPEAKER_04: No.
+
+[21:18] Professore: Per voi, non possiamo capire bene questo codice.
+
+[21:24] SPEAKER_01: Beh, mai customer è riuscito.
+
+[21:28] Professore: Però deve stare al termine.
+
+[21:30] Professore: Quindi dato che non sappiate, la cosa più semplice è ragionare i termini di dipendenza.
+
+[21:37] Professore: Quindi...
+
+[21:39] Professore: Per voi sarà sicuramente una dipendenza.
+
+[21:42] Professore: Posso convidare che per voi sembra customer?
+
+[21:46] Professore: No, perché per voi richiama MyCustomer, quindi sicuramete per voi ha una dipendeza, mi ha proteggiato, ecco la mia centralezza, verso il customer, ma per voi anche una dipendente, attenzione questo è un metodo,
+
+[22:08] Professore: Quindi anche una dipendenza verso Wallet.
+
+[22:14] Professore: Quindi in questo scenario abbiamo un accoppiamento completo tra le classifiche.
+
+[22:23] Professore: Wallet è l'unica che stava fatta e funzionava bene, ma Cassio mi ha messo su Wallet e Paperboy ha la legge assoluta.
+
+[22:30] Professore: Quindi capiamo se ci sia qualche problema all'interno di questo design
+
+[22:38] Professore: Il problema fondamentale qui è un problema di responsabilità sbagliata, di coesione che ha come conseguenza un problema del copiamento.
+
+[22:48] Professore: Allora cerchiamo di capire il problema.
+
+[22:51] Professore: Il problema concettuale grande del quale è che non è stata specificata bene
+
+[23:08] Professore: Esami, la responsabilità di gestire il pagamento.
+
+[23:12] Professore: E stiamo facendo una cosa abbastanza strana.
+
+[23:16] Professore: Stiamo dicendo che lei per voi, cosa riceve da customer?
+
+[23:27] Professore: Il wallet.
+
+[23:28] Professore: Cioè, facendo un paragono imperiale, noi andiamo in un negozio e noi diamo il portafoglio a dire via per i tuoi soldi.
+
+[23:34] Professore: Ok?
+
+[23:36] Professore: Non è il modo di procedere che abbia senso.
+
+[23:38] Professore: Qual è il problema qui?
+
+[23:41] Professore: Il problema di fondo è che Casper sa gli attributi più dati
+
+[24:06] Professore: Nascosti da Getter Resetter.
+
+[24:09] Professore: Ma i Getter resetter sono una violazione delle informazioni online.
+
+[24:16] Professore: Se io metto un prodotto ma compito il getter di qualunque cosa, non serve a niente.
+
+[24:23] Professore: Io devo mettere Getter resetter solo per quello che serve.
+
+[24:29] Professore: E in particolare questo mi dà un grosso punto di domanda.
+
+[24:36] Professore: E quale può essere l'alternativa?
+
+[24:39] SPEAKER_01: Mettergli un metodo paga dentro a Customer.
+
+[24:41] Professore: Mettere un metodopaga, quindi cambiare la responsabilità.
+
+[24:47] Professore: Customer offre un metodi pay e soprattutto il metodo pay come effetto.
+
+[24:58] Professore: Cosa dovrebbe fare questo metodo?
+
+[25:01] Professore: Prende quanto ci sta e diciamo simula
+
+[25:08] Professore: E questo vuol dire che io domani posso cambiare l'implementazione interna del metodo di pagamento, non ciò che il wallet ha con il tempo in tasca.
+
+[25:31] Professore: Ok?
+
+[25:33] Professore: E il metodo payeco continua a funzionare, perché il metode payequo aveva l'idea che il file moneditasca paga con le moneditascas è il servizio di portafogli e così via.
+
+[25:43] Professore: Quindi un problema di responsabilizzazione dei muri di tasca all'interno del software e di errata distribuità porta a problemi di accoppiamento.
+
+[25:54] Professore: Quindi il problema di coesione in qualche cosa porta a un problema d'accoppiamenti.
+
+[26:02] Professore: Esattamente come dicevo, apparentemente il tether vuole quanto sul tether ma nel caso del pay down di due wallet, non so, avevamo io questo qua preso da un piccolo cittadino didattico di Ingenieria del software che mi ha portato questa cosa.
+
+[26:16] Professore: Dice, avevo quindi fatto tre reti, I let someone enter my wallet, ci stanno un sacco di real world problems with this, not to mention that we are trusting the paperboard of your SPS esattamente dove lo dovevamo.
+
+[26:29] SPEAKER_02: C'è un altro tipo di problema.
+
+[26:31] SPEAKER_02: Scusi professore, stavamo ragionando e tra l'altro il metodo payment io non lo metterei neanche ai customer perché nella mia visione customer è un DTO.
+
+[26:42] Professore: Allora questo è un punto interessante per cui ci dovremmo tornare.
+
+[26:49] Professore: In questo momento noi abbiamo trattato tutti i metodi delle classi entità alla stessa maniera utilizzando le maniere che ovviamente dobbiamo vederli
+
+[26:58] Professore: Modello, DTO, DATO e così via.
+
+[27:03] Professore: In realtà è una cosa su cui dobbiamo ragionare perché probabilmente, cioè qui ci dobbia un approfondimento probabilmente la settimana prossima per capire meglio perché un DTO è un Data Transfer Object quindi che vuol dire anche se non lo conosco, che vuole dire DTO?
+
+[27:25] Professore: Data Transfer
+
+[27:27] SPEAKER_02: È sostanzialmente un oggetto che contiene dati riguardo all'entità che stiamo modellando.
+
+[27:35] Professore: E a questo punto, se ragioniamo di questa definizione, per cui vuole che il DTO, a parte che è in R7, non deve fare l'età, però proprio costruire delle classi che fanno qualcosa.
+
+[27:54] Professore: Uno studente deve avere...
+
+[27:56] Professore: Calcola media, calcola tasto, get indirizzo completo che è una cosa complicata.
+
+[28:08] Professore: Ma questi metodi dove vanno?
+
+[28:11] Professore: Se io definisco una classe DTO non ci stanno bene perché sto facendo computazioni e quindi si...
+
+[28:20] SPEAKER_02: Però allora in realtà dipende perché
+
+[28:24] SPEAKER_02: Allora, questo non lo so, però sto comunque agendo sui dati dell'oggetto che sto modellando.
+
+[28:31] SPEAKER_02: Quindi magari su dei metodi che fanno dei calcoli sugli attributi dell' oggetto forse non so se ce li metterei lì.
+
+[28:42] SPEAKER_01: Io personalmente una volta finito il trasferimento dei dati stanzierei una classe vera e propria con dignità di classe e quindi con i metodi.
+
+[28:50] SPEAKER_01: Quindi un wrapper per il DTO.
+
+[28:53] SPEAKER_04: Sull'esempio, studente che fa?
+
+[28:57] SPEAKER_01: Studente che dentro ha un oggetto studente DTO e poi sulle attributi del studente di DTO fa media e...
+
+[29:05] SPEAKER_04: Asse principale.
+
+[29:07] SPEAKER_01: Esplente, sì.
+
+[29:10] Professore: Dove dentro ci dovranno mettere un DTO se mi serve un ogietto I2N per garantire la mia credenza.
+
+[29:15] Professore: Sì.
+
+[29:17] Professore: Non potesse voler fare niente, cioè devo fare bene i punti, il tre d'occhio per capire se vale la pena o meno fare...
+
+[29:22] Professore: Allora, provo un attimo da raccontarla.
+
+[29:27] Professore: Quando io vado a rappresentare un oggetto di tipo entità, studente, customer, esame, docente, io posso trovare in una situazione due situazioni tutte.
+
+[29:39] Professore: Da un lato, io possono avere semplicemente un contenitore di dati
+
+[29:46] Professore: che voglio utilizzare per portare il val, per esempio, il val database all'interfaccia grafica o lo creo nell'interface grafico e lo voglio portare al database.
+
+[29:54] Professore: Questo oggetto quindi, a parte gli interessi per dei dati, non deve fare sicuramente nulla perché è un trasferitore, un soggetto che trasferisce dati.
+
+[30:07] Professore: Il problema è uno scopo in cui questi oggetti di dati nel dominio di applicazione vengono attaccati.
+
+[30:15] Professore: Lì a questo punto io come designer ho varie scelte.
+
+[30:17] Professore: Da un lato quello che posso fare è dire, faccio direttamente un oggetto più grande, che è un po' quello di cui vi stavo parlando.
+
+[30:24] Professore: L'altra alternativa, che vi stava vedendo per la vostra domanda iniziale, è che io ho due oggetti separati.
+
+[30:29] Professore: Io vado e faccio l'oggetto,
+
+[30:44] Professore: Questo è l'uso di un oggetto più grande che fa i calcoli.
+
+[30:48] Professore: Per esempio, io ho un studente per calcolo a media e l'unico altro punto di studente è un'istanza di studenti.
+
+[31:09] SPEAKER_01: Professore, questa cosa è molto conveniente quando abbiamo per esempio un'architettura client-server.
+
+[31:14] SPEAKER_01: Questa cosa è conveniente se per esempio in un' architetture client- server abbiamo una rappresentazione grafica sul lato client che richiede quindi avere dei metodi volti alla rappresentazioni grafiche dei dati e dei metodinvece sul lito server volti all'analisi dei datii e quindi all'elaborazione.
+
+[31:32] SPEAKER_01: Con un'unica classe DTO riusciamo a
+
+[31:36] SPEAKER_01: Trasferire i dati con due classi distinte, manteniamo la coerenza.
+
+[31:42] Professore: Adesso in Ingenieria del software non c'è la risoluzione giusta ma ogni soluzione ha dei pedoni.
+
+[31:49] Professore: In particolare la soluzioni al BTO è perfetta se il core sul momento principale però è il transfert.
+
+[31:57] Professore: Se io devo serializzare un tempo, trasferirlo su pdf, trasforirlo verso Outlook UI e cose del genere
+
+[32:03] Professore: Può essere molto utile avere un'unità minimale di trascendimento data, un mapping molto facile che può formare uno scambio JSON se è meglio quello che si vuole.
+
+[32:15] Professore: Se invece la parte transfer come il mio cuore, qui per esempio ho realizzato l'applicazione Stringer che alla fine gira tutta guarda all'interno dello stesso main, tu mi provi ad avere un video.
+
+[32:27] Professore: Spero non lo faremo mai più.
+
+[32:30] Professore: Sì, però potreste anche fare un'applicazione android abbastanza stemperone che scambia loro due danze in costante.
+
+[32:43] Professore: Quindi il messaggio principale con l'antronico è sappiate che esistono varie livelle nella vostra cassetta nel testo e da avere vari modi di interagire e scegliere il tuo tema da apprezzare.
+
+[32:59] Professore: Supponiamo che questo sia uno scenario di...
+
+[33:02] Professore: Allora, tornando all'esempio, qua il problema principale è il fatto che manca
+
+[33:28] Professore: C'è un altro problema molto grosso in questo codice, che nessuno ha identificato.
+
+[33:44] Professore: Questo codice potrebbe molto facilmente scoppiare, generare eccezioni di run time exception
+
+[34:01] SPEAKER_01: Ah sì, che wallet potrebbe non esserci.
+
+[34:06] Professore: Dovevo mettere qua.
+
+[34:07] SPEAKER_01: Dovrebbe essere null.
+
+[34:09] Professore: Bene, no?
+
+[34:09] Professore: Doveva essere null?
+
+[34:12] Professore: Guardate, il codice qui non c'è alcun controllo che il tuo wallet non sia null.
+
+[34:18] Professore: C'è un costruttore che incontri la tua wallet.
+
+[34:22] Professore: Ok?
+
+[34:23] Professore: Quindi questo codice, questo,
+
+[34:27] Professore: Potrebbe tranquillamente generare un null, e a questo punto the wallet tutto che è total knowledge genera una void reception per la time.
+
+[34:37] Professore: E quindi?
+
+[34:40] Professore: Problema fondamentale!
+
+[34:42] Professore: Se nel tuo wallet contiene credit card il paperboy avrebbe accesso anche a quello.
+
+[34:47] Professore: Il problema in base is the paperboy is being exposed to more information than it needs to be.
+
+[34:56] Professore: Quindi, non sto parlando mica di strumento, perché ho creato un appuntamento privato ma lo sto prendendo pubblico e socialmente concreto.
+
+[35:04] Professore: Mi sto esponendo proprio per questo.
+
+[35:07] Professore: E quindi vuol dire che Paperboy ha accesso a tutti i metodi che stanno qui dentro, cose che assolutamente non dovete fare.
+
+[35:20] Professore: Questo è il concetto importante.
+
+[35:22] Professore: La classe B per voi conosce che il customer a un wallet ha una dipendenza rispetto a questo, lo può manipolare e se compriamo la classe B, per voi avremo bisogno di una classe customer che vuole desti classi sanzionare tra i gruppi che sono fortemente accompagnati.
+
+[35:41] Professore: E se ne capiamo uno, dobbiamo cambiarlo.
+
+[35:45] Professore: Ecco i problemi del set wallet.
+
+[35:49] Professore: Come lo risolviamo?
+
+[35:50] Professore: Ovviamente se cominciamo a mettere dei check box per nulla,
+
+[36:17] Professore: Qualcosa si complica con il tuo IF MY CUSTOMER HAS A WALLET e in questo indiato quando c'hai questa gente stiamo cominciando a investire in un altro wallet.
+
+[36:27] Professore: E quindi, a questo punto, il modo più efficace è quello di dire GET THE WALLETS, GET PRIVATE, e non è accessibile con GETTER, GET PAYMENT prego in fronte, SEND MY WALLET NON È NAVEGIO SOLDI, PREDITI IL SOLDI.
+
+[36:48] Professore: Quindi, il Ghetto Wallet è stato distribuito con GhettoWallet.
+
+[36:53] Professore: E a questo punto il metodo, il codice Paperboy cambia e il demand è MyCustomer.png.
+
+[37:04] Professore: Perché questo è il metto?
+
+[37:06] Professore: Buona domanda.
+
+[37:07] Professore: Alcuni a cui piaceva il primo codice potrebbero dire che avevano preso il codce di Customer molto più complesso.
+
+[37:13] Professore: Ovviamente prima il codico di Customer ci andava
+
+[37:18] Professore: In una colonna, adesso il codice di customer è qui dietro la slide intera, quindi ho pubblicato il codici di customer.
+
+[37:27] Professore: Fade Observation e vediamo lì.
+
+[37:30] Professore: La prima ragione per cui questo è bello è perché modella meglio il mondo reale.
+
+[37:35] Professore: Il paper vuole essere chiede al customer del pagamento e il paper vuoi non ha accesso direttamente al ruolo.
+
+[37:41] Professore: La seconda ragione è che realmente
+
+[37:44] Professore: Tutto dal fatto che la classe wallet può cambiare e il pay-per-call è isolato dal cambiamento.
+
+[37:50] Professore: Se l'interfaccia wallet dovesse cambiare, i password dovrebbero essere aggiornati ma solo i password, non i password del software.
+
+[38:10] Professore: Tanto che l' interfaccia, le sigle di password restano le stesse
+
+[38:14] Professore: Nessun altro dei clienti che sto utilizzando come customer dovrà avere accesso.
+
+[38:19] Professore: Il codice diventa più manutenibile perché i cambiamenti non devono adesso andarsi a diffondere all'interno del progetto.
+
+[38:25] Professore: La terza delle mostra probabilmente più omogenea per io e per Danzo è che adesso siamo liberi di cambiare l'implementazione di GetPay.
+
+[38:35] Professore: Nel primo esempio scriviamo che il customer ha un wallet, che ci porta ad un coin,
+
+[38:40] Professore: Adesso, nel mondo reale, quando il piperbole arriva alla porta, il pastore può prendere i soldi da un boccaccio pieno di monedine, accettarli tra i cuscini del divano o chiedere ad un mento come avere l'implementazione, come avere i soldhi.
+
+[39:00] Professore: Ci sono all of this business logic.
+
+[39:09] Professore: Questo non riguarda il pedofilo.
+
+[39:12] Professore: La business logic di come io costumo i miei figli e soldi è caspita e non deve essere esposta.
+
+[39:23] Professore: Ci sono problemi, ma la classe customer che è diventata realmente più complicata?
+
+[39:28] Professore: Allora, sì, la classe consumer che è divenuta più complicato, ma in realtà ho una serie di contro-exiti
+
+[39:38] Professore: Ci stava già.
+
+[39:39] Professore: Noi abbiamo spostato quei GIF che stavano dentro Paperboy, dentro Casper.
+
+[39:45] Professore: Alla fine ci contiamo il numero di pubbliche di co-host e praticamente lo stesso.
+
+[39:49] Professore: Abbiamo solo meglio mirato e responsabilizzato tra le varie masse.
+
+[39:54] Professore: Ok?
+
+[39:54] Professore: Va bene, quindi adesso la funzione della complessità è meglio compresa.
+
+[40:02] Professore: Sono esempi didattici molto semplici, sono esempi di dati proprio classici in base a due buone pratiche di progettazione software.
+
+[40:08] Professore: Il punto per me importante è quello che si usa per ragionare e dire ok, dove metto i vari ruoli, le varie versatilità dei passi?
+
+[40:19] Professore: Ragionando su tutto lo scritto di principle e ragionando anche sul fatto che se parliamo di capricciamento, progetti di metodi privati, di piatti pubblici privati ma poi ormai
+
+[40:28] Professore: Avete una classe pagamento che interagisce con Wallet e Paperboy, quindi escludendo il Customer.
+
+[40:31] Professore: Cioè io a Paperboy mi faccio dare il wallet da A e non basta.
+
+[40:57] Professore: Io ci vederei due problemi.
+
+[40:59] Professore: Il primo problema fondamentale per me è che io questa classe la sto chiamando customer, lo sto chiemando person.
+
+[41:08] Professore: Se questa classe l'ho chiamata customer, cliente, ma cliente in italiano non è la stessa traduzione, è cliente che caccia i soldi esattamente, mi immagino, cioè se io vi do una classe customer, voi mi state aspettando che ci sia un cliente.
+
+[41:23] Professore: Non è vero, no?
+
+[41:25] Professore: Un metodo paga, perché io sto chiamando customer.
+
+[41:28] Professore: Se l'avessi chiamata person, vi sareste aspettati un metodo pagare in person?
+
+[41:34] Professore: No!
+
+[41:35] Professore: Allora, se faccio person, io ci metterei bene.
+
+[41:39] Professore: Ma se faccia customer, io non farei una classe customer e una classe payment, perché mi sentirebbe ridondante e mi troverei nella situazione che ci metto come dati convenienti.
+
+[41:53] Professore: Starei creando una classe payment che probabilmente ha solo metodi e opera con dati di un'altra classe.
+
+[42:03] Professore: Vedremo la settimana prossima, quando parleremo di bad smell e di tipici problemi del software, che una classe che opera solo su dati in un' altra classe è un tipico trombatio, problema pesante, non è nemmeno buono.
+
+[42:22] Professore: Ma è qualche cosa che si chiama un bad spell per codice.
+
+[42:26] Professore: Mi puzza sta cosa.
+
+[42:28] Professore: Quindi avere una classe operativa, non è un pedagogo.
+
+[42:35] Professore: Sta persona sta pensando molto a C-Live.
+
+[42:38] Professore: Ha fatto una classe là, con delitore di data e con delito di vendita.
+
+[42:45] Professore: Però, come al solito, è qualcosa che deve essere investigato meglio.
+
+[42:52] Professore: Ripeto, per me il punto cruciale, se questa classe la chiedono da customer, non immagino che caccia tutto.
+
+[43:04] SPEAKER_02: No no no, allora so che sto chiaramente sto sbagliando, la cosa è nella classe customer, perché l'abbiamo pensata, è giusto che ci sia una logica che segua un pagamento, cioè noi adesso per questo codice piccoli, cioè di quattro righe di codice ok però
+
+[43:20] SPEAKER_02: In una sezione in cui c'è un database, che quindi i dati vanno avanti e indietro.
+
+[43:27] SPEAKER_02: Però tu ora sei qua.
+
+[43:28] SPEAKER_02: No, no, no.
+
+[43:30] SPEAKER_02: Era giusto per capire.
+
+[43:30] SPEAKER_02: In una stazione dove la logica del pagamento è complessa, ci vuole qualcosa per effettivamente arrivare a...
+
+[43:36] Professore: Ma non ci sarà l'oggetto.
+
+[43:40] Professore: Chiaramente l'aggetto... No, nei lezioni che abbiamo appena fatto, in cui lo supererà il sottotitolo che è qui, cosa che è prima.
+
+[43:49] Professore: E sicuramente è il customer che paga.
+
+[43:54] Professore: No, no, no!
+
+[43:57] Professore: Customer ha una API che avvia il pagamento.
+
+[44:01] SPEAKER_01: Poi c'è un payment method.
+
+[44:03] Professore: Ma il payment come lo fa?
+
+[44:08] Professore: In questo caso sì perché...
+
+[44:10] Professore: Il payment in questo momento viene gestito da uomo o dalla classe che gestisce i soldi.
+
+[44:17] Professore: Questo è solamente
+
+[44:19] Professore: Proxy è un modo per partire il pagamento, quindi il get to pay lo so, ma io poi capisco internamente come gestire questo pagamento.
+
+[44:30] Professore: Quindi ci sarà giustamente un'IPI che gestirà effettivamente tutto ciò... Sì, per esempio, è buono, ma domani potrebbe essere un algoritmo di ricerca con le copie a livello del simile divano, e così via.
+
+[44:43] Professore: Ok.
+
+[44:44] Professore: Questa...
+
+[44:51] Professore: La serializzazione è anche vista in qualche modo.
+
+[44:55] Professore: No?
+
+[44:55] Professore: Serializzazione.
+
+[44:57] SPEAKER_01: Però l'abbiamo usata in Object Orientation.
+
+[45:00] Professore: Se la avete utilizzata, io ve lo spiegavo.
+
+[45:04] Professore: Va bene.
+
+[45:08] Professore: Serializazione può essere un argomento soprattutto per sedare un sguardo così extra di trasformare un oggetto in qualche cosa mandabile
+
+[45:20] Professore: Per esempio, su una software, come faccio a mandare un oggetto sul software?
+
+[45:25] Professore: Java offre dei metodi che in automatico codifica e decodifica l'oggetto per permettermi di far trasferirlo.
+
+[45:34] Professore: Ma alla fine manda solo il nome.
+
+[45:37] Professore: Perché se c'è Java dai grandi lati, io ho la classe di qua, ho la classica di là, trasferisco i dati per ricostruire gli oggetti della classe da un altro personale.
+
+[45:48] Professore: Quindi se vi facessi mille righe di codici in metodo, trasferisco solo i dettagli che rappresentano lo stato del gioco.
+
+[45:59] SPEAKER_01: Però questo è la cosa più da C che ha preso Java.
+
+[46:04] Professore: Eh sì, però in realtà è cruciale... Eh sì no, è fondamentale.
+
+[46:09] SPEAKER_01: Sì.
+
+[46:11] Professore: Allora... Grazie.
+
+[46:12] Professore: Ultima...
+
+[46:20] Professore: Allora, abbiamo cominciato a chiamarli ragazzi, poi dobbiamo venire per un caffè.
+
+[46:39] Professore: Dunque...
+
+[46:48] Professore: Se andiamo in maniera astratta, noi abbiamo fatto una cosa un po' strana.
+
+[46:55] Professore: Abbiamo fatto, riguardiamo anche il codice...
+
+[47:02] Professore: Allora, che sta succedendo?
+
+[47:06] Professore: Ah, questa l'hai capita.
+
+[47:21] Professore: Do you want to get to the money?
+
+[47:23] Professore: E' qualche cosa che stiamo andando a, quindi è un metodo Get to the Money.
+
+[47:46] Professore: che stiamo invocando su un oggetto di Wallet e lo chiamiamo MyCustomer.GetToWallet.
+
+[47:53] Professore: Se non ci fosse quest'altro rigo qua sotto, questa l'avremmo potuta tranquillamente scrivere come MyCustomer.GettoWallets.GetTotalMoney.
+
+[48:05] Professore: Provate?
+
+[48:08] Professore: In generale una catena di questo tipo è brutta, fa schifo.
+
+[48:15] Professore: È una potenziale grossa indicazione, una freccia lampeggiata per dire che qua stai sbagliando qualcosa come accoppiamento del concetto.
+
+[48:29] Professore: In generale arriviamo a un'altra regola molto nota di progettazione, quella che si chiama la legge di Demetra.
+
+[48:36] Professore: La legge
+
+[48:39] Professore: La legge di Microsoft è una linea guida che fu applicata a uno dei primi grossi progetti fatti nella storia dell'informatica, l'Object Presentation, che era il progetto Lemeta fatto all'MIT AdWord.
+
+[48:58] Professore: Quello che provavano a fare, spingere al massimo l'information item evitando qualunque tipo di situazioni del tipo
+
+[49:07] Professore: Oggetto.get con altre cose, su quello che descrive getto qualche altra cosa, su quell'altro che scrive get to qualche altere cosa.
+
+[49:14] Professore: Cioè opera, quindi oggetto .me con un esercizio o qualcosa.
+
+[49:22] Professore: Questo è brutto.
+
+[49:25] Professore: Perchè?
+
+[49:28] SPEAKER_02: Questo lì si è cambiato il metodo getta fino ad arrivare a gett c, ce ne vuole.
+
+[49:34] Professore: Perché questo sta bloccando per sempre il mio codice, i tipi di ritorno esigono.
+
+[49:40] Professore: Se adesso si fa una qualunque modifica qua dentro dell'attributo di foo A, mi invalido tutte le volte tutto il resto del progetto che sto usando in questa catena.
+
+[49:55] Professore: Allora, lo voglio evitare.
+
+[49:57] Professore: E in generale, qua vedo una regola di programmazione.
+
+[50:03] Professore: Un metodo dovrebbe mandare messaggi, che significa mandare passaggi?
+
+[50:07] Professore: Chiamare mezzo di... Chiamarli solamente di me stesso o quindi altrimenti della classe.
+
+[50:20] Professore: Oppure un uso della classe, è ovvio che se io so il metodo della classe posso accedere allo strumento della classe un parametro
+
+[50:33] Professore: Vedo un oggetto creato all'interno di me.
+
+[50:38] Professore: Che cosa sto facendo fuori?
+
+[50:40] Professore: Sto facendo i livelli che mi vengono restituiti, quindi qualcosa del tipo io ho avuto qualche cosa e su quello ci fate chiamare.
+
+[50:48] Professore: Quindi o mi regolino un oggecto oppure non ci vado a invocare ancora.
+
+[50:58] Professore: Se io provo a forzare questo, di default mi viene
+
+[51:03] Professore: Tagliato il concetto che da questo passo attraverso questo e passo ad arrivare a quell'altro.
+
+[51:09] Professore: E così via.
+
+[51:11] Professore: Quanto più è lunga questa catena, tanto più software è fragile e cacchiamenti e tanto meno sto facendo delle... un buon information hiding.
+
+[51:23] Professore: Ad esempio il didattico classico dell'Ingenieria del software.
+
+[51:30] Professore: Io ho una
+
+[51:32] Professore: Classe Car, che ha un attributo privato Engine e un metodo IncreaseSpeed.
+
+[51:42] Professore: E originariamente l'implementazione di Increase Speed è engine.carburetor.fuelwell o per lo quale aumenta la quantità del carburante.
+
+[51:53] Professore: Capiamo istantaneamente che questa cosa fa schifo, perché se domani mattina c'è una macchina che non c'ha il carburatore
+
+[52:02] Professore: Quale sarebbe la cosa naturale?
+
+[52:03] Professore: La cosa naturale sarebbe che un increase speed di car dice semplicemente a engine accelera.
+
+[52:12] Professore: Poi come il motore lo fa internamente non lo deve sapere.
+
+[52:26] Professore: Se ci ragioniamo, è come guidiamo noi.
+
+[52:29] Professore: Noi quando guidiamo, vediamo il pedale senza sapere qual'era la realizzazione.
+
+[52:38] Professore: C'è un information hiding di come la nostra azione di prevedere il pedalo viene prodotta in qualcosa del motore che è totalmente diverso se è un motore elettrico, motore infrimo, motora a scoppio e così via.
+
+[52:50] Professore: Quindi quello che dovrei fare è adeguacinarlo un po' entro l'ospedale
+
+[52:55] Professore: E a sua volta anche engine dovrebbe sapere il carburatore interamente come realmente accelera, ma dovrebbe essere al limite o con frutto causa, ma in generale va a farmi andare più bravo.
+
+[53:10] Professore: Quindi una catena di messaggi, come va spesso, va speso attraverso l'impulsione di metodi intermedi, ognuno dei quali fa il production line tutto quello che serve.
+
+[53:25] Professore: È un record abbastanza ovvio.
+
+[53:30] Professore: Se ci ragionate, il PaperMall è esattamente questo.
+
+[53:38] Professore: È da customer.wallet.netpayment che stiamo traducendo in Customer.
+
+[53:42] Professore: Dammi solo un attimo.
+
+[53:45] Professore: Penso che tutti i metodi anche nativi di Java sono un po' più lunghi da ricavare.
+
+[53:50] Professore: Allora, osservazioni interessanti.
+
+[53:52] SPEAKER_02: Tutti i metodini anche nativiti di Java che sono...
+
+[53:55] SPEAKER_02: Probabilmente la catena di metodi, l'avete visto da qualche parte, è particolare.
+
+[53:57] SPEAKER_02: La catena dei metodi è abbastanza tipica per esempio di swing.
+
+[53:58] SPEAKER_02: Premo, punto, get...
+
+[54:28] Professore: Allora, è una violazione che sembra andare contraria a quella che vi dicevo prima, che già l'avete proposto e fatta abbastanza bene.
+
+[54:36] Professore: In realtà, tra virgolette, questa violazione potrebbe essere lecita nel momento in cui ho delle librerie e ci mettono la mano sul fuoco, come quelle librerie che hanno sminto il suono così da fine anni 90, sono 27 anni ed è stata là
+
+[54:54] Professore: E quindi posso accettare, con questa fattibilità del codice che però mi sembra più caso ludico che bravo all'interno della storia dell'informatica, posso accertare queste catene.
+
+[55:06] Professore: Infatti, con le luterie in base al linguaggio, il core di un linguaggio che sta andando là da decenni, tutto sommato si chiude l'occhio su queste violazioni sul codice vostro per i vostri moduli.
+
+[55:23] Professore: Ok?
+
+[55:26] Professore: Allora, ho qualche strumento, pratico concreto per avere un responsibile di Dream & Design?
+
+[55:34] Professore: Cioè posso implementare realmente facilmente questo ragionamento sul coesione e accoppiamento su uno dei dispositivi e cose del genere?
+
+[55:43] Professore: Sì, lo posso fare attraverso il CRC-Cars.
+
+[55:46] Professore: Il CRC Cars vi l'ho già fatto vedere, non vi dice niente, ma ok.
+
+[55:51] Professore: Un anno fa, un anno fa...
+
+[55:54] Professore: Allora, vedete che si tratta solo un'idea che però due dei grossi software engineer del mondo mentre facevano dei corsi di didattica della programmazione e in particolare dissero quando progettato un password
+
+[56:23] Professore: Al vicino a Odo Classe metteteci un pezzo di carta che si chiama CRC Card.
+
+[56:29] Professore: Questa CRC card deve avere, si chiame CRC perché ha tre campi.
+
+[56:35] Professore: Classe, Responsabilità e Collaborazione.
+
+[56:39] Professore: In inglese classe, responsabilità e collaborazione.
+
+[56:42] Professore: No, messa con l'italiano per iniziare sono CRC.
+
+[56:47] Professore: Quindi,
+
+[56:49] Professore: L'idea di fondo di queste carte banalissime è che dovete scrivere per ogni classe qual è la responsabilità di quella classe.
+
+[56:57] Professore: Quindi dovete sprendere a scrivere in linguaggio locale la responsabilita l'esistenza, perché state mettendo quella classe per sempre.
+
+[57:10] Professore: E nel momento in cui ci troviamo a fare un gioco del genere cosa può venire fuori?
+
+[57:16] Professore: Che io riesco a fare una frase
+
+[57:19] Professore: Classe che rappresenta l'oggetto studente, l'entità studente.
+
+[57:21] Professore: Oppure posso trovare una classe del tipo... una frase del tipo classe che rappresentano l' oggetto report con il numero dati, formattazione del dato e stampa del dato.
+
+[57:40] Professore: In generale la regola in fondo è che se io non riesco a scrivere una singola frase
+
+[57:48] Professore: Ma sono distretto a metterci delle subordinate, una classe che fa questo e qualche altra cosa.
+
+[57:57] Professore: E' un ovvio che se ne vado avanti queste classi sono delle responsabilità.
+
+[58:01] Professore: Quindi nel momento in cui io sono obbligato a scrivere per ogni classe quali sono le responsabilità, normalmente riesco ad avere una definizione molto migliore dei ruoli e ho un campanello da guardare immediato
+
+[58:19] Professore: E' un tema di coesione.
+
+[58:22] Professore: L'altra cosa interessante è scrivere tutte le classi verso cui ho dipendenza e l'associazione.
+
+[58:36] Professore: Le scrivo, le leggo e anche qui mi rendo conto che se ciò fa una cosina di doppio, una cosa che non c'è sempre niente come paper, bullet, wallet
+
+[58:48] Professore: Allora, anche in questo caso, non faremo parlare.
+
+[58:51] Professore: Quindi, una scena recitata è un pezzo di carta in questa forma, classa nera, eventualmente considera tutto il genetico un altro giorno, però comunque in generale superclassi, anche nel senso di catena, la profondità della genetica è un ottimo tema, che però ci vediamo se ci siete l'anno prossimo alla magistrale.
+
+[59:15] Professore: Sotto classi tu dipendi da un istante,
+
+[59:22] Professore: Vi chiedo di compilare questo documento per le classi di entità e biologica del progetto che avete usato.
+
+[59:31] Professore: Non serve per le classe di interfaccia, perché le classiche di interfacci sono obbligate da un vocato, ma per tutte le classici di logica vi chiedo
+
+[59:49] Professore: Banalissimo, è una tabellina da introdurre, però non passa.
+
+[59:55] Professore: E non dà la possibilità di rispettabilità.
+
+[01:00:03] Professore: Ovviamente se scrivete una responsabilità completamente geretica, gestore del sistema...
+
+[01:00:09] SPEAKER_01: Non vuol dire niente.
+
+[01:00:10] Professore: La responsabilità dovrebbe essere tagliata, tirata.
+
+[01:00:17] SPEAKER_04: Siamo ancora un po' all'inizio del corso, è passato un mese, però più o meno i progetti...
+
+[01:00:21] SPEAKER_02: I progetto abbiamo già una bella forza abbastanza solida che stiamo condividendo con TechWeb, quindi immagino che la settimana prossima sia... Più o meno che questa...
+
+[01:00:45] Professore: Ultima domanda, già che ci siamo.
+
+[01:01:12] SPEAKER_05: faremo come abbiamo fatto con Object, quindi una sola prova intercorso e la seconda in data d'esame.
+
+[01:01:20] Professore: Quindi, ripeto, una prova inter corso, e qui è quasi... ma la prossima chiudiamo e chiediamo anche dove arriva la prova intercorsso, quando sarà fatta e così via.
+
+[01:01:31] Professore: Poi possiamo mettere la prima all'interno dell'orario, tra lui, del 13, dell'ora di lezione, perché là ho la propria presenza.
+
+[01:01:40] Professore: Eh?
+
+[01:01:41] Professore: Eh?
+
+[01:01:42] Professore: 11-13 novembre ci sta l'introduzione delle lezioni, quindi da lunedì a 13 novembre le lezion sono altre.
+
+[01:01:44] Professore: No spero non sia l'undici professore.
+
+[01:01:46] Professore: L'undice è mercoledì quindi il corso.
+
+[01:01:52] Professore: Quindi l' undici non può essere l'intercorso.
+
+[01:02:09] Professore: Vi faccio anche sapere la settimana prossima precisamente fino a che punto arriveremo con la prova in percorso.
+
+[01:02:16] Professore: Mi immagino che qualche accenno di questa roba sicuramente sarà la parte di analisi e qualche pezzettino di progettazione.
+
+[01:02:26] Professore: Fine.
+
+[01:02:36] Professore: Qui tutte queste slide le avete già disponibili,
+
+[01:02:40] Professore: Ok, a presto.
+
+[01:03:13] Professore: Il prossimo presentiamo i progetti, quindi giovedì prenderemo un pezzo della lezione di tech web e un pezzone della lezioni di ingegneria per fare la presentazione.
+
+[01:03:25] Professore: Per chi non deve fare tecnologie web si viene a seguire le persone che fanno la presentazioni.
+
+[01:03:36] Professore: La traccia è unica ma c'è scritto in una tracca dei vari numeri del software
+
+[01:03:42] Professore: E' una braccia unica per due cose che procedono in maniera totalmente differente.
+
+[01:03:53] Professore: Per quanto riguarda l'exame di intercorso vi confermo 12 e 13, uno ingegnere del software, 2 tech web, di nuovo ci prenderemo l'uno all'ora successiva dell'altro in modo da recuperare lo slot, non so ancora quali 12 o quali 15.
+
+[01:04:08] SPEAKER_05: Anche l'intercorso dura 3 ore?
+
+[01:04:10] SPEAKER_05: No.
+
+[01:04:11] Professore: Ah, ci vediamo qua che lo vediamo.
+
+[01:04:13] Professore: Poi capiamo quanto essere cattivi in un video.
+
+[01:04:18] Professore: No, no, siamo qui.
+
+[01:04:18] Professore: Ok, altra...
+
+[01:04:22] Professore: Altra osservazione.
+
+[01:04:25] SPEAKER_04: Stiamo...
+
+[01:04:41] Professore: Un po', risalendo e scendendo all'interno della fase di design, voglio parlare un po' meglio dello scenario architettura del software.
+
+[01:04:54] Professore: Che potrebbe essere una parolina un po nuova, perché finora abbiamo visto bene il concetto di design come software, object design, cosa sia un'architetture merita un attimo di essere approfittata.
+
+[01:05:08] Professore: Allora, vi raccomando due volte che
+
+[01:05:12] Professore: L'architettura dovrebbe essere il primo punto di partenza nella definizione di un progetto software nuovo e la scomposizione di macro blocchi.
+
+[01:05:26] Professore: Questa definizione dei macro bloccchi può anche essere vista come chiamata architetture del sistema.
+
+[01:05:33] Professore: L' architettuara è una parte cruciale dell'ingegneria del software
+
+[01:05:41] Professore: Il nostro amico Robert Martin, una volta che ha fatto Playcode, ha anche fatto un libro Green Architecture.
+
+[01:05:46] Professore: Non apprende come Playcode.
+
+[01:05:49] Professore: Ci sono tanti, tanti libri di testo su software architecture.
+
+[01:05:55] Professore: Alcune scritture sono un pochettino obbligate, se c'è un framework web di un certo tipo abbiamo un po' certi vincoli forti
+
+[01:06:03] Professore: In altri contesti invece siamo un po' più liberi.
+
+[01:06:05] Professore: Soprattutto quanto più il software è ampio e grosso, tanto più possiamo ragionare su scenari in cui abbiamo più margini per definire l'architettura del software.
+
+[01:06:17] Professore: Cos'è l'Architetture?
+
+[01:06:18] Professore: In generale è la struttura o le strutture
+
+[01:06:24] Professore: Un'architettura quindi è, esattamente facendo il paragone con Ingegneria e Vile, un'astrazione del sistema.
+
+[01:06:45] Professore: Poi, siccome l'architettura di un palazzo è lo schizzo della facciata, ma non c'è neanche quanto cemento ci devono mettere in ogni piastro, nell'architetura del software vado principalmente a prendere delle scelte di natura visibile verso l'esterno tra moduli, per esempio.
+
+[01:07:05] Professore: Un'altra cosa molto interessante è che ogni sistema ha un'archicettura
+
+[01:07:11] Professore: Se non ho definito io un'architettura, in qualche modo ne sta venendo fuori una non definita.
+
+[01:07:19] Professore: Ci dovremmo trovare uno per esempio per ragionare su quale sia la struttura del vostro progetto di object recognition lab.
+
+[01:07:29] Professore: Ci sono tante tante architetture già indefinite e in particolare il punto cruciale dell'architetutra è quello che prevede la suddivisione di un luogo
+
+[01:07:41] Professore: I sottosistemi.
+
+[01:07:43] Professore: I sotosisteli, come al solito principio di Tinder, di Gaia e Coppano, come lo vogliamo chiamare, quanto più riusciamo a spezzettare e a rendere piccole lettere parti, tanto più riesco a parallelizzare lo sviluppo, tanto è più facile, abbiamo parlato di vari atleti.
+
+[01:07:58] Professore: Ecco, 53.
+
+[01:07:59] Professore: Esattamente, un po' di ricerche.
+
+[01:08:02] Professore: Allora...
+
+[01:08:08] Professore: Come posso dividere un software?
+
+[01:08:21] Professore: Primo step fondamentale per definire una architettura è quanti sono...
+
+[01:08:34] SPEAKER_04: Quanti sono i sottosistemi che esistono all'interno del nostro programma?
+
+[01:08:37] Professore: Regola molto molto stricciata può dire quanti sono i main che ho all'inverno di questo programma.
+
+[01:08:43] Professore: Se io ho un sistema mobile
+
+[01:09:04] Professore: Quindi reagisce con un server remoto, tramite rete.
+
+[01:09:10] Professore: Qua ho un programma con un mail scritto in un linguaggio di programmazione.
+
+[01:09:14] Professore: Quà ho un programa con un email scritto probabilmente con un altro linguaggio della programmazione e comunicato attraverso il programma.
+
+[01:09:23] Professore: Definire un appuntino che è semplicemente direttamente
+
+[01:09:27] Professore: Qua ci metto queste funzionalità e questo è scritto in questo linguaggio di programmazione, questo è stato utilizzato nel linguaggio che io rappresento su questo framework.
+
+[01:09:35] Professore: È un'applicazione web, è un' applicazione nativa.
+
+[01:09:39] Professore: Come comunicano adesso i protocolli Altria?
+
+[01:09:43] Professore: I protocalli che state vedendo avrete qualcosa perché siete arrivati
+
+[01:09:47] SPEAKER_01: Abbiamo fatto anche HTTP con le varie versioni, UDP con layer.
+
+[01:09:49] SPEAKER_01: Come faccio a controllare come serve HTTPS e UDP mescete ovviamente
+
+[01:10:11] Professore: E immagino abbiate adesso questa purezza che ogni produttore o prodotta e stampato pesi differenti, garanzie differenti.
+
+[01:10:19] Professore: Quindi questo è il mio step.
+
+[01:10:27] Professore: Questo io l'ho rappresentato.
+
+[01:10:29] Professore: Allora in questo momento banalmente come si chiama?
+
+[01:10:33] Professore: Questa lettura è un white set dove io ho ciò.
+
+[01:10:35] Professore: Chiaro?
+
+[01:10:43] Professore: Quanti sono i client e quanti sono i server?
+
+[01:10:49] SPEAKER_01: Dipende, dipende.
+
+[01:10:53] Professore: Attuali?
+
+[01:10:55] SPEAKER_01: Esistono varie architetture, c'è quello molti a uno...
+
+[01:10:59] Professore: Lo scenario più semplice è quello lì dove ho tanti client e un server.
+
+[01:11:08] SPEAKER_01: Poi c'entra...
+
+[01:11:13] Professore: M-A-N La mia vita, il mio amore, si diventa un server per molte cose che è un altro server per un'altra cosa e quindi lo posso mettere qui in M-E-N.
+
+[01:11:23] Professore: Ok?
+
+[01:11:23] Professore: È una architettura a due livelli, un server e un client.
+
+[01:11:34] Professore: In realtà l'immagine di un server, io ho un, per esempio, un genitema, scusate,
+
+[01:11:43] Professore: In una CQM dove gira il mio programma, o in un web come vedremo, però magari potrei anche avere un database con altri server.
+
+[01:11:58] Professore: Dove gira per esempio Postgres e Carcassio, sono più client-server
+
+[01:12:06] Professore: Ma sto facendo un'attivitura client-server DB.
+
+[01:12:08] SPEAKER_01: 3 main, quindi 3 libri di attivitra centrale o 4 libri.
+
+[01:12:09] Professore: Allora per esempio avessi dei servizi tipo Redis, sarebbe ancora un altro tipo di... Quanti main ci sono?
+
+[01:12:20] Professore: Di bello.
+
+[01:12:36] SPEAKER_02: Per esempio lei disse che chiaramente gira su un altro tipo di, su un'altra stanza.
+
+[01:12:44] Professore: Allora, evolviamo verso le strutture multi-tire dove c'è un numero maggiore di università.
+
+[01:12:52] Professore: Ok?
+
+[01:12:55] Professore: Allora però, prima cosa, una rivale.
+
+[01:12:59] Professore: Già non ho già capito come si inizia l'esordio.
+
+[01:13:01] Professore: E mi immagino che qui è il massima
+
+[01:13:07] Professore: Qualunque cosa, facciate il fugo, sarà almeno a 3 minuti.
+
+[01:13:11] Professore: Ok?
+
+[01:13:12] Professore: Darvi un processo in rete da costruire.
+
+[01:13:18] Professore: E poi andiamo alla domanda particolare anche sulla tua nostra.
+
+[01:13:26] Professore: La vostra applicazione di programmazione web qual'era?
+
+[01:13:33] SPEAKER_02: Pololitica.
+
+[01:13:35] Professore: Quanti figli c'erano?
+
+[01:13:37] SPEAKER_02: Tre.
+
+[01:13:39] Professore: Quanti membri c'era la vostra curazione?
+
+[01:13:42] Professore: Io non lo so.
+
+[01:14:02] Professore: Io ne vedo di due, ma allora dipende solo dalle elezioni che parlate.
+
+[01:14:07] Professore: Lasciatevi svolgere le scelte del tempo e delle tecnologie web.
+
+[01:14:10] Professore: Voi che avevate una vendita di pubblicazione, però in realtà non c'è stata la costruzione, ma rimandava più avanti.
+
+[01:14:17] Professore: Quindi nella vostra architettura del progetto Ingenieria del software, dei tipi di object validation, alla base dell'architetture principalmente numerica, nel senso che la vendita è un po' più forte come la vostra,
+
+[01:14:32] Professore: Se però facciamo un passo, abbiamo provato a sbagliare molto il risultato.
+
+[01:14:36] SPEAKER_02: Noi possiamo considerare i temi della cultura politica sbaghiati su cose semplici.
+
+[01:14:57] Professore: E in particolare, io avevo forzato a fare almeno due o tre setti sistemi di affaccia grafica, logica e dati che poi avrei dovuto inserire da un computer operativo per la produzione dei modelli.
+
+[01:15:15] Professore: Quindi, quello che ho forzado a fare è da dire
+
+[01:15:25] Professore: Limitiamo la nostra applicazione monolitica internamente in un package che concettualmente sono orizzontali, più o meno dello stesso livello.
+
+[01:15:39] Professore: Ho il package di tutto l'estate accelerabile, ho il package eventualmente di Mario Di Trommer e ho il packaging di tutti i dati.
+
+[01:15:47] Professore: Oppure anche naturalmente adesso potete vedere anche diversamente il package
+
+[01:15:56] Professore: E intanto, è un ulteriore ora che il soccorzante di laurea, oggetto locale, abbiamo una divisione orizzontale.
+
+[01:16:11] Professore: E non si può dire che la divisione lo possiamo fare, o ciò, o possiamo fare anche poco caos con la tecnologia di suddivisione delle organizzazioni.
+
+[01:16:26] SPEAKER_02: Così dipende per cosa ci serve, però la classica intende come avrei potuto fare a oggetto, come immaginiamo adesso il sistema.
+
+[01:16:38] Professore: Io faccio una domanda un po' più genetica.
+
+[01:16:41] Professore: Se vuoi dividere, se non mi puoi parlare, la tua macro-strategia...
+
+[01:16:45] SPEAKER_02: Perché è indistruttibile?
+
+[01:16:47] Professore: È la stessa cosa, sono un'azienda spaziale.
+
+[01:16:51] SPEAKER_05: Ah, un'altra alternativa è il dividere per comune.
+
+[01:16:52] SPEAKER_05: Package login, con libertà grafica, la vostra e quello che serve.
+
+[01:17:17] Professore: Interagisce con un package di botos F1, F2.
+
+[01:17:27] Professore: Quindi una suddivisione verticale.
+
+[01:17:33] Professore: Questo prende il nome di...
+
+[01:17:36] Professore: ...Dividere il mio software in strade.
+
+[01:17:45] Professore: Questo prende l'opera e partisce da qui.
+
+[01:17:51] Professore: Divide il software per funzionalità, sono due strategie applicative che potete utilizzare, potete anche combinarle.
+
+[01:18:01] Professore: Faccio un'altra suddivisione di funzionalita' e all'interno delle funzionalitati finisco dei sotto-paragrafi di lei.
+
+[01:18:13] Professore: Magari posso avere delle corde che hanno altri package, delle cordine che ne hanno sempre un'altra.
+
+[01:18:19] Professore: Lo scenario fondamentale è che posso dividere la mia applicazione non solo per strada, come vi faccio capire, ma anche, ed è un'alternativa piuttosto interessante, con vantaggio e normalità, nel senso di poter dividere per funzionalità facilmente ogni tanto il mio uso del codice.
+
+[01:18:37] Professore: Questa me la prendo tra i vari in questo package e mi lo riporto in un altro progetto.
+
+[01:18:42] Professore: Però può diventare un po' più complicato gestire la comunicazione da web.
+
+[01:18:48] Professore: Se un dato viene scambiato e va avanti o indietro, dovrà essere sforzato dall'autore.
+
+[01:18:54] Professore: Quindi sta a voi di scegliere quale di queste strategie andare ad applicare.
+
+[01:19:03] Professore: Altro problema interessante.
+
+[01:19:06] Professore: Nel momento in cui lo definisco un leading
+
+[01:19:10] Professore: Che connessioni esistono tra i leader che ci riagganciano direttamente al concetto di coesione e accoppiamento?
+
+[01:19:19] Professore: Nel vostro scenario, la lui è agganciata sulla logica o la lui viene aggancata alla entità e al DAO?
+
+[01:19:30] SPEAKER_05: Al DAO sicuramente no.
+
+[01:19:36] SPEAKER_05: La GUI agisce secondo la logica che definisce come deve cambiare la GUI e la logico poi accesso all'entità per la varia computazione generale.
+
+[01:20:04] SPEAKER_05: Allora, c'è una scelta molto netta, anche questa di design.
+
+[01:20:06] Professore: Dalla un'architettura uno Stato può parlare solo con quello che soffre o anche in momenti diversi successivi.
+
+[01:20:13] Professore: Sono sceltate da lui.
+
+[01:20:14] Professore: Ognuno ha fatto per cambiare
+
+[01:20:33] Professore: DOMANDA.
+
+[01:20:33] Professore: Un battaglio, è spartato!
+
+[01:20:34] Professore: E. BARTOLOZZI.
+
+[01:20:35] Professore: Non c'è nessun servizio da prendere.
+
+[01:21:03] Professore: Qui c'ho DirectX, qui c' ho Draper e qui c-ho...
+
+[01:21:09] Professore: Allora,
+
+[01:21:34] SPEAKER_05: Arriviamo in un'aula con DirectX, cioè con le system call e con il DirectX.
+
+[01:21:44] SPEAKER_05: Ah no, sono separati con le System Call.
+
+[01:21:48] Professore: Questo mi ha fatto raggiungere la roba di loro.
+
+[01:21:54] Professore: Quindi, in questo scenario stiamo ripetendo la situazione.
+
+[01:21:58] Professore: Qualcuno sa come si intende a dire che ognuno parla solo con lo strato e non immediatamente sotto il strato.
+
+[01:22:05] Professore: Allora, un'architettura dove ogni strato parla SOLO con quello sottostante si chiama architetture chiusa.
+
+[01:22:17] Professore: Un'architetutra in cui uno strato può parlare con qualunque strato voglia giù si chiame architettuara aperta.
+
+[01:22:27] Professore: La formalizzazione delle architetture chiusi e aperte è stata fatta da un amico che già conoscete, che si chiama Dijstra.
+
+[01:22:34] Professore: Quello dell'UQ, ok?
+
+[01:22:36] Professore: Quindi non solo il successato riserva i grafici ma anche per le architutture.
+
+[01:22:43] Professore: E in particolare Dijsra fa una conservazione molto interessante.
+
+[01:22:47] Professore: Le architette chiuso e aperti hanno vantaggi e svantaggi.
+
+[01:22:52] Professore: Allora, quale può essere il vantaggio di un'architettura aperta?
+
+[01:22:56] Professore: In cui io, da uno strato, parlo con chi voglio su tutto, è veloce.
+
+[01:23:05] Professore: Un'architettura aperta a meno vincoli, a meno strati da attraversare.
+
+[01:23:11] Professore: Uno strato da attrraversar è questo che ha un metodo di questo, di questo e di questo che restituisce, restituisci, restituisce ogni condivisione che è da almeno quattro strati.
+
+[01:23:22] Professore: Se questo può parlare direttamente con questo c'è vero caso.
+
+[01:23:30] SPEAKER_05: E vantaggio però di Tudor?
+
+[01:23:33] SPEAKER_05: L'uso del codice, come ti ho detto.
+
+[01:23:36] SPEAKER_05: Facilità nel debugging.
+
+[01:23:38] SPEAKER_05: E' molto più erroneo.
+
+[01:23:40] SPEAKER_05: Nel testing pure.
+
+[01:23:41] Professore: Ma anche liquidità, portabilità.
+
+[01:23:45] SPEAKER_05: Facilità nel testing, nel debugging...
+
+[01:23:47] Professore: Non c'è il basso accoppiamento.
+
+[01:23:51] Professore: Io riduco l'accoppiamenti.
+
+[01:23:53] Professore: Posso togliere delle pezzi giusto e cambiare il risultato.
+
+[01:23:59] Professore: Abbiamo tre minuti.
+
+[01:24:01] Professore: Questa è la mia classe Java.
+
+[01:24:06] Professore: Questo era G2M, questo il sistema operativo e questo era il mio hardware.
+
+[01:24:16] Professore: Che architettura è?
+
+[01:24:20] SPEAKER_05: Chiusa, chiusissima.
+
+[01:24:23] Professore: Java, la mia classi Java, dove opera?
+
+[01:24:26] Professore: Solo a... No!
+
+[01:24:29] Professore: Potrebbe, ma diciamo no.
+
+[01:24:31] Professore: La G5M parla del sistema operativo?
+
+[01:24:34] Professore: No, la G5m parla di un sistema operatico e il sistema operative lo fa lavorare.
+
+[01:24:39] Professore: Java è un tipico esempio di amministrazione giusta.
+
+[01:24:42] Professore: Se prendi un programma C, è un tipo di servizio aperto perché tu lo stai applicando, vai a passare al sistema operativo e andrà a lavorare con i tuoi.
+
+[01:24:53] SPEAKER_02: Però per esempio anche il sistema cooperativo è notoriamente una...
+
+[01:24:56] SPEAKER_02: Il Sistema Operativo ha un sistema che appartiene a un posto in mezzo e dipende dal sistema operativo.
+
+[01:25:04] SPEAKER_02: I sistemi operativi abbiamo visto che le strutture a strati sono notoriamente più lente, infatti al giorno d'oggi si usano sistemi liberi, abbiamo visto i sistemi operatori liberi.
+
+[01:25:14] Professore: Sono alcune caratteristiche che devono essere sottolineate, però il progetto fondamentale di normalizzazione addirittura a strato
+
+[01:25:25] Professore: Grazie per aver guardato il video, se vi è piaciuto lasciate un mi piace e iscrivetevi al canale.
+

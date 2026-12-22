@@ -1,0 +1,96 @@
+[00:00] SPEAKER_08: Grazie a tutti.
+
+[00:56] Professore: Abbiamo fatto la modifiche per l'accendere i clienti, dentro come ultima riga specificato accesso a scrittura che è quello che faremo un po' lontano in cui vedremo questi formalismi quando andremo in fase di testing.
+
+[01:15] Professore: Quindi questo sarà il nostro canovaccio, la nostra nuova riga quando andrò in fase del testing dove evocandone poi le sue funzionalità.
+
+[01:22] Professore: E' stata sviluppata correttamente o meno e sarà quello che vi chiederò di fare anche all'interno del progetto, quindi il progettino in cui ci si tratta può essere fatto e poi durante i testi potrete vedere come lo stiamo spiegando qua dentro effettivamente fatto.
+
+[01:36] Professore: Va bene, quindi lezioni di oggi ci facciamo praticamente quello per il resto delle due ore di esercizi su questo formalismo e vedremo in realtà
+
+[01:49] Professore: Verranno fuori un po' di domine non banali.
+
+[01:54] SPEAKER_13: Ok, quindi...
+
+[01:58] SPEAKER_13: Diciamo questo.
+
+[02:00] Professore: O ci si chiama un altro volontario?
+
+[02:01] Professore: O c'ha voglia di continuare?
+
+[02:04] Professore: Eh?
+
+[02:04] Professore: C'è un altro voluntario del Fitch che li voglia mettere nella lavagna?
+
+[02:10] Professore: Ma anche no, va bene.
+
+[02:11] SPEAKER_13: Però, vabbè...
+
+[02:19] SPEAKER_13: Grazie per aver guardato il video, iscriviti al canale e attiva la campanella per non perdere i prossimi video.
+
+[02:59] Professore: Una serie di oggetti importanti che dovevamo spiegare.
+
+[04:29] Professore: Se avete dei problemi, in qualche modo sta un po' a voi cominciare ad identificare quali sono le soluzioni.
+
+[04:35] Professore: Non so più che cucchiaino vi fai, javas, wing, questa cosina, ma io dico voglio un'interfaccia grafica e poi il problema vostro.
+
+[04:42] Professore: Adesso vi dico, voglio Fumi3S del 3D Channel.
+
+[04:46] Professore: Vedete voi come fare.
+
+[20:23] Professore: Grazie per l'attenzione.
+
+[21:55] SPEAKER_10: Grazie.
+
+[42:05] SPEAKER_10: Potrebbe essere utile aggiungere qua sotto, presenza di dati già inseriti, presenze di campi già copiati, conserva i valori.
+
+[42:08] Professore: Quindi scritto direttamente nel...
+
+[53:09] SPEAKER_10: Come hai avuto accesso alla memoria di archivazione?
+
+[55:13] SPEAKER_08: Quindi genera lo stesso tipo di errore.
+
+[55:16] SPEAKER_08: Quando lo andiamo a riportare?
+
+[55:18] Professore: Posso tranquillamente scrivere in tutte le fasi, se l'utente preme X, posso utilizzare strumenti più chiari, io posso dire estensione 2, pressione tasto X, in qualunque strumento
+
+[55:44] SPEAKER_08: La X è per chiudere la pagina del browser o uscire?
+
+[01:04:40] SPEAKER_10: Però in quel caso X non è più invalido.
+
+[01:06:20] SPEAKER_10: Allora, in generale penso sia abbastanza chiaro direndo che se almeno un campo è stato compilato mostra
+
+[01:06:50] SPEAKER_10: Quindi non merita un'estensione sua.
+
+[01:06:53] Professore: Allora, per complicarci la vita, io in teoria posso avere estensioni di estensione.
+
+[01:07:01] Professore: Perché all'interno di un processo di recovery che sto facendo qualcosa può andare male.
+
+[01:07:08] Professore: Quindi potrei anche ragionare in questa direzione.
+
+[01:10:35] Professore: Grazie.
+
+[01:14:24] Professore: Speriamo di fare una testa, abbiamo un candidato.
+
+[01:15:17] Professore: Inoltre, dopo essere cercati i suoi posti e confermato la correttezza, gli addetti del servizio regionale possono indicare una particolare situazione come confermata per confermare ai tecnici
+
+[01:15:43] Professore: È il servizio che non ha che implicare il livello di presenza al basso dei due alti e la data.
+
+[01:15:47] Professore: Occlusivamente i tecnici possono legare un file più chiaro, più su quattro.
+
+[01:15:54] Professore: Si svolgono i seguenti punti utilizzando la propria conoscenza del dominio per derivare dettagli non definiti per i visiti.
+
+[01:16:00] Professore: Magari siamo tutti esperti, speciali,
+
+[01:23:21] SPEAKER_10: Cioè se riproduco non posso giocare ai giochi?
+
+[01:23:24] SPEAKER_10: In quel momento sempre.
+
+[01:31:18] SPEAKER_10: La prima volta la segnalazione, no, segnalo io che mi sto andando a occupare di quella segnalzione e quindi visualizzo solo quella segalazione e posso solo confermare o prendo in carico la segalatione.
+
+[01:31:45] SPEAKER_10: Quindi prima la prendo in carico e poi quindi posso solo o confermare o rifiutare e poi ovviamente ci avrò una X sopra per mollare la segnalazione.
+
+[01:31:58] SPEAKER_12: No, voglio l'abbattolo!
+
+[01:37:53] Professore: Grazie a tutti.
+

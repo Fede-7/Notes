@@ -1,0 +1,1456 @@
+[00:00] Professore: Il prodotto ordinario realizzato soddisfa le esigenze del cliente, questa distinzione è cruciale.
+
+[00:11] Professore: Quindi controllare rispetto alle specifiche non ci basta, ma controllare le specifche in qualche modo è l'unica cosa che noi possiamo fare all'interno dell'azienda di informatica, non avendo un cliente che vive a livello delle aziende informatiche stesse come noi.
+
+[00:31] Professore: La tecnologia che abbiamo introdotto è un comportamento divergente rispetto alle specifiche, il petto è una cosa cruciale e traspirabile come la scorsa.
+
+[00:44] Professore: Un bug non è un software che si blocca, il software che sblocca grazie al concetto di incisioni, trecce e cose del genere dovrebbe essere probabilmente al di fuori della concezione attuale dell'informatica.
+
+[01:00] Professore: Il vero problema, molto più subito, è invece un software che funziona, che conta ma non fa quello che ci aspettavamo.
+
+[01:12] Professore: Vogliono salvare il record della presa e il record non viene salvato nella presa o viene salvata l'informazione sbagliata.
+
+[01:18] Professore: Questo è il vero tipo di problema che trova a gestire, tipologia di problemi, che cerca di gestire tutta questa fase che stiamo andando a raccontare.
+
+[01:29] Professore: Failure, divergenza dal comportamento atteso o comportamenti osservato.
+
+[01:34] Professore: Fault, la causa del failure.
+
+[01:39] Professore: Un fault può generare un failure, una failure può essere un fault, i fault possono non essere sempre presenti, le associazioni di fault possono essere evidenti, quindi possono anche non portare a failure in situazioni particolari, tipo l'esempio che ho fatto appositamente per vedere questa cosa qui.
+
+[01:58] Professore: Abbiamo parlato di varie tecniche che servivano a cercare di evitare quanto più possibile i problemi, quindi aumentare l'attività di un software.
+
+[02:10] Professore: Abbiamo parlao di fault avoidance, fault detection e fault tolerance.
+
+[02:15] Professore: Fault avoidance facciamo lucidamente la gestione del processo di sviluppo
+
+[02:22] Professore: Test che faccio in parallelo una parte con implementazione, un'altra parte faccio dopo l'implementazione e poi ho comunque una serie di tecniche che mi permettono di sopravvivere ai problemi.
+
+[02:38] Professore: Abbiamo parlato abbastanza di tecnologia, un caso è il test dell'insieme di tutte le condizioni, azioni e cose da controllare
+
+[02:48] Professore: Un stress a un software, l'esecuzione produce dei risultati osservati che devono essere confrontati con quello che ci predice l'oracolo che è il comportamento expected del software.
+
+[03:03] Professore: Quindi testare significa controllare l'output del software come quello che si aspettava e vedere se questi due trattati combaciano.
+
+[03:14] Professore: Non possiamo fare testi in chiesa, questo sarà uno degli obiettivi della lezione di oggi.
+
+[03:20] Professore: Nella lezione scorsa abbiamo fatto un lunghissimo discorso a dire che io prima di lanciare l'esecuzione anche una singola lezione posso comunque fare tutto ciò che prende nome di verifica statica, cioè io non riservo codice ma raggiungo tutte le fatti che ho realizzato e in maniera analitica assoluta
+
+[03:42] Professore: Leggeri per cose, possono già dare una serie di indicazioni utili.
+
+[03:46] Professore: In particolare abbiamo parlato di code review, quindi il momento in cui il codice viene letto ad esempio come lo affermavamo prima da iCAD e il codce deve essere letto all'interno di una code review per capire se il codici è emergente o meno.
+
+[04:07] Professore: La Code Review è un momento in cui si legge il codice insieme e si decide se il software può o non può essere fuso, mercato con il main branch e cambia anche se eventualmente lo sviluppatore deve fare modifiche.
+
+[04:25] Professore: Una versione leggermente più diversa della Code Review, è la Inspection che è un approccio molto più formale e strutturato dove invece ciò
+
+[04:33] Professore: Un team di lettori e l'autore non è in qualche modo parte a fila all'interno di questa azione, e soprattutto ho una checklist da controllare e un checklist, e ho poi un'altra cosa fondamentale che è la possibilità di definire formalmente le risultate anche con un perfetto interagente.
+
+[04:58] Professore: Mi sembra che la vostra domanda sia stata giusta.
+
+[05:00] Professore: In lezioni di oggi parliamo di verifica dinamica, quindi verifica controllo rispetto al risultato desiderato, alle specifiche.
+
+[05:10] Professore: Quindi verifica significa io controllo
+
+[05:25] Professore: Quello che ho generato è conforme alle specifiche.
+
+[05:29] Professore: Come l'ho contratto?
+
+[05:30] Professore: Dinamicamente lanciando in esecuzione e guardando il risultato.
+
+[05:35] Professore: Quindi, anche qui abbiamo un po' di tecnologia.
+
+[05:42] Professore: Test Internet è un approccio strutturato e documentato alla selezione dei casi di test.
+
+[05:50] Professore: Debugging è un termine invece che non ha ogni facoltà in letteratura, e molto spesso lo utilizzano anche gli uomini giovani.
+
+[05:57] Professore: E il debugging è molto di più la parte di individuazione del voto.
+
+[06:07] Professore: Il test è più un concetto uniformitario o integrale.
+
+[06:12] Professore: Testing è io cerco una discrepanza al comportamento.
+
+[06:18] Professore: Perché ho avuto questo problema?
+
+[06:20] Professore: La cosa è il debugging, ok?
+
+[06:21] Professore: Quindi debugging non è cercare una esperienza perché debugging ormai ti lo faccio in maniera esplorativa.
+
+[06:30] Professore: Immagino che avrai anche l'esperienza di tutti quanti.
+
+[06:32] Professore: Teste nella monte, definisco carta, cosa controllare, ci do questi parametri, devo avere questo, ha funzionato?
+
+[06:41] Professore: Sì, no.
+
+[06:42] Professore: Se no, andiamo a fare debugging.
+
+[06:44] Professore: C'è un altro problema?
+
+[06:46] SPEAKER_02: No, non c'è.
+
+[06:46] SPEAKER_02: Bene, va bene.
+
+[06:49] Professore: Allora, per capirci, le prossime tre o quattro lezioni parleremo di testing.
+
+[07:05] Professore: In particolare oggi ci vediamo con la carta a ghiaccia e poi attacchiamo con JUnit e poi passeremo alle prossime almeno tre o probabilmente quattrose anni di lezione a capire meglio
+
+[07:17] Professore: Come organizzare e strutturare il test?
+
+[07:19] Professore: Quindi è l'obiettivo di tutto un blocco di lezioni che vengono fatte.
+
+[07:29] Professore: Assolutamente, la testing è detection di errore.
+
+[07:35] Professore: Io voglio trovare una fede e molto spesso questo è proprio esplicito dal fatto che
+
+[07:43] Professore: Il tester è sviluppatore su due versioni diverse e il tester non mette mai a pecciare il codice.
+
+[07:48] Professore: Quindi il tester semplicemente dice guarda, io qui mi aspettavo 3 come risultato e ho otto 4.
+
+[07:54] Professore: Oppure mi asprettavo 10 e nel database ne ho trovate 20.
+
+[07:58] Professore: Programmatore sono fatti pure per capire perché.
+
+[08:00] SPEAKER_01: Scusate, ma anche tutta la fase di guardare i codici e capire le cose non va, ma non è solo di capire il programma?
+
+[08:07] Professore: E mentre la parte di testing è strutturata adeguatamente dalla parte di unpacking, abbastanza lasciata alla gestione del popolo e del tipo, per cercare di capire quale è l'utilizzazione.
+
+[08:28] Professore: Allora, quindi, testing che vuol dire?
+
+[08:32] Professore: Trovare, se lei inserisce un comportamento test, il comportamento asservato.
+
+[08:37] Professore: Abbiamo già detto che è un'attività in qualche modo distruttiva, l'obiettivo del test potrebbe rompere il sistema.
+
+[08:58] Professore: Cosa testare con questo effetto?
+
+[09:06] Professore: A livello accademico del giochino che avete fatto finora, io posso utilizzare uno scenario in cui io scrivo tutti i codici e poi finito di scrivere il codice testo.
+
+[09:16] Professore: Ma lo posso fare su un software che ha 10 classi, 20 classi.
+
+[09:21] Professore: Ma se io sto nel contesto industriale con decine di istitutori che scrivono centinaia di classi o migliaia di classe, io non posso prima scrivere codice e poi testare.
+
+[09:35] Professore: Perché lo sforzo per capire dove è stato il problema e la quantità di cose da testare dove è troppo ampia?
+
+[09:43] Professore: Allora, nella Ingegneria del software da decenni si ragiona in uno scenario diverso, che è testiamo cose differenti a loro.
+
+[09:54] Professore: E in particolare gli stessi doveri all'Unit.
+
+[09:57] Professore: L'idea di fondo è che io per prima cosa inizio a testare le Units.
+
+[10:02] Professore: Cosa sono le Unites?
+
+[10:04] Professore: Prima cosa, inizio a utilizzare i metodi di una classe.
+
+[10:13] Professore: Cioè io voglio controllare che il singolo metodo di una classi faccia quello che mi aspetto io.
+
+[10:20] Professore: Nel momento in cui i metodini fanno quello che io mi aspetto, funziona il software?
+
+[10:29] SPEAKER_01: No perché potrebbe essere... perché il fatto che facciano ciò che
+
+[10:33] SPEAKER_01: Mi aspetto quando voglio dire che vengono usati in maniera corretta, poi effettivamente non devo fare più del mio servizio.
+
+[10:39] Professore: Quindi io posso avere i metodi, i singoli metodi presi così funzionano correttamente tra di loro e già sono contentissimo, già ho una grossa sicurezza, un grosso passo avanti rispetto a non far nulla, ma hanno detto che i metodini siano stati montati tra di lavoro correttamenti.
+
+[10:58] Professore: Alla fine il montaggio finale di tutto, io lo vedo nel mail,
+
+[11:03] Professore: Posso anche considerare un metodo, però in realtà non è l'obiettivo del mio test che testare singoli metodi delle classi.
+
+[11:12] Professore: Per vedere come i vari metodi sono montati fuori di loro io vado a fare una cosa leggermente diversa.
+
+[11:18] Professore: Continuo a testare ancora metodi, ma i metodi che si chiamano tanti altri metodi sempre ragionando con ciò che c'è nel popolo.
+
+[11:26] Professore: Geranti del risultato del coach con i test che vengono a testare per metodi di una classe da sola, se funziona.
+
+[11:33] Professore: Qui abbiamo bisogno di capire poi tra pochino un dettaglio di come testare una classe la sola.
+
+[11:39] Professore: Nell'integration io cerco invece principalmente di testare insiemi di classi che collaborano per fare qualche cosa, sapendo posso mandare il functional test nel termine in cui io voglio testare le intere funzionalità del coach.
+
+[11:56] Professore: A questo punto non faccio la testing, io mi trovo davanti a controllare se uno use case è realmente determinato.
+
+[12:06] Professore: Quello che manca ancora in use case però è la parte dei servizi non funzionali che vado a fare con system testing.
+
+[12:13] Professore: Quindi all'interno delle aziende di farmacologia sicuramente per le macrofasi vi faccio vedere i vostri eventi testi.
+
+[12:22] Professore: System testing io vado ad avvisare i servizi
+
+[12:25] Professore: Io ho bisogno di strumenti che mi cronometrano quando ci metto un'applicazione, mi simulano quante mille persone vedono il sistema schiaffo.
+
+[12:36] Professore: E quindi avremo una famiglia di test di software che ci permette di stressare la parte non funzionale dell'app.
+
+[12:46] Professore: Simulare un carico esagerato, simulare tantissime domande, provare a fare un penetration testing e vedere se il software è fatto correttamente dappertutto.
+
+[12:57] Professore: Functional testing invece significa testare principalmente gli usatisti.
+
+[13:03] Professore: Quindi significa, tipicamente, testare l'interfaccia grafica.
+
+[13:09] Professore: Testare che scrivendo delle cosine dell'interface grafico appaiano dopo le schermate giuste e le informazioni giuste nelle successive schermata di interfaccia
+
+[13:22] Professore: Cosa molto carina, che vedrete in particolare con il professor Stasio di tecnologie web, questa parte è automatizzabile.
+
+[13:29] Professore: Io posso creare, soprattutto in ambito web, dei script che mi aprono un raggio web, inseriscono URL, inserviscono quello che viene fuori dei valori all'interno dei campi di un raggi a web
+
+[13:49] Professore: automatizzano l'interazione con il browser e poi permettono di controllare, quello che voglio io, che la pagina web stia mostrando le informazioni giuste.
+
+[14:06] Professore: Io invece tu voglio fare un check, cioè io ho sempre la fase di controllo rispetto all'oracolo, la differenza fondamentale è che io non sono semplicemente...
+
+[14:16] Professore: Facendo cose a caso, io inserisco nella pagina 1 un oggetto nel carrello, prego avanti.
+
+[14:24] Professore: Nella pagina 2 progetto c'è il carrello?
+
+[14:27] Professore: Quindi il testing è controllo che nel carrelo ci sia un ogietto specifico.
+
+[14:34] Professore: Quindi io sto automatizzando l'interazione ma con una fase di controllo.
+
+[14:39] Professore: Ok?
+
+[14:40] Professore: È un ricalzamento intorno all'azienda.
+
+[14:43] Professore: Allora, dipende totalmente dalla azienda, ma la maggior parte delle istruzioni che faccio nel testing possono essere specificate all'interno del use case.
+
+[15:09] Professore: Io vi avevo detto di scrivere nella parte finale, acceptance criteria.
+
+[15:15] Professore: Le acceptance criteria da cui mi prendevo dal punto di vista dell'uso chiesa sono esattamente queste.
+
+[15:20] Professore: Questo uso chiese è, va a buon fine se messo un oggetto nel carrello, nel vocab M3 mi trovo esattante che il vocab del carrello è esattente quell'oggetto compreso qui su.
+
+[15:33] Professore: Quindi l'ingegnere del software che fa analisi dei requisiti
+
+[15:37] Professore: Tipicamente fa anche una pianificazione dei test per dire se quello use case è stato implementato correttamente o no.
+
+[15:44] Professore: Tutto il resto invece... Questa parte qui, invece, praticamente la fai con il programmatore.
+
+[15:51] Professore: Quindi la parte di use case edition la fais con il programmatore.
+
+[15:55] SPEAKER_05: E la parte invece proprio di scrittura del codice?
+
+[15:58] SPEAKER_05: La parte di...
+
+[15:59] SPEAKER_05: Scrittura dei codici di test?
+
+[16:01] SPEAKER_05: No, no, del codico in generale.
+
+[16:02] SPEAKER_05: Cioè, insomma...
+
+[16:06] Professore: Avviare i codi, il programmatore ad oggi scrive il codice, scrivo la classe e vicino alla classe ho anche il codici per fare io l'investimento della classe che è quello che vi insegno da oggi ed è quello di cui vi chiedo dalla parte intera del progetto.
+
+[16:24] SPEAKER_05: Quindi effettivamente il ruolo dell'ingegnere del software finisce a livello di identificazione, a livelli iniziali nel progetti quando specifica i modelli...
+
+[16:36] Professore: Dipende enormemente dall'azienda, ma sicuramente mi immagino di avere anche un voto nella fase di check che quello che aveva proposto ci sta veramente.
+
+[16:44] Professore: Quindi controllare se questo stiamo andando veramente a buon fine prima dell'andare in mano al cliente, mi immagine anche chi ha scritto i requisiti di un check se lo faccia.
+
+[16:53] SPEAKER_05: Ma comunque l'Ingenieria del software è quella che ha la responsabilità finale, quindi ci sta anche... Ha la responsabilita finale del prodotto rispetto a quello che hanno fatto, rispetto ai requisiti.
+
+[17:03] SPEAKER_02: Ok, allora.
+
+[17:04] SPEAKER_02: Nella
+
+[17:33] Professore: In un corso di ingegneria del software o no, lavoreremo principalmente su internet e un filo di integration testing.
+
+[17:39] Professore: Capendo strumenti automatici per fare questo.
+
+[17:45] Professore: A TechWeb vedete il fungione al testing, ma alla magistrale ci sarà invece la performance proposta.
+
+[17:57] Professore: Quello che tenete qui è un modello che si chiama Modello di Sviluppo AB.
+
+[18:03] Professore: Dove, prima di una rappresentazione grande, la leghissima correlazione esiste tra tutte le fasi di uscita del software e il testing.
+
+[18:19] Professore: Io vado a fare requisiti utente, requisiti funzionali, system design, object design, coding.
+
+[18:27] Professore: Poi lo sceglie con il testing che mi va a controllare se l'object design
+
+[18:32] Professore: Intanto alcune funzionano correttamente.
+
+[18:34] Professore: L'Integration Testing, che mi fa vedere se è libero architetturalmente, tutto funziona correttivamente insieme.
+
+[18:39] Professore: Il Functional Testing, per far vedere se i requisiti funzionali sono implementati correttatamente.
+
+[18:44] Professore: E il System Test, che è un esempio di requisiti non funzionalmente, solo integrativi.
+
+[18:48] Professore: Quindi, il concetto che c'è di testing è qualcosa che va fatto sempre in parallelo rispetto alle altre fasi del ciclo interzontale.
+
+[19:01] Professore: E questo è un esercizio che viene fatto dopo, ma se tu ricavi tutte queste fasi devono essere pensate insieme a queste qui.
+
+[19:09] Professore: Io quando vado a studiare dei requisiti funzionali, io devo capire come potrò trovare anche questi requisiti, sono stati realmente implementati e quindi dal primo momento devo avere una visione di come fare a testare queste funzionalità.
+
+[19:24] Professore: Quando vi ho detto sui requisiti non funzionalni, è fondamentale che i requisiti siano
+
+[19:30] Professore: Verificabili in maniera booleana.
+
+[19:33] Professore: C'ero o non c'ero?
+
+[19:34] Professore: E' esattamente per questo motivo.
+
+[19:36] Professore: Se io dico poi il software veloce, che significa?
+
+[19:40] Professore: Non posso fare system testing per dire è veloci.
+
+[19:45] Professore: Io ho bisogno di dire il software risponde entro 10 secondi, entro x secondi.
+
+[19:51] Professore: Ho bisogno che un numero rientri e mi quantifichi il requisito affinché io possa fare system test e rispondere in maniere boolean.
+
+[19:58] Professore: Non funziona, non funziona.
+
+[20:01] Professore: Quindi, tipicamente, qual è lo scenario della sequenza di intervisti?
+
+[20:17] Professore: Io faccio con tutte le varie classi.
+
+[20:22] Professore: Qualunque una di queste classi è che sta da sola dal programmatore che la sviluppava
+
+[20:29] Professore: E insieme ai documenti, come è testata, guardiamo i documenti di design che mi permettono di definire cosa testare.
+
+[20:36] Professore: Ci torneremo da un attimo su questo argomento, non è per niente parlare.
+
+[20:40] Professore: Nel momento in cui le varie classi sono state testate da sole, io le metto insieme quello che ho fatto io con quello che ha fatto il mio vicino di scrivania e controlliamo con altri test se tutto continua a funzionare.
+
+[20:53] Professore: Allora questa conclusione, io vado a fare test professionali
+
+[20:57] Professore: Per vedere se l'intero user case descritto nel documento di analisi dei visiti funziona.
+
+[21:03] Professore: Stiamo sempre parlando di verifica, tutto questo ho bisogno del cliente per farlo?
+
+[21:08] Professore: No, sto sempre lavorando rispetto ai documenti che avevo generato prima all'interno del cibo del mio software.
+
+[21:15] Professore: E a questo punto vado a verificare system testing da parte dei siti non funzionanti.
+
+[21:22] Professore: Nei momenti in cui ho testato anche dei sito non funzionali
+
+[21:26] Professore: Non posso fare più niente.
+
+[21:27] Professore: Ho testato qualcosa di subito immaginabile rispetto ai documenti che avevo realizzato.
+
+[21:33] Professore: A quel punto sono non disponibile al cliente.
+
+[21:36] Professore: E a questo punto vado a fare acceptance test, quindi devo fare la parte di valutazione e eventualmente volo.
+
+[21:43] Professore: L'acceptance test, ancora una qualche lezione, lo faccio magari a casa mia, a volte viene chiamato alpha testing,
+
+[21:53] Professore: Dove io premio dei clienti o degli intended clients e su delle mie infrastrutture provo il sistema, e a quel punto poi se anche questo va bene vado ad installare sulla macchina finale del cliente per provare se a capo del clienti il software funziona.
+
+[22:15] Professore: Ma in realtà è quello che stiamo facendo adesso.
+
+[22:17] Professore: Non è?
+
+[22:18] Professore: Andate là e avvolgete al cliente.
+
+[22:23] Professore: Sì, ma con il cliente quello che paga non lo pensi.
+
+[22:28] SPEAKER_01: Perché immagino che se non ho l'idea dei clienti potrei finire da quel cliente.
+
+[22:34] Professore: Bene idea del cliente, se il client è in mercato vado a fare cose un po' diverse.
+
+[22:40] Professore: Se il client invece genera un software special purpose per un cliente il magazzino dietro casa che mi ha condizionato il software io vado
+
+[22:51] Professore: E il signor cliente è una persona fisica che diventa una firma e messa al consiglio.
+
+[22:57] Professore: Quindi, se il cliente e' una persona che ha il potere di firma' e di pagare un singolo, questo e' intervistato.
+
+[23:05] Professore: Se il client invece non e' Una persona fisca che sta parlando di un launch o un videogioco, la cosa potrebbe essere diversa.
+
+[23:15] Professore: Soprattutto in questa fase.
+
+[23:17] Professore: Io ho già detto più volte che questo posto è abbastanza parato sui scenari di software special purpose con clienti specifici.
+
+[23:25] Professore: Ovviamente io mi dovrei manchiare un punto.
+
+[23:28] Professore: Se io arrivo in una stessa stanza e il cliente mi dice, tu non hai calcolato nulla.
+
+[23:35] Professore: Questa funzionalità non va bene.
+
+[23:38] Professore: Io piango.
+
+[23:39] Professore: Perché a questo punto io devo ritornare indietro
+
+[23:43] Professore: Mi vado a rifare i documenti che ho messo in origine, mi vado fare i documento di system design, di object design e poi la specifica parte.
+
+[23:50] Professore: Mi vanno a rifrare il concept, i test di identità, i tests di direzioni, i testing funzionali, il test del sistema attento all'opinione.
+
+[23:58] Professore: L'appartenimento dell'impresa è purtroppo abbastanza però verso la fine questo avviene e questo è il motivo fondamentale per cui trovare un errore, una fase di testing
+
+[24:10] Professore: E in fase di demanda, il software già rilasciato costa cifre blu per fissarlo rispetto a trovare un numero in fase delimitsibile.
+
+[24:19] Professore: Vediamo come è in fase deimitsibilista.
+
+[24:21] Professore: Qui sono cifri veri nell'articolo scientifico, quindi avrete chiarità.
+
+[24:25] Professore: Però questi sono ciferi veri nel costo medico.
+
+[24:28] Professore: Se io devo aggiustare un errore nel deimisibile, io posso semplicemente il tempo di prendere un uomo.
+
+[24:36] Professore: C'è l'errore.
+
+[24:37] Professore: Lui parla di amore.
+
+[24:39] Professore: Se io devo cambiare il design, è più complicato.
+
+[24:41] Professore: Se mi accorgo un codice, è anche più complicata.
+
+[24:45] Professore: Se non mi accordo di un problema durante il test, questo è molto più complicatio perché sono accorto di un problemi qui.
+
+[24:52] Professore: Io comunque devo... o anche, scusate, anche qui per esempio.
+
+[24:58] Professore: Questo comunque richiede un reward significativo di tante cose.
+
+[25:02] Professore: Per questo scrivere codice come viene sperando di impararlo poi nel test
+
+[25:09] Professore: E' un fuggitio per un'azienda di programma.
+
+[25:11] Professore: L'obiettivo di stilare ad un breve periodo di realizzazione del concetto di virtualità a monte è il fatto che ogni artefatto che viene realizzato deve essere controllato all'ultimo momento quanto più possibile, perché quanto più riesco a spostare a fronte i controlli in qualità di quello che sto facendo, tanto più riescuo a ridurre i costi reali.
+
+[25:34] Professore: Se poi vado a trovare un errore in fase di software già lasciato non mi va pensato.
+
+[25:39] Professore: Perché poi devo anche riaggiornare il software del suo cliente, devo anche magari fare una formazione dei clienti e degli utenti del cliente sui motori che faccio per magari migliorare il rapporto.
+
+[25:52] Professore: Quindi i costi saldono nella sezione di due ordini di grandezza, cioè due cifre rispetto al secondo ordine che ho detto all'inizio.
+
+[26:00] Professore: Ok?
+
+[26:02] SPEAKER_01: Questo è il motivo per cui tante le aziende rilasciano i loro modelli produttivi e poi per il mantenimento, quello gratis, questo per far cambiare, far pagare i cittadini.
+
+[26:13] Professore: No, questo è più un business model che potevo fare, io voglio che il mio software per il trasporto prenda persone con il bastone, però è un business mode diverso.
+
+[26:25] Professore: Il messaggio cruciale qui è che io devo cercare di
+
+[26:30] Professore: Controllare quanto prima possibile quello che stiamo facendo.
+
+[26:34] Professore: Scrivere tutto.
+
+[26:35] Professore: Se ci pensate in qualche modo, è anche molto simile a... Cavatelo nel progetto di Ingenieria del software.
+
+[26:42] Professore: Dove al posto di Minecraft scrivete esame.
+
+[26:45] Professore: Se vi accorgiamo di un problema significativo durante l'esame, perché avete lasciato la soluzione all'esamino, la cosa ha un bel impatto in termini temporali per voi.
+
+[26:54] Professore: 14 e busta!
+
+[26:55] Professore: 14 e bussa, esatto!
+
+[26:59] Professore: Allora, ci sono altre cose da suggerire anche.
+
+[27:01] Professore: Il problema è che non era quantificato in questo articolo, che io devo fermare molte cose per accettarle, quindi non ho business routine, quindi il cliente non può farmi una conferenza, non mi prendo le somme, non c'è nessun problema.
+
+[27:29] Professore: Invece no, questo parla di generare soluzioni per i vostri clienti.
+
+[27:31] Professore: Tenete anche presente che proprio dice un'ulteriore cosa, che se abbiamo gli scenari cloud con le barbe attivizzate, la sfumatura tra questi due funziona.
+
+[27:47] Professore: Se io sto parlando, il concetto è ma a casa mia funzionava, davvero non funziona?
+
+[27:54] Professore: Nel momento in cui utilizzo container, cloud, sfuma.
+
+[27:59] Professore: Perché io a casa mia non sto utilizzando il mio computer, ma la stessa infrastruttura che ho qui.
+
+[28:06] Professore: A maggior ragione se sto utilizzandolo su strumenti di quinta automatica è un problema perché praticamente quello che ho a casa me lo compilano e me lo portano a parità per l'installazione.
+
+[28:17] Professore: Quindi conosceremo come queste due fasi sempre più stanno andando a convergere e vedremo come con DevOps in realtà alla fine praticamente questo è il presso che coinciderà più.
+
+[28:29] SPEAKER_02: Ok?
+
+[28:30] SPEAKER_02: Trovare un'errore è per forza un errore appunto della fase di progettazione o ci sono delle cose di cui alla scelta non te ne fai accorgere finché non...
+
+[28:42] Professore: Sanno un miliardo di cose che possono andare stoffe perché è impossibile che si scendano.
+
+[28:50] Professore: Quindi è normale, cioè l'errure ci sta per forzata
+
+[28:57] Professore: Può essere un problema di design, può essere un problemi di implementazione, però la casistica è finita ed è impossibile avere una specifica tenda per il casino di over-specification che mi rende impossibile tradurre.
+
+[29:10] Professore: Se ho bisogno di vedere la certezza estrema, tipo i scambi del treno, vado in metodi formali dove utilizzo un meccanismo specificamente diverso, però in generale il software tradizionale è ovvio e scontato che si tratta
+
+[29:28] Professore: Allora, questo finisce il nostro ruolo di fare.
+
+[29:36] Professore: E a questo punto noi ci passeremo le prossime parecchie lezioni a capire come fare naturalmente questo e questo.
+
+[29:45] SPEAKER_02: Ok?
+
+[29:46] Professore: Ah, e altra cosa importante.
+
+[29:51] Professore: Nella prima lezione di Ingegneria del software vi dissi guardate che oramai il software
+
+[29:57] Professore: Più o meno metà del tempo barra costi si passa a fare documenti e scrivere codici, e la metà si passa anche alle teste.
+
+[30:07] Professore: Magari in questa storia ci stiamo facendo freddo, e oggi capiremo un po' di più ancora questa storica, perché capiamo che tutto questo è codice che devo scrivere per testare questo, e questo è il codice dove devo scriverlo per testarlo questo, ed è questo il codico che devo scegliere per testarli tutti quelli qui.
+
+[30:28] Professore: Per garantire una qualità al tuo codice, io devo scrivere tantissimo ad un codice parallelo e comunque la scrittura di questo codice è un enorme miglioramento rispetto ad avere le persone che a manina provano e vedono se il software funziona meglio.
+
+[30:46] Professore: Ok?
+
+[30:47] Professore: Allora...
+
+[30:54] Professore: Ora parliamo di JIT.
+
+[30:57] Professore: J-Units, da quello che ho capito ne avete già una visione, in qualche modo, per lo meno superficiale di massima ottenuta a livello del corso di laboratorio, eccetera.
+
+[31:08] Professore: Rolanzo ha pure queste tre date.
+
+[31:17] Professore: E' uno strumento, in un qualche modo come tutto ciò che è trovato, cioè qualcosa che non ha mai trovato giù
+
+[31:29] Professore: Qua, quindi qualcuno che non sa cosa c'è, va bene.
+
+[31:32] SPEAKER_05: Vabbè, noi ci guarderemo i testi del G25 e un accenno di pezzi e dimensioni che ci sono troppo, sicuramente potete capire quali sono.
+
+[31:41] Professore: Iniziamo...
+
+[31:58] Professore: Iniziamo a capire unit test in dettaglio operativamente concreti.
+
+[32:06] Professore: Allora, abbiamo capito che la verifica statica non c'è soluzione di codice.
+
+[32:10] Professore: Quale cosa è il verifico?
+
+[32:11] Professore: Verifica dinamico, quindi ci sono i test.
+
+[32:13] Professore: Abbiamo visto il problema lì, noi proviamo a fare tanti test per imparare a leggere altri procedimenti, quindi il test può essere fatto a vario livello.
+
+[32:23] Professore: Unit test, test single unit.
+
+[32:24] Professore: Cos'è un unit?
+
+[32:26] Professore: Dipende dalle mani di programmazione.
+
+[32:28] Professore: Si chiama unit test e non class test, perché io ricordo che tu hai un job class con il concetto di testare la più piccola unità di codice che riesco a mandare in esecuzione in isolamento.
+
+[32:46] Professore: La sua.
+
+[32:47] Professore: Nuova pratica di programmazione.
+
+[32:50] Professore: La piramide test.
+
+[32:54] Professore: Io vorrei avere...
+
+[32:56] Professore: Vi lascio qui un test, un po' di integration test, e pochissimi test dell'intero sistema interfaccia grafica e poi sopra il tetto abbiamo una puntina di manual test che comunque un controllo manuale ci permette.
+
+[33:15] Professore: In originale dovete controllare anche i manual test, sono cose abbastanza rapide da scrivere ed estremamente rapide ad eseguire
+
+[33:23] Professore: I test manuali invece ovviamente richiedono un movimento umano, quindi sono legati al tempo che ci mette l'umano a testare.
+
+[33:30] Professore: Se io devo controllare il sistema reg a fronte di mille regole che inseriti serve un umano e inserisca mille informazioni.
+
+[33:37] Professore: Quindi comunque i test manuale sono una cosa più bella dell'idea.
+
+[33:42] Professore: Soprattutto c'è un problema cruciale ragazzi su cui iniziamo a parlare.
+
+[33:46] Professore: Il test manual ha un enorme bonus
+
+[33:52] Professore: Se io devo andare a fare dei test e trovo un problema, a questo punto torno indietro in quella catena, in tutta la mia pipeline, fixo il problema e che devo fare con i test manuali?
+
+[34:09] Professore: Il dev lo fa seguire.
+
+[34:10] Professore: Quindi se un test manuale richiede tre giorni di una persona, ogni volta che vado a fare un'episodio di video al mio blog, io voglio grazie a che il software non stia
+
+[34:22] Professore: Regredendo, non ci sia una regressione all'interno del prepubblico e come lo faccio?
+
+[34:31] Professore: A manina devo rifare tutti i test.
+
+[34:33] Professore: Se i test diventano giovani io sono fermo per sapere se la cosa funziona o meno e questo finale che io vorrei andare a fare per ogni commento, per ogni modifica, per un aggiornamento dovrò farlo nel suo occhio.
+
+[34:46] Professore: Quindi se io ho tanti test automatici
+
+[34:51] Professore: Io posso limitare quanto più possibile il manual testing, che è la parte più lenta.
+
+[34:56] Professore: In realtà troppo spesso in azienda esiste quello che si chiama l'ice cream antipattern del testing, quindi il congelato.
+
+[35:14] Professore: Se ho pochi test in comunità, io devo fare un po' più test di integrazione ma devo fare sempre più test a livello superiore dove ognuno dei miei studenti mi chiede sempre più tempo.
+
+[35:25] Professore: Quindi questo è il finale assoluto.
+
+[35:30] Professore: No, non voglio questo.
+
+[35:31] Professore: C'è anche questa immagine nella stragrandissima maggioranza delle aziende.
+
+[35:35] Professore: Non c'è questo.
+
+[35:36] Professore: Perché?
+
+[35:37] Professore: Perché ci sono tante aziende che non hanno esperienza diretta, tante
+
+[35:44] Professore: Anche se lo scenario dei test automatici ormai si sta diventando, ci sono tante aziende che dicono che questa cosa deve essere rilasciata domani, allora i programmatori pensano solo a scrivere il codice e poi il testing lo facciano loro.
+
+[36:01] SPEAKER_05: Si accumula un debito tecnico infinito, perché questo ha anche il debito tecno-economico.
+
+[36:10] Professore: Quello che fa un posto deve essere il superiore sul mercato, il cliente che sta pressando, altrimenti semplicemente perché non hanno la cultura aziendale di capire questa situazione.
+
+[36:21] Professore: Ci sta un significativo cambiamento che si vede vicino, ma ancora oggi ci sono tante situazioni in cui noi abbiamo dei nostri fiduciari che andranno nelle aziende a portare l'apertura del testing in azienda e le aziende dicono no, no,
+
+[36:38] Professore: Sono stato molto bravo dell'alternatizia, ho fatto anche i test e ora bella cosa.
+
+[36:43] Professore: Cioè, per sentirsi contenti e gratificanti nel primo cento vedere che le aziende dicono ma che bella questa cosa che sta facendo lo studente, però comunque serve sensibilità all'interno delle aziende, serve un project manager che ha più sensibilità e magari il project manager un po' più avanti negli anni formato nell'uso di idea del software di tanti tanti anni fa può essere un pochino meno
+
+[37:08] Professore: Posso dire una cosa brutta?
+
+[37:13] SPEAKER_05: Il testing, nel momento in cui si scrive bene il codice, non è completamente facilissimo da fare per un'intelligenza artificiale.
+
+[37:20] Professore: E' un accenno assolutamente che avevamo già citato qualche lezione fa.
+
+[37:31] Professore: La generazione di test automatici, già vi ho detto, è uno dei sogni più proibiti dell'ingegneria del software proprio apposta.
+
+[37:38] Professore: Quando io ero studente in ingegnerie del software si parlava che c'era nessuna domanda come questa a partire dai ripositori.
+
+[37:45] Professore: Il mio primo progetto di ricerca tra gli universitari e i ricercatori era trarre test automaticini.
+
+[37:52] Professore: Un po' di anni fa il problema è che capitano i veri reti.
+
+[38:03] Professore: Facciamo un esempio e dalle scritte cerchiamo di capire se la sua domanda ha senso o meno oggi.
+
+[38:12] Professore: Quindi, cosa facciamo con i unit testing che stiamo ovviamente?
+
+[38:17] Professore: I metodi di una nostra.
+
+[38:19] Professore: All'interno di queste case che raggiungono il testamento.
+
+[38:22] Professore: L'obiettivo nostro però, ultimo, supremo, è di avere il tuo method unit testing.
+
+[38:30] Professore: Cioè, io non voglio scrivere codice...
+
+[38:34] Professore: Allora, noi abbiamo fatto l'esempio Gilded Rose, noi avevamo lanciato un'esecuzione a Gildred Rose, avevano il manual output, me lo sono copiato in una finestra, nell'altra finestra avevo il comportamento expected e almeno era controllato.
+
+[38:49] Professore: Quindi è assolutamente unit test, anche se lì avrei chiesto un metodo con la stessa cosa, unit integration assist, però...
+
+[38:57] Professore: Lì avevo un'invocazione di un metodo che aveva un output e io a manina controllavo.
+
+[39:03] Professore: Non è automated, io voglio automatizzare questa fase di controllo.
+
+[39:10] Professore: Io voglio dire al software, guarda questo metodo mi deve restituire il valore zero.
+
+[39:17] Professore: E questa cosa io la voglio
+
+[39:23] Professore: Integrato all'interno dell'ambito di sviluppo.
+
+[39:25] Professore: Non che vedo sul console il risultato e a manina poi devo controllare in carattere alla volta se quello è il risulato della console giusto.
+
+[39:33] Professore: Quindi, blamba fa arriviamo a JUnit.
+
+[39:37] Professore: Allora, JUnits, strumento di open source, fatto finendo l'anno 2000
+
+[39:52] Professore: Quando ci sta un grossissimo spostone nell'ingenieria del software e viene realizzato da due persone, Eric Gamma e Kent Beck.
+
+[40:02] Professore: Magari almeno uno di voi potreste ricordare che Eric Gamman dice qualcosa, che c'è una lampadina, ed Eric Gammon è l'inventore del resto su Design Partner.
+
+[40:17] Professore: E' la persona che si è inventato il concetto che si ha imparato.
+
+[40:20] Professore: Kent Beck, ed è passato lo studio per essere un vittore ingenuito, ma in realtà poi ha fatto tante altre cose.
+
+[40:26] Professore: Ah, Kent Beck è anche l'inventore delle CRC Card e intravederemo tanti e anche un ideatore di una metodologia quasi intersextiva.
+
+[40:40] Professore: La gente metropolitana vuole che queste due persone
+
+[40:43] Professore: Stessero su un'aereo insieme e stando su un aereo inizieme dicono cavolo dobbiamo assolutamente trovare un nuovo per scrivere, scusami, per automatizzare la fase di testo salvo che non c'è l'aero con l'idea scendono dall'aeroporto avendo realizzato il genitore.
+
+[40:56] Professore: Quindi bisogna notare che se è stato realizzata con questi due mesi ci sono stati due portatili ad individuare, a scrivere codice di nuovo e a rinforzarlo così.
+
+[41:06] Professore: La cosa interessante, in realtà il framework si chiama XUnit perché è disponibile praticamente in tutti i linguaggi di programmazione e la verifica lettera cambia in base al linguaggio di programmazioni.
+
+[41:18] Professore: JUnit per Java, PHPunit per NUnit, ngUnit for Docker, insieme di framework per Android, gUnit...
+
+[41:32] Professore: Esiste tanto così, come in tutti gli linguaggi della programmazione.
+
+[41:38] Professore: Noi saremo obbligati ad utilizzare Xubit, nel senso che in base al linguaggio che scegliete vi dovete obbliga- toriamente fare test automatici limitati.
+
+[41:54] SPEAKER_01: Qualsiasi tipo di scrittura, perché per esempio JavaScript non ci sta pronunciato molto meglio anche come testabilità...
+
+[42:07] Professore: Si, se vogliamo ragionare formalmente XUnit fa parte del programma di Ingegneria del software quindi io devo avere prova che lo sappiate come fare.
+
+[42:25] Professore: Allo scritto molto probabilmente ci sarà un esercizio in cui vi chiederò di fare codice JUnit con una probabilità molto pendente all'1
+
+[42:39] Professore: All'interno del progetto dovete dimostrarvi di aver capito molto bene i concetti fondazionali metodologici, in merito allo test.
+
+[42:51] Professore: Adesso vi vedrete l'intero corso che ho sempre traspasso come qualcosa di non tecnologico ma metodogico, quindi generale per capire come funzionano le cose e non la specifica linguistica
+
+[43:04] Professore: Mettendo in posizione i capi che esistono qui.
+
+[43:09] SPEAKER_02: Quindi è il testo di un ufficio, bambini e proiettili.
+
+[43:17] Professore: Bambini ed uriati?
+
+[43:18] Professore: No, perché non possono raminare le armi.
+
+[43:21] Professore: No, genotipa, perché se trovate il codice, ed è codice che io però non vi lascio niente.
+
+[43:28] Professore: Quando in Maven vado a scegliere come bulldare,
+
+[43:34] Professore: La prima cosa che faccio è togliere da mezzo tutti i testi, quindi compilio e rilascio a clientele tutti i miei testi.
+
+[43:43] Professore: Mi ritengo sufficientemente.
+
+[43:47] Professore: Mostra dotte external library on GitHub.
+
+[43:53] Professore: Quindi su tutto Github è di gran lunga la libreria
+
+[44:00] Professore: Non parte del JDK più utilizzato, worldwide, è l'albicino ormai della programmazione.
+
+[44:08] Professore: Martin Fowler è veramente il leader of the fighter.
+
+[44:15] Professore: Never in the field of software development have so many, oh and so much tools, so few eyes on board.
+
+[44:24] Professore: Come vedremo tra poco, JDK stringi stringi è
+
+[44:28] Professore: Un metodo che muove una serie di sovraccarichi.
+
+[44:30] Professore: Allora, seguiamoci con il slide.
+
+[44:58] SPEAKER_02: Dunque, partiamo da un esempio didattico classico, super deficiente, facendo un slide di un mio Java project.
+
+[45:27] SPEAKER_03: Facciamo un esempio.
+
+[45:31] SPEAKER_03: Ok, e poi ci importiamo l'opera.
+
+[45:57] Professore: Quindi per ora con un progetto già valuto ci aggiungo una bella nuova classe e l'esempio tipico che si fa, penso in qualunque progett d'ingegneria, di un corso di Ingegneria del software, facciamo una classe calcolatrice.
+
+[46:12] Professore: Quindi una persona dice ok, ecco, ne vedremo sicuramente una classe Calcolatricce.
+
+[46:17] Professore: Ma speriamo!
+
+[46:18] Professore: Speriamo che ci aiuteremo!
+
+[46:24] Professore: Però c'è un incontro, mi devi implementare la funzione di moltiplicazione non come perla ma come cicloformula di addizioni successive.
+
+[46:37] Professore: Quindi io ho un par int moltiplica che prende int fattore 1, int fottore 2 e vediamo int result uguale
+
+[46:54] Professore: 0 for int i che va da 0 a fattore 2, result più uguale fatture 1.
+
+[47:11] Professore: E taglio il result.
+
+[47:23] Professore: Funziona?
+
+[47:26] Professore: Comunque, senza andare a sfumodare in due miliardi di attrattore.
+
+[47:27] Professore: Funziona?
+
+[47:28] Professore: Non lo so.
+
+[47:28] SPEAKER_03: Vini c'è F1 e F2 uguale deve essere eccedente.
+
+[47:29] SPEAKER_03: E dai, F1 per F2.
+
+[47:56] Professore: Questa è la mia classe, ci facciamo a questo punto un main, una classica classe starter.
+
+[48:10] Professore: Calcolatrice C uguale a mio calcolatricce e adesso io vorrei dire per esempio if
+
+[48:25] Professore: C.x11 == 1 System.out.println funziona.
+
+[48:40] Professore: else System.ut.printline non funziona, cerchiamo anche la cinetistica.
+
+[48:54] Professore: Lanciamo l'esecuzione.
+
+[48:58] Professore: Funziona!
+
+[49:04] Professore: Abbiamo scritto il nostro primo test automagico.
+
+[49:08] Professore: Abbiamo un codice che sta lanciando l'esecuzione ad un altro codice.
+
+[49:14] Professore: Prego di fare il passo di astrazione e guardare a mano cosa stiamo facendo.
+
+[49:21] Professore: Guardiamo bene questo matrimonio.
+
+[49:24] Professore: Che cos'è questo confronto a riga 8?
+
+[49:26] Professore: Questo è il confrondo tra l'oracolo e le specchie.
+
+[49:33] SPEAKER_03: Cos'è quest'oraco qui?
+
+[49:35] Professore: E' un oracolo.
+
+[49:38] Professore: Sto comparando quello che ha computato il software con l' oracol, e sto dando risultati semplici come per dire funziona o non funziona.
+
+[49:51] Professore: Ci sentiamo pronti ad andare davanti al cliente e dire, va bene, tutto a posto?
+
+[49:57] Professore: No.
+
+[49:58] Professore: Probabilmente ne vorrei fare qualcun altro.
+
+[50:04] Professore: Per esempio, non lo so, solo uno non mi basta.
+
+[50:08] Professore: 3, 5, 15.
+
+[50:09] Professore: Andiamo a controllare se è veramente computativa.
+
+[50:18] Professore: 5, 3, 15, lanciamo l'eselezione.
+
+[50:25] Professore: Che bello!
+
+[50:28] Professore: Ci sentiamo confidenti che funziona sempre?
+
+[50:31] Professore: E che c'è?
+
+[50:33] SPEAKER_02: Negativi.
+
+[50:33] SPEAKER_02: Cosa è?
+
+[50:55] Professore: Quante righe di codice è il mio codice di traduzione?
+
+[51:24] Professore: Io ho scritto 1, 2, 3, 4, 5 righe di codice di produzione e ho scritti 30 righe.
+
+[51:37] Professore: E ancora a manco di striscio mi sento sicuro che questa cosa funziona.
+
+[51:45] Professore: Stiamo forse iniziando un zio a capire la relazione che ci sta tra codice e testa.
+
+[51:52] Professore: Però
+
+[51:56] Professore: Ah, c'è un'altra cosa fondamentale.
+
+[51:58] Professore: Questo rispetto all'esempio di Gilded Loser ci sta dando un vantaggio immenso.
+
+[52:03] Professore: Io adesso non sto più facendo una maniera eccetera per carattere se l'output ognuno corrispondeva all'out put expected ma questo controllo costruirà un impatto di voce e ho un output che invece funziona o non funziona con il minimo riscosso di creare delle abilità reali e farci uscire solamente
+
+[52:26] Professore: 1 funziona o non funziona, anche se la cosa con il cambio è un piacere fortissimo.
+
+[52:32] Professore: Continuiamo.
+
+[52:39] Professore: Mettiamocelo adesso in negativo, vabbè, non c'è da capire cosa succede sui metodi.
+
+[52:46] Professore: Meno 1 per 5, anzi meno 2 per 5 ci dovrebbe dare meno 10.
+
+[52:57] Professore: E... 5 per meno di 2.
+
+[53:10] Professore: Così non funziona.
+
+[53:11] Professore: Ovviamente, dato che il suolo capisce da zero, il suono non può mai arrivare in piedi e non si può più guardare.
+
+[53:24] Professore: Attenzione però perché io vorrei avere un altro, c'è un altro problema però di questa...
+
+[53:28] Professore: Allora questo approccio mi sta piacendo tantissimo, però io ho un problema abbastanza complicato intorno al mezzo.
+
+[53:34] Professore: Io lancio una soluzione e ho due, quattro, sei soluzioni che non funzionano.
+
+[53:45] Professore: E quale sono?
+
+[53:49] Professore: Allora forse dovrei cominciare a cambiare un pochettino
+
+[53:53] Professore: E dire il prodotto di 2.1 funziona, quindi vado a mettere esplicitamente l'output e capire cosa sto testando e dove non funziona.
+
+[54:17] Professore: Per esempio in large io faccio un metodo con 7 cast test
+
+[54:23] Professore: Per esempio la mia test suite, composta da 7 test in questo caso, ci sono questi 1000 classi e 100.000 casi di test, trova a manina che la roba generale non funziona.
+
+[54:38] Professore: Allora, JUnit è una nave che si chiude in aereo e c'è una soluzione per automatizzare ancora di più questo, che prende il nome di JUnits.
+
+[54:53] Professore: E noi registro che ci fa esattamente questo, calcolando funzione e non funziona.
+
+[55:00] Professore: Perché adesso avremo un metodo che ci dice controlli che questo risultato è quello che ci dà questa comunicazione, però per l'identity unit, che io ho già provato a conoscere bene,
+
+[55:18] Professore: È molto ben integrato all'intervento che io scrivo, pure in eclipsa alla sua prospettiva da una parte, che ci permette di identificare subito se tutto sta funzionando o non sto funzionendo, e se ho scritto bene i test, cosa possa funzionare.
+
+[55:35] Professore: C'è un interno di libreria esterna, me la posso importare come manaven, me lo posso portare a modenia nel progetto, ma essendo un recarto del cuore di un progett
+
+[55:48] Professore: Io sulla classe che devo testare faccio click-test new JUnitTestCase in automatico lo capo come Wizz e gli dice guarda ti voglio creare per ora all'interno dello stesso folder vedremo tra un po' che non è una cosa corretta ma ti vogliono creare una classe che si chiama nome della classe da testare con il suffisso test
+
+[56:18] Professore: E in particolare la classe under test è calcolatrice, quindi per la classe Under Test e Calcolatrici ti voglio testare il metodo CalcolatiCeTest.
+
+[56:29] Professore: E poi il wizard fa un'altra cosa, dice guarda, CalcolatriCe ha a disposizione tanti metodi, in particolari c'ha MultiplicaIntint che tu hai definito più ovviamente quello che sguarda presso l'Object.
+
+[56:48] Professore: Tu cosa vuoi testare?
+
+[56:50] Professore: Tu in quale voglio testare solo l'Optimplica.
+
+[56:58] Professore: E adesso mi sta dicendo guarda però non c'è la libreria JUnit appresso, vuoi portarti nella libreria?
+
+[57:04] Professore: C'è JUniti 5 o 6 per i nostri fili di dati ci scintillano più che bene.
+
+[57:09] Professore: Ed eccoci qua.
+
+[57:11] Professore: E ad esso all'interno di questo
+
+[57:18] Professore: La cosa fondamentale, quando nella lezione scorsa abbiamo parlato del test, io ho detto che fare test richiede tre A. Arrange, Act e Assert.
+
+[57:41] Professore: Arange significa sentare le cose che ci servono.
+
+[57:46] Professore: Lancia l'esecuzione del codice, assert, asserisci, controlla, verifica.
+
+[57:51] Professore: Assert è una brutta parola in inglese, in italiano controlla verifica asserisce comunque.
+
+[57:58] Professore: Quindi controlla che l'act ha dato il risultato che è quello che mi ha predetto orario.
+
+[58:08] Professore: In JUnit il metodo di controllo si chiama assert equals quindi scriviamo adesso che
+
+[58:17] Professore: Asset equals, che cosa?
+
+[58:25] Professore: Che la funzione di moltiplicazione mi ha restituito il valore che mi aspettavo.
+
+[58:31] Professore: L'asset equals prende nella sua forma più semplice banalmente due parametri, expected and actual.
+
+[58:41] Professore: L''expected', per esempio 1
+
+[58:46] Professore: E l'actual è il valore che mi ha dato la funzione.
+
+[58:50] Professore: Quindi, mi sta mancando però la fase di arrangio.
+
+[58:57] Professore: Io devo avere una nuova istanza della calcolatrice, lanciare in esecuzione gli altri risultati e trovare che il risultato sia corretto.
+
+[59:05] Professore: Quindi io devo fare calcolattrice C uguale al mio calcolaltrice, esattamente come prima,
+
+[59:14] Professore: Poi dico, per esempio, int result uguale a c.o tipica 1 1 e adesso asset equals ho fatto un arrange, ho creato tutto quello che mi serve in termini di precondizioni, in questo caso
+
+[59:39] Professore: Non c'è nulla da testare, ho creato una classe che non ha attributi, quindi semplicemente la creo e basta.
+
+[59:45] Professore: Ho lanciato un'esecuzione.
+
+[59:48] Professore: Quello che voglio testare è il risultato.
+
+[59:51] Professore: Assetto, controllo che il risulatto sia quello che ho eseguito.
+
+[59:57] Professore: Lanciamo l'eseuzione e adesso succede una cosa carina.
+
+[01:00:01] Professore: E cambiando la prospettiva del registro, il pannello laterale è cliccato e nel pannella laterale
+
+[01:00:08] Professore: E' comparsa una cosa molto interessante, è comparsa in una green card.
+
+[01:00:14] Professore: Green card è il risultato che mi sta dando J-Unit per dire l'intera suite di test, in questo caso uno solo, è andata a conflitto.
+
+[01:00:27] Professore: In particolare mi sta danno poi, sempre prova della lista, come ve la trovate, ma mi sta dando tutta una serie di indicazioni, dicendo il calcolo dice best, adesso abbiamo un altro, vediamo,
+
+[01:00:39] Professore: All'interno di Calcolatrice Test ho lanciato in esecuzione test metriplica, ci ha messo una cartella di secondi che si prevede, e il risultato è bello, tutto a posto.
+
+[01:00:56] SPEAKER_01: Che c'è ancora dentro?
+
+[01:01:01] SPEAKER_01: No, no, no.
+
+[01:01:03] Professore: Ma questo codice non è strano, pure io non ho riuscito a mandare l'esecuzione.
+
+[01:01:07] Professore: Dice, vabbè, mandare un'esecuzione.
+
+[01:01:10] Professore: E dice, ma che bene!
+
+[01:01:11] Professore: Un genio come Interprise attraverso questo non mi richiede di lanciare il mail per l'applicazione.
+
+[01:01:19] Professore: Mi sta dando una magia, tra virgolette, mi sta permettendo di mandare in esecuzione la mia applicazione non attraversa mail, ma attraverse una cosa leggermente diversa.
+
+[01:01:30] Professore: Attraverse dei metodi speciali che vengono individuati con
+
+[01:01:37] Professore: Allora, sono riuscito a mandare l'esecuzione di un luogo di codice localizzato.
+
+[01:01:44] Professore: Quindi se il mio main si chiamava la classe e faceva cose complicatissime, io non stavo facendo niente dell'applicazione, anzi se volevo la classe
+
+[01:02:02] Professore: Prendetemi sulla fiducia, ma non c'è bisogno che lo faccio.
+
+[01:02:03] Professore: Ma la classe starter io la posso comunque cancellare, non la sto mai invocando.
+
+[01:02:05] Professore: Io ho quella che sta lanciando in esecuzione e la classe calcolatrice testa.
+
+[01:02:19] SPEAKER_05: Adesso capiamo un attimino, stiamo dicendo che JNUIT è un ambiente di esecuzione di test.
+
+[01:02:49] Professore: Che non richiede il lancio del mail dell'applicazione, ma è lui un runner.
+
+[01:02:56] Professore: E a questo punto, magari questo l'abbiamo già osservato, ma mi ha indicato perché al corso di last su tutte le date avevo utilizzato questo.
+
+[01:03:05] Professore: Perché io ho un runner che permette di seguire pezzi di cosa c'è a mio piacere all'interno del progetto.
+
+[01:03:13] Professore: Ogni classe che sta all' interno della sua pubblicità
+
+[01:03:18] Professore: È utilizzabile per eseguire qualche cosa.
+
+[01:03:26] Professore: Grazie al metodo Assert... Scusate ragazzi, qua dentro ci sono due cose nuove concettualmente.
+
+[01:03:33] Professore: Uno, il fatto che questa roba stava in esercizio di competenza dei clienti.
+
+[01:03:42] Professore: Tant'è un qualunque metodo con la traduzione test, in questo caso abbiamo una sola roba,
+
+[01:03:47] Professore: La seconda cosa molto interessante, ho un metodo Assertive Course.
+
+[01:03:51] Professore: Come è scritto Assertivo Course?
+
+[01:03:55] Professore: Eh?
+
+[01:03:55] Professore: È scritto Corsico.
+
+[01:03:59] Professore: Perché c'è scritto corsico?
+
+[01:04:01] Professore: Che significa che è costato?
+
+[01:04:03] Professore: Estratto.
+
+[01:04:04] Professore: Sto utilizzando una traduzione doppia su AssertivCourse?
+
+[01:04:08] Professore: No.
+
+[01:04:08] Professore: E' un metode statico che mi sono importato sopra la...
+
+[01:04:12] Professore: Gli importi che mi ha generato lui.
+
+[01:04:13] Professore: Quindi la utilizzo un po' come se fosse una keyword del linguaggio, per esempio questa era la metafora che avevamo a nostro tempo, gamma e beta.
+
+[01:04:23] Professore: E quindi ho un metodo di confronto.
+
+[01:04:28] Professore: Questo è da notare su console.
+
+[01:04:33] Professore: No.
+
+[01:04:34] Professore: Notate che all'interno di apptest, nel mio metodo test-multiple,
+
+[01:04:39] Professore: Io posso scrivere qualunque gioco di codice proprio, questo è assolutamente identico a un mail, e in realtà io mi calzo un termo, un router, e se mi c'è anche un mail mi riesco a richiamare tutti i mezzi del test.
+
+[01:04:52] Professore: Magari potreste anche voi ragionare su quali potrebbero essere il design pattern che ci sono alle spalle per far sì che funzioni questo.
+
+[01:05:02] Professore: Però ci si può ragionere direttamente in questo.
+
+[01:05:08] Professore: Quindi se voglio, o se mi posso servire, ci posso vedere sistemato, posso avere interfacce grafiche, non so qual è il mio termine d'avviso, posso fare qualunque cosa io voglia.
+
+[01:05:17] Professore: È purtroppo un codice in esecuzione in cui posso operare.
+
+[01:05:22] Professore: Se non vado ad utilizzare cose mie, non faccio il limite di utilizzare una serie di cose, l'output che ottengo è quella barra, Green Point.
+
+[01:05:32] Professore: Quella qua mi si sta mettendo verso qui.
+
+[01:05:34] Professore: Ok?
+
+[01:05:37] Professore: Però io, dall'altro lato, di testa ne avevo fatti 7.
+
+[01:05:44] Professore: Qua ne ho fatto 1 e ora li vorrei riportare anche qui.
+
+[01:05:50] Professore: E allora è stato un pochino complicato, non dal punto di vista dei codici perché parlavano, ma dal punto visto del ragionamento perché abbiamo da fare qualche osservazione.
+
+[01:05:59] SPEAKER_00: Quindi in questo momento dobbiamo capire come si può funzionare.
+
+[01:06:03] SPEAKER_00: Allora, in questo caso il programma non è semplice perché stiamo implementando un'altra cosa.
+
+[01:06:07] SPEAKER_00: Potremmo usare invece una moltiplicazione per capire se fosse uguale, però chiaramente non credo sia questo lo scopo.
+
+[01:06:13] Professore: Se questo invece che essere una moltiplicazione, l'autopiloto di un aereo ci prende 20 parametri dello stato dell'aereo e di tutti gli utenti con dei piloti eccetera, diventa proprio più complicato.
+
+[01:06:23] Professore: Però mi immagino che la stragrande maggioranza di voi non andrà a fare autopiloti, ma andranno a fare operazioni
+
+[01:06:32] Professore: Controlla che se io vado a trovare la media di uno studente è fisicamente la media dell'esame giusto.
+
+[01:06:38] Professore: Ok?
+
+[01:06:41] Professore: Allora, adesso io voglio aggiungere un secondo caso di testa.
+
+[01:06:49] Professore: E io ho parecchie strategie alternative per mettere un segundo caso di teste su cui vorrei ragionare con voi in termini di mancato istantaneo.
+
+[01:06:58] Professore: Allora...
+
+[01:07:02] Professore: Prima strategia.
+
+[01:07:08] Professore: E scrivo solito un altro.
+
+[01:07:09] Professore: Result uguale c punto moltiplica zero, zero.
+
+[01:07:18] Professore: Assent equals zero result.
+
+[01:07:27] SPEAKER_03: Uno.
+
+[01:07:29] SPEAKER_03: Funziona?
+
+[01:07:32] SPEAKER_03: E' un blocco di codice enormalissimo.
+
+[01:07:59] Professore: Fate finta che invece di esserci scritto pezza moltiplicata, ce l'ho scritto min su quattro.
+
+[01:08:02] Professore: Perchè non è un universitario?
+
+[01:08:03] Professore: Allora, volevo leggere le esecuzioni.
+
+[01:08:13] Professore: Ancora, barra verde.
+
+[01:08:16] Professore: Attenzione però perché qui abbiamo fatto una cosa abbastanza interessante.
+
+[01:08:21] Professore: Ne arrivavano un arrangiatta set che noi stiamo tornando a portare.
+
+[01:08:28] Professore: Abbiamo fatto un arrangio, io ho creato un oggetto e sotto poi ho invocato due luoghi dello stesso metodo.
+
+[01:08:34] Professore: Per questo specifico metodo la cosa la posso fare?
+
+[01:08:43] Professore: Sì perché il metodo non ha alcun side effect, se lo invoco n volte da zero è assolutamente identico a invocarlo n volte in sequenza
+
+[01:08:57] Professore: Ma questo è un caso naturalissimo.
+
+[01:08:59] Professore: Nella stragrande maggioranza dei codici, io immagino che qualunque metodo io vado a fare, vado ad operare su altri punti della classe, mi cambi lo stato della classe e quindi ogni volta che devo testare, devo risettare quella classe e poi solo dopo posso andare a fare una deliberazione.
+
+[01:09:17] Professore: Quindi sto dicendo che in generale quello che ho fatto qua è brutto.
+
+[01:09:27] Professore: Sto creando una volta, sto facendo un arrangio, un set up e poi sto invocando tante volte meno.
+
+[01:09:36] Professore: Molto più pulito resettare ogni volta.
+
+[01:09:41] SPEAKER_02: Questo è inutile, può essere...
+
+[01:09:43] SPEAKER_03: Cioè, dentro questo motivo, se non sarei autore di questi documenti, potrei dire che...
+
+[01:09:50] SPEAKER_03: Poi, per esempio, ti dico la...
+
+[01:09:56] SPEAKER_03: E' una macchina di suoi sogni.
+
+[01:10:01] Professore: 3 giga, 3 minimo, potrebbe essere qualunque cosa qui dentro.
+
+[01:10:04] Professore: E' un robot di condizioni assolutamente uguale al mio.
+
+[01:10:07] Professore: Però io vi voglio far capire una cosa e vi devo portare piano piano a maturare questa situazione.
+
+[01:10:13] Professore: Qui in questo momento sto facendo praticamente una fotocopia di quello che avevo prima.
+
+[01:10:22] Professore: Andiamoci a vedere quali erano i casi che avevo messo prima.
+
+[01:10:24] Professore: Allora, uno l'ho fatto, 3-5-11.
+
+[01:10:27] Professore: Quindi mi manca... 5-15.
+
+[01:10:42] Professore: 5-3-15, rilancio la risoluzione.
+
+[01:10:45] Professore: Sempre tutto bene.
+
+[01:10:47] Professore: Notare che adesso ci hanno messo, essendo più metodi,
+
+[01:10:50] Professore: Ci ha messo una frazione di tempo in più e adesso cominciamo a vedere quanto è il tempo di esecuzione.
+
+[01:10:55] Professore: Siamo sempre nell'ordine dei lesimi di secondo.
+
+[01:11:03] Professore: Adesso però arriviamo ad una cosa un po' più antipatica, cioè arriviamo allo slavo che non funzionava, 5 meno 2.
+
+[01:11:14] Professore: Quindi, regoliamo un altro, 5.
+
+[01:11:20] Professore: Meno 2, expected.
+
+[01:11:22] Professore: Meno 10.
+
+[01:11:25] Professore: Lanciamo l'esecuzione.
+
+[01:11:28] Professore: Red bar.
+
+[01:11:30] Professore: Redbar significa all'interno della mia suite di test, tra tutti gli altri casi di test almeno uno non è utile.
+
+[01:11:42] Professore: Adesso la domanda è quale?
+
+[01:11:47] Professore: E in particolare
+
+[01:11:49] Professore: Che cosa è successo?
+
+[01:11:50] Professore: La domanda adesso la faccio a voi.
+
+[01:11:53] Professore: Quanti casi di test c'ho avuto dentro?
+
+[01:12:05] Professore: Un caso di test in cui sto controllando più cose.
+
+[01:12:10] Professore: In realtà, scusate, ho detto una domanda.
+
+[01:12:13] Professore: Io non dovrei operare così.
+
+[01:12:15] Professore: Io dovrei sperare che ogni caso di
+
+[01:12:19] Professore: E a parte, io quello che vorrei in realtà è qualcosa di questo.
+
+[01:12:24] SPEAKER_00: Ma test positivi, test negativi, test per zero, così?
+
+[01:12:34] SPEAKER_03: Adesso sicuramente mi interperò con le parentesi.
+
+[01:12:38] SPEAKER_03: Vabbè, c'è così.
+
+[01:12:42] SPEAKER_03: Anzi, pensiamo anche a fare questa cosa.
+
+[01:12:47] SPEAKER_03: E lasciamoci partire.
+
+[01:12:54] Professore: Allora... Dunque, cosa sto testando nel primo caso?
+
+[01:13:01] SPEAKER_00: Però...
+
+[01:13:02] SPEAKER_00: Nel secondo caso?
+
+[01:13:10] Professore: Nel terzo caso?
+
+[01:13:20] SPEAKER_00: Adesso, la mia...
+
+[01:13:49] Professore: Test suite, quanti casi di test?
+
+[01:13:53] Professore: Ora sono 3.
+
+[01:13:54] Professore: Ok?
+
+[01:13:57] Professore: Adesso vi lanciamo in esecuzione.
+
+[01:14:01] Professore: Ho avuto RedBug, adesso sta succedendo una cosa molto molto bella.
+
+[01:14:07] Professore: Lui mi sta dicendo subito, test moltiplica per 1 è andata bene, test multiplica per 0 è andato bene.
+
+[01:14:13] Professore: Perché il test di comunicazione, positivo per negativo, mi ha portato a una differenza tra comportamento atteso e comportamento sembrato.
+
+[01:14:33] Professore: Che è esattamente quello che è successo.
+
+[01:14:35] Professore: Quindi adesso rendendo esplicite
+
+[01:14:41] Professore: Tutte le operazioni di test di alcune etniche, metodi e simpati io ho una cosa molto interessante.
+
+[01:14:49] Professore: Ho riuscito a rendere molto più evidente ed esplicito che cosa va bene e che cosa non va bene.
+
+[01:14:59] Professore: E notate un'altra cosa, questa è una cosa che mi ha sempre portato male in Genki.
+
+[01:15:07] Professore: Il caso test di moltiplicazione positiva e negativa.
+
+[01:15:10] Professore: E' un error o è una failure?
+
+[01:15:14] SPEAKER_02: E' una failure.
+
+[01:15:17] Professore: Error ha un significato diverso, error significa c'era inizialmente una schifezza così schifosa del codice che io non sono riuscito ad arrivare alla fine delle semplificazioni, si è proprio bloccato.
+
+[01:15:33] Professore: Quindi failure significa
+
+[01:15:35] Professore: Ho fatto tutte le esenzioni e al tanto di certi punti ho ottenuto un risultato divergente.
+
+[01:15:41] Professore: Error significa si è proprio bloccato qualcosa.
+
+[01:15:45] Professore: Noi non abbiamo error.
+
+[01:15:48] Professore: E la differenza che vi ho già detto questa mattina, si blocca o semplicemente conta differentemente?
+
+[01:15:54] Professore: Error significa si è bloccata.
+
+[01:15:56] Professore: Finiremo con un comportamento diverso.
+
+[01:15:59] Professore: Entrambi ci generano una rete base.
+
+[01:16:05] SPEAKER_02: Il numero è proprio... c'è un'eccezione un po' grande, per esempio.
+
+[01:16:07] SPEAKER_02: Geni non lo vuoi?
+
+[01:16:07] Professore: Ho un aritmetico che fuori, però ci stiamo parecchio per farlo.
+
+[01:16:25] SPEAKER_00: Il professore banalmente diceva che ora stiamo facendo una fortificazione della divisione del zero per vedere.
+
+[01:16:32] Professore: Sì, però non c'è un codice per fare la visione.
+
+[01:16:35] Professore: C'è qualcuna eccezione, non che c'ha l'uomo o l'aereo.
+
+[01:16:41] Professore: Non ci può affrontare.
+
+[01:16:43] Professore: Ok?
+
+[01:16:45] Professore: Allora, notate una cosa quello che ho fatto.
+
+[01:16:49] Professore: Ho implicitamente, a volo sotto lato studio, ho fatto una cosa che Robert Martin sarebbe tutto contento.
+
+[01:16:58] Professore: L'ho chiamato i nomi dei metodi di testa.
+
+[01:17:08] Professore: Totalmente esplicativo.
+
+[01:17:09] Professore: Allora, io non voglio mettere più asset all'interno dello stesso metodo perché altrimenti non riesco a capire quale asset è fallito.
+
+[01:17:23] Professore: Non voglio chiamare il criterio del test
+
+[01:17:27] Professore: Testi di comunicazione 0, 1, 2, 3, 4, 5... perché non capirei.
+
+[01:17:28] Professore: Io voglio che il test diventa essere totalmente autoesplicativo e capire subito cosa sta succedendo.
+
+[01:17:32] Professore: Io in realtà posso fare ancora una cosa migliore
+
+[01:17:57] Professore: Test moltiplicazione positivo per negativo fa negativo.
+
+[01:18:09] Professore: Test moltipliazione per zero fa zero, test moltipliazione uno per uno fa uno.
+
+[01:18:21] Professore: Perché questo è un oramello?
+
+[01:18:28] Professore: E quindi, in nome del metodo, che cosa mi sta facendo?
+
+[01:18:36] SPEAKER_05: Mi sta dicendo quale è stato l'errore, cioè cosa è andato sopra.
+
+[01:18:41] Professore: E quindi è una specifica.
+
+[01:18:44] Professore: Io sto vedendo che il test sta in qualche modo dilettando la specifica del prodotto di codice.
+
+[01:18:53] Professore: Se dico che nella moltiplicazione il positivo per negativo fa negativo e che un numero per zero fa zero, io sto dicendo che cosa devo fare con me?
+
+[01:19:04] Professore: Quindi il mio caso di test non solo controlla ma diventa anche parte della progettazione del metodo.
+
+[01:19:15] Professore: E a questo punto arriviamo alla cosa molto interessante che io potrei
+
+[01:19:22] Professore: Questo adesso diventa un po' come un cortocircuito mentale.
+
+[01:19:27] Professore: Prima scrivere tutti questi, e solo dopo aver scritto tutti questi io inizio a implementare il metodo che mi fa passare questi test.
+
+[01:19:39] Professore: E sono arrivato a quello che si chiama TDP Test Driven
+
+[01:19:57] Professore: Il mio sviluppo è test driven, e driven è il dato del test.
+
+[01:20:04] Professore: Io prima specifico cosa deve fare.
+
+[01:20:10] Professore: Guarda che uno per uno fa uno, un numero per zero fa zero, e un positivo per negativo fa negativo.
+
+[01:20:17] Professore: Solo dopo che ho specificato il comportamento di un software
+
+[01:20:22] Professore: Passo all'implementazione.
+
+[01:20:24] Professore: Il primo test è libero e costituito.
+
+[01:20:29] Professore: Questo, allora, test libero ed implementato è un altro scenario un po' autotestivo ma cambia completamente il modo con cui scriviamo codice.
+
+[01:20:43] Professore: Se io prima penso al test e poi scrivo il codice, io ho due vantaggi immensi.
+
+[01:20:51] Professore: Uno
+
+[01:20:52] Professore: Io sono obbligato a focalizzarmi sulle specifiche, su cosa fa.
+
+[01:20:58] Professore: Adesso questa modificazione, ragazzi, io lo sto veramente utilizzando come una f di x, proprio è una definizione di funzione.
+
+[01:21:08] Professore: Io voglio calcolare che y sia uguale a f di z. Come è fatta f dentro?
+
+[01:21:14] Professore: Posso vedere?
+
+[01:21:15] Professore: Io vogliono ragionare in cosa fa questa funzione?
+
+[01:21:20] Professore: È un...
+
+[01:21:22] Professore: Totale forzatura che mi costringe a pensare prima di imprendere, prima di trovare il software e tutte le cose.
+
+[01:21:36] Professore: Due, se io ragiono in questo modo, io naturalmente mi trovo obice perché è stabile, perché la cosa non è obbliga,
+
+[01:21:50] Professore: Se questo metodo moltiplica, io l'avessi definito come Void Moltiplica con un Sistema Auto, che conseguenze avrei preso?
+
+[01:22:05] SPEAKER_02: Potremmo fare così.
+
+[01:22:08] SPEAKER_02: Potevo utilizzare J1.
+
+[01:22:09] SPEAKER_02: Facendo il metodo di raccolta della pagina internazionale.
+
+[01:22:19] Professore: Adesso stiamo capendo il concetto di testability, di quanto un codice è testabile.
+
+[01:22:20] Professore: Se un metodo lo definisco come void
+
+[01:22:47] Professore: E' complicato capire questa faccenda.
+
+[01:22:49] Professore: Magari posso andarmi a capire i side effect e cambiare qualche stato di modo più variabile del stato della classe.
+
+[01:22:56] Professore: E' pazzesco!
+
+[01:22:58] Professore: E tra l'altro, un metodo definito come voi, una funzione definita come voi è una funizione.
+
+[01:23:07] Professore: Se la funzione non esiste, scendete da dove è la funizione?
+
+[01:23:11] Professore: Allora, introdurrete obbligate
+
+[01:23:16] Professore: L'utilizzo di jqueryt ha vantaggi interessanti che mi permette di ragionare molto meglio su specifiche di una funzione e sui costabili del mio ruolo culturale.
+
+[01:23:34] Professore: Ok?
+
+[01:23:36] Professore: Iniziamo, ma questo è uno spoiler per la lezione prossima.
+
+[01:23:44] Professore: Genuine vedremo tra una lezione che ha anche un enorme impatto su questi accoppiamenti.
+
+[01:23:51] Professore: Quindi non solo migliora questi aspetti, ma ci miglionerà tantissimo anche principalmente qui.
+
+[01:23:59] Professore: Ok.
+
+[01:24:03] Professore: Ma io posso controllare solo...
+
+[01:24:04] Professore: Allora, esempio didattico da veramente prima elementare sulla comutatività della moltiplicazione.
+
+[01:24:14] Professore: Ovviamente però è un esempio estremamente didattico, dove io sto andando a controllare un'uguaglianza tra due valori.
+
+[01:24:22] SPEAKER_00: Però se immaginiamo un attimino
+
+[01:24:43] Professore: Magari nel nostro insieme di cose che abbiamo sviluppato posso aver fatto anche cosettine un po' più avanzate, un confronto tra due valori uguali.
+
+[01:24:58] Professore: Magari posso avere necessità di sapere se una struttura dati contenga un certo valore,
+
+[01:25:08] Professore: Il risultato non si da equals, ma se sia magari maggiore di qualcosa, migliore di qualcosta, diverso.
+
+[01:25:18] Professore: O anche banalmente sto lavorando l'obbligato per voler dire assert equals questo a forza.
+
+[01:25:27] Professore: Magari è un po' più carino e posso dire certamente assert true, assert false.
+
+[01:25:32] Professore: Allora, Jake Witt
+
+[01:25:36] Professore: Nella sua versione più semplice è questo, l'assertive course è head test messo prima di ogni metodo con assertive course.
+
+[01:25:46] Professore: Allora, stai pensando, se io prendo un metodo e lo tolgo head test, metto il lancio ed esecuzione, è diventato visibile.
+
+[01:25:58] Professore: Quindi, JUnit, lancio, esecuzione, tutti i metodi che hanno il programmation head test.
+
+[01:26:05] SPEAKER_05: Una cosa,
+
+[01:26:06] SPEAKER_05: Quindi, cosa fa GeoWit?
+
+[01:26:07] SPEAKER_05: Nel momento in cui compriamo questo codice
+
+[01:26:35] Professore: Si va a controllare tutti i metodi reti-testo, li mette in un elenco e poi lancia un random.
+
+[01:26:43] Professore: Eseguendo uno alla volta, uno deve separarli e due gli altri.
+
+[01:26:54] Professore: L'ordine di esecuzione non è garantito.
+
+[01:26:57] Professore: Quindi non li esegue in quest'ordini necessariamente.
+
+[01:27:03] Professore: Questo in alcune situazioni potrebbe avere dei compagni.
+
+[01:27:05] Professore: Quindi non dovete presupporre che questa sia la sequenza di esecuzione.
+
+[01:27:09] Professore: Prende tutti gli headless di tutto il progetto, li mette in una sua struttura dati e poi spisita in qualche modo questa strutture dati per eseguire gli headness.
+
+[01:27:23] Professore: Ci sarà un epsilon ceno su chi lo deve testare.
+
+[01:27:31] Professore: Ma questo ve l'ho già raccontato.
+
+[01:27:33] Professore: Già, e fondamentalmente la parte più importante è l'incontro del testo.
+
+[01:27:38] SPEAKER_02: Il nome dell'inconto è la più importante attività di un incontro che possiate fare sulla società.
+
+[01:27:47] SPEAKER_02: E questo ti riferiva ai valori del test?
+
+[01:27:49] SPEAKER_02: No, allora... ...
+
+[01:28:01] SPEAKER_05: Che cosa vi ho dato oggi?
+
+[01:28:01] SPEAKER_05: Oggi vi ho fatto una visione su quali sono gli strumenti per fare test automatici.
+
+[01:28:31] Professore: Cosa ne sta fuori a questo punto?
+
+[01:28:34] Professore: La costanziale che resta per lui è capire come testare.
+
+[01:28:47] Professore: Io qui sto facendo tre test, uno per uno, zero per zero e cinque per meno due.
+
+[01:28:52] Professore: Mi basta?
+
+[01:28:54] Professore: E dove devo arrivare?
+
+[01:28:57] Professore: Allora, nel suo fianco, guardando qui,
+
+[01:29:00] Professore: Tre lezioni, più probabilmente un paio di esercizioni in cui dovremo capire quali sono i casi da restare e quali le strategie per capirle.
+
+[01:29:16] Professore: Mi sento più o meno confinato a fermarmi, però io non voglio fare a occhio sulla tua comunicazione 0x0, 1x1
+
+[01:29:25] Professore: Ma lo puoi fare con un approccio metodologico, soprattutto algoritmico e ripetibile.
+
+[01:29:32] Professore: Tant'è che l'esercizio principale che ti darò destino allo script di Ingenieria del software sarà io vi scrivo una storiella, calcolo la media tra questo, questo e quello, identificami, dimmi quanti sono i casi di testa che ci voglio, identificamene almeno un certo numero e per due scrivi il codice genetico.
+
+[01:29:54] Professore: La parte cruciale del testing, quindi non è questa.
+
+[01:29:58] Professore: Io qua vi ho dato il cammino per lanciare le esecuzioni di test ma la parte interessante di pensiero che capirete quali sono i valori da testare e controllare.
+
+[01:30:15] Professore: Perché ovviamente, ritorniamo a quello che avevo detto prima
+
+[01:30:19] Professore: Io non posso provare in maniera esaustiva, se lo dovessi provare io dovrei fare per 4 miliardi il numero di metodi cioè il prodotto cartesiano di tutto il dominio di questo e di tutto quello di questo.
+
+[01:30:35] Professore: Tra parentesi se questa funzione fosse una funzione ternaria con tre operatori preparati quindi io ho un dominio per questo, un dominione per questo o un dominion per questo
+
+[01:30:46] Professore: E adesso magari cominciano a capire anche un pochino di più, perché...
+
+[01:30:50] Professore: Nel primo conto diceva che c'è più di due parametri nelle lezioni.
+
+[01:30:55] Professore: Ragioniamoci come è vero, perché dipende dal prodotto cartesiano dei domini dei parameti di teoria.
+
+[01:31:02] Professore: Allora, l'obiettivo delle nostre leziones è capire come minimizzare il numero di case di test, il numero metodi and test
+
+[01:31:14] Professore: Massimizzando la nostra confidence che stiamo testando tutte le cose importanti.
+
+[01:31:29] SPEAKER_05: Cosa interessante è che ci faccio un attimo un piccolo spoglio a questo punto, il collega mi ha fatto una domanda molto interessante.
+
+[01:31:36] SPEAKER_05: Ma posso controllare tutti i casi non giusti?
+
+[01:31:39] SPEAKER_05: Esempio, io faccio io l'esempio.
+
+[01:31:41] Professore: Posso controllare...
+
+[01:31:59] Professore: Quindi vedremo che la famiglia di asset in realtà è molto più ampia e nel momento in cui abbiamo capito la famiga di asset, possiamo passare a capire come metodologicamente e algoritmicamente individuare valori interessanti da acquistare.
+
+[01:32:22] Professore: Ok?
+
+[01:32:23] Professore: Allora, ultima lezione prima della pausa, quindi ci chiediamo
+
+[01:32:28] Professore: Venerdì alle 21.00 per la nuova intercorsa.
+
+[01:32:38] Professore: Dopo tutta questa parte ci torniamo alla parte di Clean Code e Benesmeder Refactoring.
+
+[01:32:47] Professore: Sarà invece una domanda di analisi, una domand di Clean code che è una domande di teoria
+
+[01:32:57] Professore: Ho forse due domande di te, Enrico, ma questo è un incontro, scusate ragazzi, Benzman, Refactoring e Open Incontro da mettere tutti insieme.
+
+[01:33:05] Professore: E uno o due domani.
+
+[01:33:06] SPEAKER_03: Eh, dove l'hai fatto?
+
+[01:33:21] Professore: Allora, la tabella di Cockburn.
+
+[01:33:33] Professore: Anche se comunque la parte dell'esercizio lì non è, come vi ho rispondato, un campo da volere, la parte del l'esercizio l'ho scritto bene il flusso, mi sono
+
+[01:33:47] Professore: Ho ricordato e ho pensato di tutte le cose che possono andare storte, io ho messo una pubblica qui.
+

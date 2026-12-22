@@ -1,0 +1,66 @@
+[00:00] Professore: Cosa vogliamo fare e qual è il nostro obiettivo?
+
+[00:04] Professore: Allora...
+
+[33:30] SPEAKER_02: Si presuppone che lo studente sappia già i prerequisiti per fare richiesta?
+
+[33:36] SPEAKER_04: Si presupone che lui sappia che deve aver dato gli esami o magari...
+
+[34:11] SPEAKER_02: Quindi potrebbe essere utile una sezione che spiega, quindi che fa tipo prerequisiti alla quale lo studente può accedere.
+
+[34:22] SPEAKER_02: Informativa?
+
+[34:23] SPEAKER_02: Informativa, sì.
+
+[34:24] SPEAKER_02: Può essere utila.
+
+[34:25] SPEAKER_03: Però nello use case non lo vedo... Spona.
+
+[34:29] SPEAKER_03: Allora...
+
+[34:33] SPEAKER_06: Grazie.
+
+[35:01] Professore: Quali sono le funzionalità che la dignità assistante o il studente può avere come obiettivo?
+
+[35:05] Professore: Voglio iniziare a informarvi su cosa c'è.
+
+[35:07] Professore: Quindi io la vedrei, visualizza i locini disponibili con una funzionalizzazione e un goal.
+
+[35:14] Professore: Cioè l'utente ci sveglia una mattina, mi immagino che tutti voi abbiate una discreta curiosità di capire come funzionano i locinio, quali sono, dove si stanno.
+
+[35:22] Professore: Visualizza i rocini disponibiliti.
+
+[35:30] Professore: Grazie a tutti.
+
+[38:47] Professore: Allora, adesso cominciamo ad andare un pochettino più sul grigio.
+
+[38:53] SPEAKER_06: Come carico un tirocinio?
+
+[39:01] Professore: Allora ho una proposta che sta arrivando che a dire ci devo mettere un amministratore, probabilmente più di un amistratore amministativo della segreteria che può caricare le
+
+[39:18] Professore: Però poi mi aspetterei una domanda, ma i tirocini vogliamo dare possibilità alle aziende di caricarli direttamente?
+
+[39:29] Professore: O l'azienda manda una mail a un omino e l'omino le carica?
+
+[39:33] SPEAKER_03: L'omina le cariche perché devono essere convenzionate.
+
+[39:38] Professore: Però cominciamo a strisciare un po' i requisiti, cioè come fanno a comparire questi tirocine nel sistema?
+
+[39:47] Professore: Dobbiamo, da bravi ingegneri del software e da bravissimi ingeggeri dei revisiti, ragionare su pro e contro di varie alternative per capire dove andare a parare.
+
+[39:59] SPEAKER_06: Quindi a questo punto mettiamo un nuovo attore
+
+[40:16] Professore: Quindi stiamo dicendo che ci sarà sicuramente un insieme di funzionalità, tra virgolette, di front office offerto dal sistema verso lo studente, ma c'è una serie di funzionamenti back office dove l'omino in segreteria inserisce i dati sull'indirizzazione e vediamo cosa fa.
+
+[49:53] SPEAKER_06: Grazie.
+
+[01:03:00] SPEAKER_03: Qualcosa che ci intenda, una sorta di patch automatico.
+
+[01:08:58] SPEAKER_02: Il svantaggio è delegare la gestione e tutta la parte di logica.
+
+[01:09:00] SPEAKER_02: Lo svantaggio è che però non ho il controllo di quello che fa.
+
+[01:09:01] SPEAKER_02: In questo caso no.
+
+[01:09:36] SPEAKER_02: Sì, esatto.
+

@@ -1,0 +1,914 @@
+[00:00] Professore: Abbiamo questo testing, che probabilmente è un metodo naturali.
+
+[00:07] Professore: Poi abbiamo questo classico successivo che è il testing di classi di analisi aerostatica.
+
+[00:14] Professore: Abbiamo un software nuovo che deve essere supportato e come a questo punto
+
+[00:28] Professore: La fase di arrancamento avesse una importanza totalmente differente.
+
+[00:33] Professore: Era cruciale mettersi in uno stato, in qualche modo, voluto per poter fare il test.
+
+[00:40] Professore: Ma ha successo che stavamo iniziando a vedere un vero punto del test che era quello di vedere i test di classi che sono condizionati per loro.
+
+[00:48] Professore: Quindi io non ho più una singola classe con un singolo stato ma ho N classi con N stati che devo riuscire a testare insieme.
+
+[00:57] Professore: Iniziamo con un esempio banale che prendiamo con gli ordini del driver per cominciare a capire un pochettino strategie, ma in realtà poi il punto interessante e cruciale sarà quello di ragionare con qualche esempio un po' più complesso.
+
+[01:15] Professore: Facciamo un piccolo spoiler, immaginiamo di dover testare un carrello di un sito di commercio elettronico che vuole terminare con un acquisto.
+
+[01:27] Professore: Se io voglio testare un carrello con un acquisto, io sono un po' in difficoltà nel coinvolgere ogni volta i titoli di pagamento elettronico.
+
+[01:38] Professore: Ogni test io faccio una bella transazione verso una banca che poi devo annullare dicendo ma guarda che stanno venendo soldi finiti e quindi ci troveremo a dare un pochino di difficoltù e capiamo la vera essenza degli investimenti.
+
+[01:54] Professore: Allora, prima l'altro.
+
+[01:56] SPEAKER_05: Vostè scusi ma in quel caso il servizio di pagamento è comunque un servizzo esterno, con noi che stiamo facendo il software ci entra poco no?
+
+[02:04] Professore: Sì però io potrei avere una mia classe gateway che si interfaccia con i servizi di pagamenti.
+
+[02:09] Professore: E quindi qua penso che potremmo intervenire.
+
+[02:10] Professore: Capisci?
+
+[02:11] Professore: Allora, primo punto fondamentale, stavamo parlando del software Traveler e avevamo fatto questo discorso del...
+
+[02:24] Professore: Stato giornale che riprende la stringa di weather e se piove vai con la macchina e non vengono bici.
+
+[02:33] Professore: E abbiamo cominciato a vedere che questo codice, così come sta, non è testabile in alcun modo per una svariata quantità di motivi.
+
+[02:43] Professore: Il primo è che questo Codice al momento, inizialmente lo avevano definito con dei system out
+
+[02:54] Professore: Inizialmente lo avevamo definito come System Out, ed essendo come System out ci siamo presi conto che quello non era assolutamente quest'altro.
+
+[03:07] Professore: A questo punto avevano cominciato l'universitaria con il nostro codice mettendo stringhe
+
+[03:14] Professore: Queste stringhe venivano riportate verso l'esterno e ci permettevano, a me, di avere una eccezione sulle asserzioni.
+
+[03:22] Professore: Quindi come d'assegurare che la stringa sia effettivamente con le mani.
+
+[03:27] Professore: E quindi potremmo iniziare a provare qualcosa.
+
+[03:32] Professore: Quindi eravamo arrivati ad autofendere notevolmente per l'autofendita.
+
+[03:36] Professore: Quello che vorremmmo fare adesso è creare un nuovo traveller
+
+[03:50] Professore: E poi dico, ti butto scacchiere le pinne.
+
+[04:10] Professore: Asservi quals... Si chiude che...
+
+[04:17] SPEAKER_00: Lui, mi pare questo.
+
+[04:23] Professore: Ok?
+
+[04:30] Professore: Facciamo l'esecuzione, testa e... Fade error.
+
+[04:51] SPEAKER_00: Aspettate un secondo per vedere, aspettate che si spalma lo sdurma.
+
+[05:01] Professore: Perfetto.
+
+[05:04] Professore: Quindi lanciate le selezioni e vi invaro.
+
+[05:06] Professore: Ok!
+
+[05:20] Professore: Allora, come vi dicevo questo codice, l'abbiamo già visto, presenta una varia di problemi in termini di accoppiamento.
+
+[05:28] Professore: Non posso aggiungere un nuovo momento di trasporto all'interno di un traveller senza andare a modificare il codice di traveller e in generale il problema cruciale di questa classe è che le idee si stanno distanziando.
+
+[05:44] Professore: In generale la distanziazione
+
+[05:47] Professore: Una brutta cosa all'interno del mondo.
+
+[05:49] Professore: Quanto più io distanzio classi, meno una classe, tanto più credo che questa classe sia completamente legata a me.
+
+[06:00] Professore: Ne abbiamo già parlato, ingegneri in modo generico, come abbiamo parlato di design, non posso aggiungere nuovi mezzi di trasporto.
+
+[06:08] Professore: Però adesso il fettore potrà ragionare da su.
+
+[06:12] Professore: Un punto cruciale della...
+
+[06:15] Professore: Allora, io voglio fare UniFest.
+
+[06:17] Professore: L'abbiamo accennato la volta scorsa.
+
+[06:24] Professore: Magari Card e Bike li stanno realizzando altri team, altri fornitori che magari hanno dei tempi differenti.
+
+[06:32] Professore: Io non posso stare fermo a sapere se questa programmazione logica deve permettere di stare più giorni a funzionare o in attesa che loro lo facciano.
+
+[06:41] Professore: Allora cosa si fa?
+
+[06:44] Professore: sostituisce la classe che ci sopporta nello fine dei servizi con un simulacro di quella classe.
+
+[06:56] Professore: Quello che vogliamo arrivare ad ottenere si chiama Staff Holding.
+
+[07:00] Professore: Che vuol dire Staff Holding in inglese?
+
+[07:06] Professore: Lo sapete?
+
+[07:10] Professore: E' l'impalcatura che si fa fare lavori e di figure palazzi.
+
+[07:16] Professore: In particolare, questa è la mia unità da testare in palco.
+
+[07:27] Professore: Questa mia unitù da testae è l'esistenza.
+
+[07:39] Professore: Verso altri unit, altre classi.
+
+[07:42] Professore: Allora, la prima cosa, io devo riuscire a lanciare in esecuzione la mia unit e quindi mi serve un driver.
+
+[07:53] Professore: Un driver è una classe che lancia in eseguzione il mio test.
+
+[08:00] Professore: Conosciamo strategie per lanciar test?
+
+[08:04] Professore: C'è il unit.
+
+[08:07] Professore: Questa è, tra parentesi, JUnit.
+
+[08:11] Professore: È il mio driver della...
+
+[08:16] Professore: Questo non è una recente, non vuol dire che fa partire la mia unica.
+
+[08:24] Professore: Il problema allora è che io non voglio sta roba.
+
+[08:25] Professore: Anche perché ho bisogno di questa roba, ma a più che venga con altra roba e altra, altra potenzialmente non mi vorrà neanche presso dietro.
+
+[08:33] Professore: Allora, cosa ti cambia talmente?
+
+[08:35] Professore: Sostituiscono
+
+[08:37] Professore: Queste classi come test da lavoro con un doppione.
+
+[08:49] Professore: Io non ci metto la vera classe car, ma ci mettono una classe car simulata.
+
+[08:57] Professore: E immaginiamo che la classe car abbia una complessità immensa per arrivare a fare quel metodo
+
+[09:03] Professore: Per cacciarci brum, che brum magari chiede all'autore, all'acceleratore, alla batteria e così del genere.
+
+[09:12] Professore: Il drive più la unit, più il test double, che ancora non abbiamo capito cosa sono, insieme formano il mio scaffolding che mi permette di testare in isolamento questi.
+
+[09:26] Professore: Ho però capito che cosa sono questi test, questi double.
+
+[09:32] Professore: Esistono
+
+[09:40] SPEAKER_03: Questa c'è lì?
+
+[09:48] SPEAKER_03: No, è una pagina rossa con un foglio di carta.
+
+[09:53] SPEAKER_03: Secondo me non è un fogli di carta, tipo la livretta di qualcuno che si è schiattato.
+
+[09:57] SPEAKER_03: È sempre un foglie di carta!
+
+[09:59] SPEAKER_03: Quella è una bucchetta.
+
+[10:00] SPEAKER_03: Oh allora sì!
+
+[10:03] SPEAKER_03: Buonasera!
+
+[10:10] SPEAKER_03: I test Gabor esistono in tre categorie.
+
+[10:40] Professore: Allora, la prima categoria più sciocca si chiama Test Stub.
+
+[10:46] Professore: Stub pensavete che può dire in inglese il moncone?
+
+[10:48] Professore: Stub è il monchone, il moncherino, un pezzo... Un test stub è un metodo che restituisce sempre lo stesso valore.
+
+[11:00] Professore: Immaginiamo di avere un gateway di pagamento che deve fare il controllo della carta di credito, questo classe
+
+[11:06] Professore: Con una serie di metodi, fa dei controlli complicatissimi ma alla fine ci restituisce true o false.
+
+[11:11] Professore: E' andato bene o non è andato?
+
+[11:14] Professore: Un testo STAV è una classe simulata che sostituisce quella lì reale che magari mi restituisce sempre true o sempre false.
+
+[11:24] Professore: Ok?
+
+[11:25] Professore: Quindi...
+
+[11:28] Professore: Restituisce... Sempre lo stesso valore.
+
+[11:39] Professore: Poi abbiamo i MOOC.
+
+[11:41] Professore: I MOOC sono una missione un filo più intelligente dello STAB.
+
+[11:47] Professore: Non restituisco sempre lo stesso valore, ma magari faccio che una volta ho 10 invocazioni che in qualche modo riesco a tracciare, restituisca un forse.
+
+[11:57] Professore: Ok?
+
+[11:57] Professore: Oppure credi, con l'ultimo ruolo che ne ho 8000 euro, restituisco forse, quindi mentre questo è semplicemente un retardo da valore qua magari ci posso mettere un filofilo di logica.
+
+[12:08] Professore: Ok, terzo livello di complessità sono i test fake.
+
+[12:16] Professore: I test fake invece stiamo parlando di una classe complessa ma non della reale complessita dell'oggetto reale che vado a sostituire come dipendenza.
+
+[12:26] Professore: devo parlare con un database immenso e sterminato, sostituisco questo database immanso e sterminato con un memory database che contiene
+
+[12:38] Professore: 100 duble.
+
+[12:40] Professore: Ok?
+
+[12:41] Professore: Quindi abbiamo, ovviamente la differenza è un po' sfumata, ma il concetto è che abbiamo tre livelli di simulacri che bisogna mettere per isolare questo.
+
+[12:53] Professore: Uno che esige del nostro valore, uno che ha un minimo minimo di logica e uno invece che fa qualcosina in più, ma comunque lo scenario molto più limitato rispetto a quello originale.
+
+[13:04] Professore: Attenzione però che io non posso fare di questi
+
+[13:08] Professore: Non voglio che i blocchi di codice siano troppo complessi, perché una complessità eccessiva qua dentro potrebbe nascondere dei paghi.
+
+[13:15] Professore: Quindi io devo riuscire a testare i metodi che sono qui dentro.
+
+[13:20] Professore: E se qua dentro ho 100 libri di codici, io non sono più pensando in questo.
+
+[13:24] Professore: Sono unito a queste 100 libbre di codices che sono un ottimo punto dove nascondere dei pagli.
+
+[13:30] Professore: Allora, ma capite come tutto questa roba però si metta all'interno di J1?
+
+[13:38] Professore: Allora...
+
+[13:47] Professore: E adesso parliamo anche come il design di questo blocco di classico.
+
+[13:59] Professore: Andiamo subito a dare un attimo al cazzino, andiamo al fianco perché il professor voleva che ci facciamo vedere.
+
+[14:08] SPEAKER_00: Allora, il concetto fondamentale è che io posso all'interno della mia classe
+
+[14:38] Professore: Un cavo di produzione con, immaginiamo, un complicatissimo codice che richiama una marea di altri classi.
+
+[14:47] Professore: Quindi questo adesso mi ricorda bene.
+
+[14:51] Professore: Cosa faccio?
+
+[14:53] Professore: Primo scenario super basic.
+
+[14:57] Professore: Mi vado a creare una classe stub e quindi voglio dire new class
+
+[15:08] Professore: CarStub.
+
+[15:12] Professore: CarStab include un metodo Mood che questa volta non ha senz'obbligazioni e restituisce sempre un problema.
+
+[15:33] Professore: Però adesso arrivo alle grosse difficoltà, perché
+
+[15:37] Professore: Qua dentro io devo dire, car stop c uguale mio car stop.
+
+[15:46] SPEAKER_05: Cosa abbiamo detto?
+
+[15:47] SPEAKER_05: Non si deve mai modificare il codice di una classe reale?
+
+[15:50] Professore: Esatto!
+
+[15:51] Professore: Quello che abbiamo detto è che adesso sto facendo una cosa che è terribile.
+
+[15:54] Professore: Sto sostituendo, sto modificando il mio codice in produzione per far passare la mia testata al fine di poter testare questa classe real
+
+[16:07] Professore: Gli devo sganciare la classe car reale, gli devo mettere quella for work e me lo devo distribuire qua dentro.
+
+[16:16] Professore: Brutta sta cosa.
+
+[16:17] SPEAKER_05: Questa è un'idea, no?
+
+[16:20] Professore: Che è quella di mettere CarStab come figlio... Prima soluzione, CarStub non è una classe singola ma in realtà è una Extended Car
+
+[16:37] Professore: E questo mi dimezza il problema, perchè adesso io posso dire CargC è uguale a NewCarsTab.
+
+[16:48] Professore: Non l'ho risolto, ho dimezzato ma non l'ha risolta.
+
+[16:54] Professore: Come lo risolvo?
+
+[16:57] Professore: Con la soluzione che abbiamo già visto al suo tempo con l'introduzione di un'interfaccia.
+
+[17:04] Professore: Quindi se io vado a dire
+
+[17:07] Professore: Diciamoci anche fare il refactor G1, quindi il resto refactor extra in defesa.
+
+[17:18] Professore: Io voglio che faccia vehicle che includa il metodo mu, car implements vehicle e bike implements vehicles e car stub implements vehicles.
+
+[17:37] Professore: Ok?
+
+[17:42] Professore: Ancora però non ho risolto nulla.
+
+[17:45] Professore: Non ho risolti nulla per come è fatto il mio codice, ma adesso la modifica è immediata.
+
+[17:50] Professore: Perché basta che io abbia una colonna del filenzingection.
+
+[17:57] Professore: Io nel mio codici tolgo questo, io voglio fare
+
+[18:07] Professore: Quali cose posso scegliere?
+
+[18:09] Professore: Io adesso posso dire...
+
+[18:16] Professore: Però...
+
+[18:18] SPEAKER_05: Poi c'è anche un altro problema, fatto così io non ho il massimo.
+
+[18:21] SPEAKER_06: Come faccio a cominciare su Drain?
+
+[18:23] Professore: Come faccia a cominciare su Rain?
+
+[18:25] SPEAKER_05: Una bella parte...
+
+[18:28] Professore: Se tu dici Drain, prima lo devi mettere da un'altra parte.
+
+[18:31] SPEAKER_05: Una bela parte...
+
+[18:33] SPEAKER_05: E quindi...
+
+[18:35] Professore: Posso sequestrare
+
+[18:37] Professore: Questa logica in una factory.
+
+[18:42] Professore: Quindi a questo punto, questo string-weather come potete vedere qui bianco, mi crea una nuova classe, FACLEFACTORY, che ha un pub
+
+[19:08] Professore: Vehicle.
+
+[19:10] Professore: Get vehicle, get distance.
+
+[19:13] SPEAKER_00: Andiamo.
+
+[19:18] SPEAKER_00: String weather.
+
+[19:21] Professore: E adesso do l'ottima scopertina.
+
+[19:30] Professore: If weather.equals read
+
+[19:37] Professore: Non so il problema.
+
+[19:40] Professore: Perchè?
+
+[20:06] SPEAKER_05: E' la stessa cosa, innanzitutto non stiamo istanziando niente di diverso, oddio si però... Questa logica non c'è più.
+
+[20:30] SPEAKER_06: E per questo non siamo direttamente nel test.
+
+[20:35] SPEAKER_05: Qui si dovrebbe fare un before all in questo caso.
+
+[20:46] SPEAKER_05: Lo scopriamo.
+
+[21:06] SPEAKER_05: Noi stiamo testando sullo stesso Traveler, però su un test singolo.
+
+[21:25] SPEAKER_05: Cambia poco.
+
+[21:27] SPEAKER_05: Ma se si può fare...
+
+[21:29] SPEAKER_05: Così siamo nel momento in cui cambia un minimo di logica in Traveler
+
+[21:36] SPEAKER_06: Intanto abbiamo anche una classe factory che andremo a testare, anche quella poi...
+
+[21:41] Professore: Allora...
+
+[21:46] Professore: Adesso io sto testando veramente Travel & Consolamento.
+
+[21:55] Professore: In realtà sto testandolo solo perché ho spostato la mia parte della logica... ...all'intervento dei dettagli.
+
+[22:05] SPEAKER_00: Esatto!
+
+[22:09] SPEAKER_00: Questo è un uomo che non c'è mai.
+
+[22:16] SPEAKER_00: Che cosa fa questo?
+
+[22:22] SPEAKER_00: Io non lo capisco.
+
+[22:27] SPEAKER_06: Qua sta ritornando una car, e non un car stato.
+
+[22:36] SPEAKER_06: Però poi si può cambiare il codice di traduzione.
+
+[22:40] Professore: Questo è un problema di programmazione?
+
+[22:53] SPEAKER_05: Questo è veramente un momento in cui...
+
+[22:58] SPEAKER_05: Qua può ritornare Car, però noi possiamo fare...
+
+[23:02] SPEAKER_05: Io metterei un metodo di costruzione all'interno della signa proprio della factory in modo che glielo possiamo dare al test e quale...
+
+[23:32] Professore: In qualche modo dobbiamo modificare la factory, per far sì che la factory possa capire e esaminare uno scenario di testa.
+
+[23:40] Professore: E qua dentro lasciare una scelta un po' più variegata di stabilizzazione.
+
+[23:50] Professore: Quindi lo che devo fare, vedendo la factory prendo il secondo parametro che è boolean disk test
+
+[24:02] Professore: Potrei ragionare su delle variabili d'ambiente globale?
+
+[24:10] SPEAKER_06: Potremmo pensare direttamente al costruttore dell'oggetto che vogliamo che stenda car.
+
+[24:16] SPEAKER_05: Eh, io questo dicevo...
+
+[24:17] SPEAKER_06: O che implementi micro...
+
+[24:19] SPEAKER_05: Scusi, nel momento in cui facciamo che CarStub stende car, noi possiamo fare poi nel test...
+
+[24:27] SPEAKER_05: Nel test facciamo CarC uguale NewCarStub... Si può fare, giusto?
+
+[24:32] Professore: Se non voglio testare il factory,
+
+[25:03] Professore: Io dal test gli inietto lo stabile, castato però a qualcosa che lui si aspetta.
+
+[25:17] Professore: Non sto più testando a questo punto se sta funzionando lo switch screen e quello dovrò capire come fare ma in questo momento grazie all'iniezione di dipendenze non mi stanzio niente qua dentro
+
+[25:32] Professore: Semplicemente mi faccio passare dall'esterno qualcosa che è stato all'interfaccia, ho un nuovo significativo vantaggio e posso sostituire la versione reale della dipendenza con un stamp, un mock, un fake e la classe non sa che sta funzionando.
+
+[25:51] Professore: Se adesso qui dentro ci fosse stato qualcosa di più complicato, che non è semplicemente
+
+[26:02] Professore: In generale, la Dependence Injection è un fattore cruciale e abilitante per riuscire ad avere la possibilità di creare uno scaffolding efficace.
+
+[26:24] Professore: In generare a questo punto possiamo fare un ragionamento
+
+[26:28] Professore: Come già detto l'altra volta, io non voglio assolutamente andare a modificare la classe o il codice di produzione per permettere il testing.
+
+[26:40] Professore: Ma io dal primo momento devo progettare il mio codice forte e stabile affinché sia del tanto e quindi dovunque ho bisogno di testare pezzi in isolamento io non posso avere un'instanziazione
+
+[26:58] Professore: Il punto anche interessante diventa cos'è isolamento e unit.
+
+[27:11] Professore: Ad esempio io potrei tranquillamente presupporre che se la mia classe si apporta a dei miei metodi privati,
+
+[27:24] Professore: Sta giorno di funzionare e si appoggia dei sottometodi che sono creati in questa classe?
+
+[27:30] Professore: Per me va benissimo.
+
+[27:32] Professore: Tra parentesi, posso testare metodi privati?
+
+[27:40] SPEAKER_05: No, devo fare un wrapper in qualche modo ma è inutile...
+
+[27:44] Professore: Ma di nuovo mi trovo una funzione che si può modificare?
+
+[27:47] SPEAKER_06: Pure devo usare la reflection.
+
+[27:49] SPEAKER_06: Con la reflection si possono testare.
+
+[27:52] Professore: La risposta in generale semplicemente è no, perché i metodi privati li considero come pezzetti di appoggio di una funzione più ampia.
+
+[28:03] Professore: E a questo punto vado ad un altro discorso molto interessante.
+
+[28:07] Professore: Io cosa testo?
+
+[28:08] Professore: Io testo ciò che di una unit, di una classe, è visibile al mondo.
+
+[28:14] Professore: E questo mi dà un'ulteriore valutazione.
+
+[28:18] Professore: Se io questa classe poi la modifico
+
+[28:20] Professore: Mettendoci 47 metodi privati all'interno, o eliminando dei metodi all'esterno che li metto nel metodo principale.
+
+[28:30] Professore: Fintanto che la signatura pubblica resta la stessa, il test rimane nobile.
+
+[28:36] Professore: Il test è privato.
+
+[28:38] Professore: Quindi per certi versi è un bene che io non posso testare
+
+[28:43] Professore: Il dettaglio tecnico di dentro la classe.
+
+[28:46] SPEAKER_05: Questo è utile per i test di regressione, giusto per vedere se...
+
+[28:49] Professore: Questo in generale per facilitarmi l'evoluzione del mio codice perché nel momento in cui io faccio il test di tutti i metodi pubblici, io posso fare per esempio tutte le fattorie che voglio e fin tanto che la mia signatura resta quella io posso cambiare il codice della classe, appoggiarmi al sottoclasse, mi crea una classe privata interna o anche delle altre classi che però comunque
+
+[29:13] Professore: Io progetto le signature pubbliche ragionando in un'ottica di testability che vuol dire cosa restituisce e per quanto possibile le dipendenze delle proprietà.
+
+[29:37] Professore: Questo è il core, fatto questo sto scrivendo codice
+
+[29:43] Professore: Ma questo deve diventare un criterio di design.
+
+[29:45] Professore: Io non posso ragionare come ho fatto in questo momento, che parto da un design schifoso e poi mi comincio a modificare e modificere per mettere in testa.
+
+[29:55] Professore: Io devo avere nel primo momento la visione che devo gestare in unità i medi pubblici e quindi le cose che distrano questa legge.
+
+[30:04] Professore: Ok?
+
+[30:10] Professore: Seconda cosa molto importante da... agganciare al giusto discorso.
+
+[30:22] Professore: Ma io ho un cliente, che cosa do?
+
+[30:28] Professore: Carstab glielo do?
+
+[30:29] SPEAKER_05: No.
+
+[30:30] Professore: JUnit gliel'ho do?
+
+[30:32] SPEAKER_05: Anche perché mi deve pagare per fare i test.
+
+[30:34] Professore: Il bilancio ti deve pagato per fare il test e sono d'accordo.
+
+[30:43] Professore: Il codice di produzione.
+
+[30:47] Professore: E il codice test?
+
+[30:52] SPEAKER_06: Alcune cose.
+
+[30:54] Professore: No!
+
+[30:54] Professore: Però, guardando come ho realizzato questo progetto, in questo proggetto riuscite a vedere qualcosa di innato.
+
+[31:04] Professore: La classe narcotica, la classe mercuriatrice testa, la classi karma, la stagio della classe...
+
+[31:11] Professore: Ho messo in un unico cauterone il codice di produzione e lo scampolino, i driver e gli software.
+
+[31:21] Professore: No!
+
+[31:22] Professore: Va benissimo per spiegarlo al primo giorno ma non va bene così.
+
+[31:27] Professore: Allora qual è la strategia efficace per scrivere codici?
+
+[31:31] Professore: La strategia effecace per organizzare codice java multimedia è quella di avere due gerarchie parallele
+
+[31:41] Professore: Io ho una gerarchia di package e di classica che vado a chiamare tipicamente main.
+
+[31:49] Professore: Tipicamente io ho un percorso sordo source, io ho main dove dovrò mettere tutto e un'altra cartella testa che segue una gerachia parallela a questa.
+
+[32:10] SPEAKER_05: Proprio come abbiamo fatto alla fine a AppStore.
+
+[32:21] Professore: Mi devo ricordare che quando vado ad usare una mia pagina, io principalmente lancio questi, ma quando vago a deployare, io questa la devo ignorare.
+
+[32:36] Professore: Questa cosa però...
+
+[32:38] Professore: E' molto error prone, non la vorrei fare io a manina, ma vorrei avere uno strumento di supporto che mi permetta di switchare e di dire guarda io devo deployare, allora apparami solo sta roba, oppure io devo testare e devo utilizzare anche questo app.
+
+[32:58] Professore: Come lo faccio?
+
+[32:59] Professore: Di nuovo torniamo al buon vecchio Maven.
+
+[33:01] Professore: Quindi Maven è un solo
+
+[33:05] Professore: Essendo uno strumento di build, cioè di compilazione, permette di specificare cosa devo compilare.
+
+[33:12] Professore: Devo compilere tutto perché devo testare?
+
+[33:14] Professore: O devo compitare solo in grado main?
+
+[33:18] Professore: E quindi quando vado a fare un nuovo progetto in maven, file menu, maven project
+
+[33:36] Professore: Ma quando crea un nuovo progetto, in Eclipse almeno, ci chiede due cose fondamentali, anche se determina quanto strano.
+
+[33:41] Professore: Gruppi D in qualche modo è il primo livello del package.
+
+[33:44] Professore: Ad esempio nel nostro caso potremmo dire
+
+[34:05] Professore: it.univa.insv Artifact ID e nome del progetto.
+
+[34:14] Professore: Nome del proggetto, per esempio diciamo Prova JUnit Qual è la nuova versione?
+
+[34:23] Professore: La prima versione è uno snapshot, è lo 0.01 Poi un'altra cosa interessante ci chiede ma l'output in che formato deve essere?
+
+[34:35] Professore: Può essere una compilazione Java, in tal caso il risultato del compilato è un JAR.
+
+[34:41] Professore: Una Java Web, in tale caso il compilatio è un WAR, un web barcaio.
+
+[34:52] Professore: Per noi è un jar, finish.
+
+[34:56] Professore: E adesso...
+
+[35:02] Professore: Questo è un nuovo agente che ci ha creato.
+
+[35:04] Professore: E guardate una cosa interessante, subito sotto Sursa ci ha creato mail e pezzi per due sottopersonali.
+
+[35:16] Professore: L'ha fatto Milano.
+
+[35:18] Professore: Adesso andiamo a semplificare.
+
+[35:23] Professore: Allora mi dico dipenderà dall'ambiente in cui siete proprio utilizzati, non so se siete utilizzati da me che non lo so, se siete usati da un genio o di un altro tipo eccetera.
+
+[35:32] Professore: Maven mi chiede un minimo di configurazione, quindi i wizard di default non funzionano benissimo.
+
+[35:39] Professore: Sulla mia macchina ho avuto per esempio parecchi problemi perchè dove è stato addosito il JDK e il VJRE one time per far funzionare Segepass, qui Maven impazzisce questa cosa.
+
+[35:54] Professore: La presenza di due JDK sulla macchia, di due Javapro X
+
+[36:00] SPEAKER_05: Su Linux basta specificare il target con cui vogliamo utilizzare e fa tutto a mano perché è di default non funzionale, si incarta e quindi devo configurarmi così.
+
+[36:04] Professore: A questo punto nel momento in cui io deciso una nuova classe, torniamo al nostro buon vecchio esempio calcolatrice.
+
+[36:11] Professore: Calcolatrici già il public int
+
+[36:43] Professore: Ok, e adesso la classe calcolatrice era messa di default sotto main.
+
+[36:51] Professore: Nel momento in cui adesso dico che voglio un nuovo JUnit test case, calcolattrice test,
+
+[36:59] Professore: che mi testa in metodo tipica, mi dice raggiungi 100.000 Watt, ok, ed eccolo qua il mio avviso in automatico sotto testa.
+
+[37:12] Professore: Vedete se sta iniziando a creare la gerarchia parallela?
+
+[37:17] Professore: Le classi di produzione sono meno e le classi mi testano sotto test.
+
+[37:23] Professore: Adesso vi voglio vedere un pochettino sbagliare voi ma comunque
+
+[37:29] Professore: RANES, MAVEN, quindi sul click destro sul RANESE c'ho da specificare che cosa voglio fare.
+
+[37:38] Professore: Ad esempio se dico che voglio semplicemente compilare MAVEN Build, vengo sulla mia macchina per forza a specificare quale genitivizzare e che vogliono fare come goal un file e ci sto pensando
+
+[38:02] Professore: Ed ecco qui che è riuscito a fare il success, quindi adesso in generale fa il giallo che contiene tutto il codice di produzione.
+
+[38:14] Professore: Se invece vado a fare Ranesi male testa, questo devo eliminare, vedete?
+
+[38:32] Professore: Quando ne trovi più di uno, dobbiamo definire un nuovo runner
+
+[39:05] Professore: Il codice del codice è testa, lo chiamiamo testa scanner 2 e 3.
+
+[39:34] SPEAKER_02: Ok.
+
+[39:35] SPEAKER_00: Però vuol dire che non lo scrivo con gli anni.
+
+[39:47] SPEAKER_02: L'amico di mio fratello ha scritto con Claude Kuhl un progetto, era più disordinato del tuo.
+
+[39:56] SPEAKER_00: Hai visto?
+
+[39:58] SPEAKER_02: Ho dovuto entrare in stato di prezzo breve.
+
+[40:02] SPEAKER_00: Ok, quando ti fai il test e come è successo non riuscire a esprimere...
+
+[40:10] Professore: Ah, ok, questo ha funzionato correttamente.
+
+[40:15] Professore: Ehm...
+
+[40:26] Professore: Sono riuscito ad eseguire il test in Maven, quindi mi ha compilato...
+
+[40:31] Professore: Guardate la cosa che ho fatto.
+
+[40:34] Professore: Una cosa, mi ha scaricato quello che serviva.
+
+[40:37] Professore: Io gli ho detto guarda, mi serve la versione 5 di Geo, mi l'ha scaricata.
+
+[40:42] Professore: Ora volete, non si è presa quella delle contrate scaricate.
+
+[40:47] Professore: Poi ha lanciato l'esecuzione calcolatrice test dandomi una red barra
+
+[40:53] Professore: Non si scarica la roba e lo usiamo in mano.
+
+[41:24] Professore: E adesso ho lo strumento che mi sta realizzando questa doppia gerarchia in automata, e in base al parametro di build che gli passo compaio o testa, ho realizzato l'autismo oppure compila tutto e lancio le soluzioni.
+
+[41:43] Professore: Questo è il modo più standard che esiste per gestire queste soluzione.
+
+[41:50] Professore: In generale
+
+[41:52] Professore: Io vengo a ragionare su questo concetto che il testing non è una cosa che io posso aggiungere a fine progetto.
+
+[42:03] Professore: Ora penso che ci sta cominciando a diventare un po' più chiaro.
+
+[42:05] Professore: Se io voglio testare un software, io lo devo progettare al primo momento, a livello di progetti e design delle sempreclasse, for testability.
+
+[42:16] Professore: E non posso fare un software normale, che all'unque momento mi ricordi qua,
+
+[42:25] SPEAKER_05: Nel progetto che stiamo facendo, nel momento in cui creo uno o due moduli classi che cosa sia, mi conviene fare direttamente subito la classe di test oppure per esempio testare per feature?
+
+[42:39] Professore: Sì, assolutamente.
+
+[42:40] Professore: Abbiamo già accennato subito test.
+
+[42:43] Professore: Ho già accenato l'altra volta, esistono anche dei mezzosofie secondo cui prima creo la classe e poi creo la nostra introduzione.
+
+[42:52] Professore: Perché la classe in test è un indifferente modo per pensare al comportamento di una classe in termini di imputato, in termi di funzione, in temi di cosa devo vedere dall'esterno.
+
+[43:04] Professore: Posso dire come l'imputamento?
+
+[43:06] Professore: Ok così per trovarci anche magari in uno scenario ad apst abbiamo fatto... Io non sono mai riuscito a realizzare un test driven development completo, cioè per me
+
+[43:18] Professore: Per il mio mind sei preparatore, programmatore e codice come tutto TPP in alcuni casi è un po' complicato.
+
+[43:27] Professore: Soprattutto in classi molto grandi, in classe studente.
+
+[43:32] Professore: C'è il ricostruzione che è 3 settembre.
+
+[43:36] Professore: Però su classi un pochettino più di logica è interessante ragionare prima sulla signature, su che cosa mi aspetto, su quali sono le asset e poi cominciare a interpretare.
+
+[43:47] SPEAKER_05: Banalmente noi stiamo facendo la prima feature che è quella di login dove c'è un po' di logica, bisogna andare nel database, bisogne fare un po di cose, anche i token e quindi magari per questo dicevo...
+
+[43:58] Professore: Allora, una classe di login per esempio è un eccellente modo di ragionare su un testing, su test e su scaffolding perché io devo prima iniziare a vedere se la mia parte di codice funziona
+
+[44:15] Professore: E poi comincio a integrare il database con la...
+
+[44:19] Professore: Base e quindi per esempio in una mia stanza io so che magari il database mi restituisce sempre true oppure due volte true una volta forza e cominci a vedere se funziona.
+
+[44:29] Professore: Poi magari ricomincio a creare un piccolo in-memory database che magari è un array con 5 utenti.
+
+[44:34] SPEAKER_05: Eh no, perché per esempio ci sono delle cose che ho implementato che secondo me
+
+[44:44] SPEAKER_05: No, no, sì, niente di grave, te lo giuro.
+
+[44:49] SPEAKER_05: Per esempio mi sono trovato in difficoltà perché non sapevo se quella cosa che stessi facendo è giusta e non savevo neanche... ho pensato a dire come avrei potuto scrivere un test però non ero ancora riuscito a trovare la soluzione per esempio quando fai il login manda l'email di conferma io vorrei che questa fosse una operazione atomica perché se mi crea l utente e non mi manda email oppure mi mandano email e non migra l'utente però vabbè
+
+[45:15] SPEAKER_05: Mandare l'email senza chiedere all'utente è facile, è difficile perché faccio uscire l'errore prima, non è un problema.
+
+[45:20] SPEAKER_05: Però se voglio che questa sia atomica non so come fare.
+
+[45:23] SPEAKER_05: La macchina ha stati finiti, metti lo status in pending.
+
+[45:26] Professore: Eh sì, però non so se ha capito... ...che non sono sicuramente più in isolamento, perché per mandare un email mi devo agganciare a un sistema esterno.
+
+[45:44] SPEAKER_04: Eh...
+
+[45:46] Professore: Serve un meccanismo di pseudo transazione che mi da un ok finale nel momento in cui sono arrivato a eseguire tutti senza errori, altrimenti devo fare un revert di tutto, che me lo devo implementare io in qualche modo.
+
+[46:01] Professore: E' un caso abbastanza complicato.
+
+[46:05] Professore: Per Ingenieria del software 1 non vi chiederei di testare una operazione del genere.
+
+[46:10] Professore: Anche per tutte le strategie di testing vedremo tra un attimo
+
+[46:14] Professore: Questo tipo di test diventa molto complicato.
+
+[46:17] Professore: Allora, già iniziare a testare che a fronte di un significativo numero di configurazioni di stringhe differenti nel sistema robusto che funziona, null, not null, stringa lunga, stringta corta...
+
+[46:34] SPEAKER_04: Quindi è molto utile che gli dici in tutti i casi possibili
+
+[46:40] SPEAKER_05: No, però quello ci ho pensato, non so se le conosce Zod.
+
+[46:46] SPEAKER_05: Il generale di Superman.
+
+[46:49] SPEAKER_05: No, semplicemente è una libreria di JavaScript per definire degli schemi precisi, quindi nel momento in cui non possono inserire dei valori che non siano email nell'email, l'ho limitato, ho fatto tutto in modo che qualsiasi utente non la possa rompere, quindi almeno su questo ci ho pensando.
+
+[47:05] SPEAKER_00: Allora, mi sembra molto interessante, attenzione,
+
+[47:10] SPEAKER_00: Io ho uno BIM, dove dentro è inserita una e-mail banda.
+
+[47:40] Professore: E questo poi lo passo a un metodo login che prende il mail e questo poi è check che prendi il mail.
+
+[47:52] Professore: Dove controllo se il mail è valido e cosa succede se non è valida?
+
+[47:59] SPEAKER_05: La cosa bella di Zod è cross-coding, cioè nel momento in cui definisco uno schema
+
+[48:07] SPEAKER_05: L'idea è stata quella di usare lo stesso linguaggio sia per back-end che per front-end, quindi posso duplicare lo schema per controlli multipli.
+
+[48:17] SPEAKER_06: In generale però se la controlli solo sulla GUI se la puoi modificare, quindi lo devi mettere per forza.
+
+[48:21] SPEAKER_06: Io non posso dire che io ho montato questi classi così, lo testo qua e qua,
+
+[48:36] Professore: Sono tre uniti separate, poi funziona molto bene ma ricordiamoci che nessuno mi garantisce che tra cinque anni vada qualcuno a toglierla lui e ci metta in testa invece una REST API con un metodo non controllato.
+
+[49:00] SPEAKER_06: Un utente malintenzionato non decompila.
+
+[49:03] Professore: Quindi è cruciale fare dei controlli.
+
+[49:05] Professore: Ultimi due esempi di cose che vi devo raccontare.
+
+[49:30] Professore: Allora, vi inizio ad accennare una cosa che tra poco poi vedremo in dettaglio.
+
+[49:40] Professore: Allora immaginiamo che la mia classe controllatrice abbia un public pubblica e un public insomma in addendo 1 e addendo 2 e qua mi sono definito la mia classi controllatrici testa
+
+[49:59] SPEAKER_04: Allora, ragazzi guardate un attimo cosa sto facendo perchè questo è un altro punto interessante da raccontare.
+
+[50:28] Professore: Qui ci torneremo un po' più in dettaglio, però voglio cominciare a darvi una prima visione.
+
+[50:32] Professore: Ho una classe calcolatrice attraverso due elementi pubblici.
+
+[50:41] Professore: E poi ho un metodo.
+
+[50:46] Professore: Test moltiplica in maniera molto sporca il stato armato anzi per sempre carica ma mi serve solamente una cosa.
+
+[50:54] Professore: Adesso questa sezione cosa sta facendo?
+
+[50:59] SPEAKER_06: Sta controllando che il 2 sia uguale all'altra.
+
+[51:02] SPEAKER_00: Che è 2 per 1?
+
+[51:03] SPEAKER_00: Sì.
+
+[51:03] SPEAKER_00: Sta andando a invocare quali metodi?
+
+[51:06] SPEAKER_06: Moltipica di calcolatrice, di cui sta chiamando il costruttore.
+
+[51:10] SPEAKER_05: Eh però qua noi non dovremmo testare prima che la calcolattrice venga creata correttamente.
+
+[51:16] Professore: Ho detto quanti metri da crescere perché ti voglio dire un'altra cosa.
+
+[51:19] Professore: Perché in questo momento sto testando il metodo calcolatore di moltiplica di una classe che ha due metodi di moltiplica e solo uno.
+
+[51:29] Professore: Mi sta evidenziando in verde tutte le righe che sono coperte da almeno uno unit test.
+
+[51:34] Professore: E in rosso tutto il codice che io non ho mai visto.
+
+[52:00] Professore: Questo è molto pericoloso.
+
+[52:00] Professore: In questo caso, ovviamente, quasi sicuramente è il bellissimo progetto dell'anno, ma il dialogo inizia da un altro punto di partenza.
+
+[52:51] Professore: Ho visto dei cittadini che stanno cominciando a creare ramificazioni.
+
+[52:59] Professore: Se io faccio run as coverage sempre, adesso sto facendo un'altra cosa carina.
+
+[53:10] Professore: Mi è comparso anche il Java.
+
+[53:14] Professore: Guarda!
+
+[53:15] Professore: Qua c'è una ramificazione e di questa ramificazio mi viene fatta solo questo.
+
+[53:20] Professore: E in particolare adesso si sta dicendo che questo mio codice ha quattro branching totali, di due unità, ma di questi quattroro il tuo codice è quello che mi ho messo in giù.
+
+[53:36] Professore: Quindi mi stanno facendo capire molto bene qual è la situazione sul quale avere un codice che non può mai stabilizzare come risultato.
+
+[53:48] Professore: E' un strumento molto, molto carino.
+
+[53:57] Professore: Questo test di coverage poi si integra ulteriormente all'interno di strumenti tipo SonarTube.
+
+[54:04] SPEAKER_06: Ma poveretto deve per sé uno?
+
+[54:05] SPEAKER_06: No!
+
+[54:17] Professore: C'è un altro quadro che sarebbe così.
+
+[54:21] Professore: Il pressure e il punto di ramificazione.
+
+[54:24] Professore: Sono 3 a 1, sono 3 pad e 4 pressure.
+
+[54:31] Professore: Il pad è da 1, 2 e 3, ma il pressure sono 4.
+
+[54:40] SPEAKER_06: E perché ne conta 2 come power head se testiamo solo F1 per F2?
+
+[54:44] Professore: Perché sto testando questo pressure
+
+[54:47] SPEAKER_06: Quello dove F1 è maggiore di 0 e quello dove F2.
+
+[54:49] SPEAKER_06: Questo ci servirà molto poi nei negozi iniziali.
+
+[54:59] SPEAKER_05: Faremo anche test asincroni.
+
+[55:03] Professore: Però a noi è tutto asincrone.
+
+[55:06] SPEAKER_05: Professore, però noi per il progetto di TechWeb siamo costretti a lavorare con codice asincrono.
+
+[55:17] Professore: Allora, vi ho accennato che alla magistrale c'è un intero semestre di software testing.
+
+[55:23] Professore: E sul software testing ne potremmo parlare?
+
+[55:27] Professore: Allora per Ingegneria del software 1 se voi già riuscissi a convincervi e a rendervi padroni del fatto che il test va usato tanto e il codice che manda tutti gli eventi è un codice... che non si può mandare in produzione.
+
+[55:44] Professore: Io già sarei strafuggito.
+
+[55:47] Professore: L'assincronismo, gli eventi, cose da controllare contemporaneamente e così in genere.
+
+[55:53] Professore: Ci sono tanti nice web ulteriori ma che nessuno avrà richiesto.
+
+[55:59] SPEAKER_05: Professore io capisco, è chiarissimo questo però... No!
+
+[56:06] Professore: Distinguiamo cosa mi serve per mandare un codice reale in produzione da cosa mi servono superando l'esame.
+
+[56:13] Professore: Io in questo momento non posso pretendere che voi usciate da quel tempo con capacità di mastering qualunque cosa.
+
+[56:23] Professore: Quindi la sua osservazione è correttissima, ci vuole codice test che vada a controllare situazioni asincrome, mi risponde se persa chiamata, dopo tre ore o domani e così via.
+
+[56:36] Professore: Non è parte del programma di Ingegneria del software.
+
+[56:38] Professore: Ovviamente, se lei ci commette utilizzando strumenti, l'ingegneria interna e cose del genere che non fanno parte del programmato di Ingenieria del Software 1, assoluto rischio e pericolo, perché poi se viene su una chiave comunque deve dire qualcosa.
+
+[56:49] Professore: Però io devo mettere un livello, questo ti ripeto come ho già detto ieri, è un foundation of software engineering e questo è proprio un basic basic foundation for testing.
+
+[57:03] SPEAKER_05: Sicuramente, io non vorrei fare...
+
+[57:08] Professore: Nel progetto Ingenieria del software vi ho richiesto di testare qualcosa e di darvi prova che unit testing su metodi che abbiano un po' di parametri e che hanno un po di prezzo e questa cosa l'abbiate fatta bene.
+
+[57:28] Professore: Per Ingegneria del software 1 questa cosa per me basta e mi avanza.
+
+[57:32] Professore: A me basta in qualche modo avere che la classe sia consapevole dell'importanza di sta roba, e che avere il codice non fissato è un rischio molto molto alto.
+
+[57:47] Professore: E mi farebbe piacere che per un paio di classi ci siano intuenti.
+
+[57:55] Professore: L'altra cosa che vediamo tra qualche lezione è che in realtà esistono degli strumenti automatici di generazione di stato.
+
+[58:07] Professore: E in particolare lo strumento più importante, che vedremo tra non so ancora bene quando, si chiama Mottuto, che presa una classe tipo Carl, mi genera un mock.
+
+[58:25] Professore: È un oggetto che fa un minimo di cose interessanti, e lo fa con un approccio dichiarativo.
+
+[58:35] Professore: Quindi non devo essere io a cominciare a scrivere tutti tifo o cose del genere, ma è un approcco un po' dichiarativi se in modo, in questo metodo, in questa classe calda, con questo parametro
+
+[58:49] Professore: Allora, non andare a chiamare realmente quella classe ma restituisci questo.
+
+[58:53] Professore: Ma se glielo invochi con quest'altro parametro, con quest altro valore, restituisce quest'alto, però in maniera inferiore.
+
+[59:00] Professore: Quindi, molto molto interessante.
+
+[59:03] Professore: Però questo ce lo vediamo in un attimo.
+
+[59:05] Professore: Allora... Qui, ho avuto in gamba due concetti per me cruciali.
+
+[59:18] Professore: Uno,
+
+[59:19] Professore: Testing non è una cosa che io posso mettere da primo momento, ma testing è uno dei driver fondamentali per ragionare su come progettare la mia attivazione.
+
+[59:30] Professore: 2.
+
+[59:32] Professore: Testing è l'alimentatore fondamentale per il refactor.
+
+[59:38] Professore: Adesso sarebbe molto carino se andiamo a prendere Jim Bedroso e ci andate a fare un assurdo di test J-UIS.
+
+[59:47] Professore: Ma la suite di test genetica è abbastanza semplice, ci dà 5-6 item ma vedete se torna.
+
+[59:54] Professore: E a questo punto se io ho che ogni volta che faccio prefactoring prego il bottone e subito più in barra, corretto e barra io istantaneamente lo suono per capire e personalmente mi sento molto più confidente a fare modifiche rispetto che a sparare nel vuoto.
+
+[01:00:11] Professore: Quindi testing è
+
+[01:00:15] Professore: Positivo per tanti motivi, tra cui c'è un motivo fondamentale che è psicologico di aiutare e abilitare i programmatori a migliorare il codice e a vedere subito se ci stanno delle modifiche che hanno poco includuto, una regressione.
+
+[01:00:31] SPEAKER_04: Anche perché poi se lavoro sul codice che non ho fatto io, ho subito un feedback che ho fatto errori sul codici di altri oppure magari erano altri che non avevano considerato casi, quindi...
+
+[01:00:45] Professore: Quindi è qualcosa che ci solleva.
+
+[01:00:48] Professore: Io non me la sentirei mai ne andare tranquillo a modificare un codice o tutto, ma se ho una suite di testa buona...
+
+[01:00:55] Professore: L'importante però è che la suite di teste sia buona, sia efficace e poi tra parentesi qui sempre alla magistrale registro degli elementi di qualità e qualità delle suites di testo.
+
+[01:01:09] Professore: Tipo per esempio, giusto per farvi capire a Polo,
+
+[01:01:20] Professore: Per esempio, una cosa molto carina che si può fare per capire la prontata di un aspetto in testa è utilizzare strumenti che introducono mutazioni.
+
+[01:01:32] Professore: Io prendo il mio codice, chiedo a un sistema di introdurre volutamente il bug del mio codce per capir se i testi da chi li erano.
+
+[01:01:43] Professore: Questo mi dà un'ottima indicazione sulla qualità del test.
+
+[01:01:46] Professore: Quindi è cruciale avere una suite di test degli animali che parlano tutti di questi elementi.
+
+[01:02:01] Professore: Va bene?
+
+[01:02:04] Professore: Dato il scenario di oggi, ci fermiamo.
+
+[01:02:08] Professore: Martedì non c'è lezione, se volete andate a vedere questo intervento che culturalmente penso che sia molto interessante.
+
+[01:02:17] Professore: Marte e Dio non ci siamo.
+

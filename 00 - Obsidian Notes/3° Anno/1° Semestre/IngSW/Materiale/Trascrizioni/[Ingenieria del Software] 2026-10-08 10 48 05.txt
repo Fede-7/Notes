@@ -1,0 +1,644 @@
+[00:08] Professore: Ma nel suo primo mese, per esempio oggi, dove riesci a progettare
+
+[13:30] SPEAKER_03: Un project manager molto spesso non è una persona tecnica,
+
+[14:19] Professore: Sono in grado di organizzare un lavoro e organizzate i lavori degli altri, ma non in termini tecnici, semplicemente a dire tu che cosa stai facendo e da quando cominci le competenze per risolverti il problema.
+
+[14:30] Professore: Il project manager non è la persona che fa scelte tecniche, è la
+
+[19:12] SPEAKER_03: Probabilmente se viene il cliente che sta venendo a me ha già l'architettura hardware per hostare il back-end. No, fisicamente.
+
+[19:44] Professore: Mi chiedo cosa ci andrà a fare, ma a me non dipende da te.
+
+[19:45] Professore: Ma ti dosta lei a casa sua su un computer suo?
+
+[19:47] SPEAKER_07: Una server farm sua, cioè lei fisicamente
+
+[20:34] SPEAKER_03: Se il cliente fa una richiesta per un certo tipo di software, io gli posso dire che cosa serve per ostare quel software.
+
+[20:42] SPEAKER_03: Quali sono i riposti?
+
+[20:43] SPEAKER_07: La manutenzione, anche la struttura adatta.
+
+[21:03] Professore: Dipende dall'hardware?
+
+[21:06] Professore: Senti, più fa che più è potente.
+
+[21:08] SPEAKER_03: Eh no, ma però dipende in realtà un NAS al giorno d'oggi con le RAM è un casino, però dico, in generale costano.
+
+[21:17] SPEAKER_02: Dipende dalla prestazione che si cerca, la memoria.
+
+[21:20] SPEAKER_07: Per esempio se fai la proposta di persone devi fare un backup che deve essere a mille chilometri distanti dall'altezza.
+
+[21:26] SPEAKER_03: In realtà lo storage è quello che costa di meno, il problema non è lo storage.
+
+[21:29] SPEAKER_07: La struttura adatta al mantenimento.
+
+[21:35] SPEAKER_06: Non sono andato sul sito dell'allegro.
+
+[21:42] SPEAKER_06: Io pensavo peggio.
+
+[21:43] SPEAKER_06: Non c'è molto per dire.
+
+[21:44] SPEAKER_06: Questo basta?
+
+[21:45] SPEAKER_06: No, ma neanche quello di sopra.
+
+[21:48] SPEAKER_03: E non lo so.
+
+[21:50] SPEAKER_03: Ma probabilmente, per esempio, perseguire basta credo neanche quelli di 16 mila euro, basta.
+
+[21:56] SPEAKER_03: Per quanti studenti ci sono alla Federico.
+
+[22:00] SPEAKER_03: Io non ho studenti.
+
+[22:01] SPEAKER_06: Questo probabilmente
+
+[22:06] Professore: Ci mancano i dischi qua, questo è solo per il sistema operativo.
+
+[22:07] Professore: Quindi a fianco probabilmente ci devo comprare una cosina per il storage.
+
+[22:09] Professore: E sono solo questi i costi.
+
+[22:10] Professore: C'è anche tutta la...
+
+[22:11] Professore: Sicuramente un 8% della spesa.
+
+[22:14] Professore: Anche dove...
+
+[22:44] Professore: Scrivete i suoi nomi.
+
+[23:10] Professore: Altra cosa molto interessante, ma posso permettervi che questo conto si scassa?
+
+[23:14] Professore: Quanto tempo mi garantisca un G.I.A.S.
+
+[23:16] Professore: app?
+
+[23:17] Professore: Probabilmente con sostituzione entro 1-2 giorni di qualunque cosa.
+
+[23:21] Professore: Io vi posso permettere di avere l'inserpizio 1- 2 giorni da ultima?
+
+[23:26] SPEAKER_03: Chiudiamo a 6 le basse.
+
+[23:27] Professore: Allora, chi vede il progettino per fare i risultati?
+
+[23:31] SPEAKER_06: Guardate il vacanza che c'è qui.
+
+[23:33] SPEAKER_06: Ma queste sono tante cose...
+
+[23:40] SPEAKER_06: Secondo me dipende dal servizio se lo vuoi mantenere.
+
+[23:48] SPEAKER_03: I costi iniziali secondo me sono 60 mila euro.
+
+[24:17] SPEAKER_03: Un minimo di corrente è tutto, rendeci arriviamo a 60 mila.
+
+[24:18] SPEAKER_03: Tanto mo esplode la bolla, non si preoccupate, arriva una crisi di livello.
+
+[24:45] Professore: Mettetelo online, cavolo, pensate al nuovo gioco che caccia proprio tutto e lo metto sull'Apple, sullo store di Google.
+
+[24:51] Professore: E chi te lo scaglia no?
+
+[24:53] Professore: Se voglio fare un backend dove metterci tanto questo gioco, forse sono le cifre che lo spendono.
+
+[25:00] Professore: E allora...
+
+[25:15] Professore: Questa persona deve avere la reperibilità di notte.
+
+[25:20] Professore: In caso di emergenza è sempre reperibile.
+
+[25:24] Professore: Non posso chiedere a una persona di essere reperibile 24 ore su 24, 365 giorni all'anno e dobbiamo dire due.
+
+[25:33] Professore: Allora stiamo dicendo che mi sto mettendo un posto fisso di almeno 3-4 mila euro al mese di stipendi per garantire che questo funzioni.
+
+[25:39] Professore: Capiamo quali sono i vostri informati in questo momento.
+
+[25:43] Professore: Se io voglio mettere un server operativo funzionante, questi sono i cittadini.
+
+[25:51] Professore: Immagino che questa persona poi sia studiata la sufficienza in campagne flash e quindi a punti di backup e cose del tipo.
+
+[26:01] Professore: Ma questa è l'unica soluzione che può fare un server o per partire lo sopra i luoghi diversi.
+
+[26:10] SPEAKER_06: Raffittato.
+
+[26:14] SPEAKER_06: Posso provare ad affittare un server a chi?
+
+[26:17] SPEAKER_03: Al giorno d'oggi ce ne sono, dipende che devo fare.
+
+[26:23] SPEAKER_03: Posso chiedere a degli enti grossi tipo Pace, Oracle oppure posso affittarli dei server.
+
+[26:29] Professore: In questo momento, è stato un angus momento da 15 anni, io piuttosto che comprare un server, posso scegliere di affittarlo.
+
+[26:41] Professore: Chiamo un'azienda di cloud computing e mi garantisce che mi offrirà un server che sta somewhere in the clouds, da qualche parte dell'universo, dove non ho morto.
+
+[26:53] Professore: Mi garantisce un server, che sta là, pienamente operativo.
+
+[26:58] Professore: E quanto costa un server in the cloud?
+
+[27:01] SPEAKER_07: Ora è un valore a periodo immagino.
+
+[27:03] SPEAKER_03: Stiamo prendendo un server con una capacità simile a questo, vogliamo ipotizzare.
+
+[27:15] SPEAKER_03: Per questo ho detto che deve essere simile a quello che abbiamo visto lì, quindi con 32 giga di RAM credo almeno un centinaio di RAM, no di più, non lo so in questo modo.
+
+[27:26] Professore: Allora, in questo momento ci sono un po' di scuole in avanti, poi ci prenderemo e vedremo qua, ma noi giusto che parli poco la questione di massima, quali sono le scelte prossime per realizzare?
+
+[27:38] Professore: Io potrei dire, ok non voglio comprarmi il server perchè non c'ho 20.000 euro, questo è una tecnica classica da investire in un server, tra parentesi non è una cosa buona, ma questo perché tu accedi all'interno di un server e hai la speranza di avere qualcosa di stretto, quindi dovrai anche avere una stanza coperta o un grado, perchè se qualcuno viene a spiegare il tuo errore, ti serve completamente per pagarlo.
+
+[27:58] Professore: Quindi, potrei anche dire, io non lo voglio comprare, ma voglio fittare potenza computazionale.
+
+[28:06] Professore: In uno scenario di pay per user.
+
+[28:08] Professore: Vado a sfruttare potenza computazionale da chi?
+
+[28:12] Professore: Lo posso chiedere ad Aluba, lo posso chieder ad Amazon, lo si può chiede a Microsoft, lo puoi chiedi a Google.
+
+[28:18] Professore: I provider di potenze computazionali in questo momento sono decine e decine.
+
+[28:24] Professore: I principali player nel settore in questo modo sono Amazon, Microsoft e Google.
+
+[28:29] Professore: Voi come stessi avete ogni anno 100 euro un corseguito vostro
+
+[28:37] Professore: Ai servizi Microsoft Cloud con l'account universitario, che vi basteranno e avanzeranno per fare il progetto di Ingegneria del software.
+
+[28:46] Professore: Amazon invece vi da un piano di prova gratuito che anche esso basta e avanza abbondantemente per fare i progetti di Ingenieria del Software.
+
+[28:59] Professore: Quindi la scelta sarà vostra, potete iniziare a fare software attive.
+
+[29:06] Professore: Ma quanto costa fittare un server?
+
+[29:08] Professore: Andiamo a vedere quanto costo.
+
+[29:13] Professore: Da poco a tanto?
+
+[29:36] Professore: Stai dipendendo dalle funzionalità la cosa che chiedi.
+
+[29:48] Professore: Sto chiedendo una macchina pura, vado da Amazon e sto dicendo mi dai un pc appena formatato?
+
+[29:58] Professore: Me lo fitti?
+
+[30:02] SPEAKER_03: Posso scegliere quindi, non sono a priori con Linux.
+
+[30:06] SPEAKER_04: No, non sono io.
+
+[30:08] SPEAKER_04: Non posso scegliere se capire Linux o non capire Windows.
+
+[30:10] SPEAKER_04: Che tipo di Linux?
+
+[30:11] SPEAKER_04: Allora... Prezzi... Cosa c'è qui?
+
+[32:34] SPEAKER_03: Ingegneria del software e reti
+
+[34:25] SPEAKER_07: In solito impongono anche una tariffa fissa aggiuntiva.
+
+[35:03] SPEAKER_03: Il sistema migliore di Windows, tra l'altro.
+
+[40:13] SPEAKER_02: Per esempio magari se sono un'azienda che offre siti web, io posso offrire ai siti Web la piccola attività.
+
+[40:20] SPEAKER_02: Non mi aspetto che Google mi viene a chiedere uno sito web quindi posso hostarmi da solo tutti i siti che le persone vengono a chiederli perché non mi aspetta un'affluenza alta.
+
+[40:38] SPEAKER_02: E poi c'è anche la questione della privacy perché ovviamente
+
+[40:42] SPEAKER_02: Magari io non posso garantire una privacy elevata perché magari non ho livelli di sicurezza eccessivi sui dati, rispetto ad Amazon e Google che hanno persone che ci lavorano e quindi posso garantirne una sicureza maggiore sui
+
+[41:13] SPEAKER_02: La questione proprio di storage, perché le grandi aziende hanno server dislocati geograficamente per salvare più copie in più server, in modo tale che se anche uno va a fuoco esplode e ci stanno altri.
+
+[41:28] SPEAKER_02: Cosa che magari se io me lo faccio da solo non posso garantire.
+
+[41:32] SPEAKER_03: O come Netflix, che c'è sempre una o due serie che si uniscono tutto.
+
+[41:38] SPEAKER_03: Ah, giusto.
+
+[41:43] Professore: Allora io ti faccio una domanda di base, ma voi te la sentireste di realizzare adesso un sistema di login che domani mattina è online?
+
+[41:56] Professore: Domani mattino no.
+
+[42:01] SPEAKER_02: Tra due mesi di tempo.
+
+[42:02] SPEAKER_02: Totalmente.
+
+[42:03] SPEAKER_02: Per un'azienda online?
+
+[42:06] SPEAKER_02: No mi affido a Google.
+
+[42:16] SPEAKER_03: Se per esempio ci stanno tanti libri come i JSON Web Token che sono una tecnologia incredibile per avere un accesso sicuro, in due mesi se faccio solo quello con uno studio incredibile e la capacità di testare
+
+[42:38] SPEAKER_07: Forse sì.
+
+[42:38] SPEAKER_07: Però sappi che l'errore poi ti costa 5 volte il prezzo che ti hanno dato.
+
+[42:42] SPEAKER_07: Eh lo so, però sto dicendo due mesi solo su quello.
+
+[42:46] Professore: Allora, però per come la state raccontando, sembra che non ci sia proprio scuola per la scelta.
+
+[42:52] Professore: Cioè nessuno si dovrà promettere con un house un posto di fare questo.
+
+[42:56] Professore: Dipende da quanto ti dica.
+
+[42:57] Professore: Per esempio una...
+
+[43:11] Professore: Ok, ma quale può essere lo svantaggio di questo?
+
+[43:15] SPEAKER_03: Non ho allineamento interno programmato, non so proprio come funziona.
+
+[43:19] SPEAKER_03: C'è un passaggio di dati extra.
+
+[43:21] SPEAKER_01: E questo è un problema fondamentale.
+
+[43:23] SPEAKER_01: Nel momento in cui...
+
+[43:24] SPEAKER_01: Allora, ragioniamo un attimino.
+
+[43:25] SPEAKER_01: Una caratteristica astratta su cosa esiste l'esame, questo sta diventando molto interessante.
+
+[43:39] Professore: Allora, nel momento in cui io sto chiedendo ad Amazon che mi afficchi una macchina Windows 8GB di RAM e 32GB di ram con accessori, che cosa ci sta dando Amazon?
+
+[43:51] Professore: Una cosa sua o una cosa standard e sostituibile?
+
+[43:56] Professore: Standard e sostituitile.
+
+[43:57] Professore: Mi immagino che
+
+[44:03] Professore: Mi sta dando una macchina normalissima, io ci accedo in desktop remoto.
+
+[44:07] Professore: Se domani mattina Amazon impazzisce e decubblica i prezzi, io lo vedo da Amazon e lo vado a chiedere a Microsoft.
+
+[44:14] Professore: Oppure se in questo scenario geopolitico Amazon riuscirà di non offrire più servizi all'Europa, io quella cosa la posso staccare e me la metto sul mio computer sotto alla scrivania.
+
+[44:27] Professore: Quindi nel momento in cui io sto sfruttando una cosa standard
+
+[44:33] Professore: Io non sono legato al fornitore, ma nel momento in cui il mio codice comincia a diventare pieno di riferimenti alle librerie a pagamento del uso, la cosa diventa differente.
+
+[44:48] Professore: Per esempio, mai mattina Amazon o il presidente americano si sveglia e dice no, non possiamo più offrire esercizio di tavola ai europei?
+
+[44:56] Professore: Io con questo scenario mi trovo completamente bloccato.
+
+[45:00] Professore: O semplicemente se loro vogliono una multa di prezzi.
+
+[45:04] Professore: E per sganciarmi io devo scrivere codice, testare codice.
+
+[45:09] Professore: Cioè lo sganciamo da questo tipo di legame con il fornitore dei servizi costa soldi, tempo e potenzialmente io vado offline per un periodo.
+
+[45:23] Professore: Non ho continuità, business continuity.
+
+[45:25] Professore: Quindi questo diventa molto più impattante.
+
+[45:30] Professore: Da un lato io posso avere
+
+[45:32] SPEAKER_06: In 10 litri di codice, la...
+
+[45:47] SPEAKER_03: Scusi per curiosità, quindi sarebbero sostanzialmente delle API che mi consentono?
+
+[45:52] Professore: Esattamente questo, c'è tutto su Github.
+
+[45:56] Professore: Allora, se voglio lasciare autotutoriale
+
+[46:05] Professore: Questi sono a pagamento?
+
+[46:12] SPEAKER_03: No, questi sono codici di esempio.
+
+[46:15] Professore: Come si usa questo git?
+
+[46:16] Professore: Sto accedendo al git dove Amazon ha messo in istituzione una marea straordinaria di codice di esempio per dire che voglio usare il mio login
+
+[46:24] Professore: Questo è un luogo di conoscenza che usate, ma il login per farlo è mettere una chiave di Amazon che paghi.
+
+[46:32] Professore: Quindi non è a pagamento questo.
+
+[46:36] Professore: Se io voglio creare un nuovo utente e collegarlo all'autorizzato in una sorta, ho come prenderla altamente?
+
+[46:46] SPEAKER_06: Posso imparandola o farla, ma non è possibile.
+
+[46:48] SPEAKER_06: Allora, info.software.amazon
+
+[46:56] Professore: Creatiouser lo prendo da Arpes e quello che fa è creare un user passando in delle parti del 4 righe.
+
+[47:07] Professore: Questo creatiouser sta qua sotto ed è admin-creatiouser.bid passando una serie di parametri, username, password e cose del genere e finendo con un 3%
+
+[47:24] Professore: Se io avessi voluto fare questo a livello di codice mio, che avrei dovuto fare?
+
+[47:26] Professore: Innanzitutto avrei potuto fare una logica per l'autenticazione del format.
+
+[47:28] Professore: Dove va a finire l'evento dipendente?
+
+[47:56] Professore: Devo scrivere il database, devo garantirmi che il database non sia accessibile da tutti quanti, quindi devo mettere delle polisi di sicurezza che mi schiermano tutti i database.
+
+[48:08] Professore: Quando ho tanto anche il codice e copio e collo all'interno
+
+[48:24] Professore: Questo adesso è un esempio più interessante di cosa deve scegliere un sistematico e la scelta ovviamente, spero che sia subito chiara, non è automatica ma dipende caso per caso
+
+[48:49] Professore: Cosa ho davanti?
+
+[48:51] Professore: Cosa il cliente ha già in casa?
+
+[48:53] Professore: Il cliente già ha un suo meccanismo di autenticazione?
+
+[48:55] Professore: Devo aggiungere solo il mio servizio?
+
+[48:58] Professore: Non sto parlando da te.
+
+[48:59] Professore: Il clientee c'ha soldi da mettere avanti, oltre i soldi che mi deve dare appena un sviluppatore.
+
+[49:06] Professore: Quindi capiamo tutta una serie di cose per comprare fiato.
+
+[49:11] Professore: Capiamo prima qual è il contesto e poi vediamo cosa c'è.
+
+[49:14] SPEAKER_03: Per esempio io sono quello che sta dicendo lei
+
+[49:20] SPEAKER_03: Il cliente viene da me e mi dice che devo fare un login.
+
+[49:26] SPEAKER_03: E dalla parte degli stakeholder, cioè dell'ingegnere dei requisiti direi al cliente vuoi che te lo implemento e per implementartelo ci vogliono X soldi oppure ho affitto o è dal system designer?
+
+[49:40] SPEAKER_03: Da quale parte sto?
+
+[49:42] Professore: Anche in questo caso non c'è una risposta, dipende dal cliente quanto reatti
+
+[49:47] Professore: C'è un altro punto di vista.
+
+[49:47] Professore: Ma io cosa sto vendendo?
+
+[49:48] Professore: Io al cliente sto vendendolo il prodotto,
+
+[50:16] Professore: Dammi 10.000 euro che è del tuo o sto vendendo un servizio, dammi 500 euro al mese e io ti faccio funzionare questo.
+
+[50:19] Professore: Non cambia tutto.
+
+[50:22] Professore: Io come software house sto vendendolo in servizzo e non ho capito la parte di scelta di se farlo interno o se chiedere da...
+
+[50:41] Professore: Allora magari il cliente dice, poi io devo pagare 10.000 euro ma dovrei essere totalmente autonomo e non voglio pagare 15.000 e 1000 euro al mese all'anno.
+
+[50:48] Professore: E quindi questo è un punto.
+
+[50:50] Professore: Ma se il clienti dice ok io gli pago 500 euro al Mese a te per offrire un servizio che fa qualche cosa...
+
+[50:57] SPEAKER_03: Posso farlo...
+
+[50:58] SPEAKER_03: Se io poi scelgo di pagarne 300 verrà l'Amazon...
+
+[51:01] Professore: Quindi sono delle scelte, spero che vi sia chiaro che sono delle Scelte cruciali per la sopravvivenza ed uscita di un progetto
+
+[51:10] Professore: Che vanno presti.
+
+[51:13] Professore: E io devo essere a conoscenza di quali sono le alternative che ho davanti.
+
+[51:20] Professore: Perché, di nuovo, immaginate di aver avuto l'idea di un cliente che dice cavolo ho pensato questa cosa, non c'è in questo momento internet, non ci è disponibile, voglio realizzare quest'app per primo.
+
+[51:35] Professore: Qual è a questo punto la cosa più importante del tutto?
+
+[51:38] SPEAKER_03: Che la faccio veloce.
+
+[51:40] Professore: La faccia veloce che sono il brido all'uscita sullo store, perché non si ha mai, mentre io lo sto realizzando e esce un altro, io mi sono bruciato, il mio concetto è fallito, ho buttato soldi.
+
+[51:52] Professore: Allora io devo essere il primo a uscire?
+
+[51:54] Professore: Allora, ciao, io vengo da prendere con brido che con dieci litri di codice mi hanno dato i rotini.
+
+[52:00] Professore: Problema risolto, non ho un mese di lavoro per fare i rotine, magari tre minuti di sicurezza, ma con diecinque ricordi è sicuro.
+
+[52:07] Professore: Quindi, prendo di tutto la cosa stessa.
+
+[52:09] Professore: Cioè, per quanto sto facendo un servizio che la pubblica amministrazione lo vuole entro un anno o un anno di tempo per consegnarlo, mi prendo tutte le scelte che voglio.
+
+[52:21] Professore: Però dipende da come lo portiamo avanti.
+
+[52:24] Professore: La cosa importante è essere consapevoli delle scelghe.
+
+[52:28] Professore: E adesso torniamo alla cosa che vi ho raccontato dall'inizio.
+
+[52:31] Professore: Chi è il software editor?
+
+[52:34] Professore: Fisicamente è una misura che ha tanta esperienza.
+
+[52:37] Professore: Io in questo momento per la prima volta vi sto buttando addosso queste cose, voi state in questo impaccapendo scoprendo che non sapete tante cose.
+
+[52:49] Professore: E quindi ovviamente non siete neanche lontanamente nella condizione di prendere una scelta informata di quello che vi sto chiedendo.
+
+[52:57] Professore: Il software architect è una persona che per dieci anni è stata all'interno di progetti in cui quotidianamente vedeva
+
+[53:06] SPEAKER_03: Non so se è una domanda fuori contesto o in un caso vivo, scusa.
+
+[53:14] SPEAKER_03: Per esempio sono in una situazione dove devo scegliere il linguaggio di programmazione per il mio progetto.
+
+[53:19] SPEAKER_03: Tipicamente Spring Boot è molto sicuro però a livello di computazione è un po' più impegnativo come server.
+
+[53:28] SPEAKER_03: Anche la scelta di cosa compro in base al linguaggio credo sia...
+
+[53:33] Professore: Ha fatto un argomento molto interessante.
+
+[53:36] Professore: Che linguaggio di programmazione scelgo?
+
+[53:38] Professore: Considerando per esempio l'impatto che ha il linguaggio dell'informazione sui reperti.
+
+[53:43] Professore: Allora, personalmente, come la vedo, dati i costi intrusori, i conti personali, io per probabilmente 3 millesimi di euro all'ora mi riesco a pigliare una macchina in un costo superiore, la scelta non è...
+
+[54:01] Professore: Se io ho dei programmatori che sono bravissimi sul React, io non li posso vedere domani mattina perché è del 3% più efficace.
+
+[54:27] Professore: Non me lo ripagherò mai, devo aspettare due mesi di programmazione di mesi e nove anni.
+
+[54:34] SPEAKER_03: Per esempio un back-end in Java rispetto ad un Manchetto che era una cosa che mi ha scoperto in Go, Go riesce a ospitare molti più utenti rispetto a un back end in Java.
+
+[54:46] Professore: Ho questo problema realmente?
+
+[54:47] Professore: Oppure semplicemente riprendi una macchina che costa 5 centesimi di euro l'ora e c'ha 64 giga di gamma e il problema non esiste?
+
+[54:57] Professore: Cioè, le scelte sono tutte.
+
+[54:59] Professore: Ricordatevi sempre che l'informatica è un sistema socio-economico.
+
+[55:07] Professore: Io non posso prendere scelta se non considero la componente sociale della mia scelto e non posso andare domani mattina nel mio team a dire poi io va benissimo che sarei quantizzato, ma mi serve licenza da domani per fare una serata.
+
+[55:21] Professore: Non funziona.
+
+[55:22] Professore: Allora il beneficio che ho al tecnologico, insomma,
+
+[55:27] Professore: E' veramente stessualizzante.
+
+[55:27] Professore: Cioè il beneficio tecnologico di una scelta si scontra con un aspetto sociale di non accettazione di una Scelta.
+
+[55:39] Professore: Allora, io piuttosto che guardare meramente quante c***o massimo ci vengono che riesco a gestire...
+
+[55:45] Professore: Altro esempio.
+
+[55:46] Professore: Sì, un altro esempio.
+
+[55:48] Professore: Io dico ok, cosa c'è un caso su un programmatore bravo, su Angular, uno dei problemi di Angular della scelte migliore?
+
+[55:56] Professore: E quindi, nel momento in cui abbiamo tante scelte computazionali che sempre più secondo me la componente computazionale sta diventando illusoria da un posto, la scelta non è più legata al posto di efficienza.
+
+[56:16] Professore: La scelta è legata alla capacità del mio programmatore, alla disponibilità di strumenti di sviluppo, alla disposibilità delle teorie che senti, alla sicurezza del mio linguaggio e del mio codice.
+
+[56:29] Professore: Io in questo momento non andrei mai a scrivere codice C perché non mi sento sicuro quando scrivo codice in C perché sono sicuro che lo scopro con un appuntatore avvisato per parte.
+
+[56:43] Professore: Anche se magari è del 30-40% più efficace e comunque più efficiente di Java.
+
+[56:49] Professore: Ma mi serve questa efficienza?
+
+[56:51] Professore: Ancora, sto parlando di questo, non ero già parlato di programmazione.
+
+[56:55] Professore: Nel momento in cui io sto facendo un sistema client-safe, dove comunque c'è in mezzo la latenza della rete che per quanto voglio è ordini di grandezza differente dalla CPU, ma mi serve stessa distrazione?
+
+[57:08] Professore: Cioè c'é un beccaneo che risponde
+
+[57:10] Professore: Il centesimo di secondo linguine non è un problema, nessuno ci scorderà mai.
+
+[57:18] Professore: Capiamo bene quale è lo scenario.
+
+[57:23] Professore: O sto parlando di domini particolarissimi, critici, il videogioco che deve fare un FPS estremo, il sistema sempre di critica del controllo dell'aereo che deve rispondere in tre minuti semplicemente dopo che avrà avuto una crisi.
+
+[57:40] Professore: Allora, un po' più concretamente.
+
+[57:46] Professore: Il primo termine che proviamo a occupare.
+
+[57:48] Professore: Io ho parlato di architetto.
+
+[57:49] Professore: Cosa fa?
+
+[58:35] Professore: L'architetto però mi progetta poi, dipende dal caso, ma l'architetto mi dice anche dove devo mettere il pianto elettrico, quanto deve essere grande il filo?
+
+[58:46] Professore: Molto probabilmente no.
+
+[58:48] Professore: E il filoclo definisce un'altra figura e lo monta un' altra figura ancora.
+
+[58:55] Professore: Nel formato abbiamo sempre la stessa situazione.
+
+[58:58] Professore: L' architetto quello che fa in
+
+[59:04] SPEAKER_06: Nel system design, il software è quello che fa evitare la vettura del sistema.
+
+[59:10] SPEAKER_08: Questi sono stati scosti, non sapendolo, almeno a due anni.
+
+[59:43] Professore: Un programma che gira sul cellulare e parla con un client, quanti client ci sono in questo codice?
+
+[01:00:13] SPEAKER_03: Almeno...
+
+[01:00:14] Professore: Almeno due!
+
+[01:00:15] Professore: Uno può farlo su uno cellulare e l'altro su un centro.
+
+[01:00:18] Professore: Quindi io sto completamente dividendo la mia applicazione in due.
+
+[01:00:25] Professore: Voi avete fatto una suddivisione del vostro sistema in strati, interfacce, controller, DTO, DAO, ma alla fine erano all'interno di un unico macro blocco con segnalate un unic file char o comunque in qualche modo
+
+[01:00:44] Professore: Non è neanche lontanamente lo scenario realistico quotidiano.
+
+[01:00:50] Professore: Qualunque applicazione ormai tecnologica, se io ho il mio browser che parla con Segrepass quanti mail ci sono?
+
+[01:01:00] SPEAKER_03: Se io ho un browser che accede a Segre Pass, come funziona questa roba?
+
+[01:01:06] SPEAKER_03: Quanti mail ci
+
+[01:01:13] Professore: La risposta era sbagliata, perché la vostra applicazione viene da dove?
+
+[01:01:20] SPEAKER_06: Tre, perché tre?
+
+[01:01:22] SPEAKER_06: Ah sì, ci sta il backend di Segre, passa il frontend di Segri, passa la webhub e poi... No, l'inferenza è che...
+
+[01:01:44] SPEAKER_06: Allora, quando io voglio accedere a Salesforce, faccio costruire un programma?
+
+[01:01:51] SPEAKER_06: Quale?
+
+[01:01:51] SPEAKER_06: Una web app.
+
+[01:01:53] SPEAKER_06: In browser, come lo faccio in browser?
+
+[01:01:57] Professore: Con il main di browser, quando faccio notte grid su Firefox o su Chrome, è un programmaturità che ha un suo main, quindi sicuramente ho un programmi di esecuzione, questo programma assolutamente ha un server remoto vicino a qualcosa che avrà il suo main
+
+[01:02:13] SPEAKER_08: Ci siamo scordati che nella scuola avevamo un terzo bici, c'era anche il nostro progetto.
+
+[01:02:19] Professore: Il database nel vostro progett di programmazione a centro era del main java ma che parlava con un database che era un altro programma quindi piccolo comunque eravate riusciti a fare l'applicazione distribuita da due programmi uno che era responsabile dello storage del dato e uno che erano responsabili del processing
+
+[01:02:40] Professore: Se ci metto in mezzo anche un browser, non ho nessun terzo, prendo un altro compagno.
+
+[01:02:44] Professore: Allora, questa suddivisione in macro-blocking, prende nome di architettura del sistema.
+
+[01:02:51] Professore: Cioè vado a definire per sommi capi, in una maniera che è molto diversa rispetto a quello che è un grosso diagramma, quali sono i macro elementi fondazionali della mia applicazione, con degli impatti molto importanti.
+
+[01:03:06] Professore: Qui alla parte mi basta solo
+
+[01:03:09] Professore: Allora, la prima scelta fondamentale che mi fa partire con tutto Storia
+
+[01:03:36] Professore: Il concetto di design code o di trade-off.
+
+[01:03:40] Professore: Allora, quando abbiamo parlato di qualità del software cosa abbiamo detto?
+
+[01:03:47] Professore: Abbiamo tante qualità nel software.
+
+[01:03:50] Professore: Le posso dare tutte?
+
+[01:03:52] SPEAKER_03: No, la copetta è sempre corta.
+
+[01:03:54] Professore: Abbiamo detto che la coppetta è corta e che quando io ho un programma, un qualcosa, un software, una realizzazione, un prodotto software, io devo sempre scegliere cosa
+
+[01:04:09] Professore: E questa è la prima scelta fondazionale che System Hunter, Software Hunter si prova a fare.
+
+[01:04:18] Professore: Per il progetto che io ho davanti, che cos'è cruciale?
+
+[01:04:21] Professore: Quali sono le qualità che sono cruciali?
+
+[01:04:24] Professore: Allora se io non capisco e se non valgo bene cosa è cruciale per me all'interno del mio programma, io posso andare verso la parte.
+
+[01:04:39] Professore: Io ho bisogno di definire, come abbiamo avuto, cosa devo andare a ottimizzare.
+
+[01:04:46] Professore: Quindi, capiamo qual è l'obiettivo, performance, affidabilità, sicurezza, questo è il mio obiettivore fondamentale.
+
+[01:04:56] Professore: Nel momento in cui ho definito, ma messo per iscritto, ragionato e messo da iscritti all'interno del documento cosa devo massimizzare in termini di qualità, qualità del software
+
+[01:05:09] Professore: Posso passare alla fase successiva, che è l'assistente in one position.
+
+[01:05:13] Professore: Bene o male, in maniera molto semplice da capire ora, quello che vedete qua, quanti sono i link di risultati.
+
+[01:05:23] Professore: Nel momento in cui ho diviso il mio software in vari blocchi, inizio a ragionare come questi blocci comunicano con me di loro.
+
+[01:05:35] Professore: Mi riasincrono, mi riasincona, c'ho problemi di concorrenza?
+
+[01:05:39] Professore: Grazie mille.
+
+[01:14:21] SPEAKER_08: E poi si è concluso.
+
+[01:26:32] SPEAKER_03: Allo stesso momento, il proprio tirocinio allora sì, però se uno parte inserirà un tirocino alla volta.
+
+[01:27:33] SPEAKER_02: Potevate lanciare contemporaneamente sul vostro computer 3, 4 o 5 istanze del vostro software?
+
+[01:27:46] SPEAKER_02: Finché il computer non esplodeva.
+
+[01:30:07] Professore: Grazie per la visione!
+
+[01:33:45] Professore: E' una questione di visibilità poi, ti mostra cosa far vedere in base a quello che chiedi.
+
+[01:33:53] Professore: Allora il join è come se creassi proprio
+
+[01:34:15] SPEAKER_00: Prendere ciò che si può.
+
+[01:35:32] SPEAKER_07: Ci sono dei meccanismi di ricerca ottimizzati.
+
+[01:35:33] SPEAKER_03: Sono delle ricerche, quanto ti costa una giornata?
+
+[01:35:34] SPEAKER_03: Allora, dipende.
+
+[01:35:34] SPEAKER_03: Per le ricerce sicuramente sono mappate con un HMAP per la ricerca di un prodotto a base, con un meccano che aveva valore per la
+
+[01:36:02] SPEAKER_06: Odienne, vieni a pensare.
+
+[01:36:02] SPEAKER_06: Odienne.
+
+[01:37:04] SPEAKER_03: Alla peggio devo scorrere tutto.
+
+[01:37:54] SPEAKER_07: T2, perché alla regia...
+
+[01:37:56] SPEAKER_07: O di più T2.
+
+[01:37:58] SPEAKER_06: Più, più, più.
+
+[01:37:59] SPEAKER_03: No, lì è un più perché non può diventare uguale.
+
+[01:38:02] SPEAKER_03: Alcuni dicono per.
+
+[01:38:03] SPEAKER_03: Per no.
+
+[01:38:23] SPEAKER_02: R significa che praticamente ogni premio di chi mi vada a vedere in T2 se trovo il valore, ma a me non serve.
+
+[01:38:32] SPEAKER_03: No, è sbagliato, perché se io sto utilizzando una ricerca con un archivio, quindi con un caso peggiore o di N dovrebbe essere la sua valutabilità la vera.
+
+[01:39:01] SPEAKER_07: Grazie a tutti.
+
+[01:39:49] SPEAKER_07: Scrivo su una tabella e non aggiorno l'altra.
+

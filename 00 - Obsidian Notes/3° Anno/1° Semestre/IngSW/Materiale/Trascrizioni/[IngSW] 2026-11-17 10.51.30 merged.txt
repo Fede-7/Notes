@@ -1,0 +1,1436 @@
+[00:01] Professore: In più esistono tutta una serie di strade di inclinazione dell'assertivo per verificare non solo il concetto di uguaglianza, però adesso sul concetto d'equals ci torneremo un po' più avanti, ma lo risolviamo un pochino più tardi.
+
+[00:30] Professore: Ma ragioneremo anche di quanto vedi che è possibile andare a controllare altre cose, come controllare per esempio le mani che distribuiscono loro.
+
+[00:39] Professore: Allora vivo al sentivo, al sottolubo o a ogni cosa, ma per essere un po' meno nervoso posso puntare direttamente qui e costrarsi al sotolubio.
+
+[00:50] Professore: Come funziona JUnit per le capi della testa riscosa?
+
+[00:53] Professore: Stiamo dicendo che JUnits è una sorta di non-checker dell'applicazione, è un runner che segue l'appplicazione NON dal main di JUnite o lancia istruzioni in modo più focce da classiche a parte che non vanno ad invocare il main della mia applicazione.
+
+[01:12] Professore: Ma JUnites all'interno dei classi
+
+[01:16] Professore: che normalmente hanno scritto un solo test e normalmente utilizzo una classe di test per ogni professore che voglio testare, quello del test è il più sottolineato test.
+
+[01:28] Professore: Quali sono le linee?
+
+[01:29] Professore: Entro in India all'interno di questa classe per testare tutto quello che mi piace e mi serve.
+
+[01:35] Professore: Questo concetto di tutto quello mi piace o mi serve ci prenderà la prossima intervenzione.
+
+[01:41] Professore: Come vado a fare?
+
+[01:42] Professore: Specifico tanti metodi
+
+[01:45] Professore: Normalmente, invece dicevamo poi, dal nome del metodo, è normalmente al livello di un'immigrazione.
+
+[01:53] Professore: Per parlare di clean test potrebbe essere quanto più esplicativo, leggibile e chiaro possibile, giunta in forma leggera.
+
+[02:03] Professore: Ok, dopo l'ora abbiamo fatto motivi da positivo per negativo, ma negativo.
+
+[02:09] Professore: Quindi il nome del regolo estremamente mutuo non sbaglia i grandi sistemi
+
+[02:14] Professore: Il metodo da eseguire in testa deve avere prima, immediatamente, la notation end-test.
+
+[02:17] Professore: Dobbiamo decidere end che ne vogliono questi, tanti meglio di ognuno con l'end-test che abbiamo.
+
+[02:28] Professore: Allora cosa cruciale, quando devo fare test?
+
+[02:33] Professore: Le tre A.
+
+[02:44] Professore: Io prima setto il mio ambiente, a base di questo faccio l'operazione e infine controllo che l'operazione ha portato il risultato che mi diceva ora.
+
+[03:01] Professore: Asserisco quindi in qualunque testa devo avere queste tre fasi.
+
+[03:08] Professore: Setatevi di tutto l'ambiente.
+
+[03:11] Professore: Seguo il metodo, controllo.
+
+[03:18] Professore: La execution order di n metodi e test, l'abbiamo già detto un'altra volta, non è garantito essere l'ordine che chiamano file, J1 prende tutti i metodi del test, se li mette in una sua struttura in nota,
+
+[03:40] Professore: E poi visita questa struttura là, in un modo che noi non conosciamo ma che non necessariamente riflette l'ordine che ho in testa ai nostri iscritti.
+
+[03:48] Professore: Quindi questo deve essere assolutamente importante perché se io voglio specificare per settare particolari condizioni che prima devono succedere una cosa e poi un'altra, non lo devo fare come sequenze di chiamate at the test.
+
+[04:03] Professore: Ok?
+
+[04:03] Professore: Allora...
+
+[04:17] Professore: Allora, sottolineo che ci dobbiamo fare per il gioco, perché io non riesco a lavorare senza mouse.
+
+[04:22] Professore: Scusate un istante ragazzi, ma l'ufficio ha recuperato il mouse e lo potrà recuperare presto con il mouse.
+
+[04:30] Professore: E venga se la messa in dettaglio.
+
+[04:32] Professore: DOMANDA.
+
+[04:33] Professore: Ho citato lo sciame.
+
+[04:34] Professore: Ieri mi aveva scritto che voleva lo sciamme.
+
+[04:37] Professore: M.D.
+
+[04:37] SPEAKER_02: : Matteo?
+
+[04:37] SPEAKER_02: DOMANDE.
+
+[04:41] SPEAKER_02: No, magari, Matteo al di avanti.
+
+[04:48] SPEAKER_02: Poi che l'avevo messo su whatsapp, ho detto vabbè tanto comunque lo trova che si mette a cercare.
+
+[04:55] SPEAKER_02: L'ho messo subito su github, l'ho sistemato un po', è arrivata alle 2 di notte una mail da un sito di agenti che diceva bro guarda che è molto buono il tuo coso, vuoi caricare sul nostro marketplace?
+
+[05:09] SPEAKER_02: Cioè prendi fino al 70% di...
+
+[05:11] SPEAKER_02: Ottimo!
+
+[05:14] SPEAKER_02: Io ho visto gratis però, perché era già gratis su Github.
+
+[05:17] SPEAKER_02: L'ho già caricato.
+
+[05:21] SPEAKER_02: Me l'hanno già approvato.
+
+[05:23] SPEAKER_02: Perché non ci fai qualche svolto?
+
+[05:24] SPEAKER_02: E infatti l'ho caricato, poi dopo averlo caricato mi sono venuti su come espanderlo in due estensioni.
+
+[05:31] SPEAKER_02: Una l'ha chiamata...
+
+[05:35] SPEAKER_02: La skin l'o chiamato Swarmer.
+
+[05:37] SPEAKER_02: Le due estensioni che ho pensato sono Swarmer, Crossroads e quella che è uguale a questa lavora.
+
+[05:41] SPEAKER_02: Lezioni scorsa abbiamo fatto il primo esempio di dati potenziali
+
+[06:07] Professore: Verifica dinamica con geniunità, la submitted verification.
+
+[06:12] Professore: E in particolare avevamo fatto l'aula dopamine con un confronto automatico termicule e poi ci avevano fatti dei passi.
+
+[06:24] Professore: Allora, questa... quindi l'altra volta vi ricordo avevo fatto un metodo motivita in cui la comunicazione non era definita con il pernamon
+
+[06:37] Professore: Un ciclo for che andiamo a fare noi di somme.
+
+[06:44] Professore: L'esempio è assolutamente triviale e didattico e ha una serie di indicazioni importanti, però ci ha almeno permesso di iniziare a muoversi un pochettino al piano del mondo ingegnere.
+
+[06:55] Professore: Oggi facciamo un paio di cose nuove.
+
+[06:57] Professore: Uno, abbiamo una serie che si chiama keyword, che ci permette di capire qualcosa di più.
+
+[07:05] Professore: E due, iniziamo ad essere così un po' più complicate e per un attimo capiremo come geni di realtà ci rompono le scatole, scusate, testi che ci rompeno le scatole e dobbiamo fare un po', cose strane in design.
+
+[07:09] Professore: Allora, dunque, guardiamoci un attimino questi metodi che abbiamo definito.
+
+[07:13] Professore: Head test, test moltiplicazione in un modo che non lo fa uno.
+
+[07:34] Professore: Creiamo una nuova raccolatrice, definiamo arrangio, act e asset.
+
+[07:42] Professore: E questo arrangia, act ed asset sono queste tre righe che avevamo descritte per mezzo e testo.
+
+[07:48] Professore: Quindi abbiamo dato questa cosa che è carice verbosa e c'è una cosa che vorrei potenzialmente poter raggiungere.
+
+[08:01] Professore: Un po' puoi evitare, prima figurate.
+
+[08:05] Professore: Ragioniamo un attimo su questo codice.
+
+[08:13] Professore: Il codice da testare è un codice tra virgolette object oriented?
+
+[08:22] Professore: No, no.
+
+[08:24] Professore: Perché?
+
+[08:25] SPEAKER_06: Perché abbiamo la classe calcolatrice che...
+
+[08:29] SPEAKER_06: Può essere generica, può essere qualsiasi cosa, è dentro la logica di business di moltiplica.
+
+[08:37] Professore: Non è chiaro quello che faccio.
+
+[08:41] SPEAKER_06: Perché c'è primitivo a questo.
+
+[08:44] Professore: E' solamente uno scatolone contenitore per un metodo.
+
+[08:50] Professore: Quindi questo lo dovrebbero scrivere ugualmente i cittadini, il danno della classe era assolutamente tempo.
+
+[08:56] Professore: Cos'è che manca?
+
+[08:57] Professore: Mancano gli attributi.
+
+[09:00] Professore: Cosa mantengo nella classe?
+
+[09:02] Professore: I dati e quindi lo stato di una classe.
+
+[09:07] Professore: E questo è molto importante, perché questa specifica classe per fini didattici, per iniziali ci ha piaciuto tantissimo, ma c'è un problema fondamentale, che io non ho uno stato della mia classe.
+
+[09:23] Professore: Quindi è in emina rinvocazione a questo metodo
+
+[09:29] Professore: Non vanno mai ad impattare su uno stato osticolo.
+
+[09:33] Professore: Non è il modo di procedere.
+
+[09:35] Professore: Normalmente, quando io scrivo codice, mi aspetto che faccio delle operazioni e un costruttore, dei sette o una cosa del genere, vanno a cambiare lo stampo della classe.
+
+[09:47] Professore: Quindi l'ordine, la sequenza con cui vado a fare le cose e tutta la base di Arborange
+
+[09:55] Professore: Può essere abbastanza differente dall'esempio triviale che abbiamo fatto finora.
+
+[10:01] Professore: Allora, iniziamo per far capire una cosa.
+
+[10:07] Professore: Genitività non introduce solamente i metodi et-test ma ci dà anche buona capacità.
+
+[10:16] Professore: In particolare, il genitivismo di crescita ha a disposizione varie altre annotazioni.
+
+[10:25] Professore: Un'annotazione che mi interessa parecchio è una chiocciola before each.
+
+[10:32] Professore: At before each vuol dire, io deduco un metodo speciale che JUnit richiama automaticamente prima di ogni invocazione il metodo app test.
+
+[10:48] Professore: Ho anche un'altra
+
+[10:50] Professore: Annotazione, è un at-before-all.
+
+[10:56] Professore: At-before all viene invocato una sola volta all'avvio della suite di test.
+
+[11:07] Professore: At before teach viene invocado prima di ogni metodo at-test.
+
+[11:14] Professore: Quindi se ho dieci metodi at-tests
+
+[11:17] Professore: Il before all sarà invocato una volta.
+
+[11:20] Professore: Allora io ho una sorta di main, diciamo, una volta e basta.
+
+[11:26] Professore: Il before-all viene invocata prima di ognuno.
+
+[11:29] SPEAKER_06: Quindi per esempio se ho un progetto che non è possesso una volta, voglio metterlo nello stadio, lo stadio lo spedisco in...
+
+[11:35] SPEAKER_06: Lo stadio scusate, sbagliate.
+
+[11:37] SPEAKER_06: Non abbiamo uno stadio da lavorare.
+
+[11:39] SPEAKER_06: Vabbè, però mettete lo stadia.
+
+[11:40] Professore: In questo caso, all'interno di ogni testa
+
+[11:45] Professore: Una riga che significa, ad esempio, che è la creazione di un nuovo oggetto.
+
+[11:53] Professore: Posso, praticamente in Italia, spostandolo all'interno di un metodo speciale che ha noto BeforeEach.
+
+[12:05] Professore: Qui, insieme a BeforeEache
+
+[12:18] SPEAKER_01: Costruisci la tecnologia, costruisce...
+
+[12:19] SPEAKER_01: Calcolare l'inizio?
+
+[12:20] SPEAKER_01: Calcolo l'attività.
+
+[12:23] Professore: Allora, che devo fare qui?
+
+[12:26] Professore: Ti diamo le varianti, quindi?
+
+[12:34] SPEAKER_06: Eh, quelle e quelle sono le varie.
+
+[12:38] SPEAKER_06: Siamo, allora, quello che dobbiamo fare qui dentro è
+
+[12:48] Professore: Quindi io, attenzione perché questo qui in questo caso è una riga, però dobbiamo fare anche noi già una speculazione avanti.
+
+[12:59] Professore: Se stiamo in una classe DAO, all'interno di una classe dao, io voglio creare magari un conto a presentare la condizione del vero e il vero, quindi magari qui non esserci venuto da niente, ma qua può essere tante righe che servono prima di poter eseguire il test.
+
+[13:17] Professore: Allora, se io adesso provo a lanciare l'esecuzione di sta roba, che succede?
+
+[13:28] Professore: Funziona?
+
+[13:30] Professore: No.
+
+[13:31] Professore: No?
+
+[13:32] SPEAKER_02: Funzione veramente...
+
+[13:36] Professore: Non compila la roba perché mi condica che all'interno di questa modificazione dove lo fa uno ci
+
+[13:44] Professore: E allora che devo fare?
+
+[13:50] Professore: Mentre voi ci pensate, io continuo a giocare.
+
+[13:57] SPEAKER_06: Professore, un rappresentante poco bravo, il federale di Gershom.
+
+[14:02] Professore: Allora, ricordatevi che le classi di test sono le normalissime classi Java.
+
+[14:07] SPEAKER_04: L'unica particolarità è che non c'è Univision.
+
+[14:32] Professore: Perché G-Unit ha un suo main interno che lancia tutte le classi e che testa.
+
+[14:40] Professore: Quindi, a livello del fatto che non c'è un main, questa è una classe già lanciatissima.
+
+[14:46] Professore: E quindi se io voglio richiamare un metodo 20 volte che può operare su una variabile, mi devo utilizzare tutti i classi per fare qualunque operazione sopra.
+
+[14:58] Professore: Pranzo di esecuzione
+
+[15:01] Professore: Abbiamo scoperto che ho, attraverso l'annunzione E4H, la possibilità di creare il setup della mia
+
+[15:31] Professore: Grazie per aver guardato il video.
+
+[16:02] Professore: Alcamo poi, banalmente, i gemelli di ForEach e l'AfterEach che servono a fare il teardown di eventuali risorse.
+
+[16:15] Professore: Io posso anche fare... Credo la risorsa con ForEache una volta, lo scrivo e lo invoco delle volte, faccio test e poi con AfterEach chiudo la risorse, ad esempio
+
+[16:31] Professore: Apro la commissione database, esami test e chiudo la commissiona database.
+
+[16:35] Professore: Ok?
+
+[16:36] Professore: Quindi, questi qui in qualche modo sono degli acceleratori di sintassi.
+
+[16:46] Professore: Poi, l'altra cosa interessante, ma sta a servire quasi?
+
+[16:54] Professore: Cosa si sta comportando?
+
+[16:59] Professore: Ma se io vado a fare qualcosa di un pochettino più avanzato, ho un po' di difficoltà.
+
+[17:28] SPEAKER_01: Allora, secondo voi, se si chiama Assert Inquos?
+
+[17:38] Professore: Si chiama il metodo inquos dell'oggetto.
+
+[17:44] Professore: Quindi in questo caso noi stiamo andando a lavorare su interi, quindi inquos o un uomo umano è la stessa cosa.
+
+[17:51] Professore: Ma se questo metodo dell'articolo stesse restituendo un oggetto studente,
+
+[17:59] Professore: A set equals si va a chiamare equals.
+
+[18:03] Professore: Qual è il comportamento?
+
+[18:05] SPEAKER_01: Se non ho fatto l'operate di equals, mi controlla l'uguaglianza sull'indirizzo.
+
+[18:12] Professore: Se ho fatto operai di equals mi controllo quello che io ho specificato all'interno dell'operai.
+
+[18:29] Professore: Ricordate questa cosa, equals.
+
+[18:32] Professore: Mi chiama il metodo di equals?
+
+[18:36] Professore: Dobbiamo fare un po' di attenzione?
+
+[18:43] Professore: Poi, abbiamo già visto che esiste asset-through e asset-outputs.
+
+[18:50] Professore: Guardiamo un'altra cosa abbastanza interessante.
+
+[18:52] Professore: Allora...
+
+[18:59] Professore: Immaginiamo che la mia funzione moltiplica per contratto funziona solo sugli interni.
+
+[19:15] Professore: Ah, me la rifrattorizzo proprio.
+
+[19:18] Professore: Scusate, moltiplichiamo dalla scelta dei dispositivi.
+
+[19:25] Professore: Ok?
+
+[19:26] SPEAKER_06: Quindi potrebbero essere moltiplicati.
+
+[19:32] SPEAKER_04: Allora, se io vado a fare una funzione, poi finito l'ottica così mini, che succede nell'aggetto negativo?
+
+[19:39] Professore: Al momento non succede nulla.
+
+[19:41] Professore: Ma...
+
+[20:00] Professore: Cosa dovrebbe fare un bravo designer che si è seguito tutti i corsi di Ingegneria del software e sono tutti teso di parte a tenere conto di qualcosa?
+
+[20:08] Professore: Dovrebbe trovare qualcosa, dovrebbe lanciare una qualche forma di eccezione.
+
+[20:15] Professore: Tipo?
+
+[20:18] SPEAKER_01: Non sai come suona in qualsiasi direzione?
+
+[20:25] SPEAKER_01: Allora...
+
+[20:28] Professore: No, perché gli argomenti non valgono l'argomento.
+
+[20:35] Professore: Come capisco, tale come è l'eccezione standard che vi abbiamo chiamato se una funzione dice un argomento non valgo?
+
+[20:43] Professore: Ma io...
+
+[20:43] Professore: Va, ti leggo.
+
+[20:46] Professore: Ti leggo l'argumento in senso che l'eccensione standard è il che per la tesità del concetto di studiare una versione con un argometto non aspettato
+
+[20:59] Professore: E diciamo in qualche modo è uno standard fatto, se io chiamo una funzione passando di qualcosa di sbagliato la funzione potrebbe entrare nella linea valida.
+
+[21:11] SPEAKER_02: Che deve essere catturata in un blocco try cache oppure gestita dal metodo che la lancia?
+
+[21:25] SPEAKER_04: Non ho capito!
+
+[21:26] SPEAKER_02: Deve essere avvolta dentro un try-catch oppure gestita dal metodo che la... No, no.
+
+[21:33] SPEAKER_02: Se è checkered.
+
+[21:35] Professore: Se il checkered deve essere o... Dentro un trycatch.
+
+[21:40] SPEAKER_02: O deve esplicitare il risultato.
+
+[21:42] Professore: E se è un checkered?
+
+[21:43] SPEAKER_02: Se è un checked invece passa così e poi se la vede a run time.
+
+[21:48] Professore: E perché in generale fa questa cosa di checkered e un checkerd?
+
+[21:53] SPEAKER_02: Perché...
+
+[21:54] SPEAKER_02: Perché sennò dovevamo fare...
+
+[21:57] Professore: Dovevamo gestire qualunque tipo di esercizio.
+
+[22:01] Professore: Qualunque invocazione di metodo avremmo dovuto mettere all'interno di un privacy per gli installati e non si poteva farlo, quindi giustamente in Java hanno deciso che alcune eccezioni teniamole tutte incrociate, speriamo che non succedano e non ve le controllo, altre invece io lo devo controllare.
+
+[22:22] Professore: Quali sono i miei punti di ricerca?
+
+[22:27] Professore: C'è quello che devo controllare di forza.
+
+[22:33] Professore: Tutto quello che va gestito è intanto, se devo andare a leggere un file, scrivere un taglio, parlare con un server remoto e cose del genere, ci sono elevatissime probabilità che questa cosa funziona bene.
+
+[22:52] Professore: Non lo posso controllare attorno all'obbligazione?
+
+[22:56] SPEAKER_06: Ma come faccio a sapere se parla messo nella data base?
+
+[22:58] Professore: No, lo posso controllare a tempo di compilazione e se in macchina di produzione si sta veramente limitando la data base.
+
+[23:05] Professore: Allora, vediamo questa qua.
+
+[23:06] Professore: Posso fare il close?
+
+[23:11] SPEAKER_04: Più o meno.
+
+[23:17] Professore: Ok.
+
+[23:17] Professore: Vi è stato un po' difficile.
+
+[23:27] SPEAKER_02: F1 per F2 minore di zero.
+
+[23:31] SPEAKER_04: No, ora è F1.
+
+[23:39] SPEAKER_02: F1 è minore 0 oppure F2 è minora di 0.
+
+[23:44] SPEAKER_05: Però, sì, il argomento è...
+
+[23:47] SPEAKER_01: Stiamo parlando col bike shift in realtà.
+
+[23:50] Professore: Stiamo parlando di una...
+
+[23:52] SPEAKER_04: E' un metodo che per contare il risultato... Che devo fare?
+
+[23:57] Professore: New.
+
+[23:57] Professore: New?
+
+[24:00] Professore: Live.
+
+[24:05] Professore: Ecco il messaggio del giorno.
+
+[24:08] SPEAKER_02: Questo metodo può essere usato solo su...
+
+[24:21] Professore: Il professore può essere invocato solo sui dispositivi.
+
+[24:28] Professore: Ok?
+
+[24:34] Professore: È in modo?
+
+[24:35] SPEAKER_02: In modo, bisogna testare che questa si trovi effettivamente quando iniziamo un'edit.
+
+[24:40] SPEAKER_02: Quindi, riassumiamo.
+
+[24:41] SPEAKER_04: Test di implementazione per...
+
+[24:53] Professore: Positivo, vero.
+
+[24:56] SPEAKER_01: Negativo.
+
+[24:58] Professore: Lancia la sezione.
+
+[25:11] Professore: Allora, adesso c'è una cosa interessante di poter intercettare l'interesante.
+
+[25:21] SPEAKER_06: No, perché mentre nel senso la direttura è eccezionale.
+
+[25:25] Professore: Al tempo scrivere questo?
+
+[25:27] SPEAKER_02: No, perchè non avvierà mai l'esatto.
+
+[25:29] Professore: No, perche ci auguriamo che non arrivi mai...
+
+[25:36] Professore: Allora, come facciamo a controllare l'eccezione?
+
+[25:41] Professore: Lo possiamo fare in vari modi.
+
+[25:46] Professore: Fino al Gimlet 3, 4 o 5
+
+[25:51] Professore: Non esisteva un metodo esplicito per lanciare un'eccezione, ma facciamoci un piccolo esercizietto di coding.
+
+[26:01] Professore: Esistevano due metodi speciali, uno che si chiama assetTrue, che probabilmente significa pass-true.
+
+[26:11] Professore: Che cosa mi risponde?
+
+[26:13] Professore: Se è un assetTrUE passo come parametro TRUE.
+
+[26:19] Professore: L'assetto non è due armi, ma qual è il comportamento dell'assetta?
+
+[26:23] SPEAKER_00: Marca come riuscito quel...
+
+[26:25] Professore: Marca com'è riuscita quella red bar.
+
+[26:27] Professore: E poi abbiamo un metodo fail che non prende parametri e come comportamento mi dà una red bar e interrompe l'esecuzione del metodo corrente.
+
+[26:39] SPEAKER_00: Metto true prima di fail.
+
+[26:42] SPEAKER_00: Assert true, assert fail.
+
+[26:44] Professore: Non è assert fail, ma è solo fail.
+
+[26:46] SPEAKER_00: Ah, assert true, fail.
+
+[26:48] Professore: Ci serve sicuramente un try, catch.
+
+[27:17] SPEAKER_02: Perché sennò...
+
+[27:20] SPEAKER_02: Allora... Ok... Drive... Catch... Asset true, as a catch, no, c'è eccezione, se la cacciamo, asset true... Allorito...
+
+[27:47] Professore: Se il valore è catch, che vuol dire?
+
+[27:52] SPEAKER_06: Abbiamo un beccata.
+
+[27:53] SPEAKER_06: No, che è sicuramente l'aggetto di accezione, ma noi dobbiamo prendere e farci quella che vogliamo noi.
+
+[27:57] Professore: Quindi è catch se sto qua dentro, qua che devo scrivere?
+
+[28:02] Professore: Assertivo.
+
+[28:04] Professore: Brava, non posso.
+
+[28:05] Professore: Sono arrivato al catch generico?
+
+[28:07] Professore: No, la nostra eccezione.
+
+[28:09] Professore: Se faccio un catch in una... Illegal argument exception.
+
+[28:15] Professore: Illegal...
+
+[28:17] Professore: Argument exception e se entro nel cache perché ho cliccato l'unico argumente che c'è exception, gli posso dire ask true truth.
+
+[28:34] Professore: Ok?
+
+[28:34] Professore: Quindi adesso ottengo una green bar se sono entrato nel cache.
+
+[28:42] Professore: E ora prendo.
+
+[28:44] SPEAKER_02: Eh no.
+
+[28:45] Professore: Prendi qua
+
+[28:48] SPEAKER_06: Ah no, perché viene sempre eseguito.
+
+[28:51] Professore: Se scrivessi così!
+
+[28:52] SPEAKER_06: No è vero, è vera.
+
+[28:55] Professore: Tu metti un po' febbre, viene eseguita o no?
+
+[28:59] SPEAKER_05: Dipende, dipende dal jurist, perché se AssetTrue si ferma...
+
+[29:02] SPEAKER_04: Assolutamente no, non lo scrivete, da me la sua volta lo scrive, mi piace.
+
+[29:06] SPEAKER_05: Dopodiché adesso non si fermano mai.
+
+[29:09] SPEAKER_00: Retarne dopo l'AssetTrue.
+
+[29:13] Professore: Sì, ma vuol dire fare una cosa tuttavia.
+
+[29:21] Professore: Qual è l'idea che non devo mai riuscire a eseguire?
+
+[29:24] Professore: Quella dopo moltiplica lo studi.
+
+[29:28] Professore: Quindi se io scrivessi così, la ricerchiamo solucionando, eseguire il riscuoto.
+
+[29:44] Professore: Se mai eseguiti la ditta 34, significa che non ho visto nessuna eccezione e quindi c'è un errore.
+
+[29:51] Professore: Se invece questa non l'eseguo, sono saltato qua dentro per una invita all'acqua, sta così.
+
+[30:05] Professore: Ok?
+
+[30:06] Professore: Quindi questo era il vecchio modo ingegnuti per testare le eccezioni.
+
+[30:15] Professore: E' stata superata, però ci è arrivato un attimo una rinfrescata sulle eccezioni che è stata comunque interessante.
+
+[30:21] Professore: Adesso tutta sta roba non ci serve più, ma grazie alle deduzioni Lambda possiamo andare a controllare direttamente una distorsione.
+
+[30:30] SPEAKER_04: Qua?
+
+[30:50] Professore: Però questo adesso lo seguono e fanno un asset.
+
+[30:53] Professore: Cioè qua continui a eseguire.
+
+[30:55] Professore: Il codice prosegue naturalmente dopo il programma.
+
+[30:59] Professore: Allora, adesso invece abbiamo l'asset DROZE che riguardante cosa deve fare?
+
+[31:07] Professore: Facciamo il test della lista.
+
+[31:19] Professore: L'asset growth avviene in due parametri.
+
+[31:23] Professore: Il primo parametro è una class complete expected e il secondo è un executable.
+
+[31:31] Professore: Allora, l'assett growth quindi qual è la classe che ci aspettiamo che dobbiamo avere?
+
+[31:41] Professore: Liga, argomento, section
+
+[31:48] Professore: Punto classe.
+
+[31:53] Professore: E adesso come esplicitiamo il plexiglute con le lambda e le alfate?
+
+[31:58] Professore: Sì, la voglio.
+
+[32:00] SPEAKER_06: Gli argomenti cresciano.
+
+[32:03] SPEAKER_06: Ci sono argomentini?
+
+[32:05] Professore: Ecco, ma no, non si deve fare niente.
+
+[32:09] SPEAKER_02: Ah, va bene.
+
+[32:18] SPEAKER_02: Non li vediamo fare un filmato.
+
+[32:23] Professore: Lasciamo l'istruzione.
+
+[32:31] Professore: Ok?
+
+[32:32] Professore: Quindi, lascio i tasti per controllare che eccezione è.
+
+[32:36] Professore: Lancia...
+
+[32:43] Professore: Aspetta, comunque, allora ricordatevi ragazzi che l'asset true, cioè le asse, vogliono sempre il primo parametro, quello che vi aspetto che succeda, l'expected.
+
+[32:55] Professore: Il secondo parametrio, il valore.
+
+[32:59] Professore: Quindi, controlla che venga lanciata la classe di vita all'argomento exception da chi dà un'invocazione del metodo moltiplicato positivo di 10.
+
+[33:14] Professore: Quindi, questa è la città per controllare l'eccezione.
+
+[33:21] Professore: Piccolo osservazione a margine nel testo green code asset equals viene portato come esempio di codice non clean perché asset equals
+
+[33:41] Professore: Con due parametri identici, uno si scorda sempre il 50% di probabilità che si caccia.
+
+[33:49] Professore: Qual è l'expect e qual è lato valente?
+
+[33:53] Professore: La risoluzione potrebbe essere Assent, Depth, Expect, Linguas, Actual.
+
+[34:04] Professore: Sarebbe stato un po' più lungo, ma nel nome c'era direttamente
+
+[34:08] Professore: Spiegazione di quale è il... No, attenzione ragazzi!
+
+[34:13] Professore: Alla chiusura non cambia assolutamente nulla, perché comunque è un controllo su un equals.
+
+[34:17] Professore: Cambiano cose in ultimi minuti che erano assabili e che non potevano registrare, ma per tutti i vostri ultimi punti dovete cambiare la sua credibilità.
+
+[34:33] Professore: Ok, quindi.
+
+[34:34] Professore: Cosa abbiamo scoperto finora?
+
+[34:35] Professore: Abbiamo scoperti l'asset, scusate, l'assezione, asset 3, asset 2, asset forza,
+
+[34:38] Professore: Poi, esistono parecchie altre tecnologie interessanti, come il ruolo aferone, asset true, asset false.
+
+[34:48] Professore: Possono avere anche asset no, same.
+
+[35:08] Professore: Controlla che il nodo sia lo stesso.
+
+[35:11] Professore: Asset null, asset not null.
+
+[35:17] Professore: Assets array equals.
+
+[35:22] Professore: Fa un controllo su tutti gli array.
+
+[35:24] Professore: Un'altra cosa molto carina.
+
+[35:26] Professore: Sui double io posso avere un asset equals con un value.
+
+[35:31] Professore: Per chi l'uguaglianza su double è un po' complicatela da verificare
+
+[35:36] Professore: Posso dire, controllare che siano uguali all'aumento di un delta.
+
+[35:45] Professore: Asset timeout, asset does not draw.
+
+[35:57] Professore: Posso anche poi volendo far comparire quello che voglio sulla barra laterale qua sopra
+
+[36:05] Professore: Vedere il corso di Ingegneria 1, la conoscenza dell'autorità tecnologica è questa.
+
+[36:19] Professore: Però adesso dobbiamo ragionare un attimino su conseguenze interessanti del design su quello che abbiamo fatto.
+
+[36:34] Professore: E per arrivare alla ragione reale del studio di design, il fatto che siano due testi, quello dovrebbe essere in realtà un'altra cosa di linea, un'altro.
+
+[36:42] Professore: Il primo passo che adesso devo farvi fare è un test di una classe che abbia uno Stato.
+
+[36:52] Professore: Quindi a differenza della Cappolatrice, che è un metodo che chiamo, dove dovete mettere a ruolo che succede, ci facciamo test di classe che ha uno Stado e
+
+[37:04] SPEAKER_04: Grazie per la vostra attenzione.
+
+[38:33] Professore: Inoltre, ho una classe che mi permette di prenotare il posto in un'aula.
+
+[38:43] Professore: Nel vostro titolo reale più specifico, quanto è grande l'aura?
+
+[38:46] Professore: 100 posti.
+
+[38:49] Professore: E poi la vostra studente ha la possibilità di invocare il metodo Prenota, che se porti fuori a posti, vi decrementa
+
+[38:59] Professore: La disponibilità di costi.
+
+[39:07] Professore: I costi disponibili semplicemente restituiscono quanti sono i costi rispondibili al programma.
+
+[39:26] Professore: Qui adesso abbiamo però una cosa abbastanza interessante,
+
+[39:29] Professore: Che in vocazioni successive del metodo Prenota, mi decrementano ognuna di uno il condizionamento e quindi hanno un impatto sullo stato.
+
+[39:43] Professore: E ovviamente però deve succedere una cosa importante se lo progetto va bene in questa classe.
+
+[39:50] SPEAKER_06: Quello stato deve rimanere l'antichessimo, non proprio...
+
+[39:53] Professore: Lo stato deve permanere, ma questa classe deve funzionare, che ha da fare?
+
+[39:57] Professore: C'è una situazione un po' particolare.
+
+[39:59] SPEAKER_06: Sicuramente i costi disponibili andranno a andare in negativo, intendo questo?
+
+[40:02] Professore: I costi non andrano a andare negativi.
+
+[40:05] Professore: Quindi con il pre-nota tutti i costo andrò in negatività e capiamo che eccezione non c'è.
+
+[40:14] Professore: Ma non solo, ho anche un'altra cosa che devo informare.
+
+[40:20] Professore: Con il metodo pre-nota se invoco un numero di volte superiore
+
+[40:26] Professore: La capacità dell'aula, arrivata ad un certo punto, mi deve segnalare una sorta di errore.
+
+[40:32] Professore: E c'è un'altra cosa importante.
+
+[40:35] Professore: Un'altra invariante di classe che deve essere sempre verificata.
+
+[40:40] SPEAKER_06: Che va alla capacità nazionale.
+
+[40:43] Professore: Disponibile.
+
+[40:44] Professore: Eh?
+
+[40:46] SPEAKER_06: La capacita... forse ha la capacità di essere positivo.
+
+[40:51] Professore: Posso costruire un'aura con
+
+[40:54] Professore: Capacità applicativa?
+
+[40:57] Professore: No.
+
+[40:58] Professore: Quindi, se io voglio fare un test di questa classe, devo andare a controllare le cose.
+
+[41:03] Professore: Uno, che non posso andare a creare un'aula con uno dei vostri capi.
+
+[41:11] Professore: Due, che chiamate successive di pre-operazione è arrivata ad un certo punto con lo stato di costi.
+
+[41:20] Professore: Ok?
+
+[41:20] Professore: Quindi adesso diciamo...
+
+[41:22] Professore: Il giochetto si combina un pochettino.
+
+[41:25] Professore: Attenzione però, sto ancora in un esempio didattico totalmente fictizio.
+
+[41:31] Professore: Adesso questa è object-oriented.
+
+[41:36] SPEAKER_06: Poco, poco, poco...
+
+[41:38] Professore: Adesso?
+
+[41:39] Professore: Sì, sono inutili, ma in realtà cos'è che manca realmente di object-orientation?
+
+[41:44] SPEAKER_06: Che bene, qua...
+
+[41:47] SPEAKER_06: Ah, cosa d'altro?
+
+[41:52] SPEAKER_06: Qua diciamo posti aula dovrebbe avere all'interno una classe aula che dovrebbe aver delle specifiche, dovremmo...
+
+[42:01] Professore: In generale manca un'altra classe per poter lavorare?
+
+[42:06] Professore: Questa classe fa tutto corrente e lavora in strumento.
+
+[42:12] Professore: Il video è un esempio di tattico totalmente, non rappresentativo, però ci sono dei passetti in cui deve avanzare.
+
+[42:18] SPEAKER_06: Allora, supponiamo che sia questa... Ragazzi facciamo un attimo 5 minuti di pausa...
+
+[42:48] Professore: Abbiamo creato, dove abbiamo in realizzabilità che lo stato della classe varia tra il gruppo di cose e capiamo questo con 100% di differenza.
+
+[43:08] Professore: Allora un'altra cosa, mi sono fatto generare dal wizard di Elisa lo schermo della classe posti a una testa
+
+[43:16] Professore: Una prima cosa, per convenzione, il metodo di foreach prende il nome di setup e il metodof foreach, prende
+
+[43:45] Professore: Vi ricordo che questi tipi non vanno vicinamente invocati perché sono chiamati all'organizzamento da JUnit prima e dopo ogni test se non funziona la domanda.
+
+[44:03] Professore: Quindi, se qualche più tavolo ci sono in prima classe li invoca JUnits tante volte quanti sono i metodi del test
+
+[44:13] Professore: Quindi data questa classe, la sequenza di invocazioni sarà setup test postiaula down.
+
+[44:20] Professore: Se avessero un secondo merito testa, avremmo setup test 1 down, setup test 2 down.
+
+[44:28] Professore: Ok?
+
+[44:32] Professore: Questo test manca della parte di assezione, in guida con l'equilibrio sinologico e coltivo,
+
+[44:42] Professore: E quindi l'unica cosa che fa, guardate cosa si sta creando, c'è un bel fail e il parametro che sta prendendo lo ha passato ovviamente.
+
+[44:46] Professore: Così vediamo subito dove dovrebbe entrare.
+
+[44:50] Professore: C'è anche il concetto di un messaggio di errore subito dopo aver ammettuto.
+
+[45:16] Professore: Vi ascolto.
+
+[45:21] SPEAKER_06: Allora, noi nella classe non abbiamo un costruttore generico, giusto?
+
+[45:27] SPEAKER_06: Allora...
+
+[45:28] SPEAKER_06: Perché già questo potrebbe essere un problema secondo me.
+
+[45:31] Professore: Iniziamo a fare un setato.
+
+[45:34] Professore: Cosa vogliamo testare?
+
+[45:39] Professore: Proviamo prima, non pensiamo a cose, iniziamo prima a chiacchiere cosa vogliamo contestare.
+
+[45:44] SPEAKER_06: Ok, che venga creata un'aula con posti positivi.
+
+[46:13] Professore: Prima cosa normale, io direi che in aula c'è un termine di rinforzamento.
+
+[46:18] Professore: Non partiamo, ragazzi.
+
+[46:19] SPEAKER_04: Il testing va a controllare situazioni normali.
+
+[46:44] Professore: Ma il cruciale è controllare le situazioni normali.
+
+[46:49] Professore: Quando io parlo di regressione di un codice, un codici che non fa più quello che faceva prima, che è una cosa tipicamente normale e che tu a questa volta non conosce più, allora una suite di test deve avere, per prima cosa, un bel insieme di controlli che, a fronte di invocazioni giuste, il sistema funziona correttamente.
+
+[47:14] SPEAKER_06: No, perché non vi deve... Questa è la classe.
+
+[47:15] Professore: Dobbiamo raggiungere il signo, però, ragazzi.
+
+[47:41] Professore: E cominciavano a pensare in termini di... ...astrazione e funzionamento.
+
+[47:49] Professore: Io non credo che stai toccando il codice d'Italia.
+
+[47:54] Professore: Notiamo anche, primo osserva giusto questo concetto.
+
+[47:59] Professore: Ci piace.
+
+[48:02] Professore: È clean.
+
+[48:06] SPEAKER_06: In realtà dipende perché noi non sappiamo effettivamente neanche cosa fanno però
+
+[48:11] SPEAKER_06: Se io ho una classe posti aula, già prenota, non mi piace dire.
+
+[48:16] SPEAKER_00: Disponibili cosa disponibili?
+
+[48:20] SPEAKER_00: Però è privato.
+
+[48:20] SPEAKER_00: Prenota posti aula.
+
+[48:22] SPEAKER_02: Posti disponibli vi sarebbe meglio.
+
+[48:24] SPEAKER_02: Sì.
+
+[48:24] SPEAKER_00: Scusate.
+
+[48:41] SPEAKER_06: Non prende i parametri, quindi sì, lo studente si può fare la programmazione per...
+
+[49:12] SPEAKER_01: Che cosa vogliamo controllare?
+
+[49:12] SPEAKER_02: Che il costruttore crei effettivamente l'attributo con il numero di posti disponibili che ci aspettiamo.
+
+[49:20] Professore: Quindi test su questa struttura.
+
+[49:41] SPEAKER_06: Non vorremmo strisce davanti all'oggetto.
+
+[49:43] Professore: Cosa studiamo?
+
+[49:45] Professore: E qui dobbiamo vedere che sia SERP nazionale.
+
+[50:11] SPEAKER_02: No, dobbiamo controllare che GetPostAula sia uguale a quanto abbiamo creato.
+
+[50:18] SPEAKER_02: Asserticols?
+
+[50:20] SPEAKER_06: No, però qui il numero deve essere già stato creato correttamente.
+
+[50:23] SPEAKER_02: Ah, è così.
+
+[50:30] SPEAKER_06: E qui non sarebbe utile l'assertol, no?
+
+[50:34] SPEAKER_06: Però cala, sì, sì.
+
+[50:35] SPEAKER_06: Non c'è più nulla.
+
+[50:42] Professore: Allora...
+
+[50:58] Professore: Per esempio, per essere un produttore che non possa costruire, creo un progetto e voglio compilare due cose.
+
+[51:06] Professore: Che l'oggetto che sta a schiena, ovviamente non cambia
+
+[51:11] Professore: e che abbia il numero di posti pari a quelli con cui lo crea.
+
+[51:17] Professore: Noi vediamo questa situazione molto particolare in cui ha senso testare due cose contemporaneamente, perché queste sono due proprietà che possono valere contemporaneatamente l'oggetto.
+
+[51:29] Professore: Quindi non sto facendo, non sto controllando tante asserci cose differenti una dopo l'altra, ma qui sto dicendo che in una specifica situazione io devo controllare
+
+[51:41] Professore: Due aspetti cruciali.
+
+[51:45] Professore: Esiste una cosa che il master tool lo lascia passare.
+
+[51:49] Professore: Sì, la facciamo meno.
+
+[51:55] SPEAKER_06: Vabbè.
+
+[51:55] SPEAKER_06: Se la prima non è vera, non sarà mai vera neanche la seconda, quindi in questo caso cambia niente.
+
+[52:00] Professore: Anche perché se la prima fosse vera la secondata sarebbe più da un po' inter.
+
+[52:05] Professore: E qui dallo scoperto avremo un problema.
+
+[52:10] Professore: Ok.
+
+[52:10] Professore: Abbiamo la nostra aula pronta?
+
+[52:23] Professore: No?
+
+[52:24] SPEAKER_06: Eh, no.
+
+[52:25] SPEAKER_06: Ora sappiamo che viene creato per il tempo.
+
+[52:27] SPEAKER_06: E ora dovremmo delimitare il cliente che controlla i posti.
+
+[52:30] SPEAKER_06: Quando il costruttore ha come parametro un negativo, gli diamo un'edizione.
+
+[52:36] Professore: Ci facciamo?
+
+[52:37] SPEAKER_00: Allora, se assegno 10 posti, ho 10 poste.
+
+[52:40] Professore: E questo non lo abbiamo già visto.
+
+[52:42] SPEAKER_00: Ah, ok.
+
+[52:43] SPEAKER_00: E non abbiamo...
+
+[52:44] SPEAKER_00: Ah, l'abbiamo sentito.
+
+[52:45] Professore: Allora, ci facciamo prima il caso o i casi positivi e tranquilli.
+
+[52:51] Professore: Prima che tutto funzioni.
+
+[52:52] SPEAKER_02: Assegno un posto e mi aspetto che ce ne siano nove.
+
+[52:58] Professore: Quindi testa le norme a posto diminuisce i costi disponibili di uno.
+
+[53:11] Professore: Allora, qui dovremmo ricostruire l'oggetto.
+
+[53:18] SPEAKER_04: Ora potremmi usare il before e il teardown.
+
+[53:37] SPEAKER_06: ...e poi in realtà non lo so, perché non vogliono verificare lo stato, quindi forse fare un biforollo.
+
+[53:43] SPEAKER_04: ...9... ...9, bravo!
+
+[53:50] SPEAKER_04: ...1.1.2... ...e asset equals p.getPostDisponibile.
+
+[54:10] Professore: Abbiamo doppio timbale.
+
+[54:32] SPEAKER_02: Ok?
+
+[54:32] Professore: Allora, ci sono casi normali da provare
+
+[54:42] SPEAKER_04: Vogliamo provare a controllare che...
+
+[54:44] SPEAKER_02: Allora...
+
+[55:12] Professore: Quale che sta dicendo, ma che è il vostro posto di scolitudine?
+
+[55:16] SPEAKER_06: Stai rispondendo veramente a quello del vostro discorso di scuolitudina?
+
+[55:27] SPEAKER_02: Facciamolo parametrico, partiamo da un certo totale, scendiamo ogni volta prenotando e vediamo sempre che... Come faccio?
+
+[55:38] SPEAKER_02: Come faccia?
+
+[55:39] Professore: Controllare l'ingresso...
+
+[55:43] SPEAKER_06: Allora, come abbiamo visto nelle slide qualche lezione fa, non possiamo verificare il solo caso perché altrimenti potrebbe essere specifico solo quel caso.
+
+[55:52] SPEAKER_00: Come l'ala a quadrato... Aspegno un'aula con 8 posti, verifico poi con GetPost disponibili quanti ce ne sono, prenoto un posto, verifico quanti... No, dovremmo iterare sui posti.
+
+[56:09] Professore: Allora scusami, ma lo strolo che avete detto è che ci siamo arricchiti?
+
+[56:15] Professore: No, perché è privato.
+
+[56:16] Professore: E' una cosa negativissima.
+
+[56:45] Professore: Questa deve essere molto chiara.
+
+[56:48] Professore: Io ormai devo modificare il codice della mia classe per permettermi di fare questo.
+
+[56:56] Professore: Allargare, per esempio, la visibilità Protected sarebbe un orrore concettuale.
+
+[57:04] Professore: Ok?
+
+[57:05] Professore: Quindi, devo trovare altri luoghi.
+
+[57:08] Professore: Ad esempio, questo luogo dovrebbe essere
+
+[57:11] Professore: Creo un'aula con dieci posti, faccio il getto e vedo se ce n'è dieci, prenoto e prendo un accordo di applicazione e ne ho nove.
+
+[57:21] Professore: Questo in realtà controlla varie cose insieme, ma dal livello di visibilità che mi dà questa classe non posso parlare più di me, perché non posso controllare se tutto quello del biglietto ci stia dando il risultato giusto.
+
+[57:38] Professore: In generale quello che vi state
+
+[57:43] Professore: Dicendo che test 2 prenota posto, diminuisce i posti di 2.
+
+[57:52] Professore: E lo posso fare in vario modo.
+
+[58:04] Professore: Per esempio, posso fare così con due asset o potrei anche andare a controllare semplicemente il contenuto di vocazioni 8.
+
+[58:13] SPEAKER_04: Perfetto, ancora mi parla.
+
+[58:21] Professore: Continuiamo.
+
+[58:25] SPEAKER_06: Non lo so, così non basta.
+
+[58:28] SPEAKER_06: Adesso.
+
+[58:28] SPEAKER_06: Purtroppo però sto facendo...
+
+[58:33] SPEAKER_06: Sto lasciando il testo per me e la mia mamma.
+
+[58:36] SPEAKER_06: Volevo andare a fare una dimostrazione matematica.
+
+[58:39] SPEAKER_06: Stiamo testando solo su di ragazzi cittadini.
+
+[58:42] SPEAKER_06: Capiamo che io non posso testare tutti i valori, ma che ne devo scegliere accuratamente alcuni.
+
+[59:12] Professore: Secondo dei criteri pensati, tenendo le linee incrociate che se funzionano questi valori che ho scelto sono abbastanza grandi.
+
+[59:22] Professore: Tuttosommato mi aspetto che si funziona per 100, non vedo che non debba funzionare per 100 minuti.
+
+[59:30] Professore: Possono avere classi di volte?
+
+[59:34] Professore: Esattamente come si chiama, ma si pensa, cioè io spero che il software
+
+[59:42] Professore: Adesso però io vorrei provare a testare una cosa.
+
+[59:43] Professore: Iniziamo a testarci un pochettino i gas lì.
+
+[01:00:01] Professore: Quale può essere un caso limite?
+
+[01:00:09] Professore: Per esempio, se io faccio un'aula di uno, prenoto costo, e se prenoti costo...
+
+[01:00:23] SPEAKER_06: Guarda.
+
+[01:00:25] SPEAKER_06: Eh no, così dovrebbe... A te lo puoi andare.
+
+[01:00:29] SPEAKER_06: A te la puoi...
+
+[01:00:30] SPEAKER_06: Ah...
+
+[01:00:34] SPEAKER_06: Quindi questi sono ancora i casi normali.
+
+[01:00:39] Professore: Allora, attenzione, questo qui è un caso normale, questo è il caso bound a refuge, è un casso soglia, perché va bene e non mi lancia eccezioni, però è un esercizio.
+
+[01:00:59] Professore: Adesso ragioniamo su una cosa,
+
+[01:01:04] Professore: Dobbiamo iniziare con le altre, ma senza il test.
+
+[01:01:10] Professore: Se io devo testare, ci potrebbe essere differenza o meglio un errore di programmazione tra 100 e 105 posti?
+
+[01:01:22] Professore: Tra 105 e 107?
+
+[01:01:24] Professore: Difficile.
+
+[01:01:26] Professore: Ci può essere una differenza tra 0 e 10?
+
+[01:01:29] SPEAKER_06: Già più facile, molto più facile.
+
+[01:01:31] SPEAKER_06: Perché?
+
+[01:01:35] Professore: Ma perché?
+
+[01:01:35] Professore: L'ho avuto visto da programmatori.
+
+[01:01:37] Professore: Che cosa abbiamo dovuto fare?
+
+[01:01:39] SPEAKER_00: Abbiamo dovuto includere un controllo specifico.
+
+[01:01:41] Professore: Abbiamo avuto controllo di mettere in controllo.
+
+[01:01:44] Professore: If posti maggiore di zero fai qualcosa.
+
+[01:01:48] Professore: O if posti è uguale a zero.
+
+[01:01:51] Professore: Allora, gli errori di programmazione normalmente si annidano principalmente al caso... Io sbaglio, immagino che sia l'esperienza di tutti noi,
+
+[01:02:03] Professore: Sbaglio un ciclo a copra che ne faccio uno in meno o uno in più, sbaglio il filtro che deve essere maggiore o uguale e lo scordo maggioren.
+
+[01:02:10] Professore: Questi sono i casi principali su cui si possono validare questi errori.
+
+[01:02:15] Professore: Quindi test degli edge case è normalmente una cosa che richiede parecchia attenzione.
+
+[01:02:22] Professore: E quindi in questo momento stare da zero... Ciao!
+
+[01:02:30] Professore: Sta ancora funzionando?
+
+[01:02:33] Professore: Grazie per aver guardato il video, se vi è piaciuto lasciate un mi piace e condividete con i vostri amici.
+
+[01:02:52] SPEAKER_06: Allora, da programmatori mettereste un controllo a dire se ti stai passando come parametro dello struttore Maxint o meglio?
+
+[01:03:22] SPEAKER_02: No, come faccio a trovarmi in una situazione in cui la sintesi è un problema se il numero di posti è dinamico e c'è un modo di incrementarlo?
+
+[01:03:39] Professore: In questo caso non ho modo di fare max int più 1.
+
+[01:03:48] Professore: Ma posso provare una situazioni che max int
+
+[01:03:53] SPEAKER_06: C'è un problema, sì, se il parametro del costrumento...
+
+[01:03:57] Professore: Cioè, se fa un negativo?
+
+[01:04:01] SPEAKER_06: No, no, da una eccezione.
+
+[01:04:03] SPEAKER_06: Da una eccizione non mi ricordo quale.
+
+[01:04:08] SPEAKER_02: Non fa negativo, non fa draft around.
+
+[01:04:11] SPEAKER_02: Non so Java come funziona.
+
+[01:04:15] SPEAKER_06: Mi pare che ci stava un'eccezione...
+
+[01:04:20] SPEAKER_02: Se fosse C farebbe negativo...
+
+[01:04:24] Professore: Io mi immagino che già non accetti e non vada a comprare le cose.
+
+[01:04:43] SPEAKER_02: 2 alla 30, 2 su 1.
+
+[01:04:44] SPEAKER_06: No, c'era Maxint proprio...
+
+[01:04:53] SPEAKER_06: Ma dovrebbe già andare così, se devo fare ASCII.
+
+[01:04:55] SPEAKER_06: In realtà con il professore possiamo fare Asset Trouser e vedere se il genere dà un'eccezione.
+
+[01:05:02] SPEAKER_06: Potremmo fare anche così.
+
+[01:05:11] Professore: Abbiamo appunto già la manga Illegal Argument Inception.
+
+[01:05:22] SPEAKER_02: No, perché prende uno di sopra, in realtà no.
+
+[01:05:27] Professore: Non ci sta dicendo la capacità per essere così.
+
+[01:05:30] SPEAKER_06: No, perchè noi stiamo... No, ne abbiamo detto, qualsiasi argomento che viene preso... No Dani, fa brappa round.
+
+[01:05:47] SPEAKER_06: Possiamo vedere un attimo qui?
+
+[01:05:50] SPEAKER_06: Nei test ne abbiamo scritto...
+
+[01:05:51] SPEAKER_06: Sì, si può riprendere.
+
+[01:05:52] SPEAKER_06: Secondo me non è così.
+
+[01:05:53] Professore: E tanto però ha mangiato questo?
+
+[01:05:57] Professore: Eh, lo so perché...
+
+[01:05:58] Professore: La linea 6 è stata mandata in esecuzione, quindi all'epocamacità sono venuti tutti.
+
+[01:06:03] SPEAKER_06: Ah no, perché lui può riprenderlo, non è sufficiente.
+
+[01:06:06] SPEAKER_06: Quello sopra mi hanno preso la lambda, mi hanno portato la lambda.
+
+[01:06:13] SPEAKER_02: Ma che stai facendo?
+
+[01:06:17] SPEAKER_02: Stiamo facendo un'altra cosa.
+
+[01:06:18] SPEAKER_02: E non sei ragazzo?
+
+[01:06:18] SPEAKER_02: Sì.
+
+[01:06:24] SPEAKER_02: Il problema è che la rappresentazione è sempre in 32 bit, no?
+
+[01:06:34] SPEAKER_02: Gli aggiungi uno, poi lo fai 9 più, lo mangi, ma quello che rimane è negativo.
+
+[01:06:38] SPEAKER_00: Sempre in bit ci sono.
+
+[01:06:41] SPEAKER_00: Se vado lì...
+
+[01:06:41] SPEAKER_00: Proprio in 32...
+
+[01:06:48] SPEAKER_02: Graffa round, bello bello, pulito pulito.
+
+[01:07:13] SPEAKER_06: Ma dovrebbe essere proprio una cosa che c'è, non è un'eccezione, è stranissimo.
+
+[01:07:15] SPEAKER_06: Io ho capito che era una cosa di... però obiettivamente se tu ci pensi... Devi fare ad exact.
+
+[01:07:17] SPEAKER_04: Va bene, diciamo di parlare di questa cosa.
+
+[01:07:18] SPEAKER_04: Va benissimo, grazie.
+
+[01:07:44] Professore: Ah, comunque ragazzi mi pare una cosa interessante il problema.
+
+[01:07:48] Professore: Che cosa abbiamo ottenuto l'ultima volta in Stato?
+
+[01:07:51] Professore: Un errore.
+
+[01:07:52] Professore: Abbiamo ottenuta un errore o no ragazzi?
+
+[01:07:55] Professore: No.
+
+[01:07:55] Professore: Non abbiamo otteruto una failure, adesso stiamo guardando.
+
+[01:08:00] Professore: Un erroro o no?
+
+[01:08:01] Professore: Perché che differenza c'è tra errore e failure?
+
+[01:08:05] SPEAKER_00: Per esempio, se esegui un error ma non arriva al risultato richiesto, si ferma l'esecuzione.
+
+[01:08:06] SPEAKER_00: Non è riuscito ad eseguire tutti i metodi e tutte le tecnologie, è una piccola, è un errore di cui abbiamo attenzione.
+
+[01:08:13] Professore: Questo è il caso di un'altra funzione.
+
+[01:08:20] Professore: E quindi non sono riuscita a riempire il 56, soprattutto l'altro 57.
+
+[01:08:24] Professore: Ok?
+
+[01:08:24] Professore: Va bene.
+
+[01:08:34] SPEAKER_06: Allora assoluto ha senso, perché il test è servito proprio a trovare un caso che noi non avevamo pensato.
+
+[01:08:42] SPEAKER_06: Prima stavamo discutendo se effettivamente testare Maxi davesse senso e noi abbiamo detto di no, però in questo caso il test ci ha proprio trovato una cosa che noi
+
+[01:09:02] Professore: Comunque, secondo me, tutto sommato la senata è anche corretta nel senso che se mi passo un numero immensamente grande non posso fare delle lezioni.
+
+[01:09:11] Professore: Per una botta di fortuna però mi trovo che... Mi da stanotte, quel numero immensante grande si entra negativamente.
+
+[01:09:18] SPEAKER_06: Invece io...
+
+[01:09:19] Professore: Ma comunque ne ha c'è un'eccezione erogica.
+
+[01:09:22] Professore: Cioè, no, non ho stato...
+
+[01:09:24] SPEAKER_06: Però perché noi nella SIG, nel metodo, sappiamo che...
+
+[01:09:27] SPEAKER_06: Quello però...
+
+[01:09:29] Professore: Per fortuna...
+
+[01:09:33] SPEAKER_06: E però non è il titolo che vogliamo.
+
+[01:09:35] Professore: Dovete starci un test su mazzino.
+
+[01:09:43] Professore: Allora... Testo, prenota, posti senza disponibilità
+
+[01:10:02] Professore: Che succede se provo a prenotare un posto per il gioco di solubilità?
+
+[01:10:08] SPEAKER_02: Illegal state exception.
+
+[01:10:11] Professore: Ci genera una illegal state exception, ok?
+
+[01:10:15] Professore: Uno stato in classe normale.
+
+[01:10:17] SPEAKER_06: Va bene, perché noi stiamo dicendo solo se è uguale a zero.
+
+[01:10:22] SPEAKER_06: Oh ma non posso!
+
+[01:10:22] SPEAKER_02: Scusate, però scusa eh, scusami, se la classe è coerente e la creazione è coelente...
+
+[01:10:31] SPEAKER_02: Sotto zero non posso saltare a negativo.
+
+[01:10:34] SPEAKER_02: L'unico modo per farlo andare a negativi è col graph round, quindi ha senso contare il graph round come caso in modo che non può essere non coerente e... Mi dico che prima fatto così puoi aspettarmi una volta e mi fai spiegare cosa stavo pensando lì, eh?
+
+[01:10:49] Professore: Scusate.
+
+[01:11:01] SPEAKER_02: Possiamo crearla con zero posti, direttamente.
+
+[01:11:03] SPEAKER_02: Cosa?
+
+[01:11:04] SPEAKER_02: Possiamo crearla direttmente con zero costi.
+
+[01:11:07] Professore: Possiamo creata anche solamente a zero posto?
+
+[01:11:11] SPEAKER_02: Abbiamo testato, funziona.
+
+[01:11:13] Professore: Ok.
+
+[01:11:14] SPEAKER_02: E qui se chiamiamo asset pro...
+
+[01:11:17] Professore: Adesso devo controllare che si invoca l'applicazione su un'auto a zero costo.
+
+[01:11:33] Professore: ...se lancio di distribuzione, qui punto... ...questo si chiude un po', ancora no?
+
+[01:11:52] Professore: Non posso crearlo così...
+
+[01:11:55] SPEAKER_02: Perché abbiamo messo un minore uguale di 3, allora no, dobbiamo fare 1, toglierne prima 1.
+
+[01:11:59] Professore: La prima cosa che facevamo bene era prendere la mano.
+
+[01:12:08] Professore: Ok.
+
+[01:12:12] Professore: Allora, domanda, ma in questo codice ci servono antifolici e asterici?
+
+[01:12:25] SPEAKER_06: Ma dipende, perché noi in questo caso stiamo testando sempre come se fosse Stateless.
+
+[01:12:33] SPEAKER_06: Stiamo creando ogni volta e stiamo... Ogni test è indipendente.
+
+[01:12:41] SPEAKER_06: E noi, dipende che vogliamo fare, se vogliamo testare il comportamento della classe dinamico ci serve, in questo case no.
+
+[01:12:50] Professore: Allora, mi ripeto un attimo la domanda risposta estremamente
+
+[01:12:55] Professore: Ma i forage che potevo utilizzare, c'era qualche cosa un po' intelligente che volevo andare a fare qua dentro.
+
+[01:13:03] SPEAKER_02: E insomma di togliere la classe?
+
+[01:13:05] Professore: No.
+
+[01:13:07] Professore: No?
+
+[01:13:08] Professore: Perché?
+
+[01:13:09] SPEAKER_02: Perché non abbiamo un setter.
+
+[01:13:12] Professore: Perché non ho il setter?
+
+[01:13:14] Professore: In generale perché io sto creando classi con valori differenti.
+
+[01:13:22] Professore: Perché c'è il costruttore che prende i valori.
+
+[01:13:25] Professore: Quindi poiché il costruttore sta prendendo valori che devono adattare a valori differenti, io non riesco a focalizzare nulla.
+
+[01:13:33] Professore: Se avessi avuto un costruggitore in alto, se avessimo un costruggitore che ti dava un valore, poi lo potevo sensare differente nelle due cose.
+
+[01:13:40] Professore: Non rende più conto di fare.
+
+[01:13:41] Professore: Ma in questo caso, come creiamo questo concetto?
+
+[01:13:43] Professore: Non ha consenso di utilizzare i vorici o appoggi.
+
+[01:13:47] Professore: Ok?
+
+[01:13:50] Professore: Ok.
+
+[01:13:51] Professore: Allora...
+
+[01:13:57] Professore: Questa classe già ci ha messo un pochino di difficoltà, perché abbiamo un design che è piuttosto strano.
+
+[01:14:08] Professore: Io voglio nascondere completamente gli elementi per ragionare sulle simplici.
+
+[01:14:15] Professore: Credo non è ragionato sulle semplici, ma sullo scelto di essere anche più importante a volte che ragionando sull'autorismo stesso.
+
+[01:14:23] Professore: Il problema che qua stiamo risultando per la prima volta è che abbiamo un metodo VOIP e nel momento in cui un metode VOIP non lo posso direttamente andare a controllare come asse, ma devo andare a ragionare sui sai che effetti.
+
+[01:14:43] Professore: Cioè questo metodo cosa fa?
+
+[01:14:46] Professore: Mi cambia il valore dell'antipunto e quindi per capire se questo metode mi trova correttamente o meno
+
+[01:14:51] Professore: Devo andare a invocare il get del software della tv.
+
+[01:14:55] Professore: E quindi qua abbiamo un pochettino di difficoltà.
+
+[01:15:03] Professore: Complichiamo totalmente la storia.
+
+[01:15:07] Professore: Cominciamo a capire cosa fare se io devo testare delle classi che ho trovato al mondo di loro.
+
+[01:15:19] Professore: Classe che ho provato al mundo di loro
+
+[01:15:21] Professore: E adesso ci impongono una serie di ragionamenti non banali.
+
+[01:15:30] Professore: In particolare, iniziamo con un esempio sulle luci dei concetti.
+
+[01:15:34] SPEAKER_06: È più complicato testare classica quanto acqua accoppiamento, eh?
+
+[01:15:47] SPEAKER_06: Molto più difficile.
+
+[01:15:49] Professore: Andiamo a scavare il nostro tecnico.
+
+[01:16:19] Professore: Grazie per la memoria.
+
+[01:17:55] Professore: Questa è la mia scelta.
+
+[01:18:28] Professore: Ma non posso fare semplice strumento, se muovere è semplificere lo string, ma se metterlo voi per esempio su console, no, no in alcun modo.
+
+[01:18:41] Professore: Quindi ho un concorso perché non in alcuno modo è stabile.
+
+[01:18:47] Professore: Potrei provare a intercettare...
+
+[01:18:50] SPEAKER_02: Però diventa ridicolo.
+
+[01:18:54] Professore: Asis, questa voce, non è più stabile.
+
+[01:18:58] Professore: Potrei cominciare a fare...
+
+[01:19:00] Professore: Questo non è un burro, ma un boio, un aerospring e qua diciamo... Si retarna il bruma.
+
+[01:19:09] Professore: Si retarga il brumma e qua facciamo che il circuito brumba
+
+[01:19:25] SPEAKER_02: Ma ora è lui il problema?
+
+[01:19:30] Professore: Ho spostato di un livello i problemi.
+
+[01:19:32] Professore: A questo livello c'è sempre, dal punto di vista del testing, svariati problemi Il primo banalmente non è testabile in disattenza perchè non riesco ad esercitare gli output computabili quindi il mio comparatore con l'oracolo non lo riesco proprio a eseguire
+
+[01:19:55] Professore: E poi c'è un problema enormemente più sudorato, che Carr potrebbe essere demandato in sviluppo a una software mouse del Ferrari, che magari mi rende la classe mascolibile tra un mese.
+
+[01:20:15] Professore: È il tipico scenario di svilupo software.
+
+[01:20:19] Professore: Io che faccio?
+
+[01:20:20] Professore: Struppendo e non posso andare avanti, non posso portare niente in attesa di quello?
+
+[01:20:27] SPEAKER_01: Facciamo un mock.
+
+[01:20:27] Professore: Comunichiamo una cosa, magari un pochettino, in modo che se tu non ci sei per prenderlo da un lato, un po' di più o più...
+
+[01:21:59] Professore: Ho creato e modificato il codice, adesso bisogna stare giorni e prendere una strada che è il tempo.
+
+[01:22:06] Professore: Se è il nome, valoro la macchina, altrimenti valore la bicicletta e come sono mandato lo ottengo come risalto di questo.
+
+[01:22:15] Professore: Va detto nel momento di implementare.
+
+[01:22:18] Professore: Allora io qui sto avendo un problema un po'...
+
+[01:22:33] Professore: Ok, allora, adesso ti trovo una piccola volta a ragionare sul vero senso dell'ambaronga testing al livello.
+
+[01:22:51] Professore: Qual è il suo colore?
+
+[01:22:56] Professore: Che cosa testa?
+
+[01:22:58] Professore: Cioè, non c'è nulla.
+
+[01:22:58] Professore: Cosa richiede per funzionare?
+
+[01:22:59] Professore: E quindi se io lancio un'esecuzione Start Journey, cosa sto testando?
+
+[01:23:01] SPEAKER_02: Mi chiede sia la velocità del padre che la velocita del padre.
+
+[01:23:11] Professore: Mi chide casa, mi chiedi il padre.
+
+[01:23:14] Professore: E se io mangio un'esecuzione con JUnit Start Journey per vedere se mi esibisce Bruno Swish e ottengo una red di padre, chi me la dà questa?
+
+[01:23:29] Professore: Chi me la poteva generare?
+
+[01:23:35] Professore: Un pointer sicuramente, ma un generale.
+
+[01:23:38] Professore: Se invece di ottenere wish ho ottenuto bug, chi mi ha generato questo bug?
+
+[01:23:48] Professore: Questo?
+
+[01:23:50] Professore: Carla, vai!
+
+[01:23:53] Professore: Mi sto trovando per la prima volta in una situazione che
+
+[01:23:57] Professore: Un metodo che sta andando a richiamare altri e ho questa catena che torna indietro e quindi io non riesco a capire l'errore da dove è lì.
+
+[01:24:10] Professore: Quindi, io qui non sto testando Traveller se creassi una cloud con JUnit che testa stati giornali
+
+[01:24:23] Professore: Ma starei testando l'integrazione della classe driver con la classe driver e la classe car.
+
+[01:24:32] Professore: E se ci sta un errore, io non ho l'idea se è un errole nella logica di start journey o nell'implementazione del driver o del car.
+
+[01:24:44] Professore: Questo è una cosa che non mi posso permettere nulla.
+
+[01:24:47] Professore: Non mi posso fermare nello sviluppo di un progetto, uno aspettando che il partner del progetti mi dia tutte le parti, quindi devo aspettare che Aparra mi dà la classe Pi e che Ferrari mi dava la classe Car.
+
+[01:25:03] Professore: E non posso poi stare in una situazione in cui non vedo a quali idee si sta aggiornando l'influenza e quindi di poterlo riscaldare solo quando le altre classi sono disponibili.
+
+[01:25:17] Professore: Dobbiamo capire, nella prossima lezione, il concetto di come riuscire a evitare che io mi impari e non riesca a testare questa classe da sola e di come questo codice, che fa schifo perché è caratterizzato da auto-accoppiamento, la classe male della teoria di Pyke, lo devo migliorare
+
+[01:25:43] Professore: Ci vediamo giovedì in alla A7 a Monte Sant'Angelo, alle 21.00, per entrare con i dati di uscita, ci vediamo venerdì per il continuamento all'angolo.
+

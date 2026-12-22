@@ -1,0 +1,1680 @@
+[00:04] Professore: Abbiamo anche detto che ogni software ha un'attività.
+
+[00:09] Professore: Anche se noi non l'abbiamo mai usato, quando sicuramente potrà essere in maniera estremamente grezza, potremmo dire che i macromoduli che compongono la nostra scrittura possono essere individuati in qualche modo dal nome di main del nostro software.
+
+[00:32] Professore: Un software che ha un sole main, è un'architettura sicuramente monolitica nel momento in cui abbiamo più punti del software che partono in contemporanea e comunicano tra di loro stiamo dando le sue architetture distribuite.
+
+[00:46] Professore: Al giorno d'oggi è praticamente del tutto anacronistico ipotizzare sistemi software che abbiano delle architette non distribuite sia per la presenza sensibile di questi oggetti
+
+[01:02] Professore: che naturalmente sono liste qui, insieme alle caratteristiche più disponibili su... ...somewhere in the clouds.
+
+[01:16] Professore: E queste cose hanno tutta una serie di fatti, su cui sono organizzate le moderne costruzioni informatiche.
+
+[01:23] Professore: Allora... Partiamo da questo punto che è stato
+
+[01:35] Professore: Voi avete sfruttato... ...avete la vostra anticipata esperienza universitaria, esami.
+
+[01:52] Professore: Da un lato il progetto Fase in Data e Objects in Edition, dall'altro il laboratorio di strutture dati dove avete realizzato delle grosse imprevie
+
+[02:05] Professore: Poi in qualche modo era l'unico oggetto, probabilmente, che si fosse realizzato.
+
+[02:10] Professore: Vedi quei test che si facevano oggi?
+
+[02:12] Professore: Sì, sì.
+
+[02:15] Professore: Che avevi utilizzato?
+
+[02:17] Professore: Avevi usato GeoGeek?
+
+[02:18] Professore: Eh...
+
+[02:18] Professore: Finora quindi, a un etto che nel progetto di Object Realization c'era un programma Java che interagiva con una base di dati, però in maniera abbastanza nascosta poi, voi non avete mai realizzata un'avventura reale con comunicazione tra loro?
+
+[02:34] Professore: No.
+
+[02:35] Professore: Attualmente la maggior parte delle soluzioni è basata sulla comunicazione, perché come già vi ho detto, siamo a pochi istanti fa, ci sono tanti motivi che ci obbligano attualmente ad andare in questa direzione.
+
+[02:52] Professore: Uno è il fatto che abbiamo dispositivi che oramai non ne sono ovunque, mobili per definizione, dall'altro perché nel concetto che abbiamo sui costumi web, che ormai sono in grado di esercitare i mobili,
+
+[03:04] Professore: Interagire con i sistemi farmaci è un'altra cosa molto importante, che abbiamo già discusso la volta scorsa.
+
+[03:12] Professore: Avere un software organizzato in macro-blocking mi permette di parallelizzarmi nello sviluppo.
+
+[03:18] Professore: Lo posso dare a un team che fa qualche cosa o a un'altro, ognuno con le proprie competenze e con gli skill, e questo da un lato velocizza, dall'altro deve anche migliorare a qualche ragazza.
+
+[03:28] Professore: Il problema però è come fare a far sì che i nomi comunichino dove lavorano.
+
+[03:35] Professore: Nel tempo, diciamo, sono venute fuori due soluzioni.
+
+[03:39] Professore: Una prima soluzione era un'architettura che si chiamava Green Pository dove io avevo svariati moduli di software che non comunicavano come loro ma la comunicazione avveniva attraverso le notizie.
+
+[04:05] Professore: Questa è un'architettura dei consigli, in italiano può essere chiamata come interoperabilità.
+
+[04:23] SPEAKER_01: Va bene anche in inglese.
+
+[04:37] Professore: A livello dati.
+
+[04:47] Professore: Capire cosa sto dicendo, dei programmi che girano potenzialmente su computer differenti comunicavano con loro non direttamente
+
+[04:58] Professore: Ma leggendo e scrivendo cose in un regolo supercondiviso, in un database ad esempio.
+
+[05:03] Professore: E quindi se devono parlare questo FAS prepara i dati e questo riferisce cose ulteriori.
+
+[05:08] Professore: Tutto sommato abbastanza semplice da interpretare.
+
+[05:13] Professore: L'interoperabilità cioè la comunicazione tra i moduli
+
+[05:23] Professore: L'alternativa, dice, era una interoperabilità a livello applicativo e la soluzione standard era una soluzioni client-server.
+
+[05:37] Professore: In una solzione client- server io ho una inter operabilità
+
+[05:57] Professore: A livello applicativo.
+
+[06:04] Professore: Il programma chiede a un server di dare delle informazioni come questo ne abbia ottenuto e noi lo sappiamo, il client potenzialmente chiedere una risoluzione più server per fare qualcosa di diverso.
+
+[06:18] Professore: Se ci ragionate, quando fate un win con Google, state chiedendo a un server di Google di dare il token in qualche modo per fare il win.
+
+[06:27] Professore: In qualche modo abbiamo delle pubblicazioni varie, poi abbiamo un server che ci fa dei servizi e così via.
+
+[06:34] Professore: Un server è un client, un client si può appoggiare ad N server.
+
+[06:40] Professore: Questi però adesso parlano tra di loro attraverso Revit, quindi adesso abbiamo il problema
+
+[06:46] Professore: Che gli parte qui c'è una mascherafona che questi sistemi devono definire come parlare, socket, livelli pronti, http, udp, quello che sia e anche dirsi d'accordo su come si scambiano le informazioni e ci facciamo passare su questo tubo di comunicazione che ci siamo creati.
+
+[07:09] Professore: Facciamo passate json
+
+[07:14] Professore: Che è un modo di fare perché ci faccio passare XML, ci faccia passare una versione binaria, zippata dei dati, perché per me sono l'improvviso di scoprire i dati.
+
+[07:24] Professore: Ci faccio la versione criptografata dei Dati.
+
+[07:27] Professore: Sono io che devo come software architect decidere il protocollo di comunicazione.
+
+[07:34] Professore: Mi state facendo in parallelo a noi che ci direte che vi dovrebbe stare spiegando esattamente tutto il mondo dei protocolli di comunicazioni
+
+[07:42] Professore: Non è obiettivo di questo corso scegliere i dettagli, però spero che vi sia chiaro che l'obiettivio del buon analista pari all'architettura software è sceglie tra gli enime protocolli a disposizione quali più adatto al caso nostro.
+
+[07:58] Professore: Che differenza c'è tra TCD e UDP?
+
+[08:00] SPEAKER_08: Uno è in ordine reliable mentre l'altro è sparso e con possibile perdita, però più performante.
+
+[08:12] Professore: Anche a te ti venga, è una scelta.
+
+[08:15] Professore: Ce n'è uno migliore?
+
+[08:18] Professore: Dipende dal problema.
+
+[08:20] Professore: Se un problema dà confidabilità sarei pazzo ad usare UTP però UTP ha tutta una serie di vantaggi che comunque sono carichi.
+
+[08:26] Professore: Quindi è la scelte del buon architetto che non sa neanche cosa fare.
+
+[08:33] Professore: Se questo server a sua volta per fare le sue pubblicazioni si appoggia su qualcos'altro
+
+[08:40] Professore: Per esempio un CD server comincia ad avere un'architettura che diventa non più a due livelli, ma a tre livelli.
+
+[08:53] Professore: Potenzialmente questo concetto lo posso estendere quanto voglio per dare le sue architetture a N livelli Quindi il mio software è organizzato in varianti strane
+
+[09:13] Professore: Siamo arrivati più o meno a anni 2000 in storia delle evoluzioni dell'informatica.
+
+[09:21] Professore: Perché adesso lo scenario comincia ad essere che questa suddivisione posso non più farla, avevo già visto una versione scorsa, scusate facciamo una cosa, ruggiro questo disegno di 90 gradi perché così c'è un po' più chiaro,
+
+[09:57] SPEAKER_00: Tu sei entrata, la mia parola è di centenza, puoi riuscirtene per favore.
+
+[10:29] Professore: E' stato il paradigma di sviluppo software standard per almeno 10-12 anni.
+
+[10:41] Professore: Il CLI si occupa di visualizzare le informazioni, il server di processare l'informazione e il DB Server di gestire la persistenza.
+
+[10:51] Professore: Stiamo andando in una direzione più evoluta di quello che abbiamo fatto a object validation, dove abbiamo una divisione di responsabilità.
+
+[10:59] Professore: Questo visualizza, questo computa e questo storicizza persistenti.
+
+[11:06] Professore: Quindi rende persistenti i dati all'interno del sistema.
+
+[11:13] Professore: Ok?
+
+[11:13] Professore: Fintanto che le computazioni erano, in qualche modo,
+
+[11:21] Professore: Accettabili come quantità da un sottomodulo monolitico, la cosa andava bene.
+
+[11:28] Professore: In realtà però il problema lo fosse cominciare a smiscelare ulteriormente, perché magari non riesco a fare un server che faccia tutto in maniera buona.
+
+[11:36] Professore: Allora quello che si era cominciato a fare crucialmente era dividere per esempio ulterioremente in front end e back end lato server.
+
+[11:47] Professore: Ma in realtà
+
+[11:48] Professore: Questa soluzione anche sta lasciando spazio a una scelta diversa, che il server sul termo sia composto da svariati blocchi dove non esiste però una chiara stratificazione dei livelli
+
+[12:18] Professore: Ma il mio insieme di computazione che deve fare il server è esordiviso tra tanti pezzettini.
+
+[12:33] Professore: Sempre storicamente, in una versione il numero di pezzi era in qualche modo limitato, ognuno di questi pezze che il server offriva un servizio
+
+[12:47] Professore: E in tal caso con un numero limitato di sottomoduli si parlava di SOA, che sarebbe Service Oriented Architectures.
+
+[13:06] Professore: Cioè una architettura del mio sistema dove la parte computazionale
+
+[13:13] Professore: Veniva vista come un'aggregazione di N servizi, potenzialmente N servizii decodiati su N macchine, anzi su M macchine o numeri non necessariamente in modo romanzo.
+
+[13:28] Professore: E il server però scriva in qualche modo una facciata comunque.
+
+[13:37] Professore: Io parlo con un indirizzo qui a cui chiedo delle cose
+
+[13:43] Professore: E poi ho uno strato qua dentro che comincia a smistare la chiamata verso gli N sottoservizi che messi insieme mi permettono di accorpare e generare una risposta.
+
+[13:57] Professore: Ok?
+
+[13:58] Professore: Mi immagino per esempio che le prime versioni di Amazon volessero funzionare così, da un lato avevo la gestione carrello, dall'altro una gestione...
+
+[14:06] Professore: Qui si può stare sulla sidebar, non lo so, pubblicità, advertising, il suggerimento di prodotti collegati.
+
+[14:15] Professore: Quindi ogni microservizio, ogni servizio... scusate ciò spiegherà... faceva qualcosa e si metteva insieme.
+
+[14:25] Professore: Questa suddivisione è andata via via diventando a grana sempre più fine.
+
+[14:35] Professore: E adesso abbiamo non più delle service oriented architecture, ma delle architetture micro-service oriented dove la mia archituttura sta diventando via via sempre più a gran varietà piccola.
+
+[14:58] Professore: Perché?
+
+[14:59] Professore: Perché c'è un punto abbastanza interessante.
+
+[15:01] Professore: Il punto interessante è che
+
+[15:04] Professore: I vari servizi possono avere delle esigenze computazionali ben differenti tra di loro, anche barbaramente come distribuzione del carico della giornata.
+
+[15:17] Professore: Vi faccio un esempio banale.
+
+[15:19] Professore: Immaginate che tutto questo è il sistema che gestisce la segreteria di piazza religio.
+
+[15:28] Professore: Quindi qua dentro, qua ci sono tutti gli studenti.
+
+[15:31] Professore: Questi sono gli end client, gli student che si collegano per avere informazioni ma ci sono anche un'altra famiglia di client che sono i client degli operatori, diciamo del personale di segreteria.
+
+[15:48] Professore: Adesso, per esempio, in selezione gestisce il login
+
+[15:55] Professore: Come funziona come distribuzione temporale delle richieste?
+
+[15:59] SPEAKER_08: Quasi tutti client o pochissimi client operatori.
+
+[16:05] Professore: Allora, mi immagino che il servizio di Login alle 8 di mattina riceva una botta di carico in mezzo.
+
+[16:13] Professore: Tutto il personale della Federico II si collega.
+
+[16:16] Professore: Stiamo parlando di 3.500 persone che alle 8.00 di mattine arrivano al cartellino e
+
+[16:23] Professore: Prendono il caffè e si mettono a fare il meal.
+
+[16:27] Professore: Cioè questo servizio ha un picco di carico elevatissimo concentrato su pochi minuti.
+
+[16:37] Professore: E poi?
+
+[16:38] Professore: Poi probabilmente sta là più o meno a dormire fino alla pausa caffé, 10 e mezza, 11 e poi alla paosa del pranzo.
+
+[16:46] Professore: Eppoi tutta la notte dorme continuamente.
+
+[16:49] Professore: E che faccio?
+
+[16:50] Professore: Metto sul server da solo.
+
+[16:53] Professore: Magari, soprattutto ragioniamo insieme, ma se io dovessi mettere un server da solo, quanto dovrebbe essere grande questo server?
+
+[17:07] Professore: Quanto dovrebbe la dimensionamento di questa macchina?
+
+[17:11] Professore: Quello per gestire il carico meglio, il carco massimo e il caro minimo.
+
+[17:15] Professore: Come lo faccio io?
+
+[17:17] Professore: Per gestire carico massimo o per gestirlo piccolo.
+
+[17:20] Professore: Quindi ho magari un server super carrozzato che costa migliaia di euro, che conta 3 minuti al giorno.
+
+[17:30] Professore: E tutto il resto del tempo sto solo venendo a spogliere le cavotte polari.
+
+[17:34] Professore: Ok?
+
+[17:35] Professore: Tra l'altro il login
+
+[17:41] Professore: Si presta a essere parallelizzato.
+
+[17:44] Professore: Se io ho cento richieste parallele, è una cosa che io posso spostare su quante cose voglio, in teoria io potrei mettere 100 istanze di quest'uomo.
+
+[17:59] Professore: Allora se io rendo una mia parte computazionale del problema piccina
+
+[18:10] Professore: Io posso trovare un'espressione molto interessante, che questo pezzo lo possono allocare sul telecomputer magari allocandolo anche dinamicamente in parallelo e n volte.
+
+[18:21] Professore: Un conto è allocare n volte l'intera applicazione monolitica, infatti invece interessiamo a allociare un pezzettino.
+
+[18:32] Professore: Fanno quello che devono fare, poi magari lo speggo o quasi
+
+[18:36] Professore: E il computer su cui avevo allocato per un attimo fare questo documento, fare qualcosa altro.
+
+[18:42] Professore: Quindi, stiamo avendo il mancancio fondamentale di un'architettura suddivisa a pezzettini e alla fine scaliamo un pochino, ma esattamente quello che abbiamo già detto su alta coesione e basso accompagnamento.
+
+[18:57] Professore: Quanto più io ho del macro-componentistica del real software coese
+
+[19:06] Professore: E poco collegati all'esterno, tanto più io riesco a demandarvi uno sviluppo un altro, parallelizzarlo, giusticarlo in un altro contesto.
+
+[19:16] Professore: Quindi per me riuscire ad avere un sistema software intenso come una collezione di pezzettini dove vengono questi qua, non sono però dei package di un'unica applicazione Java.
+
+[19:32] Professore: Qua sto dicendo una cosa completamente diversa.
+
+[19:34] Professore: Sto dicendo che con questi
+
+[19:36] Professore: È un programma completamente assestato, e uno di questi potrebbe essere scritto in un linguaggio di organizzazione diretta.
+
+[19:42] Professore: Comunicano tra loro in qualche modo, magari nella prossima lezione comunicano tra loro attraverso un servizio speciale di comunicazione, un broker di messaggi che permette a tutti quanti di parlare tra loro
+
+[20:05] Professore: Ma l'altro importante è che ogni microstruzio è realizzato con la tecnologia più adatta per quello specifico scopo computazionale.
+
+[20:22] Professore: Quindi anche con una tecnologia, ma con tecnologie molto diverse?
+
+[20:24] Professore: Con tecnologiche molto diverse.
+
+[20:27] Professore: Questo però è un gioco di AI dove vado a fare il pipeline, questo è il produttore dove vanno a fare...
+
+[20:31] Professore: L'importante è che
+
+[20:34] Professore: Si scambia un messaggio in modo più o meno standard e indipendente dal linguaggio, e questo lo metti nell'antivariante.
+
+[20:45] Professore: Ognuno lo sviluppa con un altro, con un team diverso.
+
+[20:49] Professore: Questo me lo riciclano, questo me lo reciclono, questo lo scrivo in Python perché Python è perfetto per fare questo, perché qui c'è Python scritto per fare un'altra cosa.
+
+[20:57] Professore: Questo lo faccio in PHP o in WorldJS, quello che sia.
+
+[21:02] Professore: Quindi la mia applicazione diventa un insieme di n soluzioni, n sottosoftware differenti.
+
+[21:14] Professore: Il punto cruciale è che ognuno di questi sottosoftware può essere a sua volta demoiato su un pc differente.
+
+[21:24] Professore: Magari questa è una macchina specializzata in conferenze AI
+
+[21:31] Professore: Un processore specifico per fare i carri, questo ufficio normale Linux, queste Windows e così via.
+
+[21:38] Professore: Esattamente come voi avete fatto una divisione Java da robesia che erano due programmi separati, semplicemente moltiplicate questo concetto frammentato in condizioni per andare verso l'architettura microservice orientata.
+
+[21:56] Professore: Adesso però, per capire come
+
+[21:59] Professore: Tecnologicamente abilitiamo un'architettura microservice created, dobbiamo farci una ghiacchierata con un filo a rigore created e quindi ci vediamo adesso un blocchettino di slide in cui parliamo di cloud per arrivare a spiegare i microservizi.
+
+[22:28] Professore: Vogliamo arrivare ad abilitare un'architettura a micro servizi, dove io ogni servizio lo posso facilmente deployare su macchine differenti.
+
+[22:43] Professore: Questo è il mio obiettivo.
+
+[22:58] SPEAKER_00: Per capire come siamo arrivati dal comunista tecnologico ai microservizi dobbiamo spiegare il cloud
+
+[23:28] Professore: E per spiegarci ciò dobbiamo spiegare prima una virtualizzazione del concetto di macchina virtuale.
+
+[23:35] Professore: Se non parliamo questo, se non siamo padroni al concetto della macchia virtuale, per lo meno capire il senso di fondo, non possiamo capire tutto questo.
+
+[23:46] Professore: Allora, virtualizzazioni... Qual è l'idea della virtualizzazio?
+
+[23:52] Professore: L'idee della virtualizazione è quella di dividere
+
+[23:57] Professore: L'hardware da quello che vedono gli utenti sopra.
+
+[24:04] Professore: Immagino a Sistemi Operativi abbiate studiato qualcosina, almeno come storia dei sistemi operativi... Qualcosina?
+
+[24:17] Professore: Non è una buona risposta, Sistema Operativo vi dovrebbe essere tatuato a fuoco nel vostro cervello.
+
+[24:23] Professore: Comunque il concetto è che
+
+[24:25] Professore: La virtualizzazione è una tecnica tipicamente per aumentare l'efficienza e l' efficacia di server pharma.
+
+[24:33] Professore: Tra parentesi, server pharma, bene anche avere il centro delle tecnologie, in italiano si traduce CED, Centro Elaborazione d'Armi.
+
+[24:44] Professore: CED in italiano è una stampa CED.
+
+[24:52] Professore: Il concetto di virtualizzazione inizia negli anni sessanta, però il sistema per la vita, avete visto il concetto dei sistemi che erano una job, nessuno aveva un time slice e, vabbè, storia dell'informatica, non avevi avuto modo di sperimentarla realmente.
+
+[25:10] Professore: Ma negli Anni Sessanta la cosa non funzionò tanto bene perché dal punto di vista tecnologico i CPU non erano proprio adeguati e in particolare
+
+[25:21] Professore: Una cosa abbastanza interessante, c'è anche una ghiacchieratina sull'evoluzione che è stata storicamente per il CPU.
+
+[25:30] Professore: Leggi di Moore, cos'era leggi di Moore?
+
+[25:37] Professore: Ogni anno abbiamo 18 mesi, ogni volta i transistori realizzavano... Raddoppiano il numero di transistore che ci sta dentro allo chip più o meno a parità dei costi.
+
+[25:48] Professore: Non è una legge nata e fatta dopo le regole che avevano sbagliato.
+
+[25:58] Professore: C'è questa legge di osservazione empirica, che viene formulata da uno dei massimi dirigenti della Idle negli anni Sessanta con l'inizio dell'introduzione del transistor
+
+[26:13] Professore: E praticamente è stata rispettata per tanti, tanti decenni, però comunque ci arriviamo qui.
+
+[26:24] SPEAKER_07: Siamo arrivati al limite.
+
+[26:28] Professore: Si vede un po' il genere di universi in una parte importante della storia dell'informatica, in cui per molti, molti anni, moltissimi decennii, il modo standard per migliorare la prestazione del CPU era quello di aumentare
+
+[26:42] Professore: Frequenza di clock delle CPU e in particolare c'è stata per molti anni una significativa evoluzione.
+
+[26:51] Professore: Se guardiamo la storia della famiglia x86, il primo processore x86 presentato nel 78 andava a 4 MHz, 4 milioni di cicli al secondo.
+
+[27:04] Professore: Nell'85, otto anni dopo veniva presentata la grossa evoluzone
+
+[27:09] Professore: ...con un 386 che andava a 25 MHz.
+
+[27:17] Professore: In 8 anni si erano aumentate di 6 volte le prestazioni, i temi di clock.
+
+[27:25] Professore: Dieci anni dopo veniva lasciato il rating proprio tra 200 MHz e circa 8 volte superiore.
+
+[27:34] Professore: Diece anni dopo abbiamo il vero boom.
+
+[27:38] Professore: Famiglia i24 serviva intorno ai 4 gigahertz, quindi bastava in 10 anni a circa 19 euro.
+
+[27:50] Professore: Ma quanto stiamo?
+
+[27:52] SPEAKER_08: 5 giga, tra i 3 e i 5, anzi tra i 2 e i cinque.
+
+[27:58] Professore: Quindi c'è stata questa corsa immensa in cui siamo passati da 4 mHz
+
+[28:05] Professore: E' più economico investire sulla parallelizzazione che sul... Si è rivelato un pochino verso i limiti fisici del silicio.
+
+[28:29] Professore: E quindi si può allora fare qualcosina, ci sono cose esoteriche che parlano in qualche direzione di coppia avanzata, ma io nel massimo siamo abbastanza all'indice delle performance del sito.
+
+[28:41] SPEAKER_02: Aumentare anche i cd di clock aumenta di tanto anche la temperatura a una certa lunghezza.
+
+[28:46] Professore: E aumentando i cdi di clock, aumenta la temperatura giù e è più la corrente che si spreca in calore che la correnti che si usa per computare.
+
+[28:58] Professore: Eppure un computer di oggi va abbastanza più veloce che un computer 20 anni fa.
+
+[29:05] Professore: Avevo aggiunto una promozione dall'anno scorso col Core Ultra 9, che era esattamente in questa legge di frequenza.
+
+[29:13] Professore: Eppur il Core Ultra9 va un pochettino più velloce di questo.
+
+[29:17] Professore: Perché?
+
+[29:18] Professore: Perché come già scollegato
+
+[29:20] Professore: Il concetto fondamentale è stato che si è abbandonata la corsa al ciclo di rock per andare in un discorso diverso, per andare verso la parallelizzazione.
+
+[29:29] Professore: Abbiamo i processori che hanno all'ora interna 32, come dà il fatto, 32 processori.
+
+[29:37] Professore: Se ragioniamo sulle GPU, vediamo ancora come ragionano sullo scenario dove io non voglio la frequenza ma voglio l'opera della realizzazione, così.
+
+[29:46] Professore: Bellissimo!
+
+[29:51] Professore: Voi quanti software parallelo avete messo tutti da vostro?
+
+[29:54] Professore: Quanti software che fanno in parallelo che avete messi tutti da voi?
+
+[29:58] SPEAKER_00: Cosa?
+
+[30:00] Professore: C'è scritto codice che esegue il parallelo?
+
+[30:06] Professore: Può essere assieme operativi, ma...
+
+[30:16] Professore: Il vostro background da informatici è zero in termini di parallelizzazione.
+
+[30:21] SPEAKER_07: Che ce ne facciamo con 32 unità di calcolo?
+
+[30:40] Professore: Assolutamente nulla.
+
+[30:42] Professore: Se sapessimo scrivere software in parallelo sareste prati a scrivere in paralleli.
+
+[30:48] Professore: Pensate di essere voi un caso strano o pensate che il 49,9% dei risultati ci salterebbero voi?
+
+[30:56] Professore: Siamo tutti sulla stessa barca.
+
+[30:58] Professore: Siamo!
+
+[30:59] Professore: Ovviamente anch'io all'interno della storia.
+
+[31:02] Professore: La mia unica esperienza di software parallelo è l'esame che mi fece al studente dell'assistenza operativa.
+
+[31:08] Professore: Scrivere software parallelo è complicatissimo.
+
+[31:14] Professore: Il semestre prossimo vedrete qualcosina di interessante con questo paese e vedrete quanto è complicato fare software paralleli, quindi alla fine esagero
+
+[31:27] Professore: Ma per noi, con Ryzen 9 o Core 9 Ultra, alla fine lo stiamo utilizzando esattamente come un Pentium di 20 anni fa, restiamo sfruttando l'attenza artificiale.
+
+[31:37] Professore: Cioè, rifugirne, giocare in cash, quelle cose le fanno benissimo di nuovo.
+
+[31:41] SPEAKER_07: Ebbene, è un po' il sistema operativo sotto.
+
+[31:44] Professore: Non è proprio del tutto così, perché...
+
+[31:54] Professore: Il sistema operativo ci mette una pezza a colore e ci aiuta un pochettino su alcuni conti articolando un po' meglio i suoi oggetti.
+
+[32:06] SPEAKER_08: Che cosa fa il sistema operativi?
+
+[32:07] SPEAKER_08: Innanzitutto gestisce le risorse e poi deve tenere altri programmi che girano oltre a quello che stiamo scrivendo noi quindi magari ci può dedicare un core intero solo al nostro programma e usa gli altri 31 per fare quello che gli serve, gestire servizi, l'interfaccia utente
+
+[32:24] SPEAKER_08: Tutti i processi, esattamente, 850.000 processi che ci sono di Windows.
+
+[32:34] SPEAKER_00: Wow, Windows è incredibile.
+
+[32:42] SPEAKER_08: Mi pare tasto destro sul... visualizzare il pilo forse no?
+
+[32:47] SPEAKER_00: No, il pila vuoi darci il colore.
+
+[32:52] SPEAKER_00: E' tantissimo!
+
+[32:55] SPEAKER_00: Questo è il mio computer in questo momento.
+
+[32:59] Professore: Il mio computer a questo momento ha 14 core, 20 processori logici, sta operando a 12 Hz e mezzo, quindi abbastanza lento, e i 20 core
+
+[33:24] Professore: Sono tutti che stanno facendo buon cosa, ma a bassissimo livello.
+
+[33:33] Professore: La cosa interessante è che se lancio una pubblicazione Java, che fa un ordinamento complicatissimo di un miliardo di cose, comunque non era in palla tutti gli altri giorni.
+
+[33:45] Professore: Quindi io non sono in grado, facilmente, di scrivere software parallelizzati, e ripeto,
+
+[33:52] Professore: Per me, come voi, è la stragrandissima maggioranza del mio formaggio.
+
+[33:56] Professore: Scrivere un software parallelo, al di là che è complicato, diventa una difficoltà massima da resistare.
+
+[34:02] Professore: Io non solo devo restare nel software che funziona, ma devo testare se il software funziona con tutti i possibili intervening che si vengono a creare per le varie parti.
+
+[34:11] Professore: Quindi lo scenario diventa abbastanza complicato.
+
+[34:14] Professore: Quindi anche se il sistema operativo ci aiuta, per esempio mettendo sul cuore un db server, sul curo della java informatica, sul coro dell'antivirus, sul core kernel e così via, alla fin fine però io da programmatore uso un core.
+
+[34:29] Professore: E questa cosa è una cosa scocciante.
+
+[34:32] Professore: Quindi tradizionalmente i programmi sono scritti per essere distribuiti su un single core.
+
+[34:40] Professore: Come faccio a sfruttarlo?
+
+[34:42] Professore: Capiamo se però esiste il soluto meccanismo che ci permette di sfruttare un metodo di mille e mila ore per il computer.
+
+[34:50] Professore: Allora, di nuovo un passaggio sulla storia della console magica.
+
+[34:54] Professore: In passato le mie server farm aziendali prevedevano l'esistenza di un approccio che era one work mode, one box.
+
+[35:05] Professore: Vedevo un server allo scatolone
+
+[35:08] Professore: Però il servizio che dovevo avere all'interno della mia azienda, se avevo bisogno di avere un server per fare la computazione, un server che faceva i login, un serve per mail e cose del genere, iniziai a usare questi servizi.
+
+[35:21] Professore: Allora io usavo un pieno di server, ognuno dei quali, come potete vedere, con dei carichi molto variati, pensiamo al server al minimo che gestisce i login principalmente ha un carico di picco in un momento e poi lo fa farmi rendere uno.
+
+[35:34] Professore: Quindi queste macchine principalmente
+
+[35:38] Professore: In più, in questo approccio c'era un ulteriore problema, al di là dello spreco immenso di soldi e risorse energetiche, c'è il problema fondamentale che non si sa mai se si cassava tutto un server, crollava tutto.
+
+[35:57] Professore: E allora la soluzione unica che esisteva era che
+
+[36:00] Professore: Dovevo raddoppiare il numero di server, rendere tutto ridondante, per tutti i servizi essenziali.
+
+[36:06] Professore: Se si scassa il server è che si sceglie l'opinione, va giunto tutto il sistema, quindi perché non mettete uno?
+
+[36:11] Professore: Quindi a maggior ragione c'è due server che fanno niente e che cazzo non fanno nulla.
+
+[36:21] Professore: Perdita di soldi ed energia costruosamente.
+
+[36:25] Professore: Questo qui è storia dell'informatica, questo è quello che si utilizzava fino ad oggi.
+
+[36:30] Professore: 2005.
+
+[36:32] Professore: E dipende, come la volete vedere, se il 2005 è pre-storia dell'informatica o in altrui.
+
+[36:41] Professore: Cambiamo però se possiamo fare qualcosa di più.
+
+[36:44] Professore: E la risposta è sì, possiamo fare una cosa di più attraverso il concetto di macchina virtuale.
+
+[36:52] Professore: Allora...
+
+[36:54] Professore: In un sistema tradizionale, in qualunque computer che abbiamo in questo momento, ma anche tablet o sorgente, abbiamo il nostro hardware.
+
+[37:03] Professore: Se parliamo di pc è tutto l'hardware x86, su cui installiamo quando la macchina arriva nuova, vergine, senza nulla sopra, la prima cosa che installiamo è il sistema operativo.
+
+[37:18] Professore: Linux, Windows, quello che sia.
+
+[37:19] Professore: E poi dentro al sistema operative ci mettiamo 10.000 applicazioni.
+
+[37:25] Professore: Cosa fa il sistema operativo?
+
+[37:28] Professore: È un'architettura tipicamente chiusa che ci permette, o perlomeno abbastanza chiusamente permette a un'applicazione di girare con qualunque tipo di CPU compliant x86, con qualune scheda di rete, con quale card disk, perché i driver, abbiamo visto nella lezione scorsa, ci fanno questa operazione di mapping.
+
+[37:46] Professore: Quindi le nostre applicazioni non sanno nulla di quello che ci sta succedendo.
+
+[37:49] Professore: C'è il sistema operator che ci media questa situazione.
+
+[37:55] Professore: La idea carina delle macchine virtuali è, ma posso sfruttare meglio tutto questo magari mettendo due sistemi operativi, tre sistemi, N sistemi su un server?
+
+[38:13] Professore: Lo possiamo fare attraverso un nuovo software che si chiama Hypervisor che viene installato, a differenza di quello che abbiamo in quasi
+
+[38:24] Professore: Prima del sistema operativo.
+
+[38:30] Professore: Chiunque abbia una versione professional di Windows o abbia Linux, riesce al suo interno a lanciare un hypervisor.
+
+[38:39] Professore: Attenzione che non è quello che vi sto raccontando proprio così.
+
+[38:42] Professore: Io lancio un hypervisor dentro Windows, io c'ho la cultura, c'è il sistema operativi e lancio qualcosa qua dentro.
+
+[38:50] Professore: Io vi sto dicendo che la macchina vergine, la prima cosa che ci stanno
+
+[38:54] Professore: E' buono e buono.
+
+[38:57] Professore: Ed è una cosa un po' diversa.
+
+[38:59] Professore: Cosa fa questo strato?
+
+[39:02] Professore: Mi simula un hardware un po meno potente a partire dall'hardware reale del studio.
+
+[39:10] Professore: Mi fa uno strato di astrazione rispetto all'hardwear reale.
+
+[39:17] Professore: Su questo strano di simulazione di hardware
+
+[39:22] Professore: Io ci installo in tre sistemi operativi.
+
+[39:27] Professore: Io che installo la tua e la mia macchina, tengo e direziono quanto deve essere grande uno di questi.
+
+[39:36] Professore: Io so 32 giga di ram, faccio quattro macchine da 8, ne faccio una da 16 e due da 8.
+
+[39:44] Professore: Ne faccio quello che voglio.
+
+[39:45] Professore: Quindi sono io che scelgo il numero
+
+[39:49] Professore: Il core, il CPU, la dimensione che saranno, la condizione del rischio.
+
+[39:50] Professore: Ok?
+
+[39:50] Professore: Questo vicino si chiama Hypervisor e all'interno di un Hypervisor io posso installare N sistemi operativi.
+
+[39:59] Professore: Perché questo è un vantaggio?
+
+[40:00] Professore: È un vvantaggio perché l'Hypervisor fa una cosa estremamente carina.
+
+[40:03] SPEAKER_00: Mi
+
+[40:19] Professore: Espone un hardware che per me è sempre lo stesso, cioè l'hardware simulato è sempre quello stesso.
+
+[40:28] Professore: Questo mi dà un bel po' di vantaggio.
+
+[40:31] Professore: Che succede nel vostro computer se cambiate una periferica?
+
+[40:39] Professore: Se cambio la scheda di tipo, o anche manualmente cambio il mouse o il monitor, che succede?
+
+[40:48] Professore: Windows ha un riavvio, si accorge della modifica, ci mette a zottare un pochettino e installa e entra in nuovo se non riesce a gestire come modifica.
+
+[40:57] Professore: In caso di cambiamenti molto grossi, che da madre lo so da genere, devo praticamente buttare il sistema operativo e rimetterlo.
+
+[41:04] Professore: Però, il punto focale è che se io ho sul mio computer distanza di Windows, posso prendere il mio hard disk e metterlo nel vostro computer?
+
+[41:17] Professore: Con il mio Windows, se stacco il mio hard disk e lo metto in un altro computer, funziona.
+
+[41:22] Professore: Se la licenza è legata alla scheda madre...
+
+[41:24] Professore: Ma ovviamente è un problema di licenza.
+
+[41:27] Professore: Si ma funziona male.
+
+[41:29] Professore: Si, ma funzionano male.
+
+[41:30] Professore: Nel migliore dei casi si, ma funzione male.
+
+[41:32] Professore: Potrebbe anche riuscire proprio a non partire proprio, se non ci sono il resto dei driver adeguati, se poi ci crolleremo tutti.
+
+[41:39] Professore: E' una cosa speciale di essere usato?
+
+[41:43] Professore: Se io invece avessi un altro computer assolutamente identico a questo, potrei staccare qui al disco e mettere una copia di questo?
+
+[41:51] SPEAKER_05: Sì, senza nessun problema.
+
+[41:53] Professore: Se io ho una macchina, un sistema operativo che opera in un ambiente simulato, lo posso togliere da fuori e questo sistema operatico lo metto su un altro Computer?
+
+[42:10] Professore: Simulando assolutamente identico?
+
+[42:15] Professore: Sì, e questa cosa diventa molto molto carina.
+
+[42:18] Professore: Capiamo meglio che cosa sto dicendo adesso?
+
+[42:20] Professore: Che cos'è una virtual machine?
+
+[42:24] Professore: Una virtual machine cioè...
+
+[42:27] Professore: Allora...
+
+[42:39] Professore: Io ho un hardware, sull'hardware ci metto uno strato minimo di sistema operativo che simula l'auto-hardware.
+
+[42:52] Professore: Ma questo coso, questo nettambolo che è costruito, è un file che è presente sul hard disk di questa macchina.
+
+[43:02] Professore: Se qualcuno di voi ha mai creato su un vostro computer una virtual machine
+
+[43:06] Professore: Vedrai che non c'è più alcuna scelta né altro che un grossissimo file, decine di gigabyte, che è stato imposto con me.
+
+[43:15] Professore: La cosa bellissima dell'informazione è che io questo file lo posso copiare e darlo a un collega che ha la stessa tipologia di macchina virtuale, lo stesso software di emulazione e quello che ho sul mio computer
+
+[43:35] Professore: L'ho cronato, parte anche sul suo.
+
+[43:39] Professore: E questa cosa mi diventare molto interessante.
+
+[43:42] Professore: Voi avreste voluto consegnarvi il progetto di Object Orientation non come zip ma come macchina attuale.
+
+[43:51] Professore: Io prendevo quello che avevate voi
+
+[43:54] Professore: E al momento che ci sarebbero venuti 10 gigabit per ogni lingua, un po', avrei potuto rilanciare questa brevemente esecuzione di tutte le cifre che ci fossimo accordati su quale macchina virtuale utilizzare, ad esempio l'impervisor di Windows.
+
+[44:10] Professore: Quindi stiamo dicendo che la macchia virtuale ha vari vantaggi, spero che se diamo 10 minuti ovviamente vi sfruttate molto meglio hardware, ma c'è un altro vantaggio che da softwareisti ci interessa tanto
+
+[44:24] Professore: Che è quello di poter pubblicare e creare, ogni volta, la nostra applicazione.
+
+[44:33] Professore: Torniamo ancora al progetto di Object Relatation.
+
+[44:36] Professore: Il progett di Object Realtation, come avete detto, ne abbiamo già parlato la volta scorsa, che lo potevate utilizzare in una istanza solamente perché era pensato sul vostro computer per funzionare un lavoro.
+
+[44:47] Professore: Ma se io avessi fatto questo meccanismo, io avrei potuto lanciare il vostro progetti in esecuzione su 10 macchine
+
+[44:54] Professore: E servire 10 persone, su 100 macchine servire 100 persone.
+
+[44:59] Professore: Sottrovando un meccanismo molto basic ma comunque funzionantissimo ed efficace per parallelizzare un'applicazione.
+
+[45:11] Professore: Se il vostro software si fosse appoggiato non a un database locale ma ad un database remoto cosa cambiamo dal punto di vista di software?
+
+[45:23] SPEAKER_08: Configurazione di rete.
+
+[45:27] SPEAKER_02: Che avete utilizzato per trovare il database?
+
+[45:34] Professore: Il database in Java che avete scritto.
+
+[45:37] SPEAKER_05: I connector, il connector del database.
+
+[45:39] Professore: Connector GDPC, il GDPC ha utilizzato una classe che si connetteva al database.
+
+[45:45] Professore: Come avete specificato qual era il database a cui connettersi?
+
+[45:49] Professore: A che database vi connettevate?
+
+[45:52] Professore: E se invece che al localhost mettevate un IP diverso, cambiava qualcosa?
+
+[46:02] Professore: No.
+
+[46:03] Professore: Quindi sganciarci dal database locale e metterlo sul database shared è... 10 caratteri da cambiare?
+
+[46:13] Professore: Worst case sono 3 per 12 più i punti, ok?
+
+[46:16] Professore: Quindi stiamo parlando dell'indirizzo IP per cambiare.
+
+[46:19] Professore: Il passaggio da un database locale a un database remoto è completamente a costo zero.
+
+[46:26] Professore: Se le vostre end-instanze virtualizzate si fossero connesse ad un database centralizzato, avrete realizzato a costa zero una parallelizzazione della vostra applicazione.
+
+[46:37] Professore: Mi collego ad un Database che è stato in qualche parte del mondo unica istanza
+
+[46:42] Professore: Quindi, N client che parlano con un unico database.
+
+[46:44] Professore: Tra parentesi andiamo esattamente all'architettura che vi ho fatto vedere all'inizio di questa lezione.
+
+[46:49] Professore: Io ho un database sotto, N istanze che parlino tutte e quante con lo stesso database.
+
+[46:54] Professore: Sono riuscito a trovare un modo per parallelizzare.
+
+[46:57] Professore: Perché?
+
+[46:58] Professore: Perché lo strato di virtualizzazione mi offre sempre lo stesso hardware.
+
+[47:05] Professore: E quindi essendo lo stesso hardware, io posso prendere il file della macchina virtuale e copiarlo N8.
+
+[47:13] Professore: Questo è il punto cruciale, abilitante per tutto il resto di quello che racconteremo nelle prossime lezioni.
+
+[47:21] Professore: Io ho ora un hardware simulato.
+
+[47:28] Professore: Perché la leadership è un file che contiene il sistema operativo, l'applicativo, tutti i dati e anche una rappresentazione, se mettiamo in hibernazione il sistema, della memoria del server.
+
+[47:41] Professore: Quindi io posso prendere una macchina virtuale che sto facendo funzionare, dico hiberna, va in hibernazione nel sistema operatico, mi prendo quel file, lo copio 10 volte e su 10 computer diversi lo risveglio.
+
+[47:55] Professore: Ho trovato un modo?
+
+[47:56] Professore: Grazie per avere 10 distanze, 100 distanzen della applicazione.
+
+[48:05] Professore: Altra cosa molto importante, io posso avere una macchina virtuale che gira su ogni server ma come abbiamo visto all'inizio delle slide, posso vedere anche sullo stesso server macchine differenti
+
+[48:23] Professore: In Hypervisor ci offre un meccanismo di separazione delle macchine virtuali, per cui se una crasha, perché per esempio è stata attaccata o c'è un problema del programma che crasha o quello che sia, crasha la sua macchina ma non crasha l'intero server, le altre continuano a eseguire.
+
+[48:42] Professore: Quindi c'ho un isolamento dell'evento lasciato.
+
+[48:45] Professore: In caso di attacco, crash o problematica, le altri sono intaccate.
+
+[48:50] Professore: Pannelli di controllo che rapidamente vi permettono di creare un sito virtuale recente.
+
+[48:57] Professore: E però c'è un'altra cosa molto interessante, e quindi capiamo un attimino un po' meglio come sono fatti adesso e capiamo come andiamo a risolvere questo problema.
+
+[49:05] Professore: Io ho un server system.
+
+[49:07] Professore: La prima cosa che installo su questo server nuovo di Zeppelin, è quella, bella, installo sopra un icon browser, ad esempio www,
+
+[49:18] Professore: Sopra ci vanno a spalare N macchine virtuali.
+
+[49:22] Professore: Qualunque faccia questa storia.
+
+[49:24] Professore: Ho un problema dei dati, che ho capito in cognitivo come gestire meglio i dati.
+
+[49:29] Professore: Infatti io che ho detto volo e mai il dato di una missione è stato appeso a parte.
+
+[49:35] Professore: In generale cosa succede all'interno di un'azienda del software?
+
+[49:39] Professore: Io ho un servo con la mia pagina, con N applicazioni all'inverno e magari ho anche un secondo servo
+
+[49:48] Professore: Questi server sono attaccati a un'unità di schi, una storage area esami con dei protocolli specializzati, altamente socializzati.
+
+[50:00] Professore: Quindi ho ciò.
+
+[50:01] Professore: N dischi, avete visto il concetto di drive?
+
+[50:17] Professore: Come funziona il guide?
+
+[50:18] SPEAKER_05: Dipende dalle configurazioni.
+
+[50:20] SPEAKER_05: Zero era uno che faceva striping, se non mi sbaglio.
+
+[50:23] SPEAKER_05: Zero significa che io scrivo mezza cosa.
+
+[50:47] Professore: Scrivo in parallelo su ogni disco, quindi la scrittura viene accelerata?
+
+[50:52] Professore: No, perché devo scrivere in paralleli le cose.
+
+[50:54] Professore: La stessa cosa per un pratico, la lettura viene
+
+[51:18] Professore: La lettura viene accelerata?
+
+[51:21] Professore: Si, perchè posso leggere il post sui testi di testa.
+
+[51:24] Professore: Potenzialmente posso primizzare i tempi interiore.
+
+[51:27] Professore: Quindi la scrittura è lenta ma la lettura è più veloce.
+
+[51:31] Professore: Rai 1 che se io ho bisogno di 10 dischi per le dati, me ne servono altri 10.
+
+[51:40] SPEAKER_08: Raine 5 utilizzava al minimo 3 o 4 dischi
+
+[51:46] SPEAKER_08: 3 dischi e ha un disco solo che mantiene il parity per tutti quanti, poi c'è...
+
+[51:54] Professore: Utilizza un meccanismo di parità che permette in caso di rottura di un disco di recuperare più dati ma ogni tempo non deve usare più rischi.
+
+[52:03] Professore: Quindi 5 è una bella cosa carina, 0 più 1?
+
+[52:07] SPEAKER_08: Striping più mirroring.
+
+[52:14] Professore: Quindi questo coso
+
+[52:15] Professore: Con il RAID lo posso rendere comunque importante e in qualche modo per cui non si scassano l'oggetto che si trova, tipicamente queste naturali strutture, queste tematiche del genere.
+
+[52:25] Professore: Questo non è un single point of failure, questo sopravvive a parecchie cose.
+
+[52:30] Professore: Tipicamente c'è due schede di rete costruite.
+
+[52:34] Professore: Adesso... Che cosa?
+
+[52:38] Professore: La cosa carina che posso...
+
+[52:39] Professore: Quindi questa è la tipica scrittura adesso, cioè quello che dovrei sempre farmi
+
+[52:44] Professore: N server, su questi N server c'ho l'hypervisor e su ogni hypervisor c'è qualunque numero di server.
+
+[52:49] Professore: La cosa estremamente scherziosa con questa roba è che se per qualche motivo...
+
+[53:03] Professore: Ah scusate, i servizi prima mi vado quindi in qualche modo a smistare come vorrò tra i miei matri, ok?
+
+[53:14] Professore: La cosa estremamente scherziosa di sta roba è che se per un valore, ve lo dico, si scassa un server, poiché l'hypervisor che sta simulando lo stesso hardware, i servizi che stavano girando qua sopra, non si costruiscono quest'altro.
+
+[53:34] Professore: Quindi io con due server sto simulato sei server, sei servizi ad alta affidabilità.
+
+[53:44] Professore: Certo, ho bisogno del tempo per fare questa bella animazioncina.
+
+[53:51] Professore: Quanto ci vuole?
+
+[53:53] Professore: Per spostare, secondo voi, e potete rispondere completamente, non in secondi ma almeno concettualmente, per capire cosa ci vuol che spostere da una parte a un'altra.
+
+[54:02] SPEAKER_04: Tanto.
+
+[54:03] SPEAKER_08: Di bella.
+
+[54:04] SPEAKER_04: Sono giga e giga, macchina virtuale...
+
+[54:06] SPEAKER_04: Ma no!
+
+[54:08] Professore: No!
+
+[54:08] Professore: E giga fa un pennello.
+
+[54:09] Professore: Quindi io non devo spostarmi in giga
+
+[54:13] Professore: Dallo storage al server però...
+
+[54:14] Professore: Il tempo che parte il sistema operativo, questo qua è un pc Windows.
+
+[54:38] Professore: Che spengo qua e riaccendo qua, quindi ci vuole il tempo che parte Windows simulato questo qua, questo stradino piccolo piccolo.
+
+[54:47] Professore: E dopo che partono tutti i servizi di Windows ne parte l'autonomia.
+
+[54:52] Professore: Minuti, un paio di minuti, tre o quattro minuti.
+
+[54:56] Professore: Quindi in uno scenario di questo tipo io posso avere un down time di 3-4 minuti che mi costringe a migliorare il servizio ma ripeto, minuti!
+
+[55:10] Professore: Ok?
+
+[55:17] Professore: L'altra cosa carina è che le nuove versioni di 2L2L, insomma, da un po' di tempo già, 2L 2L permette di avere una migrazione tra macchine live.
+
+[55:31] Professore: Cioè, questa sta qua, la spengo qua e la riaccendo qua, praticamente sta bene.
+
+[55:40] Professore: E questo mi permette anche di fare un'altra cosa, il rilanciamento del caldo.
+
+[55:45] Professore: Io posso avere in tempo reale il rilanciamento del carico subito dopo che quel server si sta schiattando per una cosa, ci do uno servizio e lo passo sull'altro.
+
+[55:54] Professore: Così come posso fare un altra cosa, posso, immaginiamo di avere altri server, lanciare altre istanze con questo servizzo, login alle 8 di mattina, imparare le funzioni dei momenti.
+
+[56:09] Professore: Per decentralizzare la gestione del peccato, ma tantissimi non l'hanno.
+
+[56:13] Professore: Se tu fai un peccatino prima con N server e tu lo fai in peccati su N computer, il lanciamento del sistema operativo di quello che è l'operazione del computer muove più.
+
+[56:24] Professore: La confluenza di efficienza di gestione della data center, questo è una rivoluzione epocale.
+
+[56:31] Professore: Migrazione.
+
+[56:32] Professore: Benefici si parlano di consolidamento, consolidation, di una server file.
+
+[56:37] Professore: Quello che prima era un armato enorme, che consumava quantità di correnti esagerate, ora lo metto su un paio di server.
+
+[56:44] Professore: E la cosa carissima è questa, che prima avevo tanti server, prima con la CPU che più o meno dormiva tante piccole frammenti di piccolo di calcio e adesso io ho N macchine virtuali e un meccanismo di rilanciamento del calcio.
+
+[56:59] Professore: E questo grafico qua, ragazzi, il realizzatore venne da Intel, scusate, da VMware,
+
+[57:07] Professore: Dove chiedono degli studi reali, cioè questo è tipicamente quello che succede su una macchina virtuale.
+
+[57:11] Professore: Io ho sul server ente macchine virtuali che mi riescono a tirare la CPU, l'obiettivo intorno al 75-80% di carico a quest'ante e quindi sto finalmente usando molto meglio il mio hardware.
+
+[57:24] Professore: Non sto avendo macchine che compro per non fare assolutamente nulla per riscaldare l'acqua, ma adesso sto sbordando tutto.
+
+[57:32] Professore: Esattamente come diceva lei, peccato e disastrico come ripulso semplificato.
+
+[57:36] Professore: Rilasci semplificati, eventi informatici che possono cronare live le immagini dell'instituto.
+
+[57:43] Professore: E in generale un'emozione di costi per far funzionare il hardware.
+
+[57:53] Professore: Per darvi un esempio, questo è un esempio reale, sono lavorato nel centro della protezione dei dati nella pubblica amministrazione di Napoli
+
+[58:03] Professore: 800 macchine virtuali, questo è un server reale della pubblica amministrazione che sta al centro direzionale, cioè non di un server, ma di un servizio della pubblica amministrazioni.
+
+[58:19] Professore: 800 macchine virtuali.
+
+[58:27] Professore: La stanza originale è in mezza, ma queste sono macchine rituali.
+
+[58:31] Professore: Perché queste 800 macchine virtuali girano su 30 server.
+
+[58:33] Professore: Io ho 30 server che girano 800 sistemi operativi, 800.
+
+[58:40] Professore: Due storie già da me e due da te.
+
+[58:41] Professore: All'epoca c'era una gente della macchina che faceva una puntata costruosa di dati.
+
+[58:50] Professore: E tutto questo è la pubblicità.
+
+[58:53] Professore: Cioè, uno spazio di 30 server viene giocato in una stanza, ma tra di questo c'erano 800.
+
+[59:06] Professore: Ok, capito la virtualizzazione e quindi la serie di benefici che mi può dare questo scenario di mettere uno strato che simula...
+
+[59:17] Professore: Ah scusate, c'è un problema, ci sono droghe.
+
+[59:25] Professore: C'è una sola forza perché se no non saremo in questo posto dove ci siamo.
+
+[59:32] SPEAKER_02: La capacità di computazione della singola macchina virtuale, qualora io avessi un software parallelo sarebbe inferibile.
+
+[01:00:02] SPEAKER_02: C'è comunque accesso a una quantità piccola di memoria?
+
+[01:00:06] Professore: Assolutamente sono d'accordo.
+
+[01:00:07] Professore: Io che vado a creare la macchina virtuale, mi prego la quantità di testa che mi serve per il task che ho davanti.
+
+[01:00:15] Professore: Se il task richiede 16 gigabit di RAM e 16, se richiedi 128 gigabiti di RAM io ne ho 100.
+
+[01:00:21] Professore: Quindi non c'ho questo.
+
+[01:00:23] SPEAKER_04: Avere un'area di storage unica non è un collo di bottiglia?
+
+[01:00:28] Professore: Potrebbe essere vagamente un collodibottiglia, parzialmente perché stiamo parlando di protocolli estremamente erabili.
+
+[01:00:42] Professore: Alla fine le prestazioni sono pressoché comparabili all'ansata.
+
+[01:00:51] SPEAKER_04: Ma il sistema operativo, abbiamo detto, è in queste aree?
+
+[01:00:55] SPEAKER_04: Cioè, è scaricato su queste arei?
+
+[01:00:57] SPEAKER_04: I server leggono da quest'area il sistema?
+
+[01:00:59] Professore: I Server parlano solamente sulla tua macchina.
+
+[01:01:00] Professore: Quindi le mie macchine sono tutte quante cose.
+
+[01:01:04] Professore: E allora... All'avvio di una macchia io la devo caricare da qua per farla arrivare qua sopra.
+
+[01:01:09] Professore: Non c'ho niente per tutti questi server.
+
+[01:01:11] Professore: Questi sono blade, sono rame di computazione.
+
+[01:01:14] Professore: Qua c'è il computer RAM
+
+[01:01:16] Professore: Un sistema operativo dell'ARMA, GPU e il distruttore per fare l'autonomia.
+
+[01:01:26] SPEAKER_04: E se i server vogliono un dato entrambe allo stesso momento, lo storage mica può fornirlo allo stesso momento.
+
+[01:01:33] SPEAKER_08: Ma sono indipendenti, ognuno vede il proprio storage.
+
+[01:01:36] SPEAKER_04: Non c'è quindi un cavolo.
+
+[01:01:48] Professore: Quindi due richieste da due server diversi vengono accontentate insieme?
+
+[01:01:56] Professore: Due richiesti in parallelo di due server vengon gestite in parallel.
+
+[01:01:59] Professore: Se, come vi ho detto prima, lo messi con un meccanismo un po' che può mancare per le realizzazioni dei list, sicuramente non c'è stile parallelo.
+
+[01:02:11] SPEAKER_02: Ho bisogno comunque di tutte le risorse per gestire il mio web.
+
+[01:02:16] Professore: Questo è un strato nuovo computazionale che ogni istruzione, assemblerlo in genere a questa macchina, invece che dare la hardware, la passo all'advisor e la passo avanti.
+
+[01:02:34] Professore: Quindi sto intendo, in qualche modo, uno strato in più che rallenta
+
+[01:02:43] SPEAKER_02: E' vero che se fallisce una macchina virtuale o un minimo di recuperare, però se si fallisce proprio, non lo dico per entrazione, se falliscono le macchine virtuali?
+
+[01:02:54] SPEAKER_02: No!
+
+[01:02:55] SPEAKER_02: Se questo ti blocca...
+
+[01:02:57] SPEAKER_08: E sposta tutto dall'altra parte.
+
+[01:03:00] Professore: ...se ne blocca uno completamente, se quello qua c'è anche un ransomware che vuole andare a reclutare tutto questo, si blocca solo questo e gli vanno a fare la testa.
+
+[01:03:11] SPEAKER_08: No, l'unica cosa che rischi è che non riesci a recuperare lo stato durante l'esecuzione.
+
+[01:03:16] Professore: Posso perdere questo, ma non perderò mai il servizio.
+
+[01:03:20] Professore: Perché Iver Bison mi dà un meccanismo ulteriore di separazione.
+
+[01:03:24] Professore: Non sono a conoscenza di X o A, di malware che riesca normalmente a bucare il sistema operativo in Iverbison.
+
+[01:03:37] SPEAKER_05: Ok, grazie.
+
+[01:03:37] SPEAKER_05: Grazie.
+
+[01:03:39] SPEAKER_05: In generale, il punto da capire è che si chiama R-Python e sono uno strano ulteriore che produce un minimo di rappresentazione.
+
+[01:04:08] Professore: Voi avete fatto l'indirizzamento della memoria a sistema operativo.
+
+[01:04:12] Professore: Immaginate che l'iniziamento della Memoria che dà una CPU non è più reale, perché magari questo vede 16 giga di RAM ma da indirizzo zero fa 16 miliardi.
+
+[01:04:23] Professore: Questo ha più o meno i 16 gigi di RAM che lui vede in indirizzzo zero.
+
+[01:04:26] Professore: Quindi qualunque accesso alla RAM che fa un programma di questo deve essere rimandato sull'indirozzo vero per la preparazione del PCI.
+
+[01:04:36] Professore: Quindi a questo punto stiamo riducendo l'allentamento.
+
+[01:04:39] Professore: Qual è stato l'allevamento?
+
+[01:04:41] Professore: All'inizio questo allentamento non era facile, però vista la veramente efficacia di questa soluzione abbiamo delle CPU attuali che supportano in ampio gran parte delle operazioni che fanno l'agricoltura.
+
+[01:04:59] Professore: Ad esempio la gestione della memoria, la facciamo affascinante direttamente.
+
+[01:05:03] SPEAKER_08: NMU.
+
+[01:05:04] Professore: In generale
+
+[01:05:06] SPEAKER_02: E qui poi andiamo sulla differenza tra CPU client e CPU server.
+
+[01:05:16] SPEAKER_02: Benissimo!
+
+[01:05:42] SPEAKER_01: Comunque, cerco di riattivarlo... Ok, vediamo se funziona.
+
+[01:06:10] Professore: Ok, per esempio le tecnologie intervintive.
+
+[01:06:21] Professore: Quindi i processori Intel danno un supporto diretto alle macchine virtuali.
+
+[01:06:31] Professore: Quindi all'inizio c'era un problema di rallentamento dovuto a questa fase di traduzione, di inizio, versione e così via.
+
+[01:06:40] Professore: Ma ad oggi invece siamo in una situazione in cui le CPU server, di classe server moderne, supportano in hardware queste operazioni.
+
+[01:06:51] Professore: Quindi lo strato di hypervisor diventa solubilissimo se non praticamente nulla.
+
+[01:07:05] SPEAKER_05: Ok?
+
+[01:07:08] Professore: Qual è il problema?
+
+[01:07:13] SPEAKER_04: Qual è il problema?
+
+[01:07:18] SPEAKER_04: E' proprio un pezzo hardware, fisicamente un componente.
+
+[01:07:22] Professore: Sono istruzioni, l'instruction set di processori è stato allargato per gestire in hardware operazioni.
+
+[01:07:32] Professore: Pensavo fosse proprio...
+
+[01:07:34] Professore: Ardua e Permanente.
+
+[01:07:36] Professore: Sì esattamente, strutture in cui sono hardware, in cui ci sono transistor in più che permettono di gestire delle operazioni direttamente legate alla virtualizzazione, quindi il passaggio per esempio la memoria, il controllo che una macchina non stia provando a entrare in un segmento di memoria di qualcun altro, sono fatte adesso diretti e continuati.
+
+[01:07:58] Professore: L'overhead indotto da questo strato di hypervisor è veramente minimale.
+
+[01:08:07] Professore: Questo però ci porta ad un altro punto molto interessante.
+
+[01:08:11] Professore: Sto dicendo che gli hypervisor ci simulano tutti, quindi nella stessa famiglia, lo stesso hardware.
+
+[01:08:23] Professore: Microsoft simula lo stesso Hardware.
+
+[01:08:28] Professore: VMware simula lo stesso hardware e a questo punto però io sto ottenendo una conseguenza ulteriore molto interessante, che io posso slegare l'hardware simulato dall'hardwares possibile.
+
+[01:08:47] Professore: Nel momento in cui l' hardware è sempre lo stesso se il mio server si rompe io posso chiedere a uno di voi scusa mi fai girare tu questa macchina virtuale che il mio servers è scassato?
+
+[01:08:58] Professore: Ma a questo punto invece di chiederlo a voi che abitano a Napoli, lo posso chiedere al mio collega eschimese che sta al Polo Nord che me lo fa girare a una frazione dei costi perché lui ha l'aria condizionata grassa.
+
+[01:09:10] Professore: Sono arrivato ad un punto molto interessante.
+
+[01:09:13] Professore: Se l'hardware simulato è sempre lo stesso io non ho più esigenza di avere il computer che devo toccare sotto la scrivania.
+
+[01:09:22] Professore: Io il computer me lo posso far prestare
+
+[01:09:26] Professore: Da chiunque nel mondo abbia installato l'Hypervisor uguale a me.
+
+[01:09:34] Professore: E siamo arrivati al concetto che il computer non mi serve più sotto la scheda mia, ma il computer può stare in the clouds, sulle nuvole, da qualche parte del mondo.
+
+[01:09:45] Professore: Può stare a Polo Nord, può stare Finlandia, può starne sott'acqua, non sto scherzando, non so se avete mai letto tanti esperimenti di raffreddamento fatto sott acqua,
+
+[01:09:55] Professore: Il punto fondamentale, al netto di latenze di rete, ormai con le prestazioni delle reti attuali sono comunque risimili e comunque solo risimile rispetto alla latenza che per esempio avrete cellulare, mi trovo in una situazione in cui non ho più esigenza di avere un intervento.
+
+[01:10:18] Professore: Maxxman ovunque mi offre un Iperfirestore uguale a quello che il tecnico miglior passa
+
+[01:10:25] Professore: Quindi da niente, vai a girare per favore questa macchina virtuale?
+
+[01:10:28] Professore: Io vi pago ora.
+
+[01:10:29] Professore: E' una costruzione di cloud computer.
+
+[01:10:33] Professore: Quindi, virtualizzazione e hypervisor come abilitatori del cloud computing.
+
+[01:10:40] Professore: Il cloud computing nasce perché
+
+[01:10:43] Professore: Intel non riuscirà più ad andare oltre i 4 giga, insomma già non mettere più CPU.
+
+[01:10:49] Professore: Come le sfruttiamo?
+
+[01:10:50] Professore: Le sfruttiamo virtualizzando.
+
+[01:10:52] Professore: Aspetta, ma se stiamo virtualizzato io posso usare il computer, solo con altri componenti.
+
+[01:10:57] Professore: E quindi il concetto di cloud computer è, io posso avere risorse IT da qualunque parte del mondo fintanto che siano standard e compliant con quello che mi esprime il computer.
+
+[01:11:14] Professore: E questo mi offre inoltre una serie di vantaggi pazzeschi.
+
+[01:11:24] Professore: Il primo punto fondamentale è che quali sono i principali fornitori di cloud?
+
+[01:11:31] Professore: AWS, Amazon, Microsoft, Google, Azure, Microsoft sarebbe.
+
+[01:11:40] SPEAKER_01: Quanti computer c'hanno questi?
+
+[01:11:43] SPEAKER_06: Troppi.
+
+[01:11:44] Professore: Zillow, un numero illimitato di moduli.
+
+[01:11:48] Professore: E perché loro riescono a offrire, l'abbiamo già visto in qualche lezione fa, potenza computer sociale e costi di risolvere?
+
+[01:11:58] Professore: Loro comprano alcuni computer da level?
+
+[01:12:00] Professore: No.
+
+[01:12:01] Professore: Dieci computer da livello?
+
+[01:12:03] Professore: No, da livelli.
+
+[01:12:04] Professore: In questo momento Amazon si compra una server file, si compra...
+
+[01:12:12] Professore: Grazie per aver guardato il video, se vi è piaciuto lasciate un mi piace e condividete con i vostri amici.
+
+[01:12:42] Professore: Siamo in situazione in cui data center compra hardware a sbagliati tanti ordini di grandezza superiore agli altri, quindi riescono a avere degli scontri pazzeschi.
+
+[01:13:04] Professore: In più ovviamente mettendo tutto in uno cavallone c'ho un unico sistema di aria corruzionata e cos'altro, quindi mi riesco ad avere dei costi molto più ridotti.
+
+[01:13:16] Professore: Per me che voglio utilizzare però c'è un'altra cosa molto interessante.
+
+[01:13:22] Professore: Io posso avere scalabilità ed elasticità.
+
+[01:13:27] Professore: Che cosa sono scalabilita ed elasticita?
+
+[01:13:30] Professore: Cos'è scalabilità?
+
+[01:13:32] SPEAKER_01: In dimensione.
+
+[01:13:32] SPEAKER_01: Mantenere le proporzioni ma ingrandire tutto.
+
+[01:13:37] SPEAKER_01: Servire più utenti, servire una maggiore pool di utenti.
+
+[01:14:02] SPEAKER_05: Io ci darei l'indicazione.
+
+[01:14:03] SPEAKER_05: Più utenti che fanno più richieste, se riuscire a soddisfare negli stessi... No, io giro più l'applicazione.
+
+[01:14:07] SPEAKER_05: Ma con più hardware riesco a servire più utenti.
+
+[01:14:11] SPEAKER_05: Il vostro software, pensate al vostro progetto di
+
+[01:14:31] Professore: Era scalabile.
+
+[01:14:34] Professore: Se invitavamo un pc più potente, con più RAM, con piu' CPU, era scalabile!
+
+[01:14:50] Professore: Un database relazionale può essere scalabile e renderebbe una lezione a parte alla magistrale, c'è un corso intero su questo.
+
+[01:14:59] Professore: In generale la scalabilità è la capacità di un software di servire in più, in maniera più o meno proporzionale all'applicato in più.
+
+[01:15:13] Professore: E non è per niente parabile.
+
+[01:15:16] Professore: Di nuovo, viene da dire che la nostra, assolutamente a livello del gruppo esperienza di sviluppatori, è complicata fare scalabilita'.
+
+[01:15:26] Professore: Certo, potrei ragionare su una scalabilità banalmente dicendo che io lancio N istanze.
+
+[01:15:33] Professore: Quindi piuttosto di avere una scalabiltà in termini di aumento di capacità computazionale, io posso avere una Scalabilità dovuta a N istanzia in parallelo e già abbiamo parlato prima, probabilmente se lancio le mie istanzie in paralleli del vostro progetto di object orientation
+
+[01:15:50] Professore: Funziona su 10 pc separati.
+
+[01:15:53] Professore: Dalle 10 computer, state servendo 10 clienti.
+
+[01:15:55] Professore: Avete una funzione perfettamente eliminata e questo è quello che potete rispettare rispetto alle nostre sostanze.
+
+[01:16:03] Professore: Quindi in quest'ottica la cosa sta funzionando.
+
+[01:16:06] Professore: Notate che funziona perché il progetto era in qualche modo indirettamente isolato ma se ci fosse stato un meccanismo di sincronizzazione tra client lo scalavo
+
+[01:16:19] Professore: Parla di un membro di hardware, ma non mi dicevo come e con chi.
+
+[01:16:23] SPEAKER_02: Io ho fatto un po' come all'inizio del corso l'esempio che ti riattuavo.
+
+[01:16:29] SPEAKER_02: Era proprio un esempio in cui...
+
+[01:16:31] SPEAKER_02: Lì è proprio l'esempio di classico di scalabilità dove posso gestire 1200 o quanti utenti in coda aumentando l'hardware quindi la possibilità di creare, di servire tutta a manca per la stessa richiesta, posso servire anche tanti in più.
+
+[01:16:48] SPEAKER_02: Elasticità, questa parola invece non è semplice.
+
+[01:16:50] Professore: Mi immagino di no.
+
+[01:16:51] Professore: Elasticita sì fisica ma non è fisica e quindi scalabilità relativa al software.
+
+[01:17:01] Professore: In software c'è scalabilitati, una proprietà desiderabile di un software che indica la sua abilità
+
+[01:17:18] Professore: L'esempio che stava prima, credo nella foto,
+
+[01:17:44] SPEAKER_07: Che ci ha mostrato il grafico delle CPU, che dinamicamente gestiva in base al carico per mantenere sempre la soglia.
+
+[01:17:52] Professore: Quello era sempre la CPU, ma adesso io questo lo posso pubblicare su mCPU.
+
+[01:17:59] Professore: Come ottengo elasticità e scalabilità?
+
+[01:18:03] Professore: Nel momento in cui io non ho più il mio hardware sotto la scrivania, ma l'hardware me lo sto andando a fattare pay-per-use da Jeff Bezos o come sia,
+
+[01:18:12] Professore: Io posso chiedergli, senti ma ci accordiamo per un dynamic provisioning delle risorse?
+
+[01:18:19] Professore: Io non so in questo momento che risorse computazionali ho bisogno.
+
+[01:18:25] Professore: Diciamo che mi dai il computer, però se mi arriva un numero di richieste superiore al computer, io me ne prendo un secondo, un terzo, un centesimo, un millesimo di più.
+
+[01:18:36] Professore: E se non mi arrivano più richiesti, io le volgo e scavo giù.
+
+[01:18:42] Professore: Quindi, qual è il problema fondamentale?
+
+[01:18:47] Professore: Resource Provisioning.
+
+[01:18:49] Professore: Se io ho un server che ha questa capacità di carica, questa è la potenza complessiva del mio server e questo andamento delle risorse, io quello che ho è che tutte le richieste mi venivano solo dalla capacità con cui riesco a servire.
+
+[01:19:09] Professore: Se sono non stati, significa che questi sono tutti utenti che non si riescono a connettere.
+
+[01:19:16] Professore: Sono tutti utente che si metteranno di giocare con un gioco e cominceranno a giocare a qualche altra cosa.
+
+[01:19:20] Professore: E quindi quello che succede è non si usa.
+
+[01:19:23] Professore: All'inizio io ho un certo numero di persone che non è soddisfatto, poi sarà di meno, poi salta di meno fin quando più o meno non arriva al limite, ma in questo momento io non sto facendo soldi, sto perdendo tutti questi soldi
+
+[01:19:38] Professore: Perchè non riesco a servire nessuno.
+
+[01:19:41] SPEAKER_05: E allora cosa dovrei fare?
+
+[01:19:45] SPEAKER_05: Un po' di interventi in più server, finito il ritiro con l'altra.
+
+[01:19:49] Professore: In realtà non necessariamente basta, può anche essere un tempo di attesa superiore a quello che vede la mia pazienza.
+
+[01:19:58] Professore: Però quando si parla per esempio del tip day dell'agenzia delle entrate che non ha funzionato, esattamente questo scenario, io avevo questa capacità di calcolo
+
+[01:20:07] Professore: A questo punto cosa posso fare?
+
+[01:20:12] Professore: L'unica soluzione, se mi sto gestendo tutto in casa, è quella di aumentare l'attricità.
+
+[01:20:22] Professore: Ma tutto quello che è in grigio sono risorse che non sono state fatte.
+
+[01:20:26] Professore: Sto sprecando problemi, sto sprecato soldi che ho messo avanti sul mercato a dedere per comprare un edificio.
+
+[01:20:34] Professore: Che cosa posso far?
+
+[01:20:35] Professore: Posso chiedere
+
+[01:20:39] Professore: Quindi, se io ho questo numero di richieste, io chiedo a chi vuole avere il risultato.
+
+[01:20:48] Professore: E' corretta questa linea?
+
+[01:20:50] Professore: No.
+
+[01:20:50] Professore: Perché?
+
+[01:21:06] SPEAKER_05: No, perché la linea dovrebbe essere a salti.
+
+[01:21:13] Professore: Perché la linee dovrebbe esser a scaletti, è l'unico esempio di una giunta nuova, cioè non è derivata, non è continua, è una linea che in realtà salta per quanti?
+
+[01:21:23] Professore: Lo trovo un server, due server, tre server, quattro server, quindi deve essere scalettato.
+
+[01:21:29] Professore: Però il concetto...
+
+[01:21:32] Professore: Io sviluppatore frizzo un'immagine virtuale di quello che è il punto di partenza del servizio e lo do al provider cloud
+
+[01:21:58] Professore: E dico, lanciami questa macchina virtuale.
+
+[01:22:02] Professore: Quando sto arrivando al limite, dico mi lanci una seconda macchia virtuale a partire da quell'immagine, me ne lanci un centesimo di macchine virtuali.
+
+[01:22:11] Professore: Quindi io gli do l'immagine virtuale o uno script, posso fare la stessa cosa, posso anche dire guarda, devi farmi una macchiera Windows che ha questo script, o Linux che ha lo script di avvio che fa partire questo, questo e questo.
+
+[01:22:23] Professore: Ok?
+
+[01:22:23] Professore: E quindi ho un prodotto di risorse dinamiche.
+
+[01:22:28] SPEAKER_04: Ma il fornitore così non ci va a perdere?
+
+[01:22:30] Professore: Il fornitori così non ce la fa perdere, no.
+
+[01:22:34] Professore: Perché evidentemente si sono fatti conto che, dico una cosa, mentre questo qua è il picco di carico degli 8 del mattino in Italia, il piccoli carico in Inghilterra è già passato.
+
+[01:22:46] Professore: Ci sono tanti scenari, però il problema è che dovete ragionare in un'ottica globale
+
+[01:23:11] Professore: Quindi di un carico che si sposta secondo i fusi orari e anche un carco che però è distribuito su quantità mostruose di computazione.
+
+[01:23:22] Professore: Io potrei anche fare un'altra cosa, promosso dicendo io una fisseria che mi viene in mente, io potrei articolizzare che questa è una macchina che sto utilizzando per addestrare la prossima versione dei chat di GQT, che nel momento di avere una richiesta devo effettivamente in pausa testare perché io devo sentire il notizio della finitura.
+
+[01:23:40] Professore: Ok?
+
+[01:23:43] Professore: Quindi io posso anche avere dei job che gli faccio fare non necessariamente ormai, nel tempo reale.
+
+[01:23:55] Professore: Io posso anche dire computami questo e mandatelo avanti.
+
+[01:23:59] Professore: Quindi ci deve stare dietro il meccanismo di scaling tutto questo pazzesco che però mi permette a un utente di vedere
+
+[01:24:11] Professore: Ok?
+
+[01:24:11] Professore: Quindi, Dynamics Provision è la più grande figata che ci sta a disposizione, non mi vengono i fratelli un po' reticentrionali, nel cloud computing.
+
+[01:24:26] Professore: Io pago per quello che sto utilizzando in maniera dinamica.
+
+[01:24:32] Professore: Non mi servo, non sto pagando, mi serve tanto, sto pagandolo.
+
+[01:24:36] Professore: Notate, c'è un altro vantaggio,
+
+[01:24:39] Professore: Per chiedervi un'altra tecnologica, una stampa tecnologico, perché con l'inernia ci siamo e partite con l´inernio per sé.
+
+[01:24:47] Professore: Che fate?
+
+[01:24:48] Professore: Vi compriamo sempre così.
+
+[01:24:49] Professore: L'abbiamo già discusso e strisciato altra volta.
+
+[01:24:53] Professore: Faccio 20 mila euro per una macchina, 52 euro per questo obiettivo e niente.
+
+[01:24:57] Professore: Io giro prossimo.
+
+[01:24:59] Professore: Io riesco a avere quello che mi serve, ma c'è il punto cruciale da ragionare.
+
+[01:25:07] Professore: Se io qua stessa leggo come richieste, sembra che sto guadagnando.
+
+[01:25:13] Professore: E quindi, ovviamente sono un modello di rispettività idiota, ma quanto più guadagno, tanto più pago e quantomeno guadagna, tantomeno pago.
+
+[01:25:23] Professore: Quindi sono in un meccanismo che la quantità di soldi che esce è proporzionale alla quantità delle scorte che mi entrano.
+
+[01:25:29] Professore: Devo metterlo lì per altri soldi reali.
+
+[01:25:32] Professore: Per essere talmente...
+
+[01:25:33] SPEAKER_05: Non posso parlare.
+
+[01:25:38] SPEAKER_05: Io già so che mi arriverà un picco di carico a quest'ora, quindi conosciami a preallocare delle immagini in questo campo.
+
+[01:25:49] Professore: Assolutamente, non ci sono mai, tra l'altro è poco subito di preallocazione.
+
+[01:26:06] Professore: Poi diciamo che questo modello toglie anche un po' il rischio dal cliente e lo sposta sul provider.
+
+[01:26:20] SPEAKER_08: Ma magari tra dieci anni quel server non è più buono, io ho perso i 50 mila euro e invece con Dynamic Provisioning io continuo a pagare lo stesso abbonamento però si sono evolute le macchine.
+
+[01:26:31] Professore: Però bisogna fare come se io la provo.
+
+[01:26:35] Professore: Esiste un break and void, esiste un punto in cui la mia macchina...
+
+[01:26:40] Professore: Conviene a un certo punto, certo.
+
+[01:26:42] Professore: ...conviene ad avere tipicamente un piano costruttivo di gestione, però ovviamente...
+
+[01:26:51] SPEAKER_02: Nel caso della pubblica amministrazione vorrei avere i dati aziendali, come dico io...
+
+[01:26:57] SPEAKER_02: Allora...
+
+[01:27:03] Professore: C'è un altro punto molto importante sul cloud però che dobbiamo capire.
+
+[01:27:09] Professore: I service model, cioè in questo disegno io cosa sto chiedendo ad Amazon?
+
+[01:27:17] Professore: Sto chiedendolo potenza di calcio, cioè sempre a salti discreti sto chiedo macchine
+
+[01:27:32] Professore: Bergini, una macchina piavolata su cui dico dammi una macchinanova su cui esegui questa immagine virgola 5.
+
+[01:27:40] Professore: Ok?
+
+[01:27:42] Professore: Quindi sto chiedendo risorsa infrastrutturale, sto chiederlo infrastrotture computazionali e infatti questo si chiama Infrastructure as a Service IaaS
+
+[01:28:00] Professore: Keyword fondamentale per qualunque informatico da sapere.
+
+[01:28:05] Professore: Molto con macchina e domanda hanno scritto di finire del software.
+
+[01:28:08] Professore: Lascio tu anche anche questo.
+
+[01:28:10] Professore: Qual è il progetto?
+
+[01:28:12] Professore: Io sto chiedendo al mio formatore, che si inizierà, di dare infrastruttura.
+
+[01:28:19] Professore: Computer, lenza di rete, bandwidth, spazio su disco...
+
+[01:28:24] Professore: In generale sto chiedo
+
+[01:28:27] Professore: Cose in qualche modo legate alla computazione.
+
+[01:28:32] SPEAKER_05: Hardware e ferraglia.
+
+[01:28:39] Professore: Amazon EC2 ed EC2+, sono le due soluzioni di computazione IaaS più diffusione che esistono.
+
+[01:28:56] Professore: Potrei chiedere qualcosa di più.
+
+[01:28:59] Professore: Perché?
+
+[01:29:00] Professore: Immagino che io debba lanciare una seconda istanza di database.
+
+[01:29:07] Professore: Che faccio?
+
+[01:29:08] Professore: Io devo chiedermi ad Amazon, fammi partire una seconde stanza di Windows su cui metterci solo una database?
+
+[01:29:19] Professore: Ma non è che ad Amazon io posso chiederti direttamente, scusami ma per caso c'è un database?
+
+[01:29:24] Professore: Mi puoi dare direttamete
+
+[01:29:26] Professore: La macchina è già pronta con il database.
+
+[01:29:30] Professore: Posso chiedere, signor Acostina, non è proprio che Raytheon comincia ad essere un servizio software?
+
+[01:29:37] Professore: E, secondo punto, ho idea di un servito che non sia un software, ma una piattaforma di sviluppo, insomma, una piattforma che mi serve a svilupare software.
+
+[01:29:48] Professore: E sì, posso ottenere il secondo livello.
+
+[01:29:52] Professore: Il secondo livelo si chiama PaaS.
+
+[01:29:55] Professore: PLATFORM AS A SERVICE.
+
+[01:29:58] Professore: Nel PaaS io non vado a chiedere una mera macchina virtuale vergine, regolata, su cui comincio ad installare tutto, io faccio degli script di avvio del sistema operativo, mi chiedo un servizio un po' più di alto livello.
+
+[01:30:14] Professore: Ad esempio posso chiedermi di dare un database relazionale e se la connessione ci supporta ancora, per esempio
+
+[01:30:26] Professore: Io posso chiedere ad Amazon, AWS, mi dai direttamente un National Database?
+
+[01:30:36] Professore: E Amazon dice sì, certamente.
+
+[01:30:40] SPEAKER_00: Questo è di prezzo.
+
+[01:30:45] SPEAKER_00: Dove sono i prezzi?
+
+[01:30:47] SPEAKER_00: Azon, panoramica, zero prezze, panorama, cose solide, dove sono?
+
+[01:30:53] SPEAKER_08: Soluzioni penso professore, in alto, sopra.
+
+[01:30:56] SPEAKER_00: Posso avere direttamente un servizio RPS e rilascio una database, comunque questo qui è carino perché
+
+[01:31:26] Professore: Allora, per esempio se io voglio un database relazionale, ma quali sono i numeri relazionali che esistono?
+
+[01:31:31] Professore: Quali sono io?
+
+[01:31:32] Professore: Votori in database relazione.
+
+[01:31:34] Professore: Oracle, DOS, SQL, MariaDB.
+
+[01:31:39] Professore: E quindi la prima cosa che posso dire è... Ok, quale voglio?
+
+[01:31:43] SPEAKER_01: Per me questo...
+
+[01:31:57] Professore: Allora, per calcolare i prezzi, una cosa che vado a fare è prima cosa dire ok ma qual'è il motore che voglio?
+
+[01:32:06] Professore: MySQL, PostgreSQL, MariaDB, Oracle, SQL Server, questi li avevamo già ordinati, Amazon Aurora, Spoiler come lo conoscevate e il database relazionale scritto e inventato da Amazon.
+
+[01:32:19] Professore: Puoi utilizzare ora qualora con le vostre cifre blu, per licenza costa migliaia, di euro per licenze e prezzi.
+
+[01:32:30] Professore: Possiamo fare o mettere un numero a licenza o bring your own license.
+
+[01:32:35] Professore: Facciamo che chiedo all'oro direttamente.
+
+[01:32:40] SPEAKER_00: Ho perso il prezzo.
+
+[01:32:43] SPEAKER_00: Indietro.
+
+[01:32:45] SPEAKER_00: Prendi il prezo e spazio in demand.
+
+[01:32:50] Professore: Eccoli, i prezzi sono una macchina Oracle pronta negli Stati Uniti, oppure se la voglio in Lampari, tipico data center europeo, ha 8 giga di RAM, 2 core, mi costa 50 centesimi all'ora.
+
+[01:33:15] SPEAKER_02: È pochissimo dall'altro questo storentino.
+
+[01:33:20] Professore: Per una startup basti avanza, però adesso attenzione perché questo è un costo che si somma a quello che abbiamo visto ancora.
+
+[01:33:36] Professore: Se io voglio avere un server che sia grancho in database, io sto dicendo che allora mi devo chiedere due cose, il server e la database.
+
+[01:33:47] Professore: E sono già arrivato in domine probabilmente dei 70-80 centesimi all'ora.
+
+[01:33:53] Professore: E se voglio poi...
+
+[01:33:55] Professore: Allora, il problema è che praticamente in un attimo il prezzo schizza cominciando ad attingere a questo infinito menu di possibilità e quindi uno si viene ultimino a usurare.
+
+[01:34:07] SPEAKER_05: Allora...
+
+[01:34:16] Professore: Possiamo veramente giocare tanto, ma potrei anche chiedere una macchina 16 core e 64 gb di ram con una connessione 10 gigabit, comunque insomma è bella la macchinetta solo per un database 4 dollari l'ora.
+
+[01:34:30] Professore: Ok?
+
+[01:34:34] Professore: Quindi adesso però il punto fondamentale io non sto più chiedendo ad Amazon
+
+[01:34:43] Professore: Vi voglio far notare una cosa importante, la differenza tra IaaS e PaaS.
+
+[01:34:50] Professore: Io chiedo una macchina vuota e sta a me perché ci sono i software.
+
+[01:34:57] Professore: Quello che mi dà Amazon è una macchin o completamente brutta o con un sistema operativo appena installato.
+
+[01:35:06] Professore: Questa è l'istanza che ottengo.
+
+[01:35:09] Professore: Posso, attenzione, anche spegnere l'aria accendica.
+
+[01:35:11] Professore: Quindi questa macchina non è che gli blocca che l'accento parta da zero.
+
+[01:35:14] Professore: È come se avessi un mio pc da guardare.
+
+[01:35:19] Professore: Su questa maccha, che spegne l' acento, ci metto sopra Postgres.
+
+[01:35:25] Professore: Che persone siamo di Postgres?
+
+[01:35:31] SPEAKER_07: 18, 17.
+
+[01:35:34] SPEAKER_05: Noi andiamo a fare il gioco ancora.
+
+[01:35:39] SPEAKER_08: 18, 18.6 e 19.1 è in preview.
+
+[01:35:45] SPEAKER_05: Abbiamo la 18, ok.
+
+[01:35:56] Professore: In realtà non penso che siamo proprio alla 18, ma immagino che siamo alla 18.
+
+[01:36:01] Professore: 6, punto 6.
+
+[01:36:03] Professore: Punto 6, mi immagina che sia punto 6, tutto parlato.
+
+[01:36:07] Professore: Punte 6.
+
+[01:36:12] SPEAKER_02: Qualche aggiornamento del patch di sicurezza penso che esca.
+
+[01:36:26] Professore: E se io sto in Infrastructure & Services, chi installa questo patch?
+
+[01:36:31] Professore: Installa il patch di aggiornamenti nel futuro computer del PC.
+
+[01:36:35] SPEAKER_08: Noi dobbiamo installarlo.
+
+[01:36:38] Professore: Quindi io sto dicendo che pago di meno perché io sto avendo una macchina vergine, ma su questa macchia ci sta un BPM S ed è responsabilità mia di gestire l'aggiornamento del BPMS.
+
+[01:36:53] Professore: Se ci stanno sopra Giada, è responsabilita mia di fare la gestione della Giada.
+
+[01:36:58] Professore: E se ci stano sopra qualunque altra libreria di ampio portata, è mia responsabilità di gestirle tutte.
+
+[01:37:07] Professore: Allora, cosa mi costa?
+
+[01:37:09] Professore: Considerando che il mio tempo è denaro, che io offro o qualunque sistemista costa, mi conviene comprare una macchina vergine su Cristalol di BMS e gestisco gli aggiornamenti?
+
+[01:37:22] Professore: O mi compro direttamente il seduzio, la piattaforma Postgres, che loro mi garantiscono essere aggiornato all'ultimissimissima versione?
+
+[01:37:33] Professore: Dipende, non c'è una risposta netta.
+
+[01:37:35] Professore: Però è una scelta che il software architect deve prendere.
+
+[01:37:40] Professore: Tra parentesi, i fedenti cosa fanno?
+
+[01:37:44] Professore: Se mi metto a un'ora il loro BMS relazionale, pago di meno, molto di meno.
+
+[01:37:52] Professore: Perché?
+
+[01:37:53] Professore: Perché a quel punto mi sto legando mani e piedi con loro.
+
+[01:37:56] Professore: Se io mi prendo Postgres, alzano i prezzi, passo a Microsoft Azure.
+
+[01:38:01] Professore: Se io mi metto su Aurora, magari cominciano ad utilizzare le cose carine delle transazioni e del dialetto SQL di Aurora, mi stanno mettendo la carota davanti e a basso costo lo stanno annunciando.
+
+[01:38:16] SPEAKER_02: E allora c'è anche l'autorizzazione a posto, quindi è facile passare perché è difficile poi... Da Aurora a poste!
+
+[01:38:24] SPEAKER_02: Va bene, insomma...
+
+[01:38:27] SPEAKER_04: Allora, ragazzi, altra keyword cruciale.
+
+[01:38:40] Professore: L'obiettivo fondamentale di tutti i vendor di cloud è il vendor lock-in.
+
+[01:38:49] Professore: Vendor lock- in significa che vi acchiappano e non vi fanno più uscire.
+
+[01:38:56] Professore: Tipo, rendendo estremamente costoso una migrazione dati verso un'altra soluzione, un trasferimento di un'applicazione, una traduzione da delle librerie loro a delle librerie altre.
+
+[01:39:08] Professore: Quindi l'obiettivo loro è quello di fare vendor lock-in, cioè di bloccare e il bravo software architect si trova a questo punto dove scegliere accetto il vendor lock in pagando di meno
+
+[01:39:25] Professore: O mi tengo indipendente, ma con uno scopo di pagare.
+
+[01:39:33] SPEAKER_02: Una domanda che probabilmente non ho mai usato.
+
+[01:39:34] SPEAKER_02: Io per esempio dovessi chiedere del servizio di ordine e dell'autenticazione di Amazon.
+
+[01:39:41] SPEAKER_02: In quel caso, al di là proprio dei costi di implementare un ordine che abbia tutto aggrappato,
+
+[01:39:48] Professore: L'esempio principale di dati dove vi porto è il servizio cognito di Amazon, quello che vi ho fatto vedere molti mesi fa per i nomini.
+
+[01:40:02] Professore: Amazon ci mette a disposizione a pagamento delle librerie java, cioè un include in java in cui io
+
+[01:40:14] Professore: In cui io ho a disposizione delle classi nuove che mi permettono di fare login con 10 righe di codice.
+
+[01:40:24] Professore: Ma dove sta la tabella degli utenti?
+
+[01:40:28] Professore: Non ne ho più paura di un'idea.
+
+[01:40:31] Professore: Come sono gestite internamente queste porsi?
+
+[01:40:33] Professore: Non ho più idea.
+
+[01:40:35] Professore: Passare ad un altro servizio è lacrima e sangue.
+
+[01:40:40] Professore: Passare ad un altro tradizio significa che io vado, non riesco a garantire business continuity, se spengo quello io non riesci il giorno dopo a partire con un altro.
+
+[01:40:47] Professore: Ho bisogno di un periodo di transazione che mi costa tanto, allora devo scegliere.
+
+[01:40:52] Professore: Però è fondamentale che il software architect abbia visione di queste cose, che magari può tranquillamente dire per me la cosa più conveniente è andare in questa direzione, però deve essere consapevole
+
+[01:41:08] Professore: La cosa è che il software hacker deve essere a conoscenza di questi trucchi e dire, a me conviene in questo momento molto di più per essere il primo ad uscire sul mercato con la soluzione
+
+[01:41:32] Professore: Vendor Lock-in ha ancora senso in questo periodo storico dove con la IA si potrebbe tranquillamente convertire codice senza troppi spargimenti di sangue?
+
+[01:41:39] Professore: Ottima domanda.
+
+[01:41:58] Professore: Stiamo parlando di soluzioni veramente critiche.
+
+[01:42:00] Professore: C'è un errore nel codice generale, cioè io non potrei mai fare una migrazione in automatico
+
+[01:42:22] Professore: Ho la mia lista di utenti e permessi senza essere strapadrone del codice d'indicazione.
+
+[01:42:29] SPEAKER_02: Questa soluzione può essere buonissima, potrei farmi un progetto a casa, però saresti sicuro di mandare in production un codice?
+
+[01:42:44] SPEAKER_02: In questo momento il senso è che
+
+[01:42:50] SPEAKER_07: Io uso le librerie, per esempio pure Supabase ha le sue librerie java che permette di facilitare la programmazione.
+
+[01:42:56] SPEAKER_07: Quando io voglio passare da Supabases a qualsiasi servizio che mi dà le sue liberie a per esempio SQL puro perché passo ad un altro database per avere il pieno controllo, io dovrei riscrivermi totalmente tutto il codice perché non ho più l'utilizzo di quelle librerie.
+
+[01:43:13] Professore: A me però sta portando un argomento molto interessante.
+
+[01:43:18] Professore: Lei sta dicendo ma se io mi trovo una libreria
+
+[01:43:20] Professore: Open Source, fornita da Terzi.
+
+[01:43:22] Professore: Mi fido di più di quella che mi ha generato la AI?
+
+[01:43:32] Professore: In teoria l'Open Source è stata controllata da svariate versioni, ad oggi...
+
+[01:43:40] SPEAKER_07: No vabbè, fidarsi no.
+
+[01:43:41] SPEAKER_07: Io comunque ho competenze per poter fare un controllo magari...
+
+[01:43:45] SPEAKER_07: Insomma, dipende.
+
+[01:43:46] SPEAKER_07: In quale livello di dati?
+
+[01:43:48] SPEAKER_07: In quanto tempo?
+
+[01:43:49] Professore: Il problema con i registri in questo momento si chiama ownership del codice generato dalle AI.
+
+[01:43:56] Professore: L'AI mi genera mille righe di codici.
+
+[01:43:58] Professore: Io le devo capire?
+
+[01:44:01] Professore: Le faccio mie?
+
+[01:44:02] Professore: Sono in grado di modificarle?
+
+[01:44:05] Professore: Se la risposta è sì, bene.
+
+[01:44:08] Professore: Ma se sto parlando di qualcosa di complesso, che mi richiede settimane per capirlo, c'è da andarci molto caos.
+
+[01:44:23] SPEAKER_02: Anche con i servizi di 100 euro non è detto che il codice generale sia legale rispetto ai legali generali del codice dell'azienda?
+
+[01:44:33] SPEAKER_02: Assolutamente!
+
+[01:44:37] Professore: Allora, in questo momento l'integrazione di agenti che hai all'interno dello sviluppo software si naviga a vista.
+
+[01:44:45] Professore: Quindi non ci sono risposte e soprattutto poi le rispostte che do oggi probabilmente traslino se non valgono più.
+
+[01:44:50] Professore: Certo.
+
+[01:44:51] Professore: Quindi c'è anche quest'altro punto.
+
+[01:44:52] Professore: Se guardo cos'era ChatGPT un anno fa, fa ridere rispetto ad oggi.
+
+[01:44:58] Professore: Cosa sarà ChatGpT tra un anno?
+
+[01:45:00] Professore: Nessuno ne ha la più pallida idea.
+
+[01:45:09] SPEAKER_07: Si parla di sviluppi proprio da mesi in mese che facciamo salti parecchio grossi, certo.
+
+[01:45:13] Professore: Sicuramente, quindi in questo momento è difficile parlare.
+
+[01:45:19] Professore: Il punto su cui tutti quanti più o meno sono concordici è quanto più o menos c'è una sorta di ownership umana, quindi il sistema aiuta un umano a svilupare qualche cosa, siamo ancora in uno scenario
+
+[01:45:31] Professore: Se in una comfort zone, più o meno, tutto sommato non è molto diverso di se l'avessi fatto un programmatore indiano, o qualunque altra parte dell'universo.
+
+[01:45:39] Professore: Se invece andiamo in uno scenario di sviluppo completamente da zero...
+
+[01:45:45] SPEAKER_07: Quindi lei parla meglio un autocompletamento del codice durante che ho il controllo, cioè mentre scrivo mi aiuta e ho il
+
+[01:46:01] Professore: Sì, comunque ci siamo capiti con la risposta.
+
+[01:46:04] Professore: Ci siamo.
+
+[01:46:06] Professore: Ad oggi dare una risposto e un bellissimo punto di domanda per dire se il codice generato da AI sia più o meno affidabile a un codice genetico del Consorzio.
+
+[01:46:20] Professore: Allora, giovedì ragazzi, eseguiamo il progetto.
+
+[01:46:26] Professore: Giovedì, io vi ho dato i dati.
+
+[01:46:28] Professore: Ci organizziamo nel futuro come iniziamo a presentare nell'ora di tecnologie web e poi continuiamo con quest'ora.
+
+[01:46:30] Professore: Quindi quelli che non possono fare tecnologie, venite comunque una mezz'ora prima che vi sentite la scuola tutti insieme.
+
+[01:46:36] Professore: Poi vediamo tutti i dettagli di orario e sottotitoli.
+

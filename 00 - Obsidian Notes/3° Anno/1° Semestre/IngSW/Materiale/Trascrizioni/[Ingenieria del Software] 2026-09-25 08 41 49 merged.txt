@@ -1,0 +1,738 @@
+[11:26] SPEAKER_02: La prima cosa che mi viene in mente è se parlo con gli stakeholder, mi danno un'idea o almeno quello che io capisco che loro vogliono.
+
+[11:37] SPEAKER_02: Succede che posso fare una prima implementazione di una UI e loro dicono non mi piace e ritorno indietro?
+
+[11:43] SPEAKER_02: Si intende questo?
+
+[11:58] Professore: Sì, capisco perché una implementazione effettiva...
+
+[12:07] Professore: Parlo di design, anche perché sennò sarebbe una cosa di costi, sarebbe un casino.
+
+[12:21] SPEAKER_01: Oppure come abbiamo visto ieri, magari proprio durante l'implementazione della scrittura
+
+[12:29] SPEAKER_01: Magari una singola cosa può essere implementata in modi diversi, però non sappiamo chi ce l'ha commissionato, come aveva intenzione che funzionasse il tutto.
+
+[12:40] SPEAKER_01: Per esempio io non so se l'utente che si logga quanto tempo può rimanere loggato, nella sua sessione quanto dura, magari può durare solamente
+
+[13:01] SPEAKER_01: Riavere un confronto per capire se aveva qualche idea oppure non ci aveva pensato e quindi riavere il confronte.
+
+[13:09] SPEAKER_00: Professore io penso che dipenda più che altro dal software, cioè se abbiamo un software, per esempio un prodotto che elabora video, lì scorre del software dell'elaborazione video, quindi lì fanno l'implementazione, il proof of concept dell' elaborazione video
+
+[13:31] SPEAKER_00: Se ne fregano dell'interfaccia, se ne fregono di tutto, controllano che il prodotto funzioni e poi ci costituiscono...
+
+[13:36] Professore: Ma voi avete un progetto di object recognition?
+
+[13:43] SPEAKER_02: Allora, noi eravamo... Sì, sì.
+
+[13:45] Professore: Sì.
+
+[14:08] Professore: Ok, però mi state raccontando che il vostro tentativo in generale è di lavorare per un bilancio verticale.
+
+[14:15] Professore: Cerco di definire questa fase.
+
+[14:18] Professore: Qualche cosa e chiunque sia capace di fare questa, possono sicuramente esserci dei diluti, ma in generare lavorano in maniera verticale?
+
+[14:28] SPEAKER_00: Professore io personalmente ho fatto prima una pipeline orizzontale, ho fatto funzionare il progetto senza le parti inutili
+
+[14:39] SPEAKER_00: Quando potevo lavorare sulle singole parti ho iniziato a sviluppare le singole.
+
+[14:46] SPEAKER_02: Noi per esempio non abbiamo implementato subito tutte le funzioni perché ci siamo trovati ad aver finito, lei ci aveva dato delle funzioni in più e in meno, siamo riusciti a finire in un tempo congruo per implementare qualche funzione in più quindi poi l'abbiamo decisa a posteriori, anche il design della funzione l'avremo decisa
+
+[15:08] Professore: Io voglio far capire di che cosa state cercando a formalizzare con me.
+
+[15:14] Professore: Dato questa sequenza di passi che fa parte del ciclo di video del software, io arrivo alla fine qua ad avere un software di istruzione.
+
+[15:23] Professore: Io ho due mani per fare i processi, ovviamente il personale e il processo.
+
+[15:28] Professore: Ho un processo per i tasti, faccio tutta l'analisi dei rischi, faccia tutta la concentrazione, facco tutta il test e rilascio l'intero sistema.
+
+[15:39] Professore: O procedo per slides, per funzionalità.
+
+[15:44] Professore: Io per esempio ora mi sto trovando meglio come fai tu.
+
+[15:47] Professore: La concentrazione e l'interpretazione di testi che faccio per la funzionalità di rotini passano.
+
+[15:53] Professore: Domani faccio una seconda fetta per la funzionalità di preparazione esami.
+
+[16:04] Professore: La cosa molto importante è che questi due approcci sono
+
+[16:09] Professore: Entrambi correttissimi.
+
+[16:11] Professore: Non esiste quello giusto e quello sbagliato, ma dipende dalla tecnologia di software che abbiamo davanti e dipende dal cliente che cosa vuole.
+
+[16:20] Professore: Se il cliente vuole subito qualcosina di funzionante io devo procedere per slice.
+
+[16:30] Professore: Se vuole qualcosin, però c'è un problema fondamentale
+
+[16:37] Professore: Generazione di codici ha ragionato persino la funzionalità, come ogni rilascio e un'aggiunta di una nuova funzionalita.
+
+[16:48] SPEAKER_02: E lì è un problema architetturale proprio della progettazione perché deve essere modulare il tutto.
+
+[16:55] Professore: Quale è il problema?
+
+[16:58] SPEAKER_02: La struttura del codice.
+
+[16:59] SPEAKER_02: Proprio la strutture del codici e il modo in cui è pensato anche banalmente la suddivisione
+
+[17:06] SPEAKER_02: I pattern architetturali.
+
+[17:07] Professore: Il problema se io lavoro per funzionalità, oggi ti rilascio un link, domani ti riloascio, ragioniamo magari su Amazon, oggi vi lascio il catalogo dei prodotti, domanda faccio gli acquisti e dopo domanda vi do le recensioni.
+
+[17:25] Professore: Qual è il problema?
+
+[17:26] Professore: Che io devo fare una concentrazione, io non ho una visione di tutto quello che serve, ma io ho informazioni limitate.
+
+[17:34] Professore: Quindi io lo vado a progettare per un ultimo cavo.
+
+[17:37] Professore: Io so che possa funzionare in questo momento, e progetto per questo.
+
+[17:41] Professore: Ma se tra sei mesi di questo procedimento affette la funzionalità delle cuore, il sistema deve funzionale anche su smartwatch.
+
+[17:53] Professore: E questo risiede a un problema di fronte mistico.
+
+[17:59] SPEAKER_02: Quindi il problema
+
+[18:02] Professore: Mentre invece l'approccio per i dati del fastidio lo faccio impiegare in quanto penso, avendo la totale risoluzione di tutto quello che mi deve essere fatto il software.
+
+[18:15] Professore: Ad oggi queste sono le due principali alternative.
+
+[18:20] Professore: Uno è chiamato modello a cascata, perché lo faccia in sequenza, uno è chiamo invece modello di lavoro agile, a fette, li vedremo entrambi alla fine di questo corso,
+
+[18:33] Professore: Però perché è importante ragionare in questo momento?
+
+[18:36] Professore: Perché se io devo andare a lavorare in effetti, qual è l'ultima funzionalità che mi lascio?
+
+[18:49] SPEAKER_02: Quella che il cliente mi dà più fretta.
+
+[18:52] Professore: Cioè che cosa stiamo dicendo?
+
+[18:53] Professore: Che i requisiti in realtà sono una...
+
+[19:01] Professore: Lista di requisiti ordinata, trancata, a priorità.
+
+[19:07] Professore: Cioè il cliente mi sta dicendo questa è la cosa più importante, questa è seconda più importante e così via.
+
+[19:14] Professore: Se io ragiono su Amazon qual'è per esempio la funzionalità più importante?
+
+[19:21] Professore: Gli acquisti.
+
+[19:24] Professore: Come guadagna Amazon?
+
+[19:26] Professore: Io compro qualcosa.
+
+[19:28] Professore: Quindi per Amazon la priorità suprema è
+
+[19:31] Professore: Permettere al cliente di finalizzare l'acquisto.
+
+[19:34] Professore: Poi la review, le stelline, l'intelligenza artificiale che mi riassume le altre revisioni, il bonus sconto, cose del genere.
+
+[19:42] Professore: Sono tutte cose che possono arrivare in un secondo, in un terzo, in quattro momenti.
+
+[19:47] Professore: Però che cosa stiamo arrivando a dire?
+
+[19:49] Professore: Che quando raccolgo i requisiti è fondamentale che il cliente definisca anche un ordine di priorità all'interno di questi requisiti.
+
+[19:58] Professore: Per dire quali sono le cose assolutamente cruciali.
+
+[20:02] Professore: C'è un ulteriore aspetto molto importante.
+
+[20:04] Professore: Nel momento in cui il cliente mi definisce bene un ranking delle priorità, io posso in maniera un po' più informata fare anche delle scelte sulla qualità.
+
+[20:16] Professore: Il famoso discorso della coperta corta, non posso utilizzare tutte le qualità del software.
+
+[20:20] Professore: Se io capisco quali son le funzionalità prioritarie, posso anche capire in generale cosa
+
+[20:25] Professore: Quali sono i fattori del mio software che devono avere una maggiore qualità.
+
+[20:30] Professore: Ok?
+
+[20:32] Professore: Blablabla, torniamo dove stavamo...
+
+[20:37] Professore: E quindi eravamo qui, eccolo qui il concetto, io racconto dei requisiti, mi organizzo, li priorizzo e incomincio a portare un documento di requisiti e libero, finché non arrivo ad un momento stabile.
+
+[20:52] Professore: Come supportiamo la fase di edification, quella che abbiamo visto ieri in qualche modo?
+
+[20:58] Professore: Lo facciamo in due modi differenti, con le interviste o con le osservazioni e gli studi etnografici.
+
+[21:07] Professore: E ci andiamo poi a definire una serie di, in qualche
+
+[21:17] Professore: Queste tecniche hanno dei fatti di supporto che ci permettono di capire meglio la storia e quello che dovremmo adesso capire tra poco è che abbiamo necessità di aggiungere al nostro pagamento digitale un nuovo modello UML, perché UML è anche una fase di supporti ai rischi.
+
+[21:37] Professore: Posso essere interviste chiuse, intervisti aperte, quindi le intervistie chiuse rispondono ad un settimo definito di domande, le intervisite aperte parlano a lunga libera.
+
+[21:51] Professore: Abbiamo visto ieri degli esempi come nel parlare a lungo libera tra seconde questo c'è un livello probabilmente differente di gradualità con cui raccontano le cose.
+
+[22:02] Professore: Interviste chiusse hanno il vantaggio che
+
+[22:06] Professore: Tutti mi danno delle risposte su alcuni fattori.
+
+[22:09] Professore: Quali possono essere degli svantaggi di un intervista in tv secondo voi?
+
+[22:16] Professore: Perfetto, si preclude qualche opzione.
+
+[22:18] Professore: Se io che sto facendo l'intervista con delle domande non vado a domandare la cosa giusta perché non ci ho pensato io informandolo, io non lo saprò mai.
+
+[22:27] Professore: Quindi l'Intervista Aperta normalmente è migliore perchè è un brainstorming dell'utente e dello stakeholder che mi racconta quello che gli passano le patesse.
+
+[22:35] Professore: E quindi in generale quello che si cerca di fare è di unire i due approcci.
+
+[22:40] Professore: Io prima ho delle interviste aperte e con le intervisti aperte comincio a ragionare, a fare una fase specifica di validazione e questo mi fa sorgere un insieme di domande e piste che poi magari ripongo a tutti gli stakeholder e così via.
+
+[22:53] Professore: Quindi sempre interazione.
+
+[22:55] Professore: Se ieri a paura del tuo momento avresti detto ok ma
+
+[22:58] Professore: La funzionalità deve stare nella barra laterale, centrale o nella sezione di piano di studi.
+
+[23:00] Professore: Come vogliamo farlo?
+
+[23:00] Professore: Altro problema importante
+
+[23:24] Professore: Immaginate che poi andate domani mattina alla segreteria di Piazzale Vecchio a dire, ok adesso amministrativi aiutatevi per rinnovare la nuova versione del sistema.
+
+[23:38] Professore: Io da docente non posso introdurre in questo modo.
+
+[23:40] SPEAKER_02: No no no, la segreteri a noi dico.
+
+[23:44] Professore: Il problema è che difficilmente gli stakeholder sono così felici di mettersi a fare le interviste.
+
+[23:51] Professore: Normalmente stiamo parlando di persone che
+
+[23:54] Professore: In qualche modo sono impegnati nel loro lavoro e questo non vale per l'intervento per loro.
+
+[24:00] Professore: Quindi, in generale, gli studenti di terra hanno il loro lavoro da fare, non deve essere sprecato il loro tempo a cercare di minimizzare o di limitare...
+
+[24:11] SPEAKER_02: Anche perché lavorano mezz'ora al giorno, quindi la facciamo perdere.
+
+[24:16] Professore: Allora, c'è tutta una serie di effetti psicologici da dire e considerare.
+
+[24:20] Professore: Altro aspetto interessante, questo è uno dei miei slide dell'anno scorso del professor Starace con il suo esempio del tirocini, ovvio voglio raccogliere appunto la mia esperienza.
+
+[24:28] Professore: C'è un ulteriore problema cruciale.
+
+[24:31] Professore: Io vi ho fatto una domanda ieri molto precisa sullo scenario del tiroccini perché tutti quanti conosciamo il dominio, ma se vado a parlare con qualunque ente da informatizzare il scenario a cura di un software ogni organizzazione ha un proprio
+
+[24:50] Professore: Un proprio set di termini che sono totalmente ignoti a chi ha bisogno di quell'esperienza, di quel giudizio minimo.
+
+[25:03] Professore: Il professor Stalaccio l'anno scorso fece un tirocinio esterno all'Ufficio Finanza del Comune di Napoli dove si sviluppò una applicazione per gestire l'Istituto
+
+[25:20] Professore: Che prima di quello era gestito con file Excel al meglio, post-it seccati in giro per il comune.
+
+[25:29] Professore: Ha avuto la fortuna che era un progetto stato intorno a Scratch, quindi qui non si è aggiunto a un software già esistente ma lui partì proprio da zero e diceva ok facciamo una raccolta dei reti.
+
+[25:38] Professore: E quello che racconta lui è che si trovò come stakeholder principale dell'università, una persona abbastanza chiara, che cominciò ad utilizzare le tecnologie
+
+[25:49] Professore: Prima per andare sul campo e inviare la lettura per un dato annuo da un centro contribuente, inserisco la lettatura in una maschera che calcola le imponibili e successivamente faccio la stampa delle istruzioni di pagamento che vengono emesse.
+
+[26:04] Professore: Una volta notificata l'istruzione, sono stati giorni per pagare, se non paga, mi scende dalla descrizione al ruolo coattivo.
+
+[26:12] Professore: Per l'iscrizione è discusato una masca che genere il tracciato 290 della sua intera lette di discussione.
+
+[26:18] Professore: Prima non c'era chat traduci che ha detto Catello, vero?
+
+[26:25] Professore: Io ho un'esperienza abbastanza fin da studente lavorizzato per un'azienda di informatica e ci trovavamo a formalizzare un cinema, facendo quindi un software che permetteva di emettere biglietti e cose del genere, e anche qui mi trovai con una serie di terminologie totalmente...
+
+[26:49] Professore: La cosa principale del software di gestione del cinema non era l'emissione dei biglietti, ma la stampa del borderò.
+
+[26:54] Professore: Il borderò è un documento che il cinema deve dare alla SIAE per dire che cosa ha fatto e che ha fatto in un modo particolarissimo.
+
+[27:02] Professore: Se il film è un film de sé, il borderò si stampa in un mondo completamente diverso dal mondo normale.
+
+[27:09] Professore: Forse parliamo due lingue diverse, non so come me ne andare.
+
+[27:12] Professore: No, cioè...
+
+[27:13] Professore: Non c'è alcuna difficoltà ad arrivare all'universo delle sue cose.
+
+[27:20] Professore: Però il problema è che il cliente normalmente dà per scontato che ogni persona dell'unverso conosca la sua tecnologia del dominio personista lavorabile.
+
+[27:36] SPEAKER_01: E' un lavoro estremamente carino perché uno si trova a dover costantemente risolvere problemi della quale non sa.
+
+[27:58] Professore: Della quale non sappiamo nulla.
+
+[27:59] SPEAKER_00: Vabbè, alla fine a parte tracciato 290, secondo me il resto si riesce a capire.
+
+[28:03] SPEAKER_00: Allora, sì, però...
+
+[28:05] Professore: Cioè, non è che...
+
+[28:07] SPEAKER_01: Cos'è una funzione?
+
+[28:08] SPEAKER_01: All'alba dei tuoi 30 anni posso dirti che all'alma di 2021 no.
+
+[28:11] Professore: Cioè...
+
+[28:12] Professore: Ognuna di queste ha bisogno di un'iterazione per tre giorni...
+
+[28:17] Professore: Non ce lo spiego, non ne ho idea.
+
+[28:19] SPEAKER_00: Immagino, immagino che ci sia... Questa è la mia lettura esterna da uno che legge per la prima volta.
+
+[28:26] SPEAKER_00: Che ci sia
+
+[28:28] SPEAKER_00: Che ci sia una maschera, quindi effettivamente come in informatica, una cosa che filtra da un numero più piccolo e calcola quanto deve essere tassato.
+
+[28:42] SPEAKER_00: Viene fatta una stampa delle ingiunzioni, quindi quanto deve esser pagato, viene messa una quantità da pagare, viene notificato quanto deve ser pagato e si hanno 60 giorni per pagare.
+
+[28:54] SPEAKER_00: Se non viene pagato entro 60 giorn,
+
+[28:57] SPEAKER_00: Viene messo un obbligo per essere pagato e poi c'è questa cosa del tracciato 290 che non ho idea di cos'è, però a parte il tracciate 290 secondo me è chiaro.
+
+[29:18] Professore: E queste sono le uniche soluzioni che abbiamo.
+
+[29:20] SPEAKER_00: No, vabbè, certo.
+
+[29:23] Professore: Si vuole unire per prendere questo e trasformarlo in una specifica... Sì, sì, no, naturalmente, certo, però c'è una sfida dietro, non è senza divertente.
+
+[29:36] Professore: Cioè, fare informatico a certezza è divertente perché quindi le cose ci teniamo.
+
+[29:41] SPEAKER_00: Io infatti concordavo con lei, non capivo le risate.
+
+[29:49] SPEAKER_02: Questo è più un esempio che Sor Saraci si è occupato anche della migrazione da post-it a programma.
+
+[29:56] Professore: Alla fine ha realizzato un software web based che implementava, da quanto ne sappiamo sta ancora funzionando dopo tanti anni.
+
+[30:09] Professore: Cioè, la si può prendere diciamo, io ripeto, in due punti di vista diversi.
+
+[30:13] Professore: Uno è che siamo pazzi, due però uno impara non solo la sua parte informatica ma impara anche come funziona l'aspetto di cui migliorava soprattutto il sistema.
+
+[30:26] Professore: Va bene?
+
+[30:29] Professore: Studi etnografici cioè guardo come funzionano un ente
+
+[30:34] Professore: Io mi metto e dico alla persona della segreteria, tu lavora, io sto siedendo lì e guardo come lavori e da questo cerco di capire informazioni utili a capire il sistema come può essere inserito in un ecosistema sociale e organizzativo più ampio.
+
+[30:53] Professore: E quindi è questo che guardo, come i sistemi sono actuali e chiuse nell'organizzazione.
+
+[30:58] Professore: Anche per capire come veniva gestita una presenza, come venisse gestito...
+
+[31:04] Professore: Un nuovo conseguente, un post-it excel può essere molto utile per bypassare il requisito raccontato dallo Spacolder e dire direttamente tu fammi avere il tuo lavoro, poi sono io che capisco.
+
+[31:18] Professore: Il problema è che questo qui ovviamente poi diventa una mera tra virgolette trasposizione fatta in un sistema vecchio magari cartaceo ed elettronico e non uno spazio per avere nuove idee totalmente fuori
+
+[31:37] SPEAKER_02: Però quello non è un compito nostro.
+
+[31:41] SPEAKER_02: Se il software non è mio intendo chiaramente questo, nel momento in cui mi da una tecnologia, non lo so se qualcuno un giorno dovesse aggiornare...
+
+[31:53] SPEAKER_00: Tu sei lo sviluppatore e trovi un modo più efficiente per fare lo stesso lavoro?
+
+[31:59] Professore: Cioè, il software non è una mera trasposizione digitale.
+
+[32:05] Professore: La digitalizzazione è una cosa che noi dobbiamo gestire efficientemente in questo senso.
+
+[32:10] Professore: E possiamo porci in due modi.
+
+[32:12] Professore: Uno è dire, tutte queste pezze cambiano in quattro campi, io se le porto a vari pari con quattr'ontroni all'interno di una schermata.
+
+[32:19] Professore: L'altro approccio è dire aspetta ma questi quattri campi dove sono derivati?
+
+[32:22] Professore: Questo da qua che già so, questo da qua già so e faccio inserire due e devo dimezzare il tempo di lavoro.
+
+[32:28] Professore: Magari, se sto lavorando con un'azienda, l'aziende può dire, ah cavolo, così ho fatto la mia produttività, sono contento, continuerò a intervenire così.
+
+[32:37] Professore: Ma no, no, certo che sì.
+
+[32:42] SPEAKER_00: No, no no, chiarissimo.
+
+[32:44] SPEAKER_00: Magari consumo la metà della corrente, mi stai facendo risparmiare...
+
+[32:52] SPEAKER_02: Ero genuinamente curioso, non devo insinuare niente.
+
+[32:58] Professore: Altra cosa molto utile che si può fare e che si fa abbastanza spesso, ma il software chi lo deve utilizzare?
+
+[33:14] Professore: Il provare a formalizzare chi deve usare il software non come nome piro esposito ma come categoria di utente
+
+[33:28] Professore: Può essere abbastanza utile, perché vi può far sorgere una serie di punti di vista costruttive abbastante utili.
+
+[33:38] Professore: E questo si fa attraverso lo strumento delle personas, un punto chiave all'interno dei processi di registro.
+
+[33:47] Professore: Quindi nel momento in cui ho fatto un pochettino di rapporto e cose del genere,
+
+[33:54] Professore: Provo a ragionare, a fare una sorta di gioco di ruolo con queste volte da dire, ok, immaginiamo che arriva lo studente di informatica a chiedere un'informazione.
+
+[34:06] Professore: Qual è il picco stereotico dello studente dell'informatica?
+
+[34:15] Professore: Sì, ma persona...
+
+[34:18] Professore: bravo a utilizzare un sistema informatico, magari ha più sistemi elettronici, tipicamente sono aggiornati, ha piacere ad utilizzare la tecnologia, quindi da...
+
+[34:33] SPEAKER_02: Anche un po' più complicati che fanno un po più funzioni, una serie di cose.
+
+[34:37] Professore: Esatto.
+
+[34:39] Professore: Chi altro può utilizzare questa soluzione?
+
+[34:42] Professore: Può utilizzare una azienda che vuole caricare l'utilizzo sul sistema
+
+[34:48] Professore: L'azienda informatica si vuole in un certo modo.
+
+[34:50] Professore: Quindi il concetto di fondo delle personas è provare a buttare giù, con una sorta di gioco di ruolo, chi sono le categorie di utenti.
+
+[35:04] Professore: Le categorie d'utenti quindi mi permettono a questo punto di ragionare meglio soprattutto sulla parte di progettazione delle interfacce grafiche.
+
+[35:14] Professore: In generale ciò che viene stupato da altre persone
+
+[35:17] Professore: Cioè il capire chi è davanti.
+
+[35:20] Professore: Se io devo sviluppare l'interfaccia per TikTok nuovo, chi è il tipico utente?
+
+[35:27] SPEAKER_02: Dai 10 ai 90 anni credo, veramente tutti ormai.
+
+[35:31] Professore: Io immagino che TikTok prenda una fascia dai 8, 10, 12 anni, numero basso a...
+
+[35:40] Professore: E anche lì poi con delle categorizzazioni differenti, con persone che sono smalitori tecnologici, persone che non lo sono e così via.
+
+[35:51] Professore: Se devo sviluppare un'interfaccia per Android, per me diventa importante intercettare anche il pensionato che magari ha problemi di vista e non riesce a vedere il fondo piccolino.
+
+[36:05] Professore: E questo mi porta a...
+
+[36:07] Professore: Quindi una delle cose fondamentali per la scoperta e il ragionamento dei requisiti è quello di provare a definire chi sono le persone che abbiamo.
+
+[36:10] Professore: Software is the problem for people, e tipo persone differenti hanno esigenze diverse.
+
+[36:36] Professore: Per ottenere una comprensione più ampia degli utenti di avere un po' più di informazione.
+
+[36:39] SPEAKER_02: Mi vorrei domandare, ma questi sono ragionamenti che fanno proprio gli informatici?
+
+[36:48] SPEAKER_02: Non so se è una domanda stupida.
+
+[36:50] Professore: Allora, bella domanda, è un ragionamento che fano gli informmatici?
+
+[36:53] Professore: Allora io sto dicendo che il bene che non ci accenna negli esiti viene molto dalla riduzione dell'azienda e dal dominio che stiamo andando a fare.
+
+[37:03] Professore: Se c'è un'aziende per persone, assolutamente sì.
+
+[37:06] Professore: L'ingegneria dei siti è un dominio che si pone a cavallo tra informatica, psicologia e sociologia.
+
+[37:17] Professore: Io devo capire il profilo sociologico della persona che avrà bisogno di usare il sistema.
+
+[37:24] Professore: Quindi ho bisogno comprendere bene questi tre aspetti.
+
+[37:40] Professore: In aziende grafiche i team di requirement engineering sono fatti da persone con competenze diverse.
+
+[37:50] Professore: Immagino che vado a vedere il team di Requirement Engineering di Microsoft, di Meta, di Google dove stiamo parlando, un team in mezzi con tanti psicologi.
+
+[37:59] Professore: Quindi in generale le persone non sono ovviamente persone reali ma sono una rappresentazione di una classe di persone reale
+
+[38:12] Professore: Una cosa molto importante, le personas non sono figure diverse che possono fare cose diverse.
+
+[38:22] Professore: Le personas non è l'omino della segreteria per gli studenti.
+
+[38:29] Professore: Tra i studenti io che sottocategorierò?
+
+[38:35] Professore: Lo studente che non ne capisce niente, lo studente con disabilità visiva.
+
+[38:43] SPEAKER_00: I vari modelli, diciamo.
+
+[38:45] Professore: I veri archetipi di persone e utenti.
+
+[38:53] Professore: E l'idea di fondo è che se io mi immedesimo in questa classe di utenti
+
+[39:05] Professore: Riesco a ragionare meglio sulle aspettative dell'interfaccia verso il sistema.
+
+[39:11] Professore: Quindi non c'è uno stand, normalmente si dice...
+
+[39:16] Professore: Normalmente si cercano fare cose con nomi da shop bio e così via, lavori di fashion... Cosa più bella in nome?
+
+[39:30] Professore: Per esempio che aveva fatto il professor Farage
+
+[39:33] Professore: Cioè, normalmente quando nella coppia dei visiti si fanno le persone, si mette anche una roba per cercare e evitare una...
+
+[39:42] Professore: Però in generale il concetto è che io sono andato a ipotizzare, ripeto,
+
+[40:01] Professore: Sto facendo, dove esiste la filateria, studente di informatica così.
+
+[40:06] Professore: Studente di giurisprudenza o ambito umanistico magari.
+
+[40:11] Professore: Computer vecchio non aggiornato con risoluzione dello schermo piccola e poffi.
+
+[40:18] Professore: E' una cosa che devo andare a considerare per questa classe di utenti.
+
+[40:26] Professore: Come sto parlando?
+
+[40:36] Professore: Le personas diventano utili, molto utili in casi particolari per esempio di software general practice dove io non ho degli stakeholder reali dentro l'università se voglio imparare la nuova versione di Office io non mi posso prendere in mezzo alla strada un tecnico di Office quindi devo immaginare
+
+[40:59] Professore: Chi è che può usare Office?
+
+[41:01] Professore: Allora, se Office utilizzasse la nonnina di 80 anni per scriversi la ricetta della torta, cosa farebbe, quali aspettative avrebbe rispetto a noi che faccia?
+
+[41:14] SPEAKER_02: I bambini per esempio con Word, quelle scritte belle, tutte queste cose qua che usavamo quando eravamo piccoli.
+
+[41:21] SPEAKER_02: Vabbè tu guarda.
+
+[41:22] Professore: In generale le personas sono un punto fondamentale di attenzione per la cosa che dici sì, perché ti permette di ragionare soprattutto nella fase del mock-up in maniera molto più informata.
+
+[41:39] Professore: Io non faccio il mock- up a polo così, ma io faccio i mock-ups cercando autentiche personas di un certo tipo, poi prendo un'altra persona
+
+[41:52] Professore: Ieri come abbiamo fatto l'intervista?
+
+[42:19] Professore: Che cosa ho chiesto agli studenti che mi hanno fatto l'intervista?
+
+[42:25] Professore: Ma qual era la domanda?
+
+[42:30] SPEAKER_01: Devo implementare una nuova funzionalità per la gestione dei tipi di... Come avrebbero implementato?
+
+[42:35] Professore: Come l'avresti fatto?
+
+[42:38] Professore: Cioè, in qualche modo io sto chiedendo allo stakeholder, mi racconti una storia, come vorresti interagire con il sistema?
+
+[42:48] SPEAKER_01: Quanta panna hai?
+
+[42:49] Professore: Ok?
+
+[42:51] Professore: Quindi uno stakeholder difficilmente piace dare un requisito formale, io prego questo bottone e il sistema mostro questa schermata o quello genere.
+
+[43:01] Professore: Ma se la raccontiamo come una storia, allora io arrivo in pubblico la mattina, accendo il computer, mi tolgo e inserisco queste informazioni.
+
+[43:08] Professore: Vorrei vedere le mie storie così via.
+
+[43:11] Professore: Le stories sono un modo narrativo di organizzare le interviste, organizzate la giornalistica
+
+[43:20] Professore: Lui ti risponde, ci vediamo a mattina alle 10 quando apro.
+
+[43:50] Professore: Ok, l'ultimo aspetto di questo programma è unire... voi siete nuovi a portare questa macchina?
+
+[44:03] Professore: Io no.
+
+[44:06] Professore: Però vedo un browser... Un tablet.
+
+[44:10] Professore: Un tablet c'è un browser.
+
+[44:12] SPEAKER_00: Anche il telefono.
+
+[44:13] SPEAKER_01: Cioè non è che... Cosa?
+
+[44:14] SPEAKER_01: Il carotino è andato tornando, la pioggia è andata tornando.
+
+[44:20] SPEAKER_01: Il mocap è uno strumento eccezionale per togliere ambiguità.
+
+[44:49] Professore: Io molto è che parlo con un produttore che faccio vedere qualche cosa, un immagine vale più di mille parole.
+
+[44:55] Professore: Ed è quello che vogliamo fare.
+
+[44:57] Professore: E' fondamentale però che il mockup sia quanto più semplice possibile.
+
+[45:03] Professore: Il mockup, per buttare una parolina non so se ve la ricordate, si dice che si fa a wide frame.
+
+[45:08] Professore: Che significa wide frame in inglese?
+
+[45:12] SPEAKER_00: Solo il bordino, a filo ferrato.
+
+[45:15] SPEAKER_00: A filo di ferro.
+
+[45:18] Professore: Cioè, solamente il vostro.
+
+[45:20] Professore: Nel mockup tipicamente non ci sono colori.
+
+[45:25] Professore: Io non devo assolutamente portarvi a discussione su una componente estetica dell'interfaccia.
+
+[45:33] Professore: Il mockup ha l'unica finalità di capire quali sono le schermate che ci vogliono all'interno del sistema e per ogni schermata quali solo le informazioni da mostrare o da ricevere dall'utente.
+
+[45:46] Professore: Ok?
+
+[45:48] Professore: Quindi la finalità del mockup è di strutturare e disoccupare un sistema senza pensare, neanche lontanamente, all'estetico.
+
+[45:59] Professore: Il mockup sono uno strumento eccezionale e nel momento in cui definiamo il mockup, è uno strimento ovviamente che capisce benissimo qualunque cliente, quindi a qualunca persona gli mettiamo un mockup davanti, guarda tu hai visto il software fatto così?
+
+[46:16] Professore: Ci toglie un'ambiguità di fondo enorme, ci aiuta a capire nuovi e riusciti ideali, ci dà poi l'esplodimento in queste cose.
+
+[46:29] Professore: In questo momento noi abbiamo 2-3 strumenti per
+
+[46:52] Professore: Per fare vocup.
+
+[46:54] Professore: Nel corso Ingenieria del software non voglio che vocup vi facciate a mano, ma nel progetto che dovete disegnare di vocup ed esistono ad oggi tre strumenti principali per fare vocu.
+
+[47:06] Professore: Il primo, il più grande e il più complesso e il costoso in assoluto è Figma.
+
+[47:11] SPEAKER_01: Per ora.
+
+[47:12] SPEAKER_01: Un po' saranno 4.
+
+[47:19] SPEAKER_01: Dunque, abbiamo tre strumenti principali con cui possiamo fare...
+
+[47:21] SPEAKER_01: Ah ragazzi, una cosa fondamentale.
+
+[47:49] Professore: Nel corso di Ingegneria del software io non vi dirò neanche un striscio per utilizzare una specifica tecnologia.
+
+[47:55] Professore: Io vi do un problema ed è un fatto vostro che troverete soluzionato.
+
+[47:59] Professore: Quindi, vocalo, io vi faccio vedere tre strumenti.
+
+[48:03] Professore: Scegliete quello che volete tra questi tre, ma se ne sceglieto un altro mi fate anche più contento.
+
+[48:08] Professore: Ok?
+
+[48:09] Professore: Certo.
+
+[48:10] Professore: Noi qua stiamo simulando il scenario in cui un cliente viene da voi con un problema e voi vi riuscite con una soluzione.
+
+[48:16] Professore: Come avete fatto?
+
+[48:19] SPEAKER_01: Allora...
+
+[48:22] SPEAKER_01: Dargli una soluzione e creargli mille problemi per cui mi pagherà 10.000 volte in più.
+
+[48:28] Professore: Allora, Hikman è lo strumento ad oggi supremo per fare il mockup.
+
+[48:41] Professore: Hikma qualche anno fa è stato acquistato da Adobe che
+
+[48:46] Professore: Se un cliente che ne ha cambiato la polisi economica dovrebbe esserci un account gratuito con mail istituzionale, quindi si accede a firma con credenziali e tunina.it
+
+[49:01] Professore: Dovresti avere un piano gratuito non so per quanto tempo, sempre o intanto che avete la mail?
+
+[49:06] SPEAKER_01: Non ho idea.
+
+[49:08] SPEAKER_02: Mi ha chiesto la data di laurea ipotetica, non so se fino a quel momento.
+
+[49:15] Professore: Magari un po' prima.
+
+[49:16] SPEAKER_02: No professore.
+
+[49:17] Professore: Dipende del luogo.
+
+[49:20] Professore: Dani mi diceva che non c'era mai.
+
+[49:22] SPEAKER_01: Magari morio prima, non dipendo dagli esami.
+
+[49:24] SPEAKER_01: Valsanica è lo strumento proprio più noto in assoluto per fare mock-up.
+
+[49:27] SPEAKER_01: E ha il problema che abbiamo graduto a 30 giorni.
+
+[49:31] Professore: Tutto con 30 giornhi, fine 14.
+
+[49:51] Professore: L'altro che ci sta ancora è Perbot, che l'ho usato e è abbastanza carino.
+
+[49:56] Professore: Io gli direi
+
+[50:16] Professore: Facciamo 5 minuti di pausa, io me la prenderò in due tre e poi dovrete provare nel frattempo a loggarvi e a finire un account, il tuo volto o figma, quello che volete, in modo che possiamo provare a farlo così.
+
+[50:30] Professore: Ok?
+
+[50:32] SPEAKER_02: Poi fare il download...
+
+[51:26] SPEAKER_02: C'è un aspetto cruciale.
+
+[51:58] Professore: Figma, Balsami e Penpot non sono strumenti didattici.
+
+[52:08] Professore: Non sono stramenti per imparare.
+
+[52:11] Professore: Figma è lo strumento top supremo che si sente a lungo per fare capi.
+
+[52:17] Professore: Cioè le aziende che hanno piccoli momenti di utilizzo
+
+[52:23] Professore: Non è un giocattolino per imparare.
+
+[52:28] Professore: Sono degli strumenti che permettono di fare delle cose pazzesche sul vocab, perché c'è una cosa molto interessante che permettono di fare, di rendere il vocab interattivo.
+
+[52:39] Professore: Cioè io ho un disegnino, guarda qui che è una schermata, premo sul bottone e il bottone è interattivio e lo posso prendere, si chiude la schermate e le portano là.
+
+[52:51] Professore: Cioè io in wireframe riesco ad avere una seria sequenza di funzionamento e utilizzo del sistema.
+
+[53:01] Professore: E ovviamente capite che portare questo a vedere il primo cliente è qualcosa di totalmente diverso anche come impatto, è questo quello che tutti stanno rispettando.
+
+[53:12] Professore: Come funziona l'interattività?
+
+[53:16] Professore: Normalmente i sistemi tipo questi che riescono a fare sempre in maniera astratta
+
+[53:21] Professore: Lo riesco a fare in due modi differenti.
+
+[53:23] Professore: Alcuni generano dei PDF che, a seconda di quello che faccio, mi cambiano la pagina del PDF, quindi stanno fungendo per il web.
+
+[53:33] Professore: Altri invece generano delle applicazioni web interattive, quindi sono parti di applicazioni Web che compaiono e scompaiono per riuscire a realizzare il cerchio.
+
+[53:44] Professore: La cosa interessante però è che volendo io non solo riesco ad rappresentare
+
+[53:51] Professore: La struttura della faccia grafica che è il cuore del progetto di un valuto vocale, ma posso fare anche in questo step web una pseudo-interattività per arrivare a ottenere quello che è un prototipo completo di applicazione.
+
+[54:07] Professore: Sono strumenti molto semplici.
+
+[54:12] Professore: Nuovo progettodemo in PSV
+
+[54:24] Professore: È una sorta di ambiente di disegno per l'improvviso.
+
+[54:36] Professore: Di devoto non c'è nessuna biblioteca, ma se aggiungo delle biblioteche, come ad esempio White Frame, ok?
+
+[54:45] Professore: Ottengo una palette con una marea di oggetti.
+
+[54:49] Professore: Questa cosa dovrebbe portare a casa.
+
+[54:52] Professore: Vediamo se funziona o no.
+
+[54:53] Professore: Ok, sì.
+
+[54:55] Professore: O, per esempio, posso prendere la forma dell'icone e mettercela sopra, per far vedere come può essere l'interazione all'interno di un browser.
+
+[55:06] Professore: E poi ho tutti i classici controlli di interfaccia.
+
+[55:08] Professore: Icon e text, tutto ovviamente personalizzabile, solo text, text e icon, e così via.
+
+[55:18] Professore: Forma, checkbox, icone, pinch, header, menu,
+
+[55:25] Professore: In generale il concetto di cominciare a disegnare, prendo una tavola e dico ok questa è la mia schermata, ho qui la parceria di dimensioni a piacere oppure in un gruppo ho altre dimensioni che sono le mie cliniche sopra.
+
+[55:43] Professore: Posso specificare guarda voglio la dimensione di un iPhone 16 Pro Max, voglio una dimensione
+
+[55:56] Professore: Comunque, pensate a questi che marcono oppure generalmente una pagina web, una tv o delle immagini da stampare in un'immagine classiche di voi al vero o a tutta la serie.
+
+[56:12] Professore: O tipo per esempio LinkedIn post, Facebook profile e così via.
+
+[56:18] Professore: Seleziono per esempio tablet con il portale
+
+[56:27] Professore: E adesso, su questa porta, io ci comincio a buttare sopra i miei genitori.
+
+[56:33] Professore: Quindi banalmente posso girarci in un motone, se vado poi su... ...divelli, che posso modificare
+
+[01:13:02] SPEAKER_02: Le varie personas del studente possono fare la stessa cosa.
+
+[01:13:06] Professore: Quindi io posso provarmi a immaginare in cui differenti personas possono fare lo stesso e quindi sono la stesse classe utente, con la stesa categoria, lo stesso tipo di utente o studente che può fare le cose.
+
+[01:13:43] Professore: Grazie per la visione!
+
+[01:17:10] SPEAKER_02: Quindi fa partire un altro software che ha una risposta e poi anche questo si...
+
+[01:22:07] SPEAKER_02: Login io non lo metterei, perché non è un caso d'uso.
+
+[01:22:59] SPEAKER_00: Grazie a tutti.
+
+[01:23:56] SPEAKER_00: Consente di verificare che tu possa fare delle cose che sono consentite solo a te.
+
+[01:24:06] SPEAKER_00: Consente a un utente l'accesso alle azioni ristrette solo a quell'utente.
+
+[01:25:38] SPEAKER_02: Da qui sono locato.
+
+[01:25:39] SPEAKER_02: Perché?
+
+[01:25:41] SPEAKER_00: Perché sono locado?
+
+[01:25:42] SPEAKER_02: Perché noi abbiamo scelto così.
+
+[01:25:44] SPEAKER_02: Ah, mamma mia.
+
+[01:25:46] SPEAKER_00: E quindi perdi tanti clienti?
+
+[01:25:47] SPEAKER_00: Sì, non voglio parlare.
+
+[01:25:51] SPEAKER_02: Vabbè.
+
+[01:25:52] SPEAKER_02: Guarda che ci sono molti siti che facciano la registrazione e il login, pure Amazon non puoi.
+
+[01:26:00] SPEAKER_02: Mi sa bene.
+
+[01:26:11] SPEAKER_00: Allora dobbiamo mettere il login solo all'utente guest e il logout solo allo utente loggato.
+
+[01:26:41] Professore: Per ora due, con quello che abbiamo...
+
+[01:26:46] SPEAKER_02: Per ora tre.
+
+[01:26:47] SPEAKER_02: Eh sì, perché sono in comune questi interessi.
+
+[01:26:52] Professore: Per ora sì.
+
+[01:26:52] Professore: Una specializzazione.
+
+[01:27:17] SPEAKER_00: Triangolino.
+
+[01:28:55] SPEAKER_02: C'erano almeno una ventina che io ricordo, 23 in dovera non ricordo.
+
+[01:28:59] SPEAKER_02: Già lì le linee iniziavano a diventare tante per un progetto tipo Amazon.
+
